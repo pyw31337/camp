@@ -1,0 +1,14 @@
+{
+ "updated_at": "2027-01-02T14:31:53.906Z",
+ "run": "https://github.com/pyw31337/camp/actions/runs/53306207642",
+ "files": {
+  "out/campground-social.json.gz": {
+   "campgrounds": 7862,
+   "bytes": 35987396
+  },
+  "out/campground-web.json.gz": {
+   "campgrounds": 5590,
+   "bytes": 19219255
+  }
+ }
+}
