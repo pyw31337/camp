@@ -181,7 +181,7 @@
     "campgrounds": 4904,
     "by_grade": {
      "CONFIRMED": 5948,
-     "MENTION": 9491,
+     "MENTION": 9494,
      "OPERATOR": 1106
     }
    }
@@ -435,7 +435,7 @@
     "campgrounds": 4236,
     "by_grade": {
      "CONFIRMED": 4066,
-     "MENTION": 2199,
+     "MENTION": 2201,
      "OPERATOR": 284,
      "VERIFIED": 64
     }
@@ -481,9 +481,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4131,
+    "campgrounds": 4133,
     "by_grade": {
-     "MENTION": 21510
+     "MENTION": 21514
     }
    }
   },
@@ -570,7 +570,7 @@
    "coverage": {
     "campgrounds": 4083,
     "by_grade": {
-     "MENTION": 5674,
+     "MENTION": 5675,
      "OPERATOR": 798,
      "REFERENCE": 499,
      "CONFIRMED": 6
@@ -630,9 +630,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3065,
+    "campgrounds": 3064,
     "by_grade": {
-     "MENTION": 4169,
+     "MENTION": 4168,
      "REFERENCE": 510,
      "CONFIRMED": 8,
      "OPERATOR": 131
@@ -1759,9 +1759,9 @@
    "review_label": "가족·모임 힐링",
    "pref": "‘가족·모임 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1432,
+    "campgrounds": 1433,
     "by_grade": {
-     "MENTION": 1432
+     "MENTION": 1433
     }
    }
   },
@@ -1823,9 +1823,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2614,
+    "campgrounds": 2615,
     "by_grade": {
-     "MENTION": 2614
+     "MENTION": 2615
     }
    }
   },
@@ -1839,9 +1839,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1307,
+    "campgrounds": 1309,
     "by_grade": {
-     "MENTION": 1307
+     "MENTION": 1309
     }
    }
   },
@@ -1967,9 +1967,9 @@
    "review_label": "소음·매너",
    "pref": "‘소음·매너’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 516,
+    "campgrounds": 517,
     "by_grade": {
-     "MENTION": 516
+     "MENTION": 517
     }
    }
   },
@@ -2253,9 +2253,9 @@
    "unit": "건",
    "filter": "min",
    "coverage": {
-    "campgrounds": 5223,
+    "campgrounds": 5225,
     "by_grade": {
-     "MENTION": 5223
+     "MENTION": 5225
     }
    }
   },
@@ -2655,5 +2655,5 @@
    }
   }
  ],
- "generated_at": "2026-11-28T08:20:16.303Z"
+ "generated_at": "2026-11-28T16:34:12.849Z"
 }
