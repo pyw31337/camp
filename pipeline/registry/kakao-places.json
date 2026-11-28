@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T07:40:54.664Z",
+ "generated_at": "2026-11-28T23:38:46.072Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -95,6 +95,7 @@
   "ftur.purpleo.co.kr",
   "gangseo.seoul.kr",
   "gangwon-portal.co.kr",
+  "ganunnal.com",
   "gcnaeil.com",
   "gcsm.co.kr",
   "gggarden.kr",
@@ -3524,7 +3525,7 @@
    "homepage": null
   },
   "441": {
-   "checked_at": "2026-11-27T20:15:55.517Z",
+   "checked_at": "2026-11-28T23:38:42.619Z",
    "place": {
     "id": "24943507",
     "name": "글램비글램핑",
@@ -5388,7 +5389,7 @@
    "homepage": null
   },
   "640": {
-   "checked_at": "2026-11-27T20:15:55.518Z",
+   "checked_at": "2026-11-28T23:38:42.620Z",
    "place": {
     "id": "17591877",
     "name": "느티나무캠핑장",
@@ -8547,7 +8548,7 @@
    "homepage": null
   },
   "977": {
-   "checked_at": "2026-11-27T20:15:55.518Z",
+   "checked_at": "2026-11-28T23:38:42.621Z",
    "place": null,
    "candidates": [
     {
@@ -17856,7 +17857,7 @@
    "homepage": null
   },
   "2472": {
-   "checked_at": "2026-11-27T20:15:57.967Z",
+   "checked_at": "2026-11-28T23:38:45.394Z",
    "place": {
     "id": "898560745",
     "name": "원주두리캠핑장",
@@ -46400,7 +46401,7 @@
    "homepage": null
   },
   "100122": {
-   "checked_at": "2026-11-27T20:15:57.106Z",
+   "checked_at": "2026-11-28T23:38:44.504Z",
    "place": {
     "id": "1579667394",
     "name": "라플란드",
@@ -46444,6 +46445,18 @@
      ]
     },
     {
+     "host": "ganunnal.com",
+     "url": "https://ganunnal.com/camp/102330/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "(주)라플란드 체험 관광농원 — 강원특별자치도 평창군 캠핑장",
+       "url": "https://ganunnal.com/camp/102330/"
+      }
+     ]
+    },
+    {
      "host": "campingdogam.com",
      "url": "https://campingdogam.com/camp/102330/",
      "score": 10,
@@ -46468,18 +46481,6 @@
       {
        "title": "온더락캠핑장",
        "url": "https://ojigo.kr/camping/2331"
-      }
-     ]
-    },
-    {
-     "host": "ndex.kr",
-     "url": "https://www.ndex.kr/data/jang00104",
-     "score": 4,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "J2rry의 성장일기",
-       "url": "https://www.ndex.kr/data/jang00104"
       }
      ]
     }
@@ -49716,7 +49717,7 @@
    "homepage": null
   },
   "100289": {
-   "checked_at": "2026-11-27T20:15:56.773Z",
+   "checked_at": "2026-11-28T23:38:44.114Z",
    "place": {
     "id": "828875441",
     "name": "가델캠핑장",
@@ -59858,7 +59859,7 @@
    "homepage": null
   },
   "100597": {
-   "checked_at": "2026-11-27T20:15:57.436Z",
+   "checked_at": "2026-11-28T23:38:44.783Z",
    "place": {
     "id": "1537097954",
     "name": "노리터키즈캠핑장",
@@ -63119,7 +63120,7 @@
    "homepage": null
   },
   "100676": {
-   "checked_at": "2026-11-27T20:15:57.514Z",
+   "checked_at": "2026-11-28T23:38:44.850Z",
    "place": null,
    "candidates": [
     {
@@ -64716,7 +64717,7 @@
    "homepage": null
   },
   "100721": {
-   "checked_at": "2026-11-27T20:15:56.916Z",
+   "checked_at": "2026-11-28T23:38:44.288Z",
    "place": {
     "id": "1779251680",
     "name": "캠핑굄성",
@@ -76891,7 +76892,7 @@
    "homepage": null
   },
   "101093": {
-   "checked_at": "2026-11-27T20:15:58.102Z",
+   "checked_at": "2026-11-28T23:38:45.512Z",
    "place": null,
    "candidates": [
     {
@@ -81214,7 +81215,7 @@
    "homepage": null
   },
   "101214": {
-   "checked_at": "2026-11-27T20:15:56.496Z",
+   "checked_at": "2026-11-28T23:38:43.608Z",
    "place": {
     "id": "661902238",
     "name": "캠프다온",
@@ -83181,7 +83182,7 @@
    "homepage": null
   },
   "101269": {
-   "checked_at": "2026-11-27T20:15:57.019Z",
+   "checked_at": "2026-11-28T23:38:44.343Z",
    "place": {
     "id": "826081055",
     "name": "골든쌔들캠핑장",
@@ -83200,6 +83201,18 @@
     }
    },
    "candidates": [
+    {
+     "host": "ganunnal.com",
+     "url": "https://ganunnal.com/camp/101269/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "골든쌔들 캠핑장 — 경기도 양평군 캠핑장",
+       "url": "https://ganunnal.com/camp/101269/"
+      }
+     ]
+    },
     {
      "host": "opendatflow.com",
      "url": "https://opendatflow.com/camping-sites/4298",
@@ -88503,7 +88516,7 @@
    "homepage": null
   },
   "101416": {
-   "checked_at": "2026-11-27T20:15:56.690Z",
+   "checked_at": "2026-11-28T23:38:43.988Z",
    "place": {
     "id": "1931362185",
     "name": "내포캠핑스퀘어",
@@ -88547,18 +88560,6 @@
      ]
     },
     {
-     "host": "dinnerqueen.net",
-     "url": "https://dinnerqueen.net/taste/596254",
-     "score": 10,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "[충남 홍성][릴스] 내포캠핑스퀘어",
-       "url": "https://dinnerqueen.net/taste/596254"
-      }
-     ]
-    },
-    {
      "host": "diningcode.com",
      "url": "https://www.diningcode.com/profile.php?rid=1MxlOUvOXnt7",
      "score": 4,
@@ -88579,6 +88580,18 @@
       {
        "title": "충청남도 홍성군 캠핑 글램핑 상가 목록",
        "url": "https://dokdokplace.kr/stores/i1/i101/i10104/chungcheongnam-do/hongseong-gun/"
+      }
+     ]
+    },
+    {
+     "host": "starscore.kr",
+     "url": "https://www.starscore.kr/places/chungnam/284",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "홍성 용봉산 별보기 좋은 곳",
+       "url": "https://www.starscore.kr/places/chungnam/284"
       }
      ]
     }
@@ -95275,7 +95288,7 @@
    "homepage": null
   },
   "101608": {
-   "checked_at": "2026-11-27T20:15:57.317Z",
+   "checked_at": "2026-11-28T23:38:44.607Z",
    "place": {
     "id": "2026652673",
     "name": "원더 포레스트",
@@ -96204,7 +96217,7 @@
    "homepage": null
   },
   "101639": {
-   "checked_at": "2026-11-27T20:15:56.594Z",
+   "checked_at": "2026-11-28T23:38:43.786Z",
    "place": {
     "id": "604025620",
     "name": "물멍 캠프",
@@ -96223,6 +96236,18 @@
     }
    },
    "candidates": [
+    {
+     "host": "ganunnal.com",
+     "url": "https://ganunnal.com/camp/101639/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "물멍 캠프 — 경기도 가평군 캠핑장",
+       "url": "https://ganunnal.com/camp/101639/"
+      }
+     ]
+    },
     {
      "host": "ojigo.kr",
      "url": "https://ojigo.kr/camping/102",
@@ -114593,9 +114618,21 @@
    "homepage": null
   },
   "102221": {
-   "checked_at": "2026-11-27T20:15:57.924Z",
+   "checked_at": "2026-11-28T23:38:45.339Z",
    "place": null,
    "candidates": [
+    {
+     "host": "ganunnal.com",
+     "url": "https://ganunnal.com/camp/102221/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "WonderWood Glamping(원더우드 글램핑) — 경기도 포천시 캠핑장",
+       "url": "https://ganunnal.com/camp/102221/"
+      }
+     ]
+    },
     {
      "host": "campingdogam.com",
      "url": "https://campingdogam.com/camp/102221/",
@@ -114742,7 +114779,7 @@
    "homepage": null
   },
   "102229": {
-   "checked_at": "2026-11-27T20:15:57.722Z",
+   "checked_at": "2026-11-28T23:38:45.105Z",
    "place": null,
    "candidates": [],
    "needs_homepage": false,
@@ -115559,9 +115596,21 @@
    "homepage": null
   },
   "102270": {
-   "checked_at": "2026-11-27T20:15:57.853Z",
+   "checked_at": "2026-11-28T23:38:45.287Z",
    "place": null,
    "candidates": [
+    {
+     "host": "ganunnal.com",
+     "url": "https://ganunnal.com/camp/102270/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "명랑가출 — 경기도 양평군 캠핑장",
+       "url": "https://ganunnal.com/camp/102270/"
+      }
+     ]
+    },
     {
      "host": "enjoeat.com",
      "url": "https://enjoeat.com/camping/102270",
@@ -118554,7 +118603,7 @@
    "homepage": null
   },
   "102377": {
-   "checked_at": "2026-11-27T20:15:57.669Z",
+   "checked_at": "2026-11-28T23:38:45.005Z",
    "place": null,
    "candidates": [],
    "needs_homepage": true,
@@ -207644,7 +207693,7 @@
    "homepage": null
   },
   "loc-872363c1": {
-   "checked_at": "2026-11-27T20:15:55.493Z",
+   "checked_at": "2026-11-28T23:38:42.589Z",
    "place": {
     "id": "664000785",
     "name": "범바위포레스트",
