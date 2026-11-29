@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T16:34:35.611Z",
+ "generated_at": "2026-11-29T00:18:59.977Z",
  "date": "2026-11-29",
  "totals": {
   "campgrounds": 7758,
-  "facts": 291149,
-  "pairs": 227823,
+  "facts": 291147,
+  "pairs": 227821,
   "mean_confidence": 0.764,
   "confirmed_pct": 80.6,
   "corroborated": 5196,
@@ -546,15 +546,15 @@
    }
   },
   "PROMOTION": {
-   "coverage": 5,
+   "coverage": 4,
    "coverage_pct": 0.1,
    "mean_confidence": 0.35,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 5,
+   "weak": 4,
    "status": {
-    "WEAK": 5
+    "WEAK": 4
    }
   },
   "CHARCOAL_ALLOWED": {
@@ -1931,13 +1931,13 @@
    "confirmed_pct": 16.8,
    "corroborated": 732,
    "conflicts": 50,
-   "weak": 1915,
+   "weak": 1916,
    "status": {
     "VERIFIED": 278,
-    "WEAK": 1915,
+    "WEAK": 1916,
     "CONFIRMED": 375,
     "CONFLICT": 50,
-    "SINGLE": 1064,
+    "SINGLE": 1063,
     "CORROBORATED": 204
    }
   },
@@ -1948,26 +1948,26 @@
    "confirmed_pct": 17.2,
    "corroborated": 859,
    "conflicts": 20,
-   "weak": 1978,
+   "weak": 1977,
    "status": {
     "VERIFIED": 295,
-    "WEAK": 1978,
+    "WEAK": 1977,
     "CONFIRMED": 385,
-    "SINGLE": 979,
+    "SINGLE": 980,
     "CORROBORATED": 297,
     "CONFLICT": 20
    }
   },
   "MANNER_TIME": {
-   "coverage": 3064,
+   "coverage": 3063,
    "coverage_pct": 39.5,
    "mean_confidence": 0.389,
    "confirmed_pct": 4.2,
    "corroborated": 138,
    "conflicts": 0,
-   "weak": 2425,
+   "weak": 2424,
    "status": {
-    "WEAK": 2425,
+    "WEAK": 2424,
     "CONFIRMED": 113,
     "SINGLE": 449,
     "CORROBORATED": 62,

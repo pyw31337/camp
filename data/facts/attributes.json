@@ -554,9 +554,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 5,
+    "campgrounds": 4,
     "by_grade": {
-     "MENTION": 5
+     "MENTION": 4
     }
    }
   },
@@ -630,9 +630,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3064,
+    "campgrounds": 3063,
     "by_grade": {
-     "MENTION": 4168,
+     "MENTION": 4167,
      "REFERENCE": 510,
      "CONFIRMED": 8,
      "OPERATOR": 131
@@ -2655,5 +2655,5 @@
    }
   }
  ],
- "generated_at": "2026-11-28T16:34:12.849Z"
+ "generated_at": "2026-11-29T00:18:39.386Z"
 }
