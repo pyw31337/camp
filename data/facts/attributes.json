@@ -181,7 +181,7 @@
     "campgrounds": 4904,
     "by_grade": {
      "CONFIRMED": 5948,
-     "MENTION": 9495,
+     "MENTION": 9497,
      "OPERATOR": 1106
     }
    }
@@ -435,7 +435,7 @@
     "campgrounds": 4236,
     "by_grade": {
      "CONFIRMED": 4066,
-     "MENTION": 2201,
+     "MENTION": 2202,
      "OPERATOR": 284,
      "VERIFIED": 64
     }
@@ -483,7 +483,7 @@
    "coverage": {
     "campgrounds": 4133,
     "by_grade": {
-     "MENTION": 21514
+     "MENTION": 21519
     }
    }
   },
@@ -570,7 +570,7 @@
    "coverage": {
     "campgrounds": 4083,
     "by_grade": {
-     "MENTION": 5675,
+     "MENTION": 5676,
      "OPERATOR": 798,
      "REFERENCE": 499,
      "CONFIRMED": 6
@@ -616,10 +616,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 205,
+    "campgrounds": 204,
     "by_grade": {
      "OPERATOR": 33,
-     "MENTION": 203
+     "MENTION": 202
     }
    }
   },
@@ -2655,5 +2655,5 @@
    }
   }
  ],
- "generated_at": "2026-11-29T07:56:27.215Z"
+ "generated_at": "2026-11-30T00:43:09.580Z"
 }
