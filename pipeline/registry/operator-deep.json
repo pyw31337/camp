@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:10:21.630Z",
+  "generated_at": "2026-12-01T00:06:15.539Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "146": {
@@ -28,7 +28,7 @@
       "status": "OK",
       "name": "글램비글램핑",
       "url": "http://www.glambcamp.com/",
-      "checked_at": "2026-11-30T00:11:29.512Z",
+      "checked_at": "2026-12-01T00:07:20.740Z",
       "pages": [
         "http://www.glambcamp.com/",
         "https://www.glambcamp.com/information",
@@ -429,7 +429,7 @@
       "status": "OK",
       "name": "느티나무 캠핑장",
       "url": "https://theneuti.imweb.me/",
-      "checked_at": "2026-11-30T00:10:49.311Z",
+      "checked_at": "2026-12-01T00:06:42.585Z",
       "pages": [
         "https://theneuti.imweb.me/",
         "https://theneuti.imweb.me/faq",
@@ -2669,7 +2669,7 @@
       "status": "OK",
       "name": "화성에코팜테마파크 오토캠핑장",
       "url": "https://hsecofarm.hscity.go.kr/",
-      "checked_at": "2026-11-30T00:10:56.834Z",
+      "checked_at": "2026-12-01T00:06:51.003Z",
       "pages": [
         "https://hsecofarm.hscity.go.kr/",
         "https://hsecofarm.hscity.go.kr/reservation/info/intro.do",
@@ -2984,6 +2984,12 @@
         }
       ],
       "images": [
+        {
+          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_a9379257ca9747a",
+          "page": "https://hsecofarm.hscity.go.kr/reservation/",
+          "alt": "1월",
+          "layout": false
+        },
         {
           "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_41186599beee4ef",
           "page": "https://hsecofarm.hscity.go.kr/reservation/",
@@ -3459,7 +3465,7 @@
       "status": "OK",
       "name": "범바위포레스트",
       "url": "https://link.inpock.co.kr/bumbawi",
-      "checked_at": "2026-11-30T00:11:31.376Z",
+      "checked_at": "2026-12-01T00:07:22.692Z",
       "pages": [
         "https://link.inpock.co.kr/bumbawi"
       ],
