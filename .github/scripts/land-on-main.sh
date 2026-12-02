@@ -21,6 +21,23 @@ fi
 if [ -n "$(git status --porcelain)" ]; then
   git stash push -q -u -m "land-leftovers" && trap 'git stash pop -q || echo "::warning::land-leftovers stash 복원 실패"' EXIT
 fi
+# Runner checkouts can be shallow. Recover ancestry before rebasing generated results.
+if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then
+  git fetch -q --unshallow --no-tags origin main
+fi
+
+preserve_baseline_fields() {
+  local FGB
+  if [ -f pipeline/scripts/field-guard.mjs ]; then
+    FGB="$(mktemp -d)"; git archive "$baseline_sha" camping-atlas/public/explore/data pipeline/registry | tar -x -C "$FGB"
+    node pipeline/scripts/field-guard.mjs "$FGB" . --heal || true
+    rm -rf "$FGB"
+    git add -u camping-atlas/public/explore/data pipeline/registry 2>/dev/null || true
+    git add camping-atlas/public/explore/data/camps camping-atlas/public/explore/data/campgrounds.json pipeline/registry/dayuse-osm.json pipeline/registry/merge-review.ndjson 2>/dev/null || true
+    git diff --cached --quiet || git commit -q -m "fix(data): 최신 main 값 보존(field-guard 복원)"
+  fi
+}
+
 pushed=""
 baseline_sha=""
 for i in 1 2 3 4 5; do
@@ -37,14 +54,7 @@ for i in 1 2 3 4 5; do
   fi
   # 충돌을 '새 결과 우선'으로 풀면 그사이 main에 들어온 다른 에이전트의 값이 지워질 수 있다.
   # 최신 main에 있던 값이 줄어든 곳은 되살려 한 커밋 더 얹는다(docs/DATA_MERGE_POLICY.md).
-  if [ -f pipeline/scripts/field-guard.mjs ]; then
-    FGB="$(mktemp -d)"; git archive origin/main camping-atlas/public/explore/data pipeline/registry | tar -x -C "$FGB"
-    node pipeline/scripts/field-guard.mjs "$FGB" . --heal || true
-    rm -rf "$FGB"
-    git add -u camping-atlas/public/explore/data pipeline/registry 2>/dev/null || true
-    git add camping-atlas/public/explore/data/camps camping-atlas/public/explore/data/campgrounds.json pipeline/registry/dayuse-osm.json pipeline/registry/merge-review.ndjson 2>/dev/null || true
-    git diff --cached --quiet || git commit -q -m "fix(data): 최신 main 값 보존(field-guard 복원)"
-  fi
+  preserve_baseline_fields
   if git push -q origin "HEAD:refs/heads/${BR}" 2>/dev/null || git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"; then pushed=1; break; fi
   sleep $((i * 7))
 done
@@ -108,15 +118,12 @@ for attempt in 1 2; do
   if [ "$attempt" -eq 2 ]; then break; fi
   echo "PR #${PR} 병합 경합 감지 — 최신 main 위로 자동 재배치 후 재검증합니다."
   git fetch -q origin main
+  baseline_sha="$(git rev-parse origin/main)"
   if ! git rebase -q -X theirs origin/main; then
     git rebase --abort >/dev/null 2>&1 || true
     echo "::error::PR #${PR} 자동 rebase 충돌"; exit 1
   fi
-  if [ -f pipeline/scripts/field-guard.mjs ]; then
-    node pipeline/scripts/field-guard.mjs "$B" . --heal --report /tmp/field-guard.json || true
-    git add camping-atlas/public/explore/data/camps camping-atlas/public/explore/data/campgrounds.json pipeline/registry/dayuse-osm.json pipeline/registry/merge-review.ndjson 2>/dev/null || true
-    git diff --cached --quiet || git commit -q -m "fix(data): 최신 main 재정렬 후 field-guard 보전"
-  fi
+  preserve_baseline_fields
   git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"
   SHA="$(git rev-parse HEAD)"
   gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
