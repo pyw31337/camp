@@ -437,7 +437,7 @@
     "campgrounds": 4236,
     "by_grade": {
      "CONFIRMED": 4066,
-     "MENTION": 2226,
+     "MENTION": 2266,
      "OPERATOR": 284,
      "VERIFIED": 64
     }
@@ -469,7 +469,7 @@
    "coverage": {
     "campgrounds": 1691,
     "by_grade": {
-     "OPERATOR": 9206,
+     "OPERATOR": 9208,
      "CONFIRMED": 3
     }
    }
@@ -496,9 +496,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 520,
+    "campgrounds": 522,
     "by_grade": {
-     "MENTION": 419,
+     "MENTION": 428,
      "OPERATOR": 188,
      "CONFIRMED": 3
     }
@@ -511,9 +511,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 160,
+    "campgrounds": 164,
     "by_grade": {
-     "MENTION": 119,
+     "MENTION": 125,
      "OPERATOR": 49,
      "CONFIRMED": 2
     }
@@ -526,9 +526,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 83,
+    "campgrounds": 84,
     "by_grade": {
-     "MENTION": 55,
+     "MENTION": 56,
      "OPERATOR": 29,
      "CONFIRMED": 1
     }
@@ -541,9 +541,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 108,
+    "campgrounds": 111,
     "by_grade": {
-     "MENTION": 118,
+     "MENTION": 123,
      "CONFIRMED": 1,
      "OPERATOR": 9
     }
@@ -556,9 +556,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1,
+    "campgrounds": 2,
     "by_grade": {
-     "MENTION": 1
+     "MENTION": 2
     }
    }
   },
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4084,
+    "campgrounds": 4083,
     "by_grade": {
-     "MENTION": 5609,
+     "MENTION": 5694,
      "OPERATOR": 798,
      "REFERENCE": 499,
      "CONFIRMED": 6
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4034,
+    "campgrounds": 4035,
     "by_grade": {
-     "MENTION": 5669,
+     "MENTION": 5775,
      "REFERENCE": 492,
      "OPERATOR": 763,
      "CONFIRMED": 3
@@ -603,10 +603,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 304,
+    "campgrounds": 312,
     "by_grade": {
      "OPERATOR": 45,
-     "MENTION": 295,
+     "MENTION": 308,
      "CONFIRMED": 1
     }
    }
@@ -618,10 +618,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 198,
+    "campgrounds": 204,
     "by_grade": {
      "OPERATOR": 33,
-     "MENTION": 194
+     "MENTION": 202
     }
    }
   },
@@ -632,9 +632,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3060,
+    "campgrounds": 3064,
     "by_grade": {
-     "MENTION": 4070,
+     "MENTION": 4171,
      "REFERENCE": 510,
      "CONFIRMED": 8,
      "OPERATOR": 131
@@ -648,9 +648,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 158,
+    "campgrounds": 160,
     "by_grade": {
-     "MENTION": 138,
+     "MENTION": 141,
      "OPERATOR": 23,
      "CONFIRMED": 1
     }
@@ -667,7 +667,7 @@
     "by_grade": {
      "OPERATOR": 707,
      "REFERENCE": 514,
-     "MENTION": 99,
+     "MENTION": 106,
      "CONFIRMED": 1
     }
    }
@@ -766,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1641,
+    "campgrounds": 1645,
     "by_grade": {
      "CONFIRMED": 1942,
-     "MENTION": 687,
+     "MENTION": 708,
      "OPERATOR": 824,
      "VERIFIED": 45
     }
@@ -2272,9 +2272,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "편의점이 가까워야 하나요?",
    "coverage": {
-    "campgrounds": 6364,
+    "campgrounds": 7704,
     "by_grade": {
-     "CONFIRMED": 6364
+     "CONFIRMED": 7704
     }
    }
   },
@@ -2288,9 +2288,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "아이 동반·밤에 상비약을 살 곳이 필요하나요?",
    "coverage": {
-    "campgrounds": 6363,
+    "campgrounds": 7703,
     "by_grade": {
-     "CONFIRMED": 6363
+     "CONFIRMED": 7703
     }
    }
   },
@@ -2304,9 +2304,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "현지에서 장을 볼 건가요?",
    "coverage": {
-    "campgrounds": 6366,
+    "campgrounds": 7706,
     "by_grade": {
-     "CONFIRMED": 6366
+     "CONFIRMED": 7706
     }
    }
   },
@@ -2320,9 +2320,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "고기를 현지에서 살 건가요?",
    "coverage": {
-    "campgrounds": 6363,
+    "campgrounds": 7703,
     "by_grade": {
-     "CONFIRMED": 6363
+     "CONFIRMED": 7703
     }
    }
   },
@@ -2335,9 +2335,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 6362,
+    "campgrounds": 7702,
     "by_grade": {
-     "CONFIRMED": 6362
+     "CONFIRMED": 7702
     }
    }
   },
@@ -2350,9 +2350,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 6355,
+    "campgrounds": 7694,
     "by_grade": {
-     "CONFIRMED": 6355
+     "CONFIRMED": 7694
     }
    }
   },
@@ -2366,9 +2366,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "반려견과 가나요(비상시 동물병원)?",
    "coverage": {
-    "campgrounds": 6270,
+    "campgrounds": 7556,
     "by_grade": {
-     "CONFIRMED": 6270
+     "CONFIRMED": 7556
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-02T05:47:58.042Z"
+ "generated_at": "2026-12-02T07:21:32.631Z"
 }
