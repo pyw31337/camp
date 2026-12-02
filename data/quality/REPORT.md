@@ -1,4 +1,4 @@
-# 데이터 품질 보고 — 2026-12-01
+# 데이터 품질 보고 — 2026-12-02
 
 자동 생성(pipeline/scripts/quality-ledger.mjs). 기준·절차는 [docs/DATA_QUALITY_PROCESS.md](../../docs/DATA_QUALITY_PROCESS.md).
 
@@ -15,7 +15,7 @@
 | 후기에 나온 요금 (PRICE_MENTION) | 4137 | 0.367 | 0 | 0 |
 | 매너타임 (MANNER_TIME) | 3064 | 0.389 | 4.2 | 0 |
 | 할인 대상 (DISCOUNT) | 111 | 0.395 | 8.1 | 0 |
-| 얼리 입실 (EARLY_CHECKIN) | 312 | 0.411 | 12.8 | 0 |
+| 얼리 입실 (EARLY_CHECKIN) | 312 | 0.41 | 12.8 | 0 |
 | 연박·최소 숙박 (MIN_STAY) | 160 | 0.411 | 14.4 | 0 |
 | 레이트 퇴실 (LATE_CHECKOUT) | 204 | 0.423 | 14.7 | 0 |
 | 취소·환불 규정 (REFUND_POLICY) | 928 | 0.478 | 41.7 | 0 |
