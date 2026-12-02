@@ -8,7 +8,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mergeSocial, mergeWebMentions } from "../lib/merge-collected.mjs";
-import { fillShorts } from "../lib/shorts-search.mjs";
+import { embeddedYoutubeFromDocs, excludeMap, fillShorts } from "../lib/shorts-search.mjs";
 
 const root = resolve(fileURLToPath(import.meta.url), "../../..");
 const arg = (n, d = null) => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] : d; };
@@ -34,6 +34,27 @@ if (shortsPath && existsSync(shortsPath)) {
     t.camps++; t.added += f.added.length; if (!before) t.fromZero++;
   }
   console.log(`숏츠 병합: ${t.camps}곳(영상 없던 곳 ${t.fromZero}곳) · 숏츠 ${t.added}개`);
+  // 검증된 블로그·카페 후기 본문/스니펫에 이미 포함된 YouTube 링크도 영상 칸에 누락 없이 반영한다.
+  const excl = existsSync(join(root, "pipeline/registry/shorts-exclude.json"))
+    ? excludeMap(JSON.parse(readFileSync(join(root, "pipeline/registry/shorts-exclude.json"), "utf8")))
+    : {};
+  const campsDir = join(dataDir, "camps");
+  let embCamps = 0, embAdded = 0;
+  if (existsSync(campsDir)) {
+    for (const file of readdirSync(campsDir).filter((f) => f.endsWith(".json"))) {
+      const id = file.replace(/\.json$/, "");
+      const fp = join(campsDir, file);
+      const d = JSON.parse(readFileSync(fp, "utf8"));
+      const emb = embeddedYoutubeFromDocs(d, { exclude: excl[id] ?? [] });
+      if (!emb.length) continue;
+      const f = fillShorts(d.videos ?? [], emb);
+      if (!f.added.length) continue;
+      d.videos = f.videos;
+      writeFileSync(fp, JSON.stringify(d));
+      embCamps++; embAdded += f.added.length;
+    }
+  }
+  if (embAdded) console.log(`후기 링크 유튜브 추출: ${embCamps}곳 · 영상 ${embAdded}개`);
   // 목록 카탈로그의 영상 수(soc[1])도 상세에 맞춘다(t39 #45 감사: 숏츠만 붙고 목록엔 ‘영상 0’이 남던 32곳). 늘리기만 한다.
   syncVideoCounts(dataDir);
   if (process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY, `### 숏츠 화면 반영\n\n- 숏츠가 새로 붙은 캠핑장: ${t.camps}곳\n- 그중 영상이 하나도 없던 곳: ${t.fromZero}곳\n- 붙인 숏츠: ${t.added}개\n`, { flag: "a" });

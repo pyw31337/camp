@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       photo_max:
-        description: "사진 판정 상한 (기본 3000)"
+        description: "사진 판정 상한 (기본 1200)"
         required: false
-        default: "3000"
+        default: "1200"
       text_max:
         description: "글 판정 상한 (기본 20000)"
         required: false
@@ -29,7 +29,7 @@ env:
 
 concurrency:
   # link-check와 같은 판정 파일을 쓰지 않게 되었지만, 같은 레지스트리 착지 경로를 쓰므로 겹치지 않게 순서대로 돈다.
-  group: letscamp-data-publish
+  group: letscamp-data-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
@@ -58,7 +58,7 @@ jobs:
         timeout-minutes: 50
         run: node scripts/judge-review-photos.mjs
         env:
-          PHOTO_JUDGE_MAX: ${{ github.event.inputs.photo_max || '3000' }}
+          PHOTO_JUDGE_MAX: ${{ github.event.inputs.photo_max || '1200' }}
       - uses: actions/cache@v4
         with:
           path: pipeline/.cache/hf-text

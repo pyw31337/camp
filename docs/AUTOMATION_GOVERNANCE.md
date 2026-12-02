@@ -4,12 +4,12 @@
 
 Git 자체나 맥 자체가 단독 원인은 아니다. GitHub Actions와 맥미니가 같은 공개 데이터·미디어·발행 경로를 동시에 쓰는 운영 구조가 원인이었다. 이 문서는 수집 실패와 발행 실패를 분리하고, 어느 한 작업이 전체 배포를 붙잡지 않도록 하는 공통 계약이다.
 
-## 1. 하나의 발행 큐
+## 1. 워크플로우별 순차 발행 큐 (교차 취소 방지)
 
-- `letscamp-data-publish`: `land-on-main.sh`, `publish-incremental`, `git push`로 공개 데이터를 쓰는 모든 GitHub Actions가 공유한다.
-- `letscamp-media-publish`: `media` 브랜치에 사진을 쓰는 작업이 공유한다.
+- `letscamp-data-${{ github.workflow }}`: `land-on-main.sh`, `publish-incremental`, `git push`로 공개 데이터를 쓰는 각 워크플로우가 자신의 실행만 직렬화한다(서로 다른 수집기가 큐 대기 한도로 교차 취소되는 것을 막고, `main` 병합 충돌은 `land-on-main.sh`가 rebase/PR로 직렬화).
+- `letscamp-media-publish`: `media` 브랜치에 사진을 쓰는 `card-photos.yml`이 공유한다.
 - `cancel-in-progress: false`를 유지한다. 앞 작업이 끝난 뒤 다음 작업이 순서대로 실행되며, 최신 결과를 임의로 취소하지 않는다.
-- `pipeline/scripts/check-automation-governance.mjs`가 새 writer workflow의 공유 그룹 누락을 CI에서 차단한다.
+- `pipeline/scripts/check-automation-governance.mjs`가 새 writer workflow의 워크플로우별 큐 누락이나 단일 공용 큐(`letscamp-data-publish`) 회귀를 CI에서 차단한다.
 
 ## 2. 수집·검토·발행의 경계
 

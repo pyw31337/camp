@@ -17,9 +17,9 @@ REF="${GITHUB_REF_NAME:-main}"
 if [ "$REF" != "main" ]; then
   git pull -q --rebase -X theirs origin "$REF" && git push -q origin "HEAD:$REF"; exit 0
 fi
-# 커밋 안 된 '추적 파일' 변경은 잠시 치워 두었다가 끝나면 되돌린다(뒤 단계가 계속 쓰므로). 추적 안 된 파일은 건드리지 않는다.
-if ! git diff --quiet || ! git diff --cached --quiet; then
-  git stash push -q -m "land-leftovers" && trap 'git stash pop -q || echo "::warning::land-leftovers stash 복원 실패"' EXIT
+# 커밋 안 된 변경(추적·미추적 포함)은 잠시 치워 두었다가 끝나면 되돌린다(뒤 단계 충돌·rebase 중단 방지).
+if [ -n "$(git status --porcelain)" ]; then
+  git stash push -q -u -m "land-leftovers" && trap 'git stash pop -q || echo "::warning::land-leftovers stash 복원 실패"' EXIT
 fi
 pushed=""
 baseline_sha=""

@@ -87,7 +87,7 @@ async function main() {
     ...(Array.isArray(prioData) ? prioData.map((x) => String(x?.id ?? x?.cid ?? x)) : []),
     ...(Array.isArray(customPrio) ? customPrio.map(String) : []),
   ]);
-  let due = pickShortsDue(camps, cache.campgrounds, (id) => (vc.get(id) ?? 0) > 0, MAX_AGE_DAYS, Date.now(), priorityIds);
+  let due = pickShortsDue(camps, cache.campgrounds, (id) => vc.get(id) ?? 0, MAX_AGE_DAYS, Date.now(), priorityIds);
   if (!due.length && camps.length) {
     // 3일 순환 중 하루 수집 0건 방지: 캐시가 가장 오래된 순으로 일일 배치 확보
     const age = (id) => (cache.campgrounds[id]?.fetched_at ? (Date.now() - Date.parse(cache.campgrounds[id].fetched_at)) / 864e5 : Infinity);
@@ -100,7 +100,7 @@ async function main() {
   due = [...priorityDue, ...prioritizeEnrichment(nonPriorityDue, detailOf)];
   const kkey = process.env.KAKAO_REST_API_KEY, ykey = process.env.YOUTUBE_API_KEY;
   console.log(`캠핑장 ${camps.length}곳 · 찜/우선순위 ${priorityIds.size}곳 · 영상 없는 곳 ${[...vc.values()].filter((n) => !n).length}곳 · 숏츠 갱신 대상 ${due.length}곳`);
-  let calls = 0, yt = 0, ok = 0, failed = 0, stopped = null, firstError = null, ytStopped = false;
+  let calls = 0, yt = 0, ok = 0, failed = 0, stopped = null, firstError = null, ytStopped = false, ytStoppedReason = null;
   if (!kkey) warn("숏츠 수집 호출 건너뜀", "KAKAO_REST_API_KEY 없음 — 캐시만 사용");
   else if (MAX_CALLS > 0) {
     const batch = due.slice(0, Math.floor(MAX_CALLS / 3));
@@ -134,7 +134,7 @@ async function main() {
               const ytItems = shortsFromYoutube(c, s.items, durs, { others: othersOf(c), dup: dupOf(c), stems, exclude: excl[c.id] ?? [] });
               shorts = [...shorts, ...ytItems.filter((x) => x.kind === "short")];
               found.videos.push(...ytItems.filter((x) => x.kind !== "short"));
-            } catch (e) { ytStopped = true; warn("YouTube API 중단", e.message); }
+            } catch (e) { ytStopped = true; ytStoppedReason = e.message; warn("YouTube API 중단", e.message); }
           }
           const seen = new Set();
           const keyOf = (x) => x.yt || x.url;
@@ -160,7 +160,7 @@ async function main() {
     if (stopped) warn("카카오 숏츠 검색 중단", stopped.message); else if (firstError) warn("일부 숏츠 검색 실패", `${failed}곳 · ${firstError}`);
   }
   collectionStatus.updated_at = fetchedAt;
-  collectionStatus.sources.youtube = { ...(collectionStatus.sources.youtube ?? {}), last_run_at: fetchedAt, searched: ok, failed, kakao_calls: calls, youtube_searches: yt, max_calls: MAX_CALLS, ttl_days: MAX_AGE_DAYS };
+  collectionStatus.sources.youtube = { ...(collectionStatus.sources.youtube ?? {}), last_run_at: fetchedAt, searched: ok, failed, kakao_calls: calls, youtube_searches: yt, yt_stopped_reason: ytStoppedReason, max_calls: MAX_CALLS, ttl_days: MAX_AGE_DAYS };
   writeFileSync(statusPath, `${JSON.stringify(collectionStatus)}\n`);
   const records = {};
   let withShorts = 0, withVideos = 0, noVideoGained = 0, total = 0, totalVideos = 0;

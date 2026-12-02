@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: letscamp-data-publish
+  group: letscamp-data-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
