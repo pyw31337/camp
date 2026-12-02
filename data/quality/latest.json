@@ -1109,7 +1109,7 @@
   "REVIEW_PRO_CLEAN_TOILET": {
    "coverage": 425,
    "coverage_pct": 5.4,
-   "mean_confidence": 0.347,
+   "mean_confidence": 0.348,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1156,6 +1156,19 @@
     "SINGLE": 14
    }
   },
+  "REVIEW_PRO_HEALING_NATURE": {
+   "coverage": 1139,
+   "coverage_pct": 14.7,
+   "mean_confidence": 0.356,
+   "confirmed_pct": 0,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 1124,
+   "status": {
+    "WEAK": 1124,
+    "SINGLE": 15
+   }
+  },
   "REVIEW_PRO_SHADE": {
    "coverage": 203,
    "coverage_pct": 2.6,
@@ -1184,13 +1197,13 @@
   "REVIEW_CON_NO_SHADE": {
    "coverage": 61,
    "coverage_pct": 0.8,
-   "mean_confidence": 0.335,
+   "mean_confidence": 0.334,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 61,
+   "weak": 60,
    "status": {
-    "WEAK": 61
+    "WEAK": 60
    }
   },
   "REVIEW_CON_TOILET": {

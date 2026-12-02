@@ -47542,6 +47542,48 @@
       }
     },
     {
+      "id": "102127",
+      "name": "그린지글램핑(애월 상귀리 관광농원)",
+      "sido": "제주",
+      "sigungu": "제주시",
+      "kind": "campground",
+      "priority": 128,
+      "gaps": [
+        "price",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "1박 요금",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 41,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-01T17:47:00+09:00",
+        "last_web_at": "2026-11-28T23:48:39.224Z",
+        "next_social_due": "2026-12-15T08:47:00.000Z",
+        "next_web_due": "2026-12-12T23:48:39.224Z",
+        "priority_score": 42
+      }
+    },
+    {
       "id": "100876",
       "name": "금오산 풀타운",
       "sido": "경북",
@@ -130585,7 +130627,7 @@
         "TourAPI 공식 상세"
       ],
       "current": {
-        "iq": 73,
+        "iq": 74,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
