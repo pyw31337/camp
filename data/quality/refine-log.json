@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T07:21:32.631Z",
+ "generated_at": "2026-12-02T08:59:28.823Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 313,
+ "dropped": 315,
  "recoded": 202,
- "scoped": 926,
+ "scoped": 930,
  "items": [
   {
    "cid": "3209",
@@ -3126,6 +3126,26 @@
    "quote": "반려동물은 표기된 객실만 입실 가능합니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "1447",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=NJ6tDTiqFqI",
+   "quote": "산 다솔사 다래와인갤러리 비토국민여가캠핑장 (애견불가) 비토섬 갯벌 솔섬오토캠핑장 (애견불가) 비토펜션 #경남한달살기 #사천보름살기 #사천여행 #사천관광명소 #사천9경 #사천맛집 #반려견과함께하는사천여행 #",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "1447",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=NJ6tDTiqFqI",
+   "quote": "산 다솔사 다래와인갤러리 비토국민여가캠핑장 (애견불가) 비토섬 갯벌 솔섬오토캠핑장 (애견불가) 비토펜션 #경남한달살기 #사천보름살기 #사천여행 #사천관광명소 #사천9경 #사천맛집 #반려견과함께하는사천여행 #",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "7493",

@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "camp-20261202T062719Z",
-  "observed_at": "2026-12-02T06:27:19.957363+00:00",
+  "run_id": "camp-20261202T090231Z",
+  "observed_at": "2026-12-02T09:02:31.649521+00:00",
   "service_id": "camp",
   "source": "persisted_campground_catalog",
   "stages": {
@@ -12,11 +12,11 @@
     },
     "analyze": {
       "status": "success",
-      "ok": 291215
+      "ok": 300704
     },
     "quality": {
       "status": "degraded",
-      "quality_issue_count": 136
+      "quality_issue_count": 141
     },
     "publish": {
       "status": "success",
@@ -25,21 +25,21 @@
   },
   "counts": {
     "records": 7758,
-    "facts": 291215,
+    "facts": 300704,
     "increment": null,
     "video_camps": 2794,
     "video_playable": 21539,
     "review_camps": 3021,
-    "youtube_facts_videos": 1102,
-    "youtube_transcripts": 14,
-    "youtube_facts_camps": 46
+    "youtube_facts_videos": 2147,
+    "youtube_transcripts": 646,
+    "youtube_facts_camps": 101
   },
   "warnings": [
     "youtube_api: YouTube 429 rateLimitExceeded: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:15482731407"
   ],
   "artifacts": {
-    "catalog": "3cd9fec1ad3901cf1337c53a3e5ce91724071960051903875372254a4a121ce0",
-    "quality": "c8cd2b32b501e2cc25481a5fc81a3e5e42bf8904aceeaf77a851665ab4366140"
+    "catalog": "b84ad42e492a5766d8073c85aa2cb7e2f8663618a833f6887f0c201e012f9ded",
+    "quality": "fbb6700334e11bdeb1e8f7b2737c123bf4290a58a2181ce895a6600c5c0b16e5"
   },
   "note": "Persisted campground catalog, video transcripts, and quality snapshot; no daily increment inferred."
 }

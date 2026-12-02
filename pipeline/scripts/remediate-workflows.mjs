@@ -162,9 +162,13 @@ async function main() {
 
   const executed = [];
   if (APPLY && TOKEN) {
+    let mainSha = null;
+    try { mainSha = (await ghApi(`/repos/${REPO}/git/ref/heads/main`))?.object?.sha ?? null; } catch {}
+    const headShaByRunId = new Map(runs.map((r) => [r.id, r.head_sha]));
     for (const act of plan.actions) {
       try {
-        if (act.type === "rerun_failed_jobs" && act.run_id) {
+        const sameMain = !mainSha || headShaByRunId.get(act.run_id) === mainSha;
+        if (act.type === "rerun_failed_jobs" && act.run_id && sameMain) {
           try {
             await ghApi(`/repos/${REPO}/actions/runs/${act.run_id}/rerun-failed-jobs`, { method: "POST" });
             executed.push({ ...act, status: "triggered" });
