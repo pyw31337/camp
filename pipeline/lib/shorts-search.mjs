@@ -76,16 +76,31 @@ export function videoMatch(camp, title, opt = {}) {
   if (alts.length > 1) return alts.some((n) => videoMatchOne({ ...camp, name: n }, title, opt));
   return videoMatchOne(camp, title, opt);
 }
+const BRAND_SUFFIX_RE = /(?:포레스트|힐스|힐즈|밸리|파크|리조트|빌리지|타운|카운티|랜드|마을|숲속)(?:캠핑장|야영장|글램핑|캠프)?$/;
+
+export function brandStemOf(name) {
+  const n = cleanName(name).replace(/\s+/g, "");
+  if (!n || /(캠핑장|야영장|글램핑장|캠프장)$/.test(n)) return null;
+  const stem = n.replace(BRAND_SUFFIX_RE, "");
+  return stem && stem !== n && stem.length >= 3 ? stem : null;
+}
+
 function videoMatchOne(camp, title, { dup = false, others = [], stems = [], author = "" } = {}) {
   const core = cmp(distinctiveTokens(camp?.name, camp?.address?.sigungu).join(""));
+  const bStem = cmp(brandStemOf(camp?.name) ?? "");
+  const rStem = cmp(regionStem(camp?.address?.sigungu) ?? "");
   const t = cmp(title);
-  if (!core || core.length < 2 || !t.includes(core)) return false;
-  if (!isRelevant({ title, contents: "", src: author }, ctxOf(camp, others))) return false;
+  const directHit = Boolean(core && core.length >= 2 && t.includes(core));
+  const brandHit = Boolean(!directHit && !dup && bStem.length >= 3 && rStem.length >= 2 && t.includes(bStem) && t.includes(rStem));
+  if (!directHit && !brandHit) return false;
+  const matchCamp = brandHit ? { ...camp, name: `${brandStemOf(camp?.name) ?? ""} 캠핑장` } : camp;
+  if (!isRelevant({ title, contents: "", src: author }, ctxOf(matchCamp, others))) return false;
+  const activeCore = brandHit ? bStem : core;
   const stem = cmp(regionStem(camp?.address?.sigungu));
-  for (const m of t.matchAll(CAMP_NAME_RE)) { const pre = m[1]; if (pre !== core && pre !== stem + core && !(core.length >= 4 && pre.endsWith(core)) && !(pre.length < core.length && core.endsWith(pre)) && !pre.endsWith(core)) return false; }
-  if ((stems ?? []).some((st) => st && st !== stem && st.length >= 2 && t.includes(st + core))) return false;
-  if ((dup || core.length <= 2) && !(stem && t.includes(stem))) return false;
-  if (others.some((o) => o && o.length >= 3 && o !== core && !core.includes(o) && !o.includes(core) && t.includes(o))) return false;
+  for (const m of t.matchAll(CAMP_NAME_RE)) { const pre = m[1]; if (pre !== activeCore && pre !== stem + activeCore && !(activeCore.length >= 4 && pre.endsWith(activeCore)) && !(pre.length < activeCore.length && activeCore.endsWith(pre)) && !pre.endsWith(activeCore)) return false; }
+  if ((stems ?? []).some((st) => st && st !== stem && st.length >= 2 && t.includes(st + activeCore))) return false;
+  if ((dup || activeCore.length <= 2) && !(stem && t.includes(stem))) return false;
+  if (others.some((o) => o && o.length >= 3 && o !== activeCore && !activeCore.includes(o) && !o.includes(activeCore) && t.includes(o))) return false;
   return true;
 }
 /** YouTube 숏츠인가: /shorts/ 주소, 60초 이하, 또는 3분 이하이면서 제목에 #shorts·쇼츠 */
@@ -103,7 +118,45 @@ export function videoQueries(camp) {
   if (stem && core && !name.includes(stem) && !/(캠핑장|야영장|글램핑장|캠프장)$/.test(name)) {
     qs.push({ q: `${stem} ${core} 캠핑장`, page: 1 });
   }
+  const bStem = brandStemOf(name);
+  if (bStem) {
+    const seen = new Set(qs.map((x) => x.q));
+    for (const q of [stem && !name.includes(stem) ? `${stem} ${bStem} 캠핑장` : null, `${bStem} 캠핑장`]) {
+      if (q && !seen.has(q)) { seen.add(q); qs.push({ q, page: 1 }); }
+    }
+  }
   return qs;
+}
+
+const YT_URL_RE = /https?:\/\/(?:[\w-]+\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?[^\s"'<>]*?v=|shorts\/|embed\/))([A-Za-z0-9_-]{11})(?:[^\s"'<>]*)/gi;
+
+export function embeddedYoutubeFromDocs(detail, { exclude = [] } = {}) {
+  if (!detail) return [];
+  const ex = new Set(exclude.map(String));
+  const out = [];
+  const seen = new Set();
+  for (const doc of [...(detail.reviews ?? []), ...(detail.cafe ?? []), ...(detail.web ?? [])]) {
+    if (!doc) continue;
+    const text = [doc.url, doc.snippet, doc.title, ...(Array.isArray(doc.body) ? doc.body : [])].filter(Boolean).join(" ");
+    for (const m of text.matchAll(YT_URL_RE)) {
+      const fullUrl = m[0], id = m[1];
+      if (!id || ex.has(id) || seen.has(id)) continue;
+      seen.add(id);
+      const isShort = /\/shorts\//i.test(fullUrl);
+      out.push({
+        title: String(doc.title ?? "").trim() || `${detail.name ?? "캠핑장"} 현장 영상`,
+        url: isShort ? `https://www.youtube.com/shorts/${id}` : `https://www.youtube.com/watch?v=${id}`,
+        thumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+        author: doc.src ? String(doc.src) : undefined,
+        date: doc.date ? String(doc.date) : undefined,
+        yt: id,
+        platform: "youtube",
+        kind: isShort ? "short" : "video",
+        via: "review_link",
+      });
+    }
+  }
+  return out;
 }
 /** 카카오 vclip 문서 → { shorts, videos } (기본은 YouTube 중심, includeAll: true 시 네이버·카카오 등 전체 영상 포함) */
 export function videosFromVclip(camp, docs, opt = {}) {
@@ -212,12 +265,17 @@ export function fillShorts(videos = [], shorts = [], max = VIDEO_CAPS.shorts + V
 export function pickShortsDue(camps, cache, hasVideo, maxAgeDays = 3, now = Date.now(), priorityIds = new Set()) {
   const age = (r) => (r?.fetched_at ? (now - Date.parse(r.fetched_at)) / 864e5 : Infinity);
   const isPrio = (id) => priorityIds && (priorityIds.has?.(String(id)) || (Array.isArray(priorityIds) && priorityIds.includes(String(id))));
+  const videoTier = (id) => {
+    const v = hasVideo(id);
+    if (typeof v === "number") return v <= 0 ? 0 : v <= 1 ? 1 : 2;
+    return v ? 2 : 0;
+  };
   return camps
     .filter((c) => !cache[c.id] || cache[c.id].v !== SHORTS_CACHE_VERSION || age(cache[c.id]) >= maxAgeDays)
     .sort((a, b) => {
       const pDiff = (isPrio(b.id) ? 1 : 0) - (isPrio(a.id) ? 1 : 0);
       if (pDiff !== 0) return pDiff;
-      const vDiff = (hasVideo(a.id) ? 1 : 0) - (hasVideo(b.id) ? 1 : 0);
+      const vDiff = videoTier(a.id) - videoTier(b.id);
       if (vDiff !== 0) return vDiff;
       const shDiff = (cache[a.id]?.shorts?.length ? 1 : 0) - (cache[b.id]?.shorts?.length ? 1 : 0);
       if (shDiff !== 0) return shDiff;

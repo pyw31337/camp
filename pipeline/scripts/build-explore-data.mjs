@@ -7,7 +7,7 @@ import { themeCatalog } from "../lib/themes.mjs";
 import { buildBookingGuide } from "../lib/booking-intel.mjs";
 import { buildOpenings } from "../lib/openings.mjs";
 import { nameCore, refilterSocial } from "../lib/social-search.mjs";
-import { excludeMap, fillShorts, recordVideos } from "../lib/shorts-search.mjs";
+import { embeddedYoutubeFromDocs, excludeMap, fillShorts, recordVideos } from "../lib/shorts-search.mjs";
 import { nameCore as shortsNameCore, regionStem as shortsStem } from "../lib/social-search.mjs";
 import { allocateUnique, dhashFile, photoKey, uniqueBy, uniqueByHash } from "../lib/photo-dedupe.mjs";
 import { SEOUL_DATASET_URL, matchSeoulToCampgrounds } from "../lib/seoul-yeyak.mjs";
@@ -316,6 +316,16 @@ if (carried) console.log(`직전 발행본에서 이어 받은 글·사진(이�
     if (!sh.length) continue;
     const before = d.videos?.length ?? 0;
     const f = fillShorts(d.videos ?? [], sh);
+    if (!f.added.length) continue;
+    d.videos = f.videos; campsGained++; added += f.added.length; if (!before) fromZero++;
+    const rec = records.find((x) => x.id === id);
+    if (rec) rec.soc = [rec.soc?.[0] ?? 0, d.videos.length, rec.soc?.[2] ?? 0];
+  }
+  for (const [id, d] of Object.entries(details)) {
+    const emb = embeddedYoutubeFromDocs(d, { exclude: shortsExcl[id] ?? [] });
+    if (!emb.length) continue;
+    const before = d.videos?.length ?? 0;
+    const f = fillShorts(d.videos ?? [], emb);
     if (!f.added.length) continue;
     d.videos = f.videos; campsGained++; added += f.added.length; if (!before) fromZero++;
     const rec = records.find((x) => x.id === id);

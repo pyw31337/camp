@@ -21,7 +21,7 @@ env:
   GH_TOKEN: ${{ github.token }}
 
 concurrency:
-  group: letscamp-data-publish
+  group: letscamp-data-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
