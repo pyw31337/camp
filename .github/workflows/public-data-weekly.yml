@@ -6,7 +6,7 @@ name: Public data weekly (nearby amenities · tourism photos)
 on:
   schedule:
     # 매주 화요일 05:17 KST
-    - cron: "17 20 * * 1"
+    - cron: "20 14 * * 1"
   workflow_dispatch:
 
 permissions:

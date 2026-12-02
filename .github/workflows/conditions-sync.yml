@@ -5,8 +5,8 @@ name: Weekly forecast
 # 키가 없거나 활용신청 전인 서비스는 건너뛰고(로그에 사유) 실패로 처리하지 않는다.
 on:
   schedule:
-    - cron: "40 20 * * *" # 05:40 KST (05시 단기예보 발표 뒤)
-    - cron: "40 9 * * *"  # 18:40 KST (17시 단기예보 발표 뒤, 업무시간 종료 후)
+    - cron: "15 22 * * *"
+    - cron: "15 9 * * *"
   workflow_dispatch:
     inputs:
       rebuild_mapping:

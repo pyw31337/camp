@@ -10,7 +10,7 @@ on:
         required: false
         default: "4000"
   schedule:
-    - cron: "37 21 * * *"
+    - cron: "40 3 * * *"
 
 permissions:
   contents: write

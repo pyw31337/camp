@@ -196,6 +196,37 @@ async function main() {
   }
 
   const report = { ...plan, apply: APPLY, executed, issue_sync: issueSync };
+  if (APPLY && TOKEN) {
+    try {
+      const prs = await ghApi(`/repos/${REPO}/pulls?state=open&per_page=50`);
+      const closedPrs = [];
+      for (const pr of prs || []) {
+        const branch = pr.head?.ref || "";
+        if (!branch.startsWith("bot/data-")) continue;
+        const ageH = (Date.now() - Date.parse(pr.updated_at || pr.created_at || 0)) / 36e5;
+        let detail = null;
+        if (ageH >= 12) {
+          try { detail = await ghApi(`/repos/${REPO}/pulls/${pr.number}`); } catch { detail = pr; }
+        }
+        const mergeable = detail?.mergeable_state;
+        const shouldClose = ageH >= 36 || (ageH >= 2 && mergeable === "dirty");
+        if (shouldClose) {
+          await ghApi(`/repos/${REPO}/issues/${pr.number}/comments`, {
+            method: "POST",
+            body: { body: `오래되거나 최신 \`main\`과 충돌(${mergeable || "stale"})된 자동 데이터 PR을 정리하고, 다음 실행에서 최신 \`main\` 기준으로 재수집합니다.` },
+          });
+          await ghApi(`/repos/${REPO}/pulls/${pr.number}`, {
+            method: "PATCH",
+            body: { state: "closed" },
+          });
+          closedPrs.push(pr.number);
+        }
+      }
+      if (closedPrs.length) report.closed_stale_prs = closedPrs;
+    } catch (e) {
+      report.pr_cleanup_error = e.message;
+    }
+  }
   writeFileSync(REPORT_PATH, `${JSON.stringify(report, null, 2)}\n`);
   if (process.env.GITHUB_STEP_SUMMARY) {
     writeFileSync(process.env.GITHUB_STEP_SUMMARY, `${formatIssueBody(plan, executed)}\n`, { flag: "a" });

@@ -1,7 +1,8 @@
 name: dayuse-parks-weekly
 # 주 1회: OSM(Geofabrik, ODbL) + 전국도시공원정보표준데이터(15012890) 병합 → registry/dayuse-osm.json, 카카오 역지오코딩, 탐색 데이터 반영 후 main에 커밋.
 on:
-  schedule: [{ cron: "30 18 * * 0" }]
+  schedule:
+    - cron: "20 12 * * 0"
   workflow_dispatch:
 permissions: { contents: write, pull-requests: write, actions: write }
 env:

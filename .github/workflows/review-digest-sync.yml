@@ -10,7 +10,7 @@ name: Periodic Review Digest & AI Intelligence Sync
 on:
   schedule:
     # 매주 월요일 04:00 KST (일요일 19:00 UTC) — Data sync(03:17 KST) 커밋 뒤
-    - cron: "0 19 * * 0"
+    - cron: "20 1 * * 0"
   workflow_dispatch:
 
 permissions:

@@ -6,7 +6,7 @@ name: Trending mentions
 # Data sync(03:17 KST)와 겹치지 않게 22:47 KST에 돈다 — 카카오·네이버 일 한도가 자정에 새로 차므로 서로의 하루치를 쓰지 않는다.
 on:
   schedule:
-    - cron: "47 13 * * *" # 매일 22:47 KST
+    - cron: "47 13 * * *"
   workflow_dispatch:
   pull_request:
     paths:

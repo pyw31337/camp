@@ -7,7 +7,7 @@ name: Operator homepage facts
 on:
   schedule:
     # 매주 일요일 03:41 KST
-    - cron: "41 18 * * 6"
+    - cron: "20 14 * * 5"
   workflow_dispatch:
     inputs:
       max_age_days:

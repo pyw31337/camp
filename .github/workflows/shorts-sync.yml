@@ -13,7 +13,7 @@ on:
         default: "9000"
   schedule:
     # 매일 06:40 KST (21:40 UTC 전날) — Data sync 완료 후 실행해 대기열 취소 방지
-    - cron: "40 21 * * *"
+    - cron: "15 21 * * *"
 
 permissions:
   contents: write
@@ -49,8 +49,8 @@ jobs:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SHORTS_MAX_CALLS: ${{ github.event.inputs.max_calls || '9000' }}
-          # YouTube Data API 검색(100단위) 하루 90곳 ≈ 9,100단위 — 무료 일일 한도 10,000 안. 이 키를 쓰는 곳은 이 워크플로뿐(2026-10-30 캠핑장당 영상 3.4개 → 목표 10개).
-          YT_MAX_SEARCHES: "90"
+          # YouTube Data API 검색(100단위) 하루 30곳 ≈ 3,030단위 — 같은 GCP 프로젝트(news 등)와 일일 10,000 한도 공존 보호
+          YT_MAX_SEARCHES: "30"
         run: npm run sync:shorts
       - name: Extract facts from YouTube descriptions and transcripts
         if: always()

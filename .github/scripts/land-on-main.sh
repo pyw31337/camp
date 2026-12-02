@@ -42,7 +42,7 @@ for i in 1 2 3 4 5; do
     node pipeline/scripts/field-guard.mjs "$FGB" . --heal || true
     rm -rf "$FGB"
     git add -u camping-atlas/public/explore/data pipeline/registry 2>/dev/null || true
-    git add camping-atlas/public/explore/data/camps pipeline/registry/merge-review.ndjson 2>/dev/null || true
+    git add camping-atlas/public/explore/data/camps camping-atlas/public/explore/data/campgrounds.json pipeline/registry/dayuse-osm.json pipeline/registry/merge-review.ndjson 2>/dev/null || true
     git diff --cached --quiet || git commit -q -m "fix(data): 최신 main 값 보존(field-guard 복원)"
   fi
   if git push -q origin "HEAD:refs/heads/${BR}" 2>/dev/null || git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"; then pushed=1; break; fi
@@ -100,8 +100,47 @@ while :; do
   sleep "$poll"
 done
 clear_pending_pr_runs
-for i in 1 2 3 4; do
-  if gh pr merge "$PR" -R "$REPO" --merge --match-head-commit "$SHA"; then echo "병합 완료: PR #${PR}"; exit 0; fi
-  sleep $((i * 10))
+for attempt in 1 2; do
+  for i in 1 2 3; do
+    if gh pr merge "$PR" -R "$REPO" --merge --match-head-commit "$SHA"; then echo "병합 완료: PR #${PR}"; exit 0; fi
+    sleep $((i * 8))
+  done
+  if [ "$attempt" -eq 2 ]; then break; fi
+  echo "PR #${PR} 병합 경합 감지 — 최신 main 위로 자동 재배치 후 재검증합니다."
+  git fetch -q origin main
+  if ! git rebase -q -X theirs origin/main; then
+    git rebase --abort >/dev/null 2>&1 || true
+    echo "::error::PR #${PR} 자동 rebase 충돌"; exit 1
+  fi
+  if [ -f pipeline/scripts/field-guard.mjs ]; then
+    node pipeline/scripts/field-guard.mjs "$B" . --heal --report /tmp/field-guard.json || true
+    git add camping-atlas/public/explore/data/camps camping-atlas/public/explore/data/campgrounds.json pipeline/registry/dayuse-osm.json pipeline/registry/merge-review.ndjson 2>/dev/null || true
+    git diff --cached --quiet || git commit -q -m "fix(data): 최신 main 재정렬 후 field-guard 보전"
+  fi
+  git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"
+  SHA="$(git rev-parse HEAD)"
+  gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
+  run_id=""
+  deadline=$(( $(date +%s) + ${LAND_TIMEOUT_SEC:-1800} ))
+  while :; do
+    if [ -z "$run_id" ]; then
+      run_id="$(gh api "repos/${REPO}/actions/workflows/web-quality.yml/runs?event=workflow_dispatch&branch=${BR}&per_page=100" 2>/dev/null \
+        | jq -r --arg sha "$SHA" '[.workflow_runs[] | select(.head_sha == $sha)] | sort_by(.created_at) | last | .id // empty')"
+    fi
+    if [ -n "$run_id" ]; then
+      run="$(gh api "repos/${REPO}/actions/runs/${run_id}")"
+      status="$(echo "$run" | jq -r '.status')"; conclusion="$(echo "$run" | jq -r '.conclusion // empty')"
+      if [ "$status" = "completed" ]; then
+        jobs="$(gh api "repos/${REPO}/actions/runs/${run_id}/jobs?per_page=100" -q '[.jobs[] | select(.name=="Lint and build" or .name=="Rail swipe") | {n:.name,s:.status,c:.conclusion}]')"
+        ok=$(echo "$jobs" | jq '[.[] | select(.s=="completed" and .c=="success") | .n] | unique | length')
+        [ "$conclusion" = "success" ] && [ "$ok" = 2 ] && break
+        clear_pending_pr_runs
+        echo "::error::재배치 후 Web quality 실행 실패 — PR #${PR} (run #${run_id}): ${jobs}"; exit 1
+      fi
+    fi
+    [ "$(date +%s)" -lt "$deadline" ] || { clear_pending_pr_runs; echo "::error::재검증 시간초과 — PR #${PR}"; exit 1; }
+    sleep "$poll"
+  done
+  clear_pending_pr_runs
 done
 echo "::error::PR #${PR} 병합 실패(충돌?)"; exit 1

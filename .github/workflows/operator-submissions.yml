@@ -5,7 +5,7 @@ name: Operator submissions
 # 표는 db/015_operator_submission.sql — main의 Data sync(db:migrate)가 적용한다. 표가 없으면 건너뛴다.
 on:
   schedule:
-    - cron: "50 17 * * *" # 02:50 KST (Data sync 03:17 KST 전)
+    - cron: "50 16 * * *"
   workflow_dispatch:
 
 permissions:

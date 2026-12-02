@@ -7,7 +7,7 @@ name: Naver API free-tier watch
 on:
   schedule:
     # 매일 06:53 KST — 평일 업무시간 전
-    - cron: "53 21 * * *"
+    - cron: "53 23 * * *"
   workflow_dispatch:
   push:
     paths:
