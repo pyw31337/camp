@@ -28,6 +28,7 @@ const naverReg = readJson(join(root, "pipeline/registry/naver-places.json"), {})
 const nearbyReg = readJson(join(root, "pipeline/registry/nearby-licensed.json"), null);
 const localFeeReg = readJson(join(root, "pipeline/registry/local-fee-facts.json"), null);
 const forestMatchesReg = readJson(join(root, "pipeline/registry/forest-matches.json"), null);
+const ytFactsReg = readJson(join(root, "pipeline/registry/youtube-facts.json"), {}).camps ?? {};
 // 범주 → 원천 업종 페이지(첫 번째 원천) URL
 const nearbyUrls = Object.fromEntries(NEARBY_CATS.map((c) => [c.code, nearbyReg?.sources?.find((s) => s.slug === c.from[0] && s.page_url)?.page_url ?? "https://www.localdata.go.kr/"]));
 const nearbyOf = (id) => (nearbyReg?.campgrounds?.[id] ? { places: nearbyReg.campgrounds[id], urls: nearbyUrls, at: nearbyReg.generated_at } : null);
@@ -102,6 +103,37 @@ if (forestMatchesReg?.matches?.length) {
     facts.push({ cid, attr: "FIRE_RULE", value: "CHARCOAL_ONLY", grade: "CONFIRMED", src: "operator_homepage", url, at, text: "산림보호법에 따른 숯만 허용(장작 금지)" });
     if (m.phone) {
       facts.push({ cid, attr: "PHONE", value: m.phone, grade: "CONFIRMED", src: "operator_homepage", url, at });
+    }
+  }
+}
+
+// 유튜브 설명·자막 추출 사실(registry/youtube-facts.json) 적재
+{
+  const known = new Set(camps.map((c) => String(c.id)));
+  for (const [cid, list] of Object.entries(ytFactsReg)) {
+    if (!known.has(String(cid)) || !Array.isArray(list)) continue;
+    for (const y of list) {
+      let attr = y?.attr;
+      let val = y?.value;
+      if (attr === "HOT_WATER_OPERATING") { attr = "HOT_WATER"; val = true; }
+      else if (attr === "PARKING_MODE") {
+        val = val === "SITE_ADJACENT" ? "SITE_SIDE" : val === "CART_REQUIRED" ? "CART" : val;
+      } else if ((attr === "POWER_MAX_W" || attr === "POWER_MAX_A" || attr === "PRICE_MENTION") && typeof val === "string") {
+        const n = Number(val.replace(/[^\d.]/g, ""));
+        val = Number.isFinite(n) && n > 0 ? Math.round(n) : null;
+      }
+      if (!attr || !ATTR.has(attr) || val == null || !y?.url) continue;
+      const cand = {
+        cid: String(cid),
+        attr,
+        value: val,
+        grade: "MENTION",
+        src: "youtube_mention",
+        url: y.url,
+        at: y.checked_at ?? now,
+        quote: y.evidence ? String(y.evidence).slice(0, 140) : undefined,
+      };
+      if (!validateFacts([cand]).length) facts.push(cand);
     }
   }
 }

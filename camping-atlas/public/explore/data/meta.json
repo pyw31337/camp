@@ -721,17 +721,17 @@
     "sites_read": 913
   },
   "spec_sheet": {
-    "generated_at": "2026-12-02T03:44:56.275Z",
-    "campgrounds_with_spec": 4596,
+    "generated_at": "2026-12-02T05:46:53.567Z",
+    "campgrounds_with_spec": 4602,
     "roundup_reviews_skipped": 15695,
     "fields": {
       "CHECKIN_TIME": {
         "official": 817,
-        "mention": 3931
+        "mention": 3935
       },
       "CHECKOUT_TIME": {
         "official": 805,
-        "mention": 3871
+        "mention": 3874
       },
       "EARLY_CHECKIN": {
         "official": 41,
@@ -763,23 +763,23 @@
       },
       "PET_POLICY": {
         "official": 430,
-        "mention": 2137
+        "mention": 2148
       },
       "PARKING": {
         "official": 372,
-        "mention": 820
+        "mention": 823
       },
       "POWER_W": {
         "official": 572,
-        "mention": 433
+        "mention": 434
       },
       "POWER_MAX_A": {
         "official": 2,
-        "mention": 2
+        "mention": 3
       },
       "SITE_SIZE": {
         "official": 264,
-        "mention": 583
+        "mention": 590
       },
       "REFUND_POLICY": {
         "official": 641,
@@ -811,7 +811,7 @@
       },
       "CAR_DOCKING": {
         "official": 29,
-        "mention": 624
+        "mention": 627
       },
       "TRASH_BAG_POLICY": {
         "official": 28,

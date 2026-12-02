@@ -7,7 +7,7 @@ name: Daily brief mail
 on:
   schedule:
     # 매일 07:23 KST
-    - cron: "23 22 * * *"
+    - cron: "40 23 * * *"
   workflow_dispatch:
 
 permissions:

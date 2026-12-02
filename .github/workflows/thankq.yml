@@ -8,8 +8,8 @@ name: Booking engine site facts (thankq)
 on:
   schedule:
     # 매일 06:13·18:13 KST (평일 업무 시간 08~18시를 피한다)
-    - cron: "13 21 * * *"
-    - cron: "13 9 * * *"
+    - cron: "15 23 * * *"
+    - cron: "15 10 * * *"
   workflow_dispatch:
     inputs:
       match_max:

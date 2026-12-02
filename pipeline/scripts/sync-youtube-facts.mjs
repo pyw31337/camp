@@ -22,8 +22,9 @@ const PINS_PATH = join(ROOT, "pipeline/registry/curated-pins.json");
 const argVal = (prefix) => process.argv.find((a) => a.startsWith(prefix))?.slice(prefix.length) ?? null;
 const LIMIT = Number(argVal("--limit=") ?? process.env.YT_FACT_MAX ?? 150);
 const ONLY_CAMP = argVal("--camp=");
-const GAP_MS = Number(process.env.YT_FACT_GAP_MS ?? 1200);
+const GAP_MS = Number(process.env.YT_FACT_GAP_MS ?? 800);
 const YT_KEY = process.env.YOUTUBE_API_KEY || "";
+const STATUS_PATH = join(ROOT, "pipeline/registry/collection-status.json");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function readJson(p, fb) {
@@ -59,15 +60,18 @@ function collectCandidateVideos(reg, priorityIds) {
   }
 
   const todos = [];
+  const transcriptTodos = [];
   for (const [cid, vids] of byCamp.entries()) {
     const prio = priorityIds.has(cid) ? 1 : 0;
     for (const v of vids.values()) {
-      if (reg.videos?.[v.id]?.checked_at) continue;
-      todos.push({ cid, ...v, prio });
+      const prev = reg.videos?.[v.id];
+      if (!prev?.checked_at) todos.push({ cid, ...v, prio });
+      else if (!prev.has_transcript && !prev.transcript_checked) transcriptTodos.push({ cid, ...v, prio });
     }
   }
   todos.sort((a, b) => b.prio - a.prio);
-  return todos.slice(0, LIMIT);
+  transcriptTodos.sort((a, b) => b.prio - a.prio);
+  return [...todos, ...transcriptTodos].slice(0, LIMIT);
 }
 
 function applyFactsToCampFile(cid, campFacts) {
@@ -118,13 +122,14 @@ async function main() {
   let fetched = 0, withTranscript = 0, totalFacts = 0, stopped = null;
   const campUpdates = new Map();
 
-  const recordOne = (item, description, transcript, url) => {
+  const recordOne = (item, description, transcript, url, { transcriptChecked = true } = {}) => {
     const combined = [item.title, description, transcript].filter(Boolean).join("\n");
     const facts = extractFactsFromYoutubeText(combined, url, checkedAt);
     reg.videos[item.id] = {
       cid: item.cid,
       url,
       checked_at: checkedAt,
+      transcript_checked: transcriptChecked,
       has_transcript: Boolean(transcript),
       desc_len: String(description ?? "").length,
       transcript_len: String(transcript ?? "").length,
@@ -143,15 +148,42 @@ async function main() {
     }
   };
 
-  // 1) YOUTUBE_API_KEY가 있으면 공식 videos.list(50개/1단위)로 설명·태그를 초고속·무차단 수집
-  const remaining = [];
-  if (YT_KEY && todos.length) {
-    for (let i = 0; i < todos.length; i += 50) {
-      const chunk = todos.slice(i, i + 50);
+  // 1) /watch(robots.txt 허용)에서 설명 + 한국어 음성 자막(captionTracks)을 API 한도 소모 없이 직접 수집
+  const fallbackIds = [];
+  for (const item of todos) {
+    if (stopped) {
+      fallbackIds.push(item);
+      continue;
+    }
+    try {
+      const content = await fetchYoutubeVideoContent(item.id);
+      if (content && (content.description || content.transcript)) {
+        fetched++;
+        if (content.transcript) withTranscript++;
+        recordOne(item, content.description, content.transcript, content.url, { transcriptChecked: true });
+      } else {
+        fallbackIds.push(item);
+      }
+    } catch (e) {
+      if (e?.code === "RATE_LIMIT") {
+        stopped = e.message;
+        console.log(`[youtube-facts] 서버 제한(${stopped})으로 자막 수집 안전 중단 — 남은 ${todos.length - fetched}건은 API 폴백`);
+        fallbackIds.push(item);
+      } else {
+        fallbackIds.push(item);
+      }
+    }
+    if (GAP_MS > 0 && !stopped) await sleep(GAP_MS);
+  }
+
+  // 2) /watch 설명이 비었거나 일시 제한에 걸린 영상만 videos.list(50개당 1단위)로 설명·태그 보완
+  if (YT_KEY && fallbackIds.length) {
+    for (let i = 0; i < fallbackIds.length; i += 50) {
+      const chunk = fallbackIds.slice(i, i + 50);
       try {
         const u = `https://www.googleapis.com/youtube/v3/videos?part=snippet&id=${chunk.map((x) => x.id).join(",")}&key=${encodeURIComponent(YT_KEY)}`;
         const r = await fetch(u, { signal: AbortSignal.timeout(10000) });
-        if (!r.ok) { remaining.push(...todos.slice(i)); break; }
+        if (!r.ok) break;
         const j = await r.json();
         const byId = new Map((j.items ?? []).map((it) => [it.id, it.snippet]));
         for (const item of chunk) {
@@ -159,36 +191,13 @@ async function main() {
           if (sn) {
             fetched++;
             const desc = [sn.title, sn.description, ...(sn.tags ?? [])].filter(Boolean).join("\n");
-            recordOne(item, desc, "", `https://www.youtube.com/watch?v=${item.id}`);
+            recordOne(item, desc, "", `https://www.youtube.com/watch?v=${item.id}`, { transcriptChecked: false });
           }
         }
       } catch {
-        remaining.push(...todos.slice(i));
         break;
       }
     }
-  } else {
-    remaining.push(...todos);
-  }
-
-  // 2) 남은 영상은 /watch(robots.txt 허용)에서 설명+자막 수집 (429/403 거절 시 즉시 중단)
-  for (const item of remaining) {
-    if (stopped) break;
-    try {
-      const content = await fetchYoutubeVideoContent(item.id);
-      if (content) {
-        fetched++;
-        if (content.transcript) withTranscript++;
-        recordOne(item, content.description, content.transcript, content.url);
-      }
-    } catch (e) {
-      if (e?.code === "RATE_LIMIT") {
-        stopped = e.message;
-        console.log(`[youtube-facts] 서버 제한(${stopped})으로 안전 중단`);
-        break;
-      }
-    }
-    if (GAP_MS > 0) await sleep(GAP_MS);
   }
 
   let updatedCamps = 0;
@@ -199,6 +208,23 @@ async function main() {
   reg.updated_at = checkedAt;
   mkdirSync(join(ROOT, "pipeline/registry"), { recursive: true });
   writeFileSync(REG_PATH, `${JSON.stringify(reg, null, 2)}\n`);
+  const st = readJson(STATUS_PATH, { version: 1, sources: {} });
+  st.sources ??= {};
+  const allVids = Object.values(reg.videos);
+  st.updated_at = checkedAt;
+  st.sources.youtube_facts = {
+    last_run_at: checkedAt,
+    videos_checked: allVids.length,
+    transcript_checked: allVids.filter((x) => x?.transcript_checked).length,
+    with_transcript: allVids.filter((x) => x?.has_transcript).length,
+    with_facts: allVids.filter((x) => (x?.facts_count ?? 0) > 0).length,
+    camps_with_facts: Object.keys(reg.camps).length,
+    fetched_this_run: fetched,
+    transcripts_this_run: withTranscript,
+    facts_this_run: totalFacts,
+    stopped_reason: stopped,
+  };
+  writeFileSync(STATUS_PATH, `${JSON.stringify(st)}\n`);
   console.log(`[youtube-facts] 완료: 조회 ${fetched}건(자막 ${withTranscript}건) · 추출 사실 ${totalFacts}건 · 캠핑장 반영 ${updatedCamps}곳`);
 }
 

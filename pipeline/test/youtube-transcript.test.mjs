@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractFactsFromYoutubeText, extractPlayerMeta, parseTranscriptXml } from "../lib/youtube-transcript.mjs";
+import { extractFactsFromYoutubeText, extractPlayerMeta, injectYoutubeSpecMentions, parseTranscriptXml } from "../lib/youtube-transcript.mjs";
 
 test("extractPlayerMeta parses shortDescription and Korean captionTrack", () => {
   const html = `
@@ -15,6 +15,8 @@ test("extractPlayerMeta parses shortDescription and Korean captionTrack", () => 
 test("parseTranscriptXml extracts clean spoken text", () => {
   const xml = `<transcript><text start="0" dur="2">안녕하세요 &amp; 텐트 옆 주차가 가능해요</text><text start="2" dur="2">전기는 600W까지 됩니다</text></transcript>`;
   assert.equal(parseTranscriptXml(xml), "안녕하세요 & 텐트 옆 주차가 가능해요 전기는 600W까지 됩니다");
+  const fmt3 = `<timedtext format="3"><body><p t="0" d="10">[음악]</p><p t="10" d="100"><s>김포</s><s>범바위</s><s>입실</s><s>14:00</s></p></body></timedtext>`;
+  assert.equal(parseTranscriptXml(fmt3), "김포 범바위 입실 14:00");
 });
 
 test("extractFactsFromYoutubeText extracts specs with evidence and MENTION grade", () => {
@@ -30,4 +32,20 @@ test("extractFactsFromYoutubeText extracts specs with evidence and MENTION grade
   assert.equal(byAttr.PARKING_MODE, "SITE_ADJACENT");
   assert.equal(byAttr.PRICE_MENTION, 50000);
   assert.ok(facts.every((f) => f.grade === "MENTION" && f.source === "youtube_mention" && f.evidence.length > 0));
+});
+
+test("extractFactsFromYoutubeText + injectYoutubeSpecMentions: 자막 단서(매너타임·온수·도킹)를 스펙 시트에 반영한다", () => {
+  const spoken = "여기는 매너타임 10시부터고 24시간 온수 잘 나오고 차박 도킹 가능에 종량제 봉투 지급해줍니다.";
+  const facts = extractFactsFromYoutubeText(spoken, "https://www.youtube.com/watch?v=ZZZ99999999", "2026-12-02T14:00:00+09:00");
+  const byAttr = Object.fromEntries(facts.map((f) => [f.attr, f.value]));
+  assert.equal(byAttr.MANNER_TIME, "22:00");
+  assert.equal(byAttr.HOT_WATER_OPERATING, "24시간 · 상시 온수");
+  assert.equal(byAttr.CAR_DOCKING, "도킹 가능");
+  assert.equal(byAttr.TRASH_BAG_POLICY, "종량제 봉투 지급");
+
+  const spec = { version: 1, fields: {} };
+  injectYoutubeSpecMentions(spec, facts);
+  assert.equal(spec.fields.MANNER_TIME.mentions[0].value, "22:00");
+  assert.equal(spec.fields.HOT_WATER_OPERATING.mentions[0].samples[0].label, "유튜브 영상·자막");
+  assert.equal(spec.fields.CAR_DOCKING.mentions[0].value, "도킹 가능");
 });

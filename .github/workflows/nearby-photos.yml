@@ -14,7 +14,7 @@ on:
         default: "4000"
   # 매주 금요일 05:23 KST — 새 장소 사진 찾기 + 판독 이어서(2026-10-23 판독 켬)
   schedule:
-    - cron: "23 20 * * 4"
+    - cron: "20 14 * * 4"
 
 permissions:
   contents: write

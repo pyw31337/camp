@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import { buildSpecSheet, SPEC_FIELDS } from "../lib/spec-extractor.mjs";
 import { getPublicStandardDoc } from "../lib/public-standards.mjs";
 import { logReview } from "../lib/merge-policy.mjs";
+import { injectYoutubeSpecMentions } from "../lib/youtube-transcript.mjs";
 
 const root = resolve(fileURLToPath(import.meta.url), "../../..");
 const dataDir = join(root, "camping-atlas/public/explore/data");
@@ -21,6 +22,9 @@ const web = existsSync(webPath) ? JSON.parse(readFileSync(webPath, "utf8")) : nu
 // 운영자 자체 홈페이지 문장(crawl-operator-sites.mjs). 운영자가 스스로 공개한 글이므로 공식 소개와 같은 OFFICIAL_TEXT 등급으로 쓴다.
 const sitesPath = join(root, "pipeline/registry/operator-site-snippets.json");
 const sites = existsSync(sitesPath) ? JSON.parse(readFileSync(sitesPath, "utf8")).campgrounds ?? {} : {};
+// 유튜브 영상 설명·자막 추출 사실(sync-youtube-facts.mjs)
+const ytFactsPath = join(root, "pipeline/registry/youtube-facts.json");
+const ytFactsByCamp = existsSync(ytFactsPath) ? JSON.parse(readFileSync(ytFactsPath, "utf8")).camps ?? {} : {};
 // 여러 캠핑장이 함께 쓰는 홈페이지(시·군 통합 예약 등)는 문장이 어느 시설 것인지 알 수 없어 쓰지 않는다.
 const hostOf = (u) => { try { return new URL(/^[a-z]+:\/\//i.test(u) ? u : `http://${u}`).hostname.replace(/^www\./, ""); } catch { return null; } };
 const hostCount = new Map();
@@ -53,6 +57,19 @@ for (const c of camps) {
     return body?.length ? { ...r, body } : r;
   });
   const spec = buildSpecSheet({ name: c.name, regions: [c.sigungu, c.sido], docs, reviews, now });
+  const ytRegList = ytFactsByCamp[c.id] ?? [];
+  if (ytRegList.length || d.youtube_facts?.length) {
+    const merged = [...(d.youtube_facts ?? [])];
+    const seenYt = new Set(merged.map((f) => `${f.attr}:${f.value}:${f.url}`));
+    for (const f of ytRegList) {
+      const k = `${f.attr}:${f.value}:${f.url}`;
+      if (!seenYt.has(k)) { merged.push(f); seenYt.add(k); }
+    }
+    if (merged.length) {
+      d.youtube_facts = merged;
+      if (!c.du) injectYoutubeSpecMentions(spec, merged);
+    }
+  }
   roundups += spec.stats.roundups_skipped;
   // 당일 이용 공원·물놀이장은 법정·조례 표준값(입실·전기·환불 등)을 붙이지 않는다(QA R1). 지워지는 항목은 검토 기록에 남긴다.
   const R2 = "관광공사·플랫폼 문장과 공공표준 주차 문구를 운영자 정보로 잘못 쓴 값 정정(QA R2)";

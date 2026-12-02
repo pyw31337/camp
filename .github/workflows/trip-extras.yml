@@ -4,7 +4,7 @@ name: Trip extras
 # 공공데이터포털 서비스는 활용신청이 된 것만 부르고, 나머지는 건너뛴다(로그에 사유). docs/TRIP_EXTRAS.md
 on:
   schedule:
-    - cron: "30 19 * * 0,3" # 월·목 04:30 KST
+    - cron: "20 14 * * 3,6"
   workflow_dispatch:
   pull_request:
     paths:

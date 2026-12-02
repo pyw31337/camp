@@ -210,10 +210,11 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 71,
+    "campgrounds": 73,
     "by_grade": {
      "OPERATOR": 47,
-     "VERIFIED": 24
+     "VERIFIED": 24,
+     "MENTION": 2
     }
    }
   },
@@ -227,10 +228,10 @@
    "filter": "min",
    "note": "고캠핑 소개글·운영자 문장에서 추출한 암페어 값. W로 환산하지 않고 원값을 저장한다.",
    "coverage": {
-    "campgrounds": 4,
+    "campgrounds": 10,
     "by_grade": {
-     "OPERATOR": 2,
-     "MENTION": 2
+     "MENTION": 11,
+     "OPERATOR": 2
     }
    }
   },
@@ -369,9 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 68,
+    "campgrounds": 69,
     "by_grade": {
      "OPERATOR": 44,
+     "MENTION": 1,
      "VERIFIED": 24
     }
    }
@@ -435,7 +437,7 @@
     "campgrounds": 4236,
     "by_grade": {
      "CONFIRMED": 4066,
-     "MENTION": 2202,
+     "MENTION": 2226,
      "OPERATOR": 284,
      "VERIFIED": 64
     }
@@ -483,7 +485,7 @@
    "coverage": {
     "campgrounds": 4137,
     "by_grade": {
-     "MENTION": 21549
+     "MENTION": 21572
     }
    }
   },
@@ -494,9 +496,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 522,
+    "campgrounds": 520,
     "by_grade": {
-     "MENTION": 428,
+     "MENTION": 419,
      "OPERATOR": 188,
      "CONFIRMED": 3
     }
@@ -509,9 +511,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 164,
+    "campgrounds": 160,
     "by_grade": {
-     "MENTION": 125,
+     "MENTION": 119,
      "OPERATOR": 49,
      "CONFIRMED": 2
     }
@@ -524,9 +526,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 84,
+    "campgrounds": 83,
     "by_grade": {
-     "MENTION": 56,
+     "MENTION": 55,
      "OPERATOR": 29,
      "CONFIRMED": 1
     }
@@ -539,9 +541,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 111,
+    "campgrounds": 108,
     "by_grade": {
-     "MENTION": 123,
+     "MENTION": 118,
      "CONFIRMED": 1,
      "OPERATOR": 9
     }
@@ -554,9 +556,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 2,
+    "campgrounds": 1,
     "by_grade": {
-     "MENTION": 2
+     "MENTION": 1
     }
    }
   },
@@ -568,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4083,
+    "campgrounds": 4084,
     "by_grade": {
-     "MENTION": 5677,
+     "MENTION": 5609,
      "OPERATOR": 798,
      "REFERENCE": 499,
      "CONFIRMED": 6
@@ -585,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4035,
+    "campgrounds": 4034,
     "by_grade": {
-     "MENTION": 5762,
+     "MENTION": 5669,
      "REFERENCE": 492,
      "OPERATOR": 763,
      "CONFIRMED": 3
@@ -601,10 +603,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 312,
+    "campgrounds": 304,
     "by_grade": {
      "OPERATOR": 45,
-     "MENTION": 308,
+     "MENTION": 295,
      "CONFIRMED": 1
     }
    }
@@ -616,10 +618,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 204,
+    "campgrounds": 198,
     "by_grade": {
      "OPERATOR": 33,
-     "MENTION": 202
+     "MENTION": 194
     }
    }
   },
@@ -630,9 +632,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3064,
+    "campgrounds": 3060,
     "by_grade": {
-     "MENTION": 4171,
+     "MENTION": 4070,
      "REFERENCE": 510,
      "CONFIRMED": 8,
      "OPERATOR": 131
@@ -646,9 +648,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 160,
+    "campgrounds": 158,
     "by_grade": {
-     "MENTION": 141,
+     "MENTION": 138,
      "OPERATOR": 23,
      "CONFIRMED": 1
     }
@@ -665,7 +667,7 @@
     "by_grade": {
      "OPERATOR": 707,
      "REFERENCE": 514,
-     "MENTION": 106,
+     "MENTION": 99,
      "CONFIRMED": 1
     }
    }
@@ -748,10 +750,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1055,
+    "campgrounds": 1061,
     "by_grade": {
      "CONFIRMED": 1078,
      "OPERATOR": 195,
+     "MENTION": 21,
      "VERIFIED": 34
     }
    }
@@ -763,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1645,
+    "campgrounds": 1641,
     "by_grade": {
      "CONFIRMED": 1942,
-     "MENTION": 691,
+     "MENTION": 687,
      "OPERATOR": 824,
      "VERIFIED": 45
     }
@@ -2655,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-02T03:47:13.170Z"
+ "generated_at": "2026-12-02T05:47:58.042Z"
 }

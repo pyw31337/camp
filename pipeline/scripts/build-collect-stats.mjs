@@ -255,10 +255,20 @@ function build() {
   const bvChecked = Object.values(bv).filter((x) => x?.v && x.v !== "UNVERIFIED").length;
   metrics["booking.verified"] = { value: bvOk, base: bvChecked, pct: pct(bvOk, bvChecked) };
   const shorts = reg("shorts-search.json").campgrounds ?? {};
+  const ytFacts = reg("youtube-facts.json");
+  const ytVids = Object.values(ytFacts.videos ?? {});
+  const ytCamps = ytFacts.camps ?? {};
+  const ytTranscriptCount = ytVids.filter((x) => x?.has_transcript).length;
+  const ytFactsWithCount = ytVids.filter((x) => (x?.facts_count ?? 0) > 0).length;
+  const ytFactsTotal = ytVids.reduce((a, x) => a + (x?.facts_count ?? 0), 0);
   const collectionStatus = reg("collection-status.json");
   const enrichmentQueue = reg("data-enrichment-queue.json");
   const shortsV2 = Object.entries(shorts).filter(([id, x]) => stayIds.has(id) && (x?.v ?? 1) >= 2);
   metrics["video.search_v2"] = { value: shortsV2.length, base: nStay, pct: pct(shortsV2.length, nStay) };
+  metrics["video.transcript_checked"] = { value: ytVids.length, base: Math.max(1, metrics["video.playable"]?.value ?? ytVids.length), pct: pct(ytVids.length, Math.max(1, metrics["video.playable"]?.value ?? ytVids.length)) };
+  metrics["video.with_transcript"] = { value: ytTranscriptCount, base: Math.max(1, ytVids.length), pct: pct(ytTranscriptCount, Math.max(1, ytVids.length)) };
+  metrics["video.facts"] = { value: ytFactsTotal };
+  metrics["video.facts_camps"] = { value: Object.keys(ytCamps).length, base: nStay, pct: pct(Object.keys(ytCamps).length, nStay) };
   const rt = reg("review-thumbs.json");
   const tq = reg("thankq.json");
   const tj = reg("text-judgments.json").texts ?? {}, pj = reg("photo-judgments.json").photos ?? {};
@@ -271,6 +281,7 @@ function build() {
     { id: "kakao-search", name: "카카오 Daum 검색(후기·카페·사진·영상)", how: "data-sync 매일 · 캠핑장당 7회 · 14일 순환", dates: socialDates },
     { id: "naver-search", name: "네이버 검색 API(블로그·카페·웹·지식iN)", how: "data-sync 매일 · 캠핑장당 7회 · 14일 순환", dates: webDates },
     { id: "youtube-v2", name: "YouTube 영상·숏츠(카카오 동영상 검색 v2)", how: "shorts-sync 매일 · 캠핑장당 3회 · 3일 순환", dates: [...stayIds].map((id) => shorts[id]?.fetched_at ?? null) },
+    { id: "youtube-facts", name: "YouTube 영상 설명·자막 사실 추출", how: "shorts-sync 매일 · /watch 자막 + 설명", dates: [...stayIds].map((id) => ytCamps[id]?.[0]?.checked_at ?? null) },
     { id: "kakao-places", name: "카카오 로컬(플레이스 매칭)", how: "operator-sites 주간 · 30일 지난 곳만", every: 7, dates: [...stayIds].map((id) => kp[id]?.checked_at ?? null) },
     { id: "naver-places", name: "네이버 지역 검색(플레이스 매칭)", how: "operator-sites 주간 · 30일 지난 곳만", every: 7, dates: [...stayIds].map((id) => np[id]?.checked_at ?? null) },
     { id: "operator-site", name: "운영자 홈페이지 크롤(robots 준수)", how: "operator-sites 주간 · 운영자 사이트 문장·사진", every: 7, dates: [...stayIds].map((id) => ops[id]?.checked_at ?? null) },
@@ -388,6 +399,7 @@ function build() {
   const ai = {
     analyses: [
       { id: "text-judge", name: "글 내용 판정", engine: `로컬·CI 언어 모델(${reg("text-judgments.json").model ?? "e5"})`, what: "후기·카페·웹문서 글이 이 캠핑장 이야기인지(식당·광고·무관 주제 숨김)", ...volume(Object.values(tj).map((x) => x?.at), today), hidden: tjHidden },
+      { id: "youtube-transcript", name: "영상 설명·자막 사실 추출", engine: "YouTube /watch · captionTracks + 규칙 추출", what: "영상 설명·한국어 자막에서 전력·입퇴실·주차·반려견·온수·요금 단서 추출", ...volume(ytVids.map((x) => x?.checked_at), today), found: ytFactsWithCount },
       { id: "photo-judge", name: "사진 내용 판정", engine: `로컬·CI 비전 모델(${reg("photo-judgments.json").model ?? "CLIP"})`, what: "검색 사진이 캠핑장 사진인지(음식·인물·글 캡처 제외)", ...volume(Object.values(pj).map((x) => x?.at), today), hidden: pjHidden },
       { id: "nearby-vision", name: "주변시설 사진 판독", engine: "로컬 맥미니(Apple Vision 간판 글자 + 비전 모델)", what: "주변 시설 사진이 그 가게·시설이 맞는지", ...volume(nearbyAll.map((x) => x?.at), today), found: nearbyAll.filter((x) => !x?.none).length },
       { id: "quality-decide", name: "충돌 판정(원문 대조)", engine: "에이전트(Claude·Codex)", what: "원천끼리 엇갈린 값을 원문과 대조해 판정", ...volume(decisions.map((x) => x?.at), today) },
@@ -403,6 +415,7 @@ function build() {
     metrics,
     reviews: { by_source: reviewSrc, thumb_by_source: reviewSrcThumb, by_year: reviewYear, per_camp: dist(reviewPerCamp, [[0, 0, "0"], [1, 4, "1~4"], [5, 9, "5~9"], [10, 19, "10~19"], [20, 49, "20~49"], [50, 1e9, "50+"]]), thumbs_registry: Object.keys(rt.thumbs ?? {}).length, thumbs_miss: Object.keys(rt.miss ?? {}).length },
     videos: { kind: videoKind, by_host: videoHost, by_year: videoYear, per_camp: dist(videoPerCamp, [[0, 0, "0"], [1, 2, "1~2"], [3, 5, "3~5"], [6, 9, "6~9"], [10, 19, "10~19"], [20, 1e9, "20+"]]) },
+    youtube_facts: { updated_at: ytFacts.updated_at ?? null, videos_checked: ytVids.length, with_transcript: ytTranscriptCount, with_facts: ytFactsWithCount, camps_with_facts: Object.keys(ytCamps).length, facts_total: ytFactsTotal },
     sources,
     status: { operator_site: opsStatus, link_health: lhStatus, booking_verify: bvStatus },
     collection_status: collectionStatus.sources ?? {},

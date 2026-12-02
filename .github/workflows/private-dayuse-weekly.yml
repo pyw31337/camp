@@ -1,7 +1,8 @@
 name: private-dayuse-weekly
 # 수도권 사설 당일 나들이 후보 찾기(주 1회). 결과는 커밋하지 않고 Actions 결과 파일(검토 큐)로만 남긴다 — 카카오·네이버 약관.
 on:
-  schedule: [{ cron: "0 19 * * 1" }]
+  schedule:
+    - cron: "20 1 * * 1"
   workflow_dispatch:
   pull_request: { paths: [pipeline/scripts/discover-private-dayuse.mjs, .github/workflows/private-dayuse-weekly.yml] }
 permissions: { contents: read }

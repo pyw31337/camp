@@ -8459,9 +8459,42 @@ function mediaHubHtml(d, c) {
     const shortsHtml = shorts.length ? `<div class="rail vids-shorts" data-shorts>${shorts.map((x, i) => cardHtml(x, i).replace('<article class="vid-wrap">', '<article class="vid-wrap is-short">')).join("")}</div>` : "";
     const longsHtml = longs.length ? `${shorts.length ? `<p class="mh-sub">${platIc("youtube")}영상 <i>${longs.length}</i></p>` : ""}<div class="rail vids">${longs.map((x, i) => cardHtml(x, shorts.length + i)).join("")}</div>` : "";
 
+    const ytFactsStrip = (() => {
+      if (platformKey !== "youtube" || !Array.isArray(d?.youtube_facts) || !d.youtube_facts.length) return "";
+      const labelOf = (f) => {
+        const v = f?.value;
+        switch (f?.attr) {
+          case "POWER_MAX_W": return `전기 ${fmt(v)}W`;
+          case "POWER_MAX_A": return `전기 ${fmt(v)}A`;
+          case "CHECKIN_TIME": return `입실 ${v}`;
+          case "CHECKOUT_TIME": return `퇴실 ${v}`;
+          case "MANNER_TIME": return `매너타임 ${v}`;
+          case "PET_POLICY": return `반려견 ${v === "ALLOWED" ? "가능" : v === "SMALL_ONLY" ? "소형견만" : "불가"}`;
+          case "PARKING_MODE": return `주차 ${v === "SITE_ADJACENT" ? "텐트옆" : "카트·이동"}`;
+          case "SITE_SURFACE": return `바닥 ${({ DECK: "데크", GRAVEL: "파쇄석", GRASS: "잔디", SAND: "모래" })[v] || v}`;
+          case "SITE_SIZE": return `사이트 ${v}`;
+          case "PRICE_MENTION": return `언급 요금 ${fmt(v)}원`;
+          case "HOT_WATER_OPERATING":
+          case "CAR_DOCKING":
+          case "TRASH_BAG_POLICY": return String(v);
+          default: return null;
+        }
+      };
+      const chips = [], seenLbl = new Set();
+      for (const f of d.youtube_facts) {
+        const lbl = labelOf(f);
+        if (!lbl || seenLbl.has(lbl)) continue;
+        seenLbl.add(lbl);
+        chips.push(`<a class="chip" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.evidence || lbl)}">${esc(lbl)}</a>`);
+        if (chips.length >= 8) break;
+      }
+      return chips.length ? `<div class="yt-facts-wrap" aria-label="영상 설명·자막에서 추출한 이용 단서"><p class="mh-sub">${platIc("youtube")}영상 설명·자막 단서 <i>${chips.length}</i> <span class="muted">(참고용)</span></p><div class="rail chips">${chips.join("")}</div></div>` : "";
+    })();
+
     return `
       ${shortsHtml}
       ${longsHtml}
+      ${ytFactsStrip}
       <div class="mh-more-wrap">
         <a class="mh-more-btn" href="${esc(searchUrl)}" target="_blank" rel="noopener">
           ${platIc(platformKey)}<span>${esc(platformLabel)}에서 더보기</span>${ic("right")}
