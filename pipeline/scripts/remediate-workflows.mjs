@@ -205,11 +205,12 @@ async function main() {
         if (!branch.startsWith("bot/data-")) continue;
         const ageH = (Date.now() - Date.parse(pr.updated_at || pr.created_at || 0)) / 36e5;
         let detail = null;
-        if (ageH >= 12) {
+        if (ageH >= 2) {
           try { detail = await ghApi(`/repos/${REPO}/pulls/${pr.number}`); } catch { detail = pr; }
         }
         const mergeable = detail?.mergeable_state;
-        const shouldClose = ageH >= 36 || (ageH >= 2 && mergeable === "dirty");
+        const isConflicting = mergeable === "dirty" || detail?.mergeable === false;
+        const shouldClose = ageH >= 36 || (ageH >= 2 && isConflicting);
         if (shouldClose) {
           await ghApi(`/repos/${REPO}/issues/${pr.number}/comments`, {
             method: "POST",
