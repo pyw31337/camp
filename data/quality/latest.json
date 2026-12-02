@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-02T07:21:47.833Z",
+ "generated_at": "2026-12-02T08:44:51.392Z",
  "date": "2026-12-02",
  "totals": {
   "campgrounds": 7758,
-  "facts": 300704,
-  "pairs": 237179,
-  "mean_confidence": 0.767,
-  "confirmed_pct": 81.3,
-  "corroborated": 5222,
+  "facts": 302615,
+  "pairs": 239027,
+  "mean_confidence": 0.769,
+  "confirmed_pct": 81.6,
+  "corroborated": 5224,
   "conflicts": 141,
   "decisions": 69
  },
@@ -728,17 +728,17 @@
    }
   },
   "HOMEPAGE": {
-   "coverage": 2998,
-   "coverage_pct": 38.6,
-   "mean_confidence": 0.846,
-   "confirmed_pct": 96.2,
-   "corroborated": 355,
+   "coverage": 3190,
+   "coverage_pct": 41.1,
+   "mean_confidence": 0.837,
+   "confirmed_pct": 94.6,
+   "corroborated": 357,
    "conflicts": 0,
-   "weak": 114,
+   "weak": 172,
    "status": {
-    "CONFIRMED": 2529,
-    "WEAK": 114,
-    "VERIFIED": 355
+    "CONFIRMED": 2661,
+    "WEAK": 172,
+    "VERIFIED": 357
    }
   },
   "LICENSE_DATE": {
@@ -780,15 +780,15 @@
    }
   },
   "PHONE": {
-   "coverage": 4796,
-   "coverage_pct": 61.8,
+   "coverage": 5421,
+   "coverage_pct": 69.9,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 9,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 4787,
+    "CONFIRMED": 5412,
     "VERIFIED": 9
    }
   },
@@ -817,15 +817,15 @@
    }
   },
   "KAKAO_PLACE": {
-   "coverage": 2149,
-   "coverage_pct": 27.7,
+   "coverage": 3173,
+   "coverage_pct": 40.9,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2149
+    "CONFIRMED": 3173
    }
   },
   "AWARD_PUBLIC_BEST": {
@@ -1710,16 +1710,16 @@
    }
   },
   "SITE_TYPE": {
-   "coverage": 4904,
-   "coverage_pct": 63.2,
-   "mean_confidence": 0.628,
-   "confirmed_pct": 55.3,
+   "coverage": 4911,
+   "coverage_pct": 63.3,
+   "mean_confidence": 0.674,
+   "confirmed_pct": 64.4,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2183,
+   "weak": 1738,
    "status": {
-    "CONFIRMED": 2713,
-    "WEAK": 2183,
+    "CONFIRMED": 3165,
+    "WEAK": 1738,
     "SINGLE": 8
    }
   },

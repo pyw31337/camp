@@ -178,10 +178,10 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 4904,
+    "campgrounds": 4911,
     "by_grade": {
-     "CONFIRMED": 5948,
-     "MENTION": 9508,
+     "CONFIRMED": 6403,
+     "MENTION": 9087,
      "OPERATOR": 1106
     }
    }
@@ -1641,9 +1641,9 @@
    "label": "전화",
    "type": "text",
    "coverage": {
-    "campgrounds": 4796,
+    "campgrounds": 5421,
     "by_grade": {
-     "CONFIRMED": 4806
+     "CONFIRMED": 5431
     }
    }
   },
@@ -1653,10 +1653,10 @@
    "label": "홈페이지",
    "type": "url",
    "coverage": {
-    "campgrounds": 2998,
+    "campgrounds": 3190,
     "by_grade": {
-     "CONFIRMED": 4302,
-     "MENTION": 182
+     "CONFIRMED": 4459,
+     "MENTION": 253
     }
    }
   },
@@ -1667,9 +1667,9 @@
    "type": "url",
    "note": "value=place_url, value_text=분류",
    "coverage": {
-    "campgrounds": 2149,
+    "campgrounds": 3173,
     "by_grade": {
-     "CONFIRMED": 2149
+     "CONFIRMED": 3173
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-02T07:21:32.631Z"
+ "generated_at": "2026-12-02T08:44:32.968Z"
 }
