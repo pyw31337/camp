@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:19:15.087Z",
+  "generated_at": "2026-12-03T01:31:50.599Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "146": {
@@ -28,7 +28,7 @@
       "status": "OK",
       "name": "글램비글램핑",
       "url": "http://www.glambcamp.com/",
-      "checked_at": "2026-12-01T22:20:06.831Z",
+      "checked_at": "2026-12-03T01:32:48.695Z",
       "pages": [
         "http://www.glambcamp.com/",
         "https://www.glambcamp.com/information",
@@ -429,7 +429,7 @@
       "status": "OK",
       "name": "느티나무 캠핑장",
       "url": "https://theneuti.imweb.me/",
-      "checked_at": "2026-12-01T22:19:38.467Z",
+      "checked_at": "2026-12-03T01:32:14.714Z",
       "pages": [
         "https://theneuti.imweb.me/",
         "https://theneuti.imweb.me/faq",
@@ -2669,7 +2669,7 @@
       "status": "OK",
       "name": "화성에코팜테마파크 오토캠핑장",
       "url": "https://hsecofarm.hscity.go.kr/",
-      "checked_at": "2026-12-01T22:19:42.860Z",
+      "checked_at": "2026-12-03T01:32:21.901Z",
       "pages": [
         "https://hsecofarm.hscity.go.kr/",
         "https://hsecofarm.hscity.go.kr/reservation/info/intro.do",
@@ -3000,6 +3000,12 @@
           "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_3e75e177d174406",
           "page": "https://hsecofarm.hscity.go.kr/reservation/",
           "alt": "캠핑카_카라반 구역 팝업",
+          "layout": false
+        },
+        {
+          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_8780b227347644c",
+          "page": "https://hsecofarm.hscity.go.kr/reservation/",
+          "alt": "영농한팜 크리스마스 무드등 만들기 체험",
           "layout": false
         },
         {
@@ -3465,7 +3471,7 @@
       "status": "OK",
       "name": "범바위포레스트",
       "url": "https://link.inpock.co.kr/bumbawi",
-      "checked_at": "2026-12-01T22:20:10.803Z",
+      "checked_at": "2026-12-03T01:32:50.188Z",
       "pages": [
         "https://link.inpock.co.kr/bumbawi"
       ],
