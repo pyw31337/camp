@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T13:34:19.881Z",
- "date": "2026-12-03",
+ "generated_at": "2026-12-03T19:40:32.759Z",
+ "date": "2026-12-04",
  "totals": {
   "campgrounds": 7819,
   "facts": 306149,
@@ -2070,24 +2070,5 @@
    }
   }
  },
- "regressions": [
-  {
-   "attr": "PET_POLICY",
-   "kind": "conflicts",
-   "from": 66,
-   "to": 74
-  },
-  {
-   "attr": "POWER_MAX_W",
-   "kind": "confidence",
-   "from": 0.908,
-   "to": 0.857
-  },
-  {
-   "attr": "REVIEW_PRO_KIDS",
-   "kind": "coverage",
-   "from": 850,
-   "to": 827
-  }
- ]
+ "regressions": []
 }
