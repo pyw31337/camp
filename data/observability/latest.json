@@ -1,13 +1,13 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "camp-20261202T092107Z",
-  "observed_at": "2026-12-02T09:21:07.626688+00:00",
+  "run_id": "camp-20261203T003607Z",
+  "observed_at": "2026-12-03T00:36:07.985982+00:00",
   "service_id": "camp",
   "source": "persisted_campground_catalog",
   "stages": {
     "collect": {
       "status": "success",
-      "ok": 7758,
+      "ok": 7811,
       "artifact": true
     },
     "analyze": {
@@ -24,7 +24,7 @@
     }
   },
   "counts": {
-    "records": 7758,
+    "records": 7811,
     "facts": 300704,
     "increment": null,
     "video_camps": 2794,
@@ -38,7 +38,7 @@
     "youtube_api: YouTube 429 rateLimitExceeded: Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:15482731407"
   ],
   "artifacts": {
-    "catalog": "b84ad42e492a5766d8073c85aa2cb7e2f8663618a833f6887f0c201e012f9ded",
+    "catalog": "70aa4b15f695b94c8f346b091297236ee18569a1a3f90ef5ec41f212ac544638",
     "quality": "fbb6700334e11bdeb1e8f7b2737c123bf4290a58a2181ce895a6600c5c0b16e5"
   },
   "note": "Persisted campground catalog, video transcripts, and quality snapshot; no daily increment inferred."
