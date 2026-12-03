@@ -1019,6 +1019,7 @@ transform: scale(1.08);
 /* 상단: 이름·소개·배지 전체 너비 사용(예약은 모바일과 동일하게 하단 고정바로 통일) */
 .d-head { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 16px; align-items: start; padding-top: 4px; padding-bottom: var(--sec-gap-inner); }
 .d-head-main { display: grid; gap: 12px; min-width: 0; }
+.d-eyebrow, .d-title, .d-line, .d-bdgs { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 .d-eyebrow { font-size: .92rem; font-weight: 700; color: var(--ink-3); }
 .d-title { font-size: clamp(2.3rem, 1.3rem + 4vw, 5rem); line-height: 1.12; letter-spacing: -0.045em; }
 .d-title b { font-weight: var(--title-w1); }
@@ -1026,7 +1027,7 @@ transform: scale(1.08);
 [data-v="b"] .d-title { font-size: clamp(2.6rem, 1.2rem + 5.6vw, 6.4rem); line-height: 1.06; }
 [data-v="b"] .d-title span { display: block; }
 .d-bdgs { display: flex; flex-wrap: wrap; gap: 6px; }
-.d-bdgs .bdg { font-size: .88rem; }
+.d-bdgs .bdg { font-size: .88rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .d-bdgs .bdg-danger { background: #ffebee; border-color: #ffcdd2; color: #d32f2f; }
 .d-bdgs .bdg.bdg-no, .hr-tags .bdg.bdg-no, .bdg.bdg-no {
 background: #d32f2f !important;
@@ -4712,4 +4713,8 @@ height: 14px;
 }
 .image-lightbox-close:hover { background: rgba(255, 255, 255, 0.35); }
 .comment-attached-image { cursor: zoom-in; }
+@media (max-width: 420px) {
+  .d-title { font-size: clamp(1.75rem, 1.2rem + 3.5vw, 2.3rem); }
+  [data-v="b"] .d-title { font-size: clamp(1.9rem, 1.2rem + 4vw, 2.6rem); }
+}
 
