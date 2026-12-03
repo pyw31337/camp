@@ -1,64 +1,11 @@
 {
-  "generated_at": "2026-11-28T01:27:57.471Z",
+  "generated_at": "2026-12-03T01:25:39.312Z",
   "registry_version": 1,
   "range": {
-    "from": "2026-11-28T00:00:00+09:00",
-    "to": "2027-03-27T23:59:00+09:00"
+    "from": "2026-12-03T00:00:00+09:00",
+    "to": "2027-04-01T23:59:00+09:00"
   },
   "events": [
-    {
-      "id": "knps-campground-lottery:LOTTERY_APPLY_START:2026-12-01T10:00:00+09:00",
-      "rule_id": "knps-campground-lottery",
-      "provider_id": "knps",
-      "campground_ids": [],
-      "type": "LOTTERY_APPLY_START",
-      "at": "2026-12-01T10:00:00+09:00",
-      "date": "2026-12-01",
-      "time_known": true,
-      "label": "국립공원 야영장 추첨 접수",
-      "stay": {
-        "month": "2027-01",
-        "months": 2
-      },
-      "note": null,
-      "source": {
-        "url": "https://reservation.knps.or.kr/reservation/selectCampLottery.do",
-        "title": "국립공원공단 예약시스템 추첨제 안내(2026.10 회차: 10.01 10:00~10.06 10:00 신청, 11.01~12.31 이용분) · 예약·환불정책 표",
-        "checked_at": "2026-10-13",
-        "tier": "A"
-      },
-      "needs_verification": false
-    },
-    {
-      "id": "foresttrip-national-weekday-fcfs:OPEN:2026-12-02T09:00:00+09:00",
-      "rule_id": "foresttrip-national-weekday-fcfs",
-      "provider_id": "foresttrip",
-      "campground_ids": [],
-      "type": "OPEN",
-      "at": "2026-12-02T09:00:00+09:00",
-      "date": "2026-12-02",
-      "time_known": true,
-      "label": "국립자연휴양림 비수기 주중 선착순 오픈",
-      "stay": {
-        "from": "2027-01-11",
-        "to": "2027-01-17",
-        "day_types": [
-          "SUN",
-          "MON",
-          "TUE",
-          "WED",
-          "THU"
-        ]
-      },
-      "note": null,
-      "source": {
-        "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&ctgryCd=&hmpgId=FRIP&nowPage=1&srwrd=%EC%A3%BC%EC%A4%91&twbbsId=",
-        "title": "숲나들e 자주 묻는 질문 — 주중 예약",
-        "checked_at": "2026-10-12",
-        "tier": "B"
-      },
-      "needs_verification": false
-    },
     {
       "id": "foresttrip-national-weekend-lottery:LOTTERY_APPLY_START:2026-12-04T09:00:00+09:00",
       "rule_id": "foresttrip-national-weekend-lottery",
@@ -1003,6 +950,59 @@
         "title": "숲나들e 자주 묻는 질문 — 주중 예약",
         "checked_at": "2026-10-12",
         "tier": "B"
+      },
+      "needs_verification": false
+    },
+    {
+      "id": "foresttrip-national-weekday-fcfs:OPEN:2027-03-31T09:00:00+09:00",
+      "rule_id": "foresttrip-national-weekday-fcfs",
+      "provider_id": "foresttrip",
+      "campground_ids": [],
+      "type": "OPEN",
+      "at": "2027-03-31T09:00:00+09:00",
+      "date": "2027-03-31",
+      "time_known": true,
+      "label": "국립자연휴양림 비수기 주중 선착순 오픈",
+      "stay": {
+        "from": "2027-05-10",
+        "to": "2027-05-16",
+        "day_types": [
+          "SUN",
+          "MON",
+          "TUE",
+          "WED",
+          "THU"
+        ]
+      },
+      "note": null,
+      "source": {
+        "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&ctgryCd=&hmpgId=FRIP&nowPage=1&srwrd=%EC%A3%BC%EC%A4%91&twbbsId=",
+        "title": "숲나들e 자주 묻는 질문 — 주중 예약",
+        "checked_at": "2026-10-12",
+        "tier": "B"
+      },
+      "needs_verification": false
+    },
+    {
+      "id": "knps-campground-lottery:LOTTERY_APPLY_START:2027-04-01T10:00:00+09:00",
+      "rule_id": "knps-campground-lottery",
+      "provider_id": "knps",
+      "campground_ids": [],
+      "type": "LOTTERY_APPLY_START",
+      "at": "2027-04-01T10:00:00+09:00",
+      "date": "2027-04-01",
+      "time_known": true,
+      "label": "국립공원 야영장 추첨 접수",
+      "stay": {
+        "month": "2027-05",
+        "months": 2
+      },
+      "note": null,
+      "source": {
+        "url": "https://reservation.knps.or.kr/reservation/selectCampLottery.do",
+        "title": "국립공원공단 예약시스템 추첨제 안내(2026.10 회차: 10.01 10:00~10.06 10:00 신청, 11.01~12.31 이용분) · 예약·환불정책 표",
+        "checked_at": "2026-10-13",
+        "tier": "A"
       },
       "needs_verification": false
     }
