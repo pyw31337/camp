@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T08:59:28.823Z",
+ "generated_at": "2026-12-03T01:09:40.248Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 315,
+ "dropped": 311,
  "recoded": 202,
- "scoped": 930,
+ "scoped": 931,
  "items": [
   {
    "cid": "3209",
@@ -30,8 +30,8 @@
    "cid": "102348",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
-   "url": "https://xn--oi2bp5sdra72k93co0mw7f.kr/",
+   "src": "operator_homepage",
+   "url": "http://xn--oi2bp5sdra72k93co0mw7f.kr/",
    "quote": "– 반려동물 동반 불가 객실에 반려동물을 동반하는 행위",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
@@ -191,7 +191,7 @@
    "to": "ZONE_ONLY",
    "src": "operator_homepage",
    "url": "http://xn--ok0b89oba438bl5t48g.com/?page_id=1303",
-   "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "quote": "• 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -866,16 +866,6 @@
    "cid": "101857",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
-   "src": "operator_homepage",
-   "url": "http://kylinvillaresort.com/camping.html?ckattempt=1",
-   "quote": "캠핑장 내에서는 다른 고객의 편안한 이용을 위해 반려동물과 산책은 불가하며, 반려동물로 인한 민원 발생 시 퇴실 조치됩니다.",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "101857",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://triple.guide/hotels/a23b9688-c419-43a0-a130-cf7201e4307a",
    "quote": "공격성 있는 반려동물, 법적으로 제한된 견종은 투숙 불가합니다.",
@@ -1489,6 +1479,17 @@
    "quote": "(카라반 내부에는 반려동물 입실이 불가합니다.)",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "6957",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "operator_discovered",
+   "url": "https://cloudedwalk.kr/guide",
+   "quote": "- 무게제한 : 15kg 이하 반려견만 동반가능",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "6957",
@@ -3056,15 +3057,15 @@
    "why": "일부 객실·구역만 허용"
   },
   {
-   "cid": "100019",
+   "cid": "101487",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
-   "to": "SMALL_ONLY",
+   "to": "ZONE_ONLY",
    "src": "operator_homepage",
-   "url": "http://www.xn--ig2b49eosl8pdb2a.com/page/page5",
-   "quote": "애견은 예방접종, 배변훈련 된 5kg 이하의 소형견만 가능합니다.",
+   "url": "http://jenniecamping.com/",
+   "quote": "애견 동반팀은 애견 가능 사이트만 사용가능",
    "action": "recode",
-   "why": "크기 제한 있는 허용"
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101492",
@@ -3250,7 +3251,7 @@
    "to": "ZONE_ONLY",
    "src": "operator_homepage",
    "url": "http://xn--h49a69znpeseq4zkuextkvlkpzd.com/?page_id=1303",
-   "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "quote": "• 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -3810,46 +3811,6 @@
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
-   "cid": "100753",
-   "attr": "AMENITY_DISHWASH",
-   "value": true,
-   "src": "operator_homepage",
-   "url": "http://xn--sk4bt5i0ylgd44g.kr/facility02.html?id=3",
-   "quote": "개수대&냉장실",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "100753",
-   "attr": "REFUND_POLICY",
-   "value": "규정 있음",
-   "src": "operator_homepage",
-   "url": "http://xn--sk4bt5i0ylgd44g.kr/reser.html?id=4",
-   "quote": "+ 예약완료 후 취소시에는 환불위약금이 있습니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "100753",
-   "attr": "CHECKIN_TIME",
-   "value": "14:00",
-   "src": "operator_homepage",
-   "url": "http://xn--sk4bt5i0ylgd44g.kr/reser.html?id=4",
-   "quote": "+ 입실은 오후 2시부터 입실이 가능하며, 퇴실은 오전 11시까지입니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "100753",
-   "attr": "CHECKOUT_TIME",
-   "value": "11:00",
-   "src": "operator_homepage",
-   "url": "http://xn--sk4bt5i0ylgd44g.kr/reser.html?id=4",
-   "quote": "+ 입실은 오후 2시부터 입실이 가능하며, 퇴실은 오전 11시까지입니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
    "cid": "2709",
    "attr": "SITE_TYPE",
    "value": "AUTO",
@@ -4288,17 +4249,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "8157",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "operator_homepage",
-   "url": "https://www.camperest.kr/campsite/8157",
-   "quote": "️애견동반가능,해루질장비대여가능 보통은 1박에 4인 기준 5만원정도인데 제가 방문한날은 황금연휴여서 쪼끔 비싸게 다녀왔지만, 결과는 대만족쓰 ㅎㅎ 작년에는 전화로도 예약 가능했는데 이제 \"그래가\"라는 사이트를 통해서만 예약 가능하니까 참고 바랄게요.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "7926",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -4718,6 +4668,16 @@
    "quote": "반려견 동반 가능 객실 펜션은 반려동물 동반이 안 되지만, 카라반 마동·바동과 글램핑 C·D동은...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-89a34fd2",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "http://www.mannacamp.co.kr/bbs/board.php?bo_table=0301&wr_id=1",
+   "quote": "- 애견 동반 금지 (민박, 글램핑 동반시 패널티 1박 5만원 부과)",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "loc-36c0f2b9",
