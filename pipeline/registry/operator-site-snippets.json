@@ -7097,7 +7097,7 @@
    "name": "글램비글램핑",
    "status": "FETCH_FAILED",
    "url": "https://www.glambcamp.com",
-   "checked_at": "2026-12-03T10:13:58.233Z",
+   "checked_at": "2026-12-03T16:40:13.086Z",
    "error": "403"
   },
   "448": {
@@ -12216,7 +12216,7 @@
    "name": "느티나무 캠핑장",
    "status": "NO_RELEVANT_TEXT",
    "url": "https://campblox.co.kr/home",
-   "checked_at": "2026-12-03T10:13:55.639Z",
+   "checked_at": "2026-12-03T16:40:10.890Z",
    "pages": [
     "https://campblox.co.kr/home"
    ],
@@ -46732,7 +46732,7 @@
    "name": "원주두리캠핑장",
    "status": "OK",
    "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
-   "checked_at": "2026-12-03T10:14:03.800Z",
+   "checked_at": "2026-12-03T16:40:17.372Z",
    "discovered": true,
    "pages": [
     "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
@@ -47038,10 +47038,10 @@
      }
     },
     {
-     "text": "31 공지사항 동절기에는 수영장은 운영 안합니다 원주두리캠핑 2025-12-16 805",
+     "text": "31 공지사항 동절기에는 수영장은 운영 안합니다 원주두리캠핑 2025-12-16 807",
      "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/",
      "locator": {
-      "text": "31 공지사항 동절기에는 수영장은 운영 안합니다 원주두리캠핑 2025-12-16 805"
+      "text": "31 공지사항 동절기에는 수영장은 운영 안합니다 원주두리캠핑 2025-12-16 807"
      }
     },
     {
@@ -138415,7 +138415,7 @@
    "name": "라플란드",
    "status": "FETCH_FAILED",
    "url": "https://oneoneone.kr/content/d6a7b05a",
-   "checked_at": "2026-12-03T10:13:55.640Z",
+   "checked_at": "2026-12-03T16:40:10.891Z",
    "error": "404"
   },
   "100126": {
@@ -225903,7 +225903,7 @@
    "name": "골든쌔들 캠핑장",
    "status": "FETCH_FAILED",
    "url": "https://www.goldensaddlecamping.kr/",
-   "checked_at": "2026-12-03T10:14:04.564Z",
+   "checked_at": "2026-12-03T16:40:19.515Z",
    "error": "403"
   },
   "101270": {
@@ -286497,7 +286497,7 @@
    "name": "WonderWood Glamping(원더우드 글램핑)",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://campingfriend.co.kr/listing-camp-detail/9414",
-   "checked_at": "2026-12-03T10:14:02.543Z",
+   "checked_at": "2026-12-03T16:40:16.880Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -286892,7 +286892,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2026-12-03T10:13:55.642Z",
+    "at": "2026-12-03T16:40:10.891Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -290875,7 +290875,7 @@
    "name": "평택캠핑성",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://baebaecamping.com/camps/gocamp-web-808",
-   "checked_at": "2026-12-03T10:13:55.615Z",
+   "checked_at": "2026-12-03T16:40:10.849Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -328364,7 +328364,7 @@
    "name": "범바위포레스트",
    "status": "OK",
    "url": "https://link.inpock.co.kr/bumbawi",
-   "checked_at": "2026-12-03T10:14:05.234Z",
+   "checked_at": "2026-12-03T16:40:20.056Z",
    "discovered": true,
    "pages": [
     "https://link.inpock.co.kr/bumbawi",
@@ -342978,6 +342978,6 @@
    "error": "UND_ERR_CONNECT_TIMEOUT"
   }
  },
- "generated_at": "2026-12-03T10:15:28.949Z",
+ "generated_at": "2026-12-03T16:40:41.406Z",
  "policy": "운영자 자체 홈페이지·예약 페이지만, robots.txt 준수, 봇 이름 공개, 문장(≤140자)·원문 URL·확인 시각만 저장. 플랫폼 페이지는 수집하지 않음."
 }
