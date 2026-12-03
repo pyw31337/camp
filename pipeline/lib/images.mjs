@@ -216,6 +216,7 @@ export function mergeManifest(prev, desired, results, {
   // 켜면 이번에 확인하지 않은 기존 공식 사진은 유지하고, 실제로 재조회한 시설에서
   // 사라진 imageList 항목만 정리한다.
   preserveUnseen = false,
+  preserveReplaced = false,
   refreshedImageListIds = [],
 } = {}) {
   const prevBySrc = new Map();
@@ -240,8 +241,8 @@ export function mergeManifest(prev, desired, results, {
       for (const e of prev?.camps?.[id] ?? []) {
         if (!e?.src_url || desiredUrls.has(e.src_url) || entries.some((x) => x.src_url === e.src_url)) continue;
         // 새 대표 사진은 basedList의 현재 값으로 교체하고, 새 imageList를 받은 시설은
-        // 그 목록에서 빠진 추가 사진을 제거한다. 아직 재조회하지 않은 시설만 보존한다.
-        if ((e.source === "gocamping" && heroRefreshed) || (e.source === "gocamping-imageList" && refreshed.has(id))) continue;
+        // 그 목록에서 빠진 추가 사진을 정리한다. 단 preserveReplaced(ALLOW_SHRINK=false)면 기존 사진도 유지한다.
+        if (!preserveReplaced && ((e.source === "gocamping" && heroRefreshed) || (e.source === "gocamping-imageList" && refreshed.has(id)))) continue;
         if (!e.thumb?.startsWith(`camps/${id}/`)) continue;
         entries.push(e);
       }

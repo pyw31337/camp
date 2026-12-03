@@ -157,6 +157,8 @@ test("매니페스트: 아직 재조회하지 않은 imageList 사진은 유지�
   const m = mergeManifest(prev, desired, results, { preserveUnseen: true, refreshedImageListIds: ["2"] });
   assert.deepEqual(m.camps["1"].map((x) => x.src_url), [G("h1"), G("old-extra")]);
   assert.deepEqual(m.camps["2"].map((x) => x.src_url), [G("new-hero")]);
+  const keep = mergeManifest(prev, desired, results, { preserveUnseen: true, preserveReplaced: true, refreshedImageListIds: ["2"] });
+  assert.deepEqual(keep.camps["2"].map((x) => x.src_url), [G("new-hero"), G("old-hero"), G("old-extra")]);
 });
 
 test("전국 커버리지 우선일에는 시설당 첫 공식 사진만 남긴다", () => {
