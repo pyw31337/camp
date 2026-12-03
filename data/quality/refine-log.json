@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T01:09:40.248Z",
+ "generated_at": "2026-12-03T02:06:02.120Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 311,
+ "dropped": 312,
  "recoded": 202,
- "scoped": 931,
+ "scoped": 934,
  "items": [
   {
    "cid": "3209",
@@ -5336,6 +5336,16 @@
    "quote": "밀양 패밀리 오토캠핑장 (애견동반 가능)",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "park-41133-00002-yvhv",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/free00804/224499372198",
+   "quote": "애견동반 불가 ( 1동, 2동, 3동은 애견동반 가능 )",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   }
  ]
 }
