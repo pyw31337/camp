@@ -14,10 +14,13 @@ mkdirSync(home, { recursive: true });
 const schedule = [], processes = new Set(), sources = [];
 // 너무 흔한 이름은 프로세스로 피하지 않는다(모든 node·python이 걸림)
 const GENERIC = /^(node|python3?|bash|sh|zsh|osascript|open|env|ruby|perl|npx|npm|java|caffeinate)$/;
+// 상시·고빈도로 도는 에코시스템 경량 데몬은 피하지 않는다(피하면 nightshift가 밤새 굶는다).
+const ALWAYS_OK_LABELS = /^com\.(lets|limery|letsart|cultureflow|moyeora)\.|^com\.pyw31337\.(newsboard[-.]|letsview\.)|^kr\.co\.iniline\./;
+const ALWAYS_OK_CMDS = /(letsart_node\.py|local-scheduler\.sh|refresh-playback-addresses\.sh|run_gov\.sh|run_pol\.sh|analyze\.py|journalists\.py|dispatch\.sh|news\/local\/run\.sh|cluster_daemon|verify\.py|audit_imac_transition\.py|caldav|imac_parallel_pipelines\.py)/;
 const patternOf = (args = []) => {
   const script = args.find((a) => /\.(sh|py|mjs|js|ts|rb|command|scpt)$/.test(a) || (a.startsWith("/") && !GENERIC.test(basename(a))));
   const p = script ?? args.find((a) => !GENERIC.test(basename(a)) && !a.startsWith("-"));
-  return p && p.length >= 4 ? p : null;
+  return p && p.length >= 4 && !ALWAYS_OK_CMDS.test(p) ? p : null;
 };
 const DOW = { 일: 0, 월: 1, 화: 2, 수: 3, 목: 4, 금: 5, 토: 6, sun: 0, mon: 1, tue: 2, wed: 3, thu: 4, fri: 5, sat: 6 };
 // 자동 발견 시각은 참고 기록으로만 남긴다. 실제 충돌은 실행 중인 프로세스와
@@ -39,8 +42,8 @@ for (const dir of dirs) {
       const hours = c.Hour == null ? [...Array(24).keys()] : [c.Hour];
       for (const h of hours) add(label, c.Weekday == null ? null : c.Weekday % 7, h * 60 + (c.Minute ?? 0), c.Hour == null ? 30 : 60);
     }
-    // 상시 실행(KeepAlive) 앱은 늘 떠 있으니 피하지 않는다(피하면 영영 못 돈다) — 정기 실행 작업만 프로세스로 피한다.
-    const pat = patternOf(args);
+    // 상시 실행(KeepAlive) 앱 및 에코시스템 경량 폴러는 피하지 않는다 — 사용자가 avoid.txt로 지정한 무거운 작업만 피한다.
+    const pat = ALWAYS_OK_LABELS.test(label) ? null : patternOf(args);
     if (pat && (cal.length || j.StartInterval)) processes.add(pat);
     sources.push({ from: "launchd", label, when: cal.length ? cal : j.StartInterval ? `${j.StartInterval}초마다` : "상시", pattern: pat });
   }

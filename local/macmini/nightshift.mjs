@@ -56,7 +56,7 @@ const JOBS = [
     files: ["pipeline/registry/operator-site-snippets.json"] },
   // 주말·공휴일 추가(2026-10-23 소유자: “토·일·월 08시까지 로컬 자원을 최대한”): CI에 없는 무거운 수집 두 가지.
   { id: "operator-gaps", title: "정보 빠진 캠핑장 150곳 운영자 홈페이지 깊게 읽기(요금·이용 수칙)", everyHours: 48, dayOffOnly: true, minMinutes: 60, maxMinutes: 360,
-    cmd: ["bash", "scripts/crawl-operator-gaps.sh"], files: ["pipeline/registry/operator-deep.json"] },
+    cmd: ["/bin/bash", "scripts/crawl-operator-gaps.sh"], files: ["pipeline/registry/operator-deep.json"] },
   { id: "gocamping-detail", title: "고캠핑 상세 다시 읽기(겨울 운영·난방·시설, 30일 캐시)", everyHours: 24 * 6, dayOffOnly: true, minMinutes: 90, maxMinutes: 300,
     cmd: ["node", "scripts/crawl-gocamping-detail.mjs"], files: ["data/gocamping-detail.ndjson"] },
 ];
@@ -79,8 +79,8 @@ const holidays = [
   ...(readJson(join(here, "holidays-kr.json"), {}).days ?? []),
   ...(existsSync(join(home, "holidays.txt")) ? readFileSync(join(home, "holidays.txt"), "utf8").match(/\d{4}-\d{2}-\d{2}/g) ?? [] : []),
 ];
-// 기존 작업 목록은 하루에 한 번 새로 찾는다(새로 생긴 작업도 피하게)
-if (Date.now() - (Date.parse(readJson(join(home, "busy.json"), {}).at ?? 0) || 0) > 864e5) {
+// 기존 작업 목록은 4시간마다 새로 찾는다(새로 생긴 avoid 규칙이나 경량 제외 반영)
+if (Date.now() - (Date.parse(readJson(join(home, "busy.json"), {}).at ?? 0) || 0) > 4 * 3600e3) {
   try { execFileSync(process.execPath, [join(here, "detect-existing.mjs")], { stdio: "ignore" }); } catch {}
 }
 const busy = readJson(join(home, "busy.json"), { schedule: [], processes: [] });
@@ -102,7 +102,7 @@ if (!FORCE) {
   if (!w.open) process.exit(0);
   const clash = clashesWith(now, (busy.schedule ?? []).filter((s) => s.source !== "auto"));
   if (clash) { log(`쉼: 기존 작업 ${clash.label} 시간`); process.exit(0); }
-  const st = idle({ load1: loadavg()[0], cpus: cpus().length, running: running() });
+  const st = idle({ load1: loadavg()[0], cpus: cpus().length, running: running() }, 0.8);
   if (!st.ok) { log(`쉼: ${st.why}`); process.exit(0); }
 }
 const statePath = join(dataHome, "state.json"), state = readJson(statePath, readJson(join(home, "state.json"), {}));
