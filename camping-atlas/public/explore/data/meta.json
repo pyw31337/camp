@@ -698,9 +698,9 @@
     "with_no_tags": 2277,
     "with_notices": 173
   },
-  "updated_at": "2026-12-04T09:36:32.435Z",
+  "updated_at": "2026-12-04T11:14:49.150Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-04T09:36:33.095Z",
+    "generated_at": "2026-12-04T11:14:49.989Z",
     "campgrounds": 214,
     "w": 65,
     "pk": 64,
@@ -713,7 +713,7 @@
     "sites_read": 1000
   },
   "spec_sheet": {
-    "generated_at": "2026-12-04T09:36:33.434Z",
+    "generated_at": "2026-12-04T11:14:50.472Z",
     "campgrounds_with_spec": 4617,
     "roundup_reviews_skipped": 15832,
     "fields": {
@@ -735,7 +735,7 @@
       },
       "MANNER_TIME": {
         "official": 649,
-        "mention": 2765
+        "mention": 2766
       },
       "MIN_STAY": {
         "official": 26,
@@ -755,7 +755,7 @@
       },
       "PET_POLICY": {
         "official": 438,
-        "mention": 2171
+        "mention": 2173
       },
       "PARKING": {
         "official": 381,
@@ -763,7 +763,7 @@
       },
       "POWER_W": {
         "official": 581,
-        "mention": 446
+        "mention": 448
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -771,7 +771,7 @@
       },
       "SITE_SIZE": {
         "official": 269,
-        "mention": 606
+        "mention": 607
       },
       "REFUND_POLICY": {
         "official": 651,
@@ -807,12 +807,12 @@
       },
       "TRASH_BAG_POLICY": {
         "official": 30,
-        "mention": 106
+        "mention": 107
       }
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-04T09:36:56.108Z",
+    "generated_at": "2026-12-04T11:15:26.718Z",
     "campgrounds": 5673,
     "with_pros": 5074,
     "with_cons": 1692,
@@ -820,12 +820,12 @@
     "sanity_dropped": 1741
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-04T09:37:04.651Z",
+    "generated_at": "2026-12-04T11:15:32.985Z",
     "campgrounds": 7756,
     "details": 7756
   },
   "profiles": {
-    "generated_at": "2026-12-04T09:37:10.820Z",
+    "generated_at": "2026-12-04T11:15:41.873Z",
     "total": 7819,
     "fields": {
       "TYPE": {
@@ -939,7 +939,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-04T09:38:25.256Z",
+    "measured_at": "2026-12-04T11:17:37.446Z",
     "total": 7819,
     "goal": 2500,
     "fields": {
