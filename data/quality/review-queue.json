@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T09:38:39.896Z",
+ "generated_at": "2026-12-04T11:18:01.446Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 156,
+ "count": 158,
  "items": [
   {
    "cid": "2179",
@@ -4267,6 +4267,48 @@
    }
   },
   {
+   "cid": "2519",
+   "name": "유식물원 관광농원",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.708,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://leports.sailing-blog.click/1876",
+      "at": "2025-08-19",
+      "quote": "이곳은 테마별로 조성된 사이트를 가지고 있는데, 잣나무와 소나무가 우거져있는 소나무 사이트와 팔각정, 그리고 제한된 구역이긴 하지만 반려견 동반입장이 가능한 알프스 사이트가 있다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=rzyaazSNyug",
+      "at": "2026-12-04T19:53:00+09:00",
+      "quote": "에서 조금 바쁜(?) 차박 | 자작캠핑카 | 반려견동반캠핑 | 포천유식물원캠핑장 고요한 숲 속에서 조금 바쁜(?) 차박 | 자작캠핑카 | 반려견동반캠핑 | 포천유식물원캠핑장 안녕하세요 캠핑쥐입니다 :) 오늘"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100484",
    "name": "풀글램핑&펫글램핑",
    "attr": "PET_POLICY",
@@ -4465,6 +4507,48 @@
       "url": "https://www.youtube.com/watch?v=EMYzewEc8ho",
       "at": "2026-12-02T17:19:00+09:00",
       "quote": "단 이 캠핑장은 강아지를 데리고 올 수 있는 애견동반 가능한 캠핑장이라서 그래서 애견을 키우고 계신 분들 한테는 굉장히 좋은 거 같고요 우리 이거 텐트가 100 프로 다 완성되는 데까지는 20 분이 채 안"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "2399",
+   "name": "용인랜드 숲속캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.643,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/sssh58/224420445111",
+      "at": "2026-09-23",
+      "quote": "️애견동반가능 (잔디 출입 불가)"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=JqkMffDjpSQ",
+      "at": "2026-12-04T19:53:00+09:00",
+      "quote": "활동하게 되었습니다!^^ 오늘은 그 첫번째 애견동반가능 캠핑장 리뷰가 될 것 같아요~! 영상에 모든 것을 담지는 못했지만.. 간단히 리뷰 할게요~ **용인랜드숲속캠핑장** @ 위치: 경기 용인시 처인구 양"
      }
     ]
    }
