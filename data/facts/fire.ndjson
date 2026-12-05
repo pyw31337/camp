@@ -2048,10 +2048,10 @@
 {"cid":"3184","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3184","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
 {"cid":"3184","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"3198","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.thepark12.kr/reservation/","at":"2026-12-04T22:29:41.831Z","quote":"바베큐키트 1세트[숯불,가스,석쇠,장갑] : 20,000원","text":"2만원"}
+{"cid":"3198","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.thepark12.kr/reservation/","at":"2026-12-04T23:24:35.883Z","quote":"바베큐키트 1세트[숯불,가스,석쇠,장갑] : 20,000원","text":"2만원"}
 {"cid":"3198","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3198","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"3198","attr":"FIRE_SET_FEE","value":10000,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.thepark12.kr/reservation/","at":"2026-12-04T22:29:41.831Z","quote":"장작판매 : 한 망 10,000원 (현장결제) , 화롯대는 대여하지 않으니 개인 화롯대 이용하시면 됩니다.","text":"1만원"}
+{"cid":"3198","attr":"FIRE_SET_FEE","value":10000,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.thepark12.kr/reservation/","at":"2026-12-04T23:24:35.883Z","quote":"장작판매 : 한 망 10,000원 (현장결제) , 화롯대는 대여하지 않으니 개인 화롯대 이용하시면 됩니다.","text":"1만원"}
 {"cid":"3198","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3198","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3201","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -2321,7 +2321,7 @@
 {"cid":"3518","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3519","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3519","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"3519","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"https://www.hosucaravancamping.com/","at":"2026-12-04T22:41:02.780Z","quote":"(당일 캠핑만 애견 동반 가능, 그 외 상품은 반려동물 출입 불가, 개인 화기 사용 불가)"}
+{"cid":"3519","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"https://www.hosucaravancamping.com/","at":"2026-12-04T23:31:51.867Z","quote":"(당일 캠핑만 애견 동반 가능, 그 외 상품은 반려동물 출입 불가, 개인 화기 사용 불가)"}
 {"cid":"3519","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3519","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3520","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -3770,6 +3770,7 @@
 {"cid":"8042","attr":"FIREWOOD_ALLOWED","value":true,"grade":"VERIFIED","src":"pilot_verified","url":"https://booking.naver.com/booking/3/bizes/yeoninsan-valley","at":"2026-10-15T09:00:00+09:00"}
 {"cid":"8043","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8043","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
+{"cid":"8043","attr":"FIRE_SET_FEE","value":25000,"grade":"OPERATOR","src":"operator_discovered","url":"http://amandakids.kr/html/reserve.php?cate=01","at":"2026-12-04T23:18:52.343Z","quote":"불멍세트 (화로대, 장작, 마시멜로우, 오로라가루) : 25,000원","text":"2.5만원"}
 {"cid":"8043","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8045","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8045","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
@@ -4040,7 +4041,6 @@
 {"cid":"100011","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100012","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100012","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"100012","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b11duur.com/include/reservation.php?biz_code=P202108012&tab=1","at":"2026-12-02T07:52:40.939Z","quote":"8) 바비큐는 화재 및 냄새로 인한 타 손님의 배려 차원에서 지정된 장소에서만 이용 가능합니다.(개인 화기 사용불가)"}
 {"cid":"100012","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100013","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100013","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
@@ -4612,7 +4612,7 @@
 {"cid":"100327","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100329","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100329","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"100329","attr":"FIRE_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.eoeundolhealing.com/?p=2013","at":"2026-12-04T22:56:03.145Z","quote":"화로대 이용 : 1일 20,000원(화로대, 고기망, 참나무 장작)","text":"2만원"}
+{"cid":"100329","attr":"FIRE_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.eoeundolhealing.com/?p=2013","at":"2026-12-04T23:38:26.998Z","quote":"화로대 이용 : 1일 20,000원(화로대, 고기망, 참나무 장작)","text":"2만원"}
 {"cid":"100329","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100329","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100330","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -7025,7 +7025,6 @@
 {"cid":"101139","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
 {"cid":"101139","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101139","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101140","attr":"BBQ_SET_FEE","value":30000,"grade":"OPERATOR","src":"operator_homepage","url":"http://astellarforest.co.kr/guide","at":"2026-12-02T08:23:53.393Z","quote":"바비큐 그릴 숯 세트: 3만원 (숯 추가 1만5천원)","text":"3만원"}
 {"cid":"101140","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101140","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
 {"cid":"101140","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -8543,7 +8542,7 @@
 {"cid":"101592","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101592","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
 {"cid":"101592","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101593","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6758","at":"2026-12-04T23:02:27.984Z","quote":"숯불 이용요금 2인 기준 2만원(인원 추가시 1인당 5,000원 추가)입니다.","text":"2만원"}
+{"cid":"101593","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6758","at":"2026-12-04T23:41:13.114Z","quote":"숯불 이용요금 2인 기준 2만원(인원 추가시 1인당 5,000원 추가)입니다.","text":"2만원"}
 {"cid":"101593","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101593","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
 {"cid":"101593","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -8919,8 +8918,8 @@
 {"cid":"101731","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101732","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101732","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"101732","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_homepage","url":"http://www.lavadome.co.kr/reserinfo.php","at":"2026-12-04T22:46:41.715Z","quote":"개인화기(부르스타) 고기불판 반입 불가합니다."}
-{"cid":"101732","attr":"FIRE_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.lavadome.co.kr/reserinfo.php","at":"2026-12-04T22:46:41.715Z","quote":"불멍 이용 요금 : 불멍 화로, 장작 포함 2만 원 (화로에 음식 조리 절대 불가)","text":"2만원"}
+{"cid":"101732","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_homepage","url":"http://www.lavadome.co.kr/reserinfo.php","at":"2026-12-04T23:34:05.148Z","quote":"개인화기(부르스타) 고기불판 반입 불가합니다."}
+{"cid":"101732","attr":"FIRE_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.lavadome.co.kr/reserinfo.php","at":"2026-12-04T23:34:05.148Z","quote":"불멍 이용 요금 : 불멍 화로, 장작 포함 2만 원 (화로에 음식 조리 절대 불가)","text":"2만원"}
 {"cid":"101732","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101732","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101737","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -9018,7 +9017,7 @@
 {"cid":"101776","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101777","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101777","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
-{"cid":"101777","attr":"FIRE_SET_FEE","value":10000,"grade":"OPERATOR","src":"operator_homepage","url":"https://mountainandcompanioncamping.co.kr/pages/history","at":"2026-12-04T22:46:49.657Z","quote":"장작 10kg 10,000원","text":"1만원"}
+{"cid":"101777","attr":"FIRE_SET_FEE","value":10000,"grade":"OPERATOR","src":"operator_homepage","url":"https://mountainandcompanioncamping.co.kr/pages/history","at":"2026-12-04T23:34:06.284Z","quote":"장작 10kg 10,000원","text":"1만원"}
 {"cid":"101777","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101777","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101778","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -9186,7 +9185,6 @@
 {"cid":"101877","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101877","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101879","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101879","attr":"FIRE_SET_FEE","value":30000,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b46pqqhfjwvha.com/theme/max/reserve_info.php","at":"2026-12-04T22:55:57.544Z","quote":"- 불멍 세트 이용 : 30,000원","text":"3만원"}
 {"cid":"101879","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101880","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101880","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"gocamping","text":"개별"}
@@ -10033,6 +10031,7 @@
 {"cid":"loc-2a507bd1","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z"}
 {"cid":"loc-2a507bd1","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z","text":"개별"}
 {"cid":"loc-2a507bd1","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z"}
+{"cid":"loc-2a507bd1","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z"}
 {"cid":"loc-2a9070d0","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
 {"cid":"loc-2a9070d0","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z","text":"개별"}
 {"cid":"loc-2a9070d0","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
@@ -10042,6 +10041,7 @@
 {"cid":"loc-2a44202f","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z"}
 {"cid":"loc-2a44202f","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z","text":"개별"}
 {"cid":"loc-2a44202f","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z"}
+{"cid":"loc-2a44202f","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z"}
 {"cid":"loc-2afe53dc","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z"}
 {"cid":"loc-2afe53dc","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z","text":"개별"}
 {"cid":"loc-2afe53dc","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z"}
@@ -10074,7 +10074,7 @@
 {"cid":"loc-02cb1131","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.890Z"}
 {"cid":"loc-2ccdeca0","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-2ccdeca0","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개별"}
-{"cid":"loc-2ccdeca0","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
+{"cid":"loc-2ccdeca0","attr":"FIREWOOD_ALLOWED","value":false,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-2ceb0555","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
 {"cid":"loc-2ceb0555","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"개별"}
 {"cid":"loc-2ceb0555","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
@@ -10328,6 +10328,7 @@
 {"cid":"loc-5a3ebfe9","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.867Z"}
 {"cid":"loc-5a3ebfe9","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.867Z","text":"개별"}
 {"cid":"loc-5a3ebfe9","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.867Z"}
+{"cid":"loc-5a3ebfe9","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.867Z"}
 {"cid":"loc-5a95aed8","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z"}
 {"cid":"loc-5a95aed8","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z","text":"개별"}
 {"cid":"loc-5a95aed8","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z"}
@@ -10634,6 +10635,7 @@
 {"cid":"loc-8bdc15b7","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.916Z"}
 {"cid":"loc-8cbf8d5d","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-8cbf8d5d","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z","text":"개별"}
+{"cid":"loc-8cbf8d5d","attr":"FIRE_RULE","value":"FIREWOOD_OK","grade":"OPERATOR","src":"operator_discovered","url":"http://jadestarlight.com/theme/basic_slider/userguide/userguide.php","at":"2026-12-04T23:57:10.658Z","quote":"전용 테라스에서 바비큐 및 불멍 가능"}
 {"cid":"loc-8cbf8d5d","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-8cc870e1","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.932Z"}
 {"cid":"loc-8cc870e1","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.932Z","text":"개별"}
@@ -10842,7 +10844,8 @@
 {"cid":"loc-16eff58b","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.913Z"}
 {"cid":"loc-17bb4658","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z"}
 {"cid":"loc-17bb4658","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z","text":"개별"}
-{"cid":"loc-17bb4658","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z"}
+{"cid":"loc-17bb4658","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"https://nakjocaravan.co.kr/reservation.html","at":"2026-12-04T23:54:52.536Z","quote":"※ 카라반 개인 화기 사용 금지, 장작 지참 불가"}
+{"cid":"loc-17bb4658","attr":"FIREWOOD_ALLOWED","value":false,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z"}
 {"cid":"loc-17bd4d65","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z"}
 {"cid":"loc-17bd4d65","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z","text":"개별"}
 {"cid":"loc-17bd4d65","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z"}
@@ -10997,6 +11000,7 @@
 {"cid":"loc-50a3ee73","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z"}
 {"cid":"loc-50a3ee73","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z","text":"개별"}
 {"cid":"loc-50a3ee73","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z"}
+{"cid":"loc-50e0ffba","attr":"BBQ_SET_FEE","value":25000,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=90","at":"2026-12-05T00:01:09.088Z","quote":"2.그릴숯불세트(25,000원)현장결재","text":"2.5만원"}
 {"cid":"loc-50e0ffba","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
 {"cid":"loc-50e0ffba","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z","text":"개별"}
 {"cid":"loc-50e0ffba","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
@@ -11204,6 +11208,7 @@
 {"cid":"loc-89dd94f0","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.943Z"}
 {"cid":"loc-90a0d2d8","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
 {"cid":"loc-90a0d2d8","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z","text":"개별"}
+{"cid":"loc-90a0d2d8","attr":"FIRE_RULE","value":"FIREWOOD_OK","grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--om2b27edze6xfd6clb465i.com:444/Reserve/camping_online_step_01.asp?introFlag=Y","at":"2026-12-05T00:03:14.478Z","quote":"오토캠핑 이용시에는 장작을 사용한 불멍(모닥불) 이용 가능합니다."}
 {"cid":"loc-90a0d2d8","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
 {"cid":"loc-90d46e62","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z"}
 {"cid":"loc-90d46e62","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z","text":"개별"}
@@ -11384,6 +11389,7 @@
 {"cid":"loc-511b7bf2","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z"}
 {"cid":"loc-525f5deb","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-525f5deb","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z","text":"개별"}
+{"cid":"loc-525f5deb","attr":"FIRE_RULE","value":"FIREWOOD_OK","grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/myboard/st_faq","at":"2026-12-04T23:59:04.792Z","quote":"숯&그릴(바베큐), 화로대(불멍) 신청은 현장에서도 가능하오니 체크인 때 신청 해주셔도 됩니다."}
 {"cid":"loc-525f5deb","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-546f5a00","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z"}
 {"cid":"loc-546f5a00","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"개별"}
@@ -11718,6 +11724,7 @@
 {"cid":"loc-6134d393","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
 {"cid":"loc-6134d393","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"개별"}
 {"cid":"loc-6134d393","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
+{"cid":"loc-6134d393","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
 {"cid":"loc-6436c95c","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z"}
 {"cid":"loc-6436c95c","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z","text":"개별"}
 {"cid":"loc-6436c95c","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z"}
@@ -11903,6 +11910,7 @@
 {"cid":"loc-120856e9","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z"}
 {"cid":"loc-120856e9","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z","text":"개별"}
 {"cid":"loc-120856e9","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z"}
+{"cid":"loc-182496c1","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"https://narapension.co.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-04T23:55:18.472Z","quote":"-바베큐장 이용료 : 4인기준 2만원 (숯.그릴 포함)","text":"2만원"}
 {"cid":"loc-182496c1","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-182496c1","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개별"}
 {"cid":"loc-182496c1","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
@@ -12138,9 +12146,11 @@
 {"cid":"loc-a4b6506e","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
 {"cid":"loc-a4b6506e","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z","text":"개별"}
 {"cid":"loc-a4b6506e","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
+{"cid":"loc-a4bb6ba5","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/theme/ocher/reserv.php","at":"2026-12-04T23:56:59.398Z","quote":"숯그릴세트(4인기준) - 20,000원","text":"2만원"}
 {"cid":"loc-a4bb6ba5","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z"}
 {"cid":"loc-a4bb6ba5","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z","text":"개별"}
 {"cid":"loc-a4bb6ba5","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z"}
+{"cid":"loc-a4bb6ba5","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z"}
 {"cid":"loc-a4c16084","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-a4c16084","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개별"}
 {"cid":"loc-a4c16084","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
@@ -12412,7 +12422,8 @@
 {"cid":"loc-b6dbcec1","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.975Z"}
 {"cid":"loc-b6e8b796","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z"}
 {"cid":"loc-b6e8b796","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z","text":"개별"}
-{"cid":"loc-b6e8b796","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z"}
+{"cid":"loc-b6e8b796","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"http://starbridgecamp.kr/reserve.html","at":"2026-12-04T23:56:26.853Z","quote":"숯, 장작, 그릴, 전열기 반입금지합니다."}
+{"cid":"loc-b6e8b796","attr":"FIREWOOD_ALLOWED","value":false,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z"}
 {"cid":"loc-b7b72009","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
 {"cid":"loc-b7b72009","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개별"}
 {"cid":"loc-b7b72009","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
@@ -12757,6 +12768,7 @@
 {"cid":"loc-c3669f39","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.915Z"}
 {"cid":"loc-c6141d12","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
 {"cid":"loc-c6141d12","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z","text":"개별"}
+{"cid":"loc-c6141d12","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"http://ohave.kr/reserve.html","at":"2026-12-04T23:56:38.815Z","quote":"숯, 장작, 전기그릴, 전기 온열기구 등 개인 화기는 반입 및 사용 불가 합니다."}
 {"cid":"loc-c6141d12","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
 {"cid":"loc-c8162f62","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.950Z"}
 {"cid":"loc-c8162f62","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.950Z","text":"개별"}
@@ -12791,6 +12803,7 @@
 {"cid":"loc-c591880b","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z"}
 {"cid":"loc-c591880b","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z","text":"개별"}
 {"cid":"loc-c591880b","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z"}
+{"cid":"loc-c591880b","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z"}
 {"cid":"loc-c0633400","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z"}
 {"cid":"loc-c0633400","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z","text":"개별"}
 {"cid":"loc-c0633400","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z"}
@@ -12844,6 +12857,7 @@
 {"cid":"loc-cb5ba314","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-cb5ba314","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z","text":"개별"}
 {"cid":"loc-cb5ba314","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
+{"cid":"loc-cb8e8e2f","attr":"BBQ_SET_FEE","value":20000,"grade":"OPERATOR","src":"operator_discovered","url":"http://instarglam.kr/contents/reserve1.html","at":"2026-12-04T23:57:09.400Z","quote":"바비큐 이용 요금(숯+그릴): 20,000원","text":"2만원"}
 {"cid":"loc-cb8e8e2f","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z"}
 {"cid":"loc-cb8e8e2f","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"개별"}
 {"cid":"loc-cb8e8e2f","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z"}
@@ -12875,6 +12889,7 @@
 {"cid":"loc-cc72e0a0","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-cc72e0a0","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z","text":"개별"}
 {"cid":"loc-cc72e0a0","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
+{"cid":"loc-cc72e0a0","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-ccaefc8d","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.910Z"}
 {"cid":"loc-ccaefc8d","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.910Z","text":"개별"}
 {"cid":"loc-ccaefc8d","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.910Z"}
@@ -13200,6 +13215,7 @@
 {"cid":"loc-dd116fed","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-dd116fed","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z","text":"개별"}
 {"cid":"loc-dd116fed","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
+{"cid":"loc-dd116fed","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-dd770ca6","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z"}
 {"cid":"loc-dd770ca6","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z","text":"개별"}
 {"cid":"loc-dd770ca6","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z"}
@@ -13497,6 +13513,7 @@
 {"cid":"loc-efb5ca9b","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.900Z"}
 {"cid":"loc-efc9e8a3","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
 {"cid":"loc-efc9e8a3","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z","text":"개별"}
+{"cid":"loc-efc9e8a3","attr":"FIRE_RULE","value":"NO_FIRE","grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-04T23:56:10.891Z","quote":"*개인화기 반입금지 (숯, 장작, 화로대, 전기그릴 등)"}
 {"cid":"loc-efc9e8a3","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
 {"cid":"loc-f1cb36e2","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.956Z"}
 {"cid":"loc-f1cb36e2","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.956Z","text":"개별"}
@@ -13638,6 +13655,7 @@
 {"cid":"loc-f074039a","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
 {"cid":"loc-f074039a","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z","text":"개별"}
 {"cid":"loc-f074039a","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
+{"cid":"loc-f074039a","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
 {"cid":"loc-f80846c1","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
 {"cid":"loc-f80846c1","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"개별"}
 {"cid":"loc-f80846c1","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}

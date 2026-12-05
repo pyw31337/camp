@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T00:27:03.963Z",
+ "generated_at": "2026-12-05T00:52:22.185Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 331,
- "recoded": 207,
- "scoped": 950,
+ "dropped": 326,
+ "recoded": 210,
+ "scoped": 961,
  "items": [
   {
    "cid": "7360",
@@ -15,6 +15,27 @@
    "quote": "그자리야영장 강원 홍천 대형견 가능 3마리까지 라라랜드 충북 제천 A~C존(15lg 이하) D존 45kg 이하 2마리까지 라라솔캠핑장 강원 횡성 대형견 가능 3마리까지 개똥이네 애견캠핑장 강원 홍천 대형견 가능 확인 필요 물동네힐링캠프 경기 남양주 …",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "8043",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "http://amandakids.kr/",
+   "quote": "키즈풀빌라글램핑11동(애견동반가능/개별미온수수영장)",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "8043",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "http://amandakids.kr/html/reserve.php?cate=01",
+   "quote": "고양이 및 앵무새 등 반려견 외 동물 동반 불가",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "3209",
@@ -432,17 +453,6 @@
    "quote": "️김해 상동 숲속 야영장️ 주소: 김해시 상동면 장척로 462번 길 111 입실시간 14:00 퇴실 시간 11:00 기준 인원: 4인 (최대 4인) 매너 타임 21:00-07:00 반려동물 입장불가 매점❌ 1박 이용료: 40,000원 상동...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "2904",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "operator_homepage",
-   "url": "https://rev.yapen.co.kr/external/set?ypIdx=80029",
-   "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100338",
@@ -893,16 +903,6 @@
    "quote": "퇴실 11:00 애견동반 가능, 미리 숙소 문의 인원 추가 시 20,000 '숙소 종류' 우주마을 - 카라반 엘사의 집",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "101602",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
-   "url": "http://xn--bj0b14h95d04n12w.com/page/?pid=room1",
-   "quote": "반려견 , 반려묘 동반이 불가합니다.",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "101779",
@@ -2205,66 +2205,6 @@
    "why": "일부 객실·구역만 허용"
   },
   {
-   "cid": "2051",
-   "attr": "PARKING_MODE",
-   "value": "EXTERNAL",
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
-   "quote": "21번 데크 진입 구간은 공사가 완전히 마무리되지 않아 차량 진입이 불가능 합니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "2051",
-   "attr": "AMENITY_POOL",
-   "value": true,
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=37",
-   "quote": "2026년 야외 물놀이장 운영 종료 안내",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "2051",
-   "attr": "AMENITY_STORE",
-   "value": true,
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
-   "quote": "약수골캠프촌 매점은 밤 10시까지 운영 됩니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "2051",
-   "attr": "AMENITY_DISHWASH",
-   "value": true,
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
-   "quote": "숲속캠핑장 A구역과 B구역 모두 샤워장과 개수대에서 따뜻한 물이 제공 됩니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "2051",
-   "attr": "HOT_WATER",
-   "value": true,
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
-   "quote": "다만 많은 이용객이 동시에 온수를 사용할 경우 일시적으로 온수 공급이 지연될 수 있습니다.",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "2051",
-   "attr": "MANNER_TIME",
-   "value": "23:00~07:00",
-   "src": "operator_discovered",
-   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
-   "quote": "🌙 매너타임 : 오후 11:00 ~ 다음날 오전 7:00",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
    "cid": "100761",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -2572,27 +2512,6 @@
    "src": "review_search",
    "url": "https://blog.naver.com/shushushuha/224253036507",
    "quote": "[메이플글램핑 1호점] 히노끼탕 있는 포천글램핑 가족캠핑 추천 무료 주차 가능 입실 15:00 퇴실 11:00 애견 동반 불가 개인 화로 불가 개인 버너 가능 인원 추가 1인 30000원 셀프 바베큐 25000원 셀프 불멍 15000원...",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "101879",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "operator_discovered",
-   "url": "http://xn--bj0b46pqqhfjwvha.com/theme/max/reserve_info.php",
-   "quote": "6~12동만 애견동반가능합니다.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "101879",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
-   "url": "http://xn--bj0b46pqqhfjwvha.com/theme/max/reserve_info.php",
-   "quote": "강아지 외 다른동물 (고양이,앵무새등) 동반불가",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -3383,16 +3302,6 @@
    "quote": "운영 카라반, 트레일러 불가 C8,C9 자쿠지존 F존만 반려동물 동반 가능...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "7027",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
-   "url": "https://www.sanddune.co.kr/%EC%98%88%EC%95%BD%EC%95%88%EB%82%B4",
-   "quote": "* 반려동물 동반 불가(펜션&캠핑장 모두 해당)",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "7027",
@@ -4619,6 +4528,27 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "loc-0af0667e",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "https://www.cielcamp.co.kr/reservation/",
+   "quote": "(고양이등 기타 반려동물 동반 불가)",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-182496c1",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "operator_discovered",
+   "url": "https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191",
+   "quote": "· 5 kg 이하 소형애견 동반 가능합니다.",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
    "cid": "loc-7e0941d9",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -4703,6 +4633,17 @@
    "why": "크기 제한 있는 허용"
   },
   {
+   "cid": "loc-b6e8b796",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "http://starbridgecamp.kr/reserve.html",
+   "quote": "- 반려동물 동반가능 글램핑장입니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "loc-f26f3523",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4741,6 +4682,17 @@
    "quote": "아웃 캠핏에서 확인 주요 시설 수영장, 놀이터, 트램폴린, 샤워실, 매점 매너타임 22:00 ~ 07:00 반려동물 불가 핵심 특징 계곡 물놀이 접근성, 울창한 그늘...3줄 요약 1.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-c6141d12",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "http://ohave.kr/reserve.html",
+   "quote": "오하브는 반려견 동반 가능 글램핑입니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "loc-c6141d12",
@@ -4931,6 +4883,16 @@
    "src": "operator_discovered",
    "url": "http://www.mannacamp.co.kr/bbs/board.php?bo_table=0301&wr_id=1",
    "quote": "- 애견 동반 금지 (민박, 글램핑 동반시 패널티 1박 5만원 부과)",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-dfd9a5f3",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "https://www.clubmemphis.kr/%EC%9D%B4%EC%9A%A9-%EC%95%88%EB%82%B4",
+   "quote": "▶ 지정 객실(스위트 일부, 패밀리까반) 외 반려견, 반려묘 동반 불가합니다",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -5485,6 +5447,27 @@
    "src": "review_search",
    "url": "https://blog.naver.com/leopard_studio/224479695040",
    "quote": "네, 산림청 지정 반려견 동반 가능 휴양림(양평 산음, 영양 검마산, 화천 숲속의야영장 등 지정 객실·야영장)이 별…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-a8c58237",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "http://solcaravancamping.com/document/reserv",
+   "quote": "애견동반 이용불가 (위반 시 엄중 퇴실 조치.환불불가)",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-a8c58237",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "http://solcaravancamping.com/document/reserv",
+   "quote": "- 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
