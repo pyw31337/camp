@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T19:58:42.015Z",
+ "generated_at": "2026-12-05T00:27:03.963Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 321,
- "recoded": 204,
- "scoped": 951,
+ "dropped": 331,
+ "recoded": 207,
+ "scoped": 950,
  "items": [
   {
    "cid": "7360",
@@ -289,6 +289,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "3198",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "https://www.thepark12.kr/reservation/",
+   "quote": "애완동물은 동반 입실외 객실에는 애견동반 불가능하며, 동반시 환불없이 퇴실처리 됩니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "101094",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -422,6 +432,17 @@
    "quote": "️김해 상동 숲속 야영장️ 주소: 김해시 상동면 장척로 462번 길 111 입실시간 14:00 퇴실 시간 11:00 기준 인원: 4인 (최대 4인) 매너 타임 21:00-07:00 반려동물 입장불가 매점❌ 1박 이용료: 40,000원 상동...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "2904",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_homepage",
+   "url": "https://rev.yapen.co.kr/external/set?ypIdx=80029",
+   "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100338",
@@ -874,6 +895,16 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "101602",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "http://xn--bj0b14h95d04n12w.com/page/?pid=room1",
+   "quote": "반려견 , 반려묘 동반이 불가합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "101779",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1035,7 +1066,7 @@
    "to": "ZONE_ONLY",
    "src": "operator_discovered",
    "url": "http://xn--bj0b23kopc09xs0qr8c.com/?page_id=6445",
-   "quote": "· 일부 객실에 한하여 애견동반이 가능합니다.(실시간예약에서 확인)",
+   "quote": "• 일부 객실에 한하여 애견동반이 가능합니다.(실시간예약에서 확인)",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -2174,6 +2205,66 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "2051",
+   "attr": "PARKING_MODE",
+   "value": "EXTERNAL",
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
+   "quote": "21번 데크 진입 구간은 공사가 완전히 마무리되지 않아 차량 진입이 불가능 합니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "2051",
+   "attr": "AMENITY_POOL",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=37",
+   "quote": "2026년 야외 물놀이장 운영 종료 안내",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "2051",
+   "attr": "AMENITY_STORE",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
+   "quote": "약수골캠프촌 매점은 밤 10시까지 운영 됩니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "2051",
+   "attr": "AMENITY_DISHWASH",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
+   "quote": "숲속캠핑장 A구역과 B구역 모두 샤워장과 개수대에서 따뜻한 물이 제공 됩니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "2051",
+   "attr": "HOT_WATER",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
+   "quote": "다만 많은 이용객이 동시에 온수를 사용할 경우 일시적으로 온수 공급이 지연될 수 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "2051",
+   "attr": "MANNER_TIME",
+   "value": "23:00~07:00",
+   "src": "operator_discovered",
+   "url": "http://www.xn--bb0bu51bqochvky3bqzp.com/board/index.html?id=notice&no=32",
+   "quote": "🌙 매너타임 : 오후 11:00 ~ 다음날 오전 7:00",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
    "cid": "100761",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -2487,6 +2578,27 @@
   {
    "cid": "101879",
    "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "http://xn--bj0b46pqqhfjwvha.com/theme/max/reserve_info.php",
+   "quote": "6~12동만 애견동반가능합니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101879",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "http://xn--bj0b46pqqhfjwvha.com/theme/max/reserve_info.php",
+   "quote": "강아지 외 다른동물 (고양이,앵무새등) 동반불가",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101879",
+   "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://blog.naver.com/lovely_weekday/224412703569",
@@ -2769,7 +2881,7 @@
    "cid": "100755",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
+   "src": "operator_homepage",
    "url": "http://xn--bj0bw3p2d313dx8niqc4wb.com/theme/type1/reserve_info.php",
    "quote": "애견동반금지 (이용당일 같이 방문하셔도 입실불가/객실료 환불불가)",
    "action": "drop",
@@ -2902,6 +3014,17 @@
    "quote": "힐링브릿지캠프 주소 강원 춘천시 남면 박암관천길 511-24 힐링브릿지캠프(박암리 519-1) 전화번호 010-****-**** 기타 입실 15시, 퇴실 11시 매너타임 22:30~8:00 대중교통 이용시 입실 픽업 애견동반가능카라반 있음...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101657",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "operator_discovered",
+   "url": "http://momoglamping.com/reserinfo.php",
+   "quote": "반려견 동반 가능(10kg 이하)",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "101657",
@@ -3260,6 +3383,16 @@
    "quote": "운영 카라반, 트레일러 불가 C8,C9 자쿠지존 F존만 반려동물 동반 가능...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "7027",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "https://www.sanddune.co.kr/%EC%98%88%EC%95%BD%EC%95%88%EB%82%B4",
+   "quote": "* 반려동물 동반 불가(펜션&캠핑장 모두 해당)",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "7027",
