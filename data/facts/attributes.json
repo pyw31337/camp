@@ -178,10 +178,10 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 4942,
+    "campgrounds": 4943,
     "by_grade": {
      "CONFIRMED": 6395,
-     "MENTION": 8917,
+     "MENTION": 8918,
      "OPERATOR": 1546
     }
    }
@@ -434,10 +434,10 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4254,
+    "campgrounds": 4253,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2458,
+     "MENTION": 2457,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4169,
+    "campgrounds": 4170,
     "by_grade": {
-     "MENTION": 22308
+     "MENTION": 22310
     }
    }
   },
@@ -635,7 +635,7 @@
     "campgrounds": 3100,
     "by_grade": {
      "REFERENCE": 513,
-     "MENTION": 4256,
+     "MENTION": 4257,
      "CONFIRMED": 8,
      "OPERATOR": 162
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-05T16:41:43.659Z"
+ "generated_at": "2026-12-05T17:51:26.959Z"
 }
