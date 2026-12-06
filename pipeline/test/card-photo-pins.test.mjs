@@ -9,6 +9,7 @@ const camps = read("../../camping-atlas/public/explore/data/campgrounds.json");
 const src = readFileSync(new URL("../scripts/pick-card-fallback.mjs", import.meta.url), "utf8");
 
 test("고정 사진(pin)은 카드 대체 사진과 목록에 그대로 반영된다", () => {
+  assert.match(src, /Object\.entries\(pins\)/, "고정 사진은 대체 사진 수집 대상에서 빠져도 원장에 남아야 한다");
   for (const [id, p] of Object.entries(pins)) {
     if (!p.pin) continue;
     assert.equal(fb[id]?.t, p.pin.t, `${id} card-fallback`);
