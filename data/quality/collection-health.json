@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-05T02:34:37.841Z",
+  "generated_at": "2026-12-06T17:16:20.237Z",
   "catalog": {
     "total": 7820,
     "active": 7820
   },
   "coverage": {
     "card_thumbnail": {
-      "count": 4817,
-      "pct": 61.6
+      "count": 4810,
+      "pct": 61.5
     },
     "detail_photo": {
-      "count": 4817,
-      "pct": 61.6
+      "count": 4810,
+      "pct": 61.5
     },
     "social_record": {
       "count": 7820,
       "pct": 100
     },
     "social_post": {
-      "count": 5355,
-      "pct": 68.5
+      "count": 5366,
+      "pct": 68.6
     },
     "social_image": {
-      "count": 7358,
-      "pct": 94.1
+      "count": 7352,
+      "pct": 94
     },
     "social_video": {
-      "count": 3128,
+      "count": 3131,
       "pct": 40
     },
     "web_record": {
-      "count": 5471,
-      "pct": 70
+      "count": 5478,
+      "pct": 70.1
     },
     "web_body": {
-      "count": 2121,
-      "pct": 27.1
+      "count": 2124,
+      "pct": 27.2
     },
     "booking": {
       "count": 2887,
       "pct": 36.9
     },
     "fee": {
-      "count": 4299,
+      "count": 4301,
       "pct": 55
     },
     "checkin": {
-      "count": 4116,
-      "pct": 52.6
+      "count": 4119,
+      "pct": 52.7
     },
     "checkout": {
-      "count": 4068,
-      "pct": 52
+      "count": 4072,
+      "pct": 52.1
     },
     "homepage": {
       "count": 1974,
@@ -63,31 +63,31 @@
     }
   },
   "quality": {
-    "measured": 7819,
-    "average": 25.31,
+    "measured": 7820,
+    "average": 25.33,
     "bands": {
       "under20": 3619,
-      "under40": 5464,
-      "atLeast70": 76
+      "under40": 5461,
+      "atLeast70": 75
     }
   },
   "gaps": {
-    "video": 4352,
-    "checkout": 3838,
+    "video": 4348,
+    "checkout": 3833,
     "booking": 4933,
-    "reviews": 1951,
-    "fee": 3530,
+    "reviews": 1924,
+    "fee": 3528,
     "checkin": 162,
-    "photo": 2763
+    "photo": 2770
   },
   "sparse_queue": {
-    "total": 3933,
+    "total": 3910,
     "top": [
       {
-        "id": "park-11350-00001-1emrr",
-        "name": "수락산<시공원>",
+        "id": "park-41463-00050-9kppj",
+        "name": "용인중앙공원 1차",
         "score": 0,
-        "gap_score": 156,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -96,14 +96,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-11350-00002-dc76z",
-        "name": "불암산<시공원>",
+        "id": "park-46730-00013-orbvp",
+        "name": "봉성공원",
         "score": 0,
-        "gap_score": 156,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -112,14 +112,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-11590-00005-11obw",
-        "name": "현충",
+        "id": "park-36110-00122-ehfl6",
+        "name": "고운뜰근린공원(근1-4)",
         "score": 0,
-        "gap_score": 156,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -128,14 +128,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-46890-00009-nkjfh",
-        "name": "동망공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41190-00049-vpbw",
+        "name": "도당",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -144,14 +144,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-27140-00112-1ul75",
-        "name": "용암산성 산림휴양공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46110-00013-1px5d",
+        "name": "부흥산공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -160,14 +160,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-27140-00007-ns2e9",
-        "name": "불로고분공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46810-00002-otduh",
+        "name": "북산공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -176,14 +176,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "park-47210-00010-1d6x4",
-        "name": "철탄산공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28200-00033-s9nmj",
+        "name": "장아산공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -192,14 +192,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w734707522",
-        "name": "가야지구 공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-11290-00004-zytf",
+        "name": "청량",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -208,14 +208,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1272355332",
-        "name": "반딧불이생태숲공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-11305-00056-z2duy",
+        "name": "오동도시자연공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -224,14 +224,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r18345161",
-        "name": "부여 궁남지",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46710-00004-mqavh",
+        "name": "공원-4",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -240,14 +240,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w717796967",
-        "name": "해남공룡박물관공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-47190-00008-11dkf",
+        "name": "오태공원(임오체육공원)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -256,14 +256,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w263437149",
-        "name": "강동아름숲",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41630-00069-d8bx8",
+        "name": "옥정제5근린공원(독바위)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -272,14 +272,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w556721077",
-        "name": "1차 쓰레기 매립장 생태복원지",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-47190-00113-9qxzl",
+        "name": "해마루공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -288,14 +288,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w548647385",
-        "name": "경북신도청 중앙공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-26710-00022-29ppt",
+        "name": "소두방공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -304,14 +304,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9027546",
-        "name": "학산공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41173-00001-k0lnn",
+        "name": "호계공원(6호)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -320,14 +320,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w320469792",
-        "name": "생태하천저류지",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-48250-00148-nkqy4",
+        "name": "두곡공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -336,14 +336,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w988586627",
-        "name": "간절곷",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28185-00036-qqekl",
+        "name": "청솔공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -352,14 +352,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w151686680",
-        "name": "운천공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-47130-00003-lg5a2",
+        "name": "황성문화공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -368,14 +368,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w419363597",
-        "name": "길동공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-52800-00001-p8qjh",
+        "name": "서림공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -384,14 +384,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r21210487",
-        "name": "매봉산공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41630-00010-ldo3h",
+        "name": "옥정제3근린공원(새빛뜰)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -400,14 +400,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w575590556",
-        "name": "쌍청공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41220-00413-1d5vl",
+        "name": "무릉 근린공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -416,14 +416,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1442938758",
-        "name": "동탄다올공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-11710-00156-tacc2",
+        "name": "성내천",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -432,14 +432,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w556434720",
-        "name": "제주농업생태원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-11530-00016-suopa",
+        "name": "봉화대",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -448,14 +448,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w286359314",
-        "name": "섬진강기차마을공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-31710-00015-1n8js",
+        "name": "오천마을근린공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -464,14 +464,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1011687990",
-        "name": "송도랜드마크씨티7호근린공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28185-00013-kblxc",
+        "name": "랜드마크시티 17 근린공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -480,14 +480,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r17880277",
-        "name": "카날 공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28185-00011-1t7ih",
+        "name": "랜드마크시티 3호 수변공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -496,14 +496,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475055852",
-        "name": "좌광천 생태학습체험 및 산책로",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28200-00079-wpsjo",
+        "name": "논현중앙공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -512,14 +512,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1339368725",
-        "name": "청북하늘빛호수공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-28110-00106-1m3te",
+        "name": "영종하늘도시 6호",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -528,14 +528,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w793706549",
-        "name": "게내수변공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-52140-00068-x311w",
+        "name": "배산택지5호공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -544,14 +544,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9788238",
-        "name": "해운대 수영강변공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-52111-00136-1czj7",
+        "name": "바위백이공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -560,14 +560,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1035450796",
-        "name": "내수생활체육공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-42780-00000-hi7ta",
+        "name": "체육공원(하늘숲땅숲공원)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -576,14 +576,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w832185825",
-        "name": "양평두물머리공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-47290-00019-phs61",
+        "name": "신상공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -592,14 +592,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1396726570",
-        "name": "진양공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46150-00123-5mmfz",
+        "name": "30공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -608,14 +608,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w472215993",
-        "name": "월드컵경기장공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-43150-00053-2l0ys",
+        "name": "왕암제5근린공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -624,14 +624,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9788239",
-        "name": "연제 수영강변공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41220-00212-viwb5",
+        "name": "6호 근린공원(고덕국제화지구 좌교리)",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -640,14 +640,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w520317821",
-        "name": "아산로 태화강 공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-43770-00022-pzwj8",
+        "name": "윗말공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -656,14 +656,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w31806433",
-        "name": "반월산",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41150-00105-fqt2m",
+        "name": "산꽃근린공원",
+        "score": 2,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -672,14 +672,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r5524566",
-        "name": "범어 시민체육공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46150-00180-mo18o",
+        "name": "강청공원",
+        "score": 3,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -688,14 +688,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1185467221",
-        "name": "자생식물환경공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41131-00010-13mh5",
+        "name": "위례역사공원",
+        "score": 3,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -704,14 +704,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r18115467",
-        "name": "목리천 공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41117-00001-wwpz",
+        "name": "매탄",
+        "score": 3,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -720,14 +720,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475846958",
-        "name": "금정 수영강변공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-46230-00044-wqc8",
+        "name": "마동",
+        "score": 3,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -736,14 +736,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9788236",
-        "name": "동래 수영강변공원",
-        "score": 0,
-        "gap_score": 156,
+        "id": "park-41111-00001-wt20",
+        "name": "만석",
+        "score": 4,
+        "gap_score": 157,
         "gaps": [
           "photo",
           "reviews",
@@ -752,12 +752,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 13.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r16924584",
-        "name": "단대공원",
+        "id": "park-52710-00009-1lszl",
+        "name": "고운산근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -768,12 +768,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w545949302",
-        "name": "낙동강 생활체육공원",
+        "id": "park-48240-00004-oolza",
+        "name": "방지공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -784,12 +784,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w41889070",
-        "name": "연암공원",
+        "id": "park-41463-00038-1embr",
+        "name": "신봉근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -800,12 +800,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w556721076",
-        "name": "2차 쓰레기 매립장 생태복원지",
+        "id": "park-46820-00013-13x4h",
+        "name": "산이 근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -816,12 +816,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9774981",
-        "name": "기장 수영강변공원",
+        "id": "park-48820-00003-pwf74",
+        "name": "왕릉공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -832,12 +832,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w549841228",
-        "name": "완산체육생활공원",
+        "id": "park-41461-00015-ysxbg",
+        "name": "아람근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -848,12 +848,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w551009246",
-        "name": "산곡천공원",
+        "id": "park-41461-00036-9mu3v",
+        "name": "서그네근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -864,12 +864,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1311647714",
-        "name": "무한천생활체육공원",
+        "id": "park-52710-00056-1tmrz",
+        "name": "대아전통문화공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -880,12 +880,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w496710132",
-        "name": "품안뜰공원",
+        "id": "park-47210-00009-mq79j",
+        "name": "광복공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -896,12 +896,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w528922496",
-        "name": "구월아시아드선수촌 근린공원",
+        "id": "park-41461-00014-a54ox",
+        "name": "풀벌레근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -912,12 +912,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1444869424",
-        "name": "Yeonha Park",
+        "id": "park-11590-00006-tbd44",
+        "name": "사육신",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -928,12 +928,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w243543811",
-        "name": "달터근린공원",
+        "id": "park-41570-00198-2x7lj",
+        "name": "고촌1관문공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -944,12 +944,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w989068404",
-        "name": "연제공원",
+        "id": "park-27140-00051-wsdwk",
+        "name": "동내향수공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -960,12 +960,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w525304950",
-        "name": "한강신도시호수공원",
+        "id": "park-48310-00405-39p30",
+        "name": "능포 해양공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -976,12 +976,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w560994725",
-        "name": "백운그린랜드공원",
+        "id": "park-41463-00030-5toxz",
+        "name": "푸르내공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -992,12 +992,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w719082720",
-        "name": "달빛공원",
+        "id": "park-41463-00009-193ed",
+        "name": "건강마당근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1008,12 +1008,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w277547460",
-        "name": "도림천",
+        "id": "park-41570-00001-1a9db",
+        "name": "북변근린공원(김포1호)",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1024,12 +1024,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9788237",
-        "name": "반송 수영강변공원",
+        "id": "park-41463-00017-hk65m",
+        "name": "다올(1)근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1040,12 +1040,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475755504",
-        "name": "수영 환경공원",
+        "id": "park-41463-00028-3jiru",
+        "name": "비발디근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1056,12 +1056,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w374247543",
-        "name": "송악공원 Songak Park",
+        "id": "park-46820-00011-13x4h",
+        "name": "산이 근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1072,12 +1072,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w596083554",
-        "name": "불당체육공원",
+        "id": "park-41461-00016-1tk6l",
+        "name": "해놀(6-2)근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1088,12 +1088,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1253334533",
-        "name": "백암온천생태공원",
+        "id": "park-41463-00006-7jizd",
+        "name": "큰솔근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1104,12 +1104,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w606024186",
-        "name": "무듬들 공원",
+        "id": "park-41463-00016-7m9ke",
+        "name": "산오름(4)근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1120,12 +1120,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w223356722",
-        "name": "신사근린공원",
+        "id": "park-41463-00010-fo3qn",
+        "name": "마북근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1136,12 +1136,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w766225823",
-        "name": "능암늪지생태공원",
+        "id": "park-27140-00046-ffhyd",
+        "name": "수리물길공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1152,12 +1152,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1303032710",
-        "name": "나빌레초원공원",
+        "id": "park-41461-00033-10xo4",
+        "name": "신릉근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1168,12 +1168,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w520311867",
-        "name": "옥교동 태화강공원",
+        "id": "park-27140-00048-p5d9g",
+        "name": "새골공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1184,12 +1184,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w89681074",
-        "name": "복수근린공원",
+        "id": "park-11590-00010-y0sn",
+        "name": "삼일",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1200,12 +1200,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w611808438",
-        "name": "율현공원",
+        "id": "park-48240-00002-olu5x",
+        "name": "반룡공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1216,12 +1216,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w758036880",
-        "name": "곰솔누리숲5블럭",
+        "id": "park-46910-00028-phsxe",
+        "name": "흑산생활체육공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1232,12 +1232,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475868716",
-        "name": "남구 공원지",
+        "id": "park-41570-00047-1dgmm",
+        "name": "사우5A 45호 근린공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1248,12 +1248,12 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w234871353",
-        "name": "General Service Area",
+        "id": "park-41461-00021-1l3aw",
+        "name": "동진원1공원",
         "score": 0,
         "gap_score": 156,
         "gaps": [
@@ -1264,13 +1264,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r19165747",
-        "name": "응봉산공원",
-        "score": 0,
+        "id": "park-11680-00015-1qnfn",
+        "name": "청담근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1280,13 +1280,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w479921318",
-        "name": "호국공원",
-        "score": 0,
+        "id": "park-44210-00086-1yxp9",
+        "name": "서산 제2호 수변공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1296,13 +1296,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w244376552",
-        "name": "인계3호 공원",
-        "score": 0,
+        "id": "park-41220-00005-yox1y",
+        "name": "다솜 근린공원(소사벌택지 1호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1312,13 +1312,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w856283064",
-        "name": "가력친환경생태공원",
-        "score": 0,
+        "id": "park-29200-00065-paph9",
+        "name": "선운공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1328,13 +1328,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1531805136",
-        "name": "북벽테마공원",
-        "score": 0,
+        "id": "park-36110-00023-15p6i",
+        "name": "아침뜰 근린공원(근2-4)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1344,13 +1344,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w285556173",
-        "name": "노량진근린공원 대방공원",
-        "score": 0,
+        "id": "park-50110-00046-mtvft",
+        "name": "김녕공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1360,13 +1360,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w975859601",
-        "name": "아산신도시 물환경센터 체육공원",
-        "score": 0,
+        "id": "park-28110-00012-pvgal",
+        "name": "유수지공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1376,13 +1376,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w605846535",
-        "name": "공치천 왼쪽 산책로",
-        "score": 0,
+        "id": "park-46170-00016-mt199",
+        "name": "근린공원 제8호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1392,13 +1392,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w546230916",
-        "name": "천년숲",
-        "score": 0,
+        "id": "park-41220-00401-15gac",
+        "name": "6호 늘솔길뜰 근린공원 (화양지구)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1408,13 +1408,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1164630506",
-        "name": "풍암생활체육공원",
-        "score": 0,
+        "id": "park-50110-00053-ocmor",
+        "name": "만세공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1424,13 +1424,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w843187585",
-        "name": "창원 진동리 유적공원",
-        "score": 0,
+        "id": "park-41220-00405-1qdj4",
+        "name": "근린공원 1호(황해자유구역 현덕지구)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1440,13 +1440,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w468962131",
-        "name": "남대천 체육시설",
-        "score": 0,
+        "id": "park-47900-00044-15z4e",
+        "name": "산합리공원13",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1456,13 +1456,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r18115466",
-        "name": "수암체육공원",
-        "score": 0,
+        "id": "park-28110-00113-phizk",
+        "name": "영종하늘도시 22호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1472,13 +1472,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1531646946",
-        "name": "바람언덕공원",
-        "score": 0,
+        "id": "park-44133-00027-1knz4",
+        "name": "불당2공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1488,13 +1488,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9775115",
-        "name": "안락 온천천시민공원",
-        "score": 0,
+        "id": "park-29110-00001-w5bdd",
+        "name": "푸른길",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1504,13 +1504,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w544474288",
-        "name": "논산시민공원",
-        "score": 0,
+        "id": "park-48121-00064-16a52",
+        "name": "제동1호근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1520,13 +1520,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w499267103",
-        "name": "작은내 수변공원",
-        "score": 0,
+        "id": "park-46770-00003-oehcb",
+        "name": "마치공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1536,13 +1536,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w926754281",
-        "name": "원봉공원",
-        "score": 0,
+        "id": "park-36110-00076-ol6lu",
+        "name": "수1-5",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1552,13 +1552,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w574265418",
-        "name": "수산체육공원",
-        "score": 0,
+        "id": "park-41500-00044-uv2x1",
+        "name": "복하천제4수변공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1568,13 +1568,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w761366394",
-        "name": "꽃빛공원",
-        "score": 0,
+        "id": "park-27710-00019-pas17",
+        "name": "서재공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1584,13 +1584,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w469154721",
-        "name": "녹지공원",
-        "score": 0,
+        "id": "park-47190-00005-pvbjp",
+        "name": "양지공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1600,13 +1600,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1206795869",
-        "name": "오시리아생태공원",
-        "score": 0,
+        "id": "park-41590-00033-16coh",
+        "name": "3호근린 꽃내음 언덕공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1616,13 +1616,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w555876046",
-        "name": "구남원역공원",
-        "score": 0,
+        "id": "park-48170-00049-1w9to",
+        "name": "옥봉금산근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1632,13 +1632,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w871018691",
-        "name": "교평지구공원",
-        "score": 0,
+        "id": "park-41113-00001-u26rq",
+        "name": "올림픽",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1648,13 +1648,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1263101207",
-        "name": "여천천공원",
-        "score": 0,
+        "id": "park-41273-00028-npg31",
+        "name": "정지제1공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1664,13 +1664,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r6995019",
-        "name": "구서 온천천 시민공원",
-        "score": 0,
+        "id": "park-41310-00089-c069c",
+        "name": "사노동체육공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1680,13 +1680,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w381793811",
-        "name": "대현산 배수지공원",
-        "score": 0,
+        "id": "park-30200-00040-z17n",
+        "name": "유림",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1696,13 +1696,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w468715051",
-        "name": "3호근린공원시각공원",
-        "score": 0,
+        "id": "park-26230-00001-qsnnx",
+        "name": "초연공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1712,13 +1712,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1095305652",
-        "name": "드림파크주민체육공원",
-        "score": 0,
+        "id": "park-41590-00347-3hd54",
+        "name": "치동천3호(6호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1728,13 +1728,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w417309231",
-        "name": "두루뜰근린공원",
-        "score": 0,
+        "id": "park-42730-00001-1h3ex",
+        "name": "횡성근린공원2호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1744,13 +1744,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w715296745",
-        "name": "덕풍천 리버워크 공원",
-        "score": 0,
+        "id": "park-44180-20008-l4e64",
+        "name": "영보산업단지(LNG인수기지내)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1760,13 +1760,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1187338562",
-        "name": "동학농민공원",
-        "score": 0,
+        "id": "park-41480-00043-1g8pg",
+        "name": "운정호수공원 12호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1776,13 +1776,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w417065403",
-        "name": "아차산배수지공원",
-        "score": 0,
+        "id": "park-41480-00170-1fuvi",
+        "name": "미래내공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1792,13 +1792,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r16142677",
-        "name": "대현산공원",
-        "score": 0,
+        "id": "park-47113-00078-dgkqc",
+        "name": "영일만일반산업단지",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1808,13 +1808,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1232082168",
-        "name": "명곡화원체육공원",
-        "score": 0,
+        "id": "park-42780-00000-1v6jq",
+        "name": "남대공원(달빛공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1824,13 +1824,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w704598120",
-        "name": "슬로시티수산 체험생태공원",
-        "score": 0,
+        "id": "park-47900-00005-o9mcq",
+        "name": "산합리공원4",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1840,13 +1840,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9775285",
-        "name": "거제 온천천시민공원",
-        "score": 0,
+        "id": "park-48125-00007-qb6gy",
+        "name": "진동공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1856,13 +1856,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r8370103",
-        "name": "화정공원",
-        "score": 0,
+        "id": "park-36110-00018-3hhb8",
+        "name": "맑은뜰 근린공원(근1-16)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1872,13 +1872,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w871020803",
-        "name": "갈산지구공원",
-        "score": 0,
+        "id": "park-51130-00012-306fa",
+        "name": "단관(시민)근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1888,13 +1888,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w529097088",
-        "name": "구지봉공원",
-        "score": 0,
+        "id": "park-29155-00048-16orh",
+        "name": "맹간제공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1904,13 +1904,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w468959906",
-        "name": "운용근린공원",
-        "score": 0,
+        "id": "park-11650-00020-njtw1",
+        "name": "망  루",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1920,13 +1920,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w555155051",
-        "name": "국립 청소년 생태체험 센터",
-        "score": 0,
+        "id": "park-41115-00004-69vvs",
+        "name": "서호꽃뫼공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1936,13 +1936,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1449408283",
-        "name": "강빛숲공원",
-        "score": 0,
+        "id": "park-48880-00001-qalqz",
+        "name": "죽전공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1952,13 +1952,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1063810011",
-        "name": "위례호수공원 치유공원",
-        "score": 0,
+        "id": "park-48730-00012-crbym",
+        "name": "대산체육공원(구혜공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1968,13 +1968,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w720444784",
-        "name": "A52",
-        "score": 0,
+        "id": "park-41360-00109-k3aeg",
+        "name": "진접6호은빛공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -1984,13 +1984,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1309511884",
-        "name": "달천철장유적공원",
-        "score": 0,
+        "id": "park-51170-00052-18l3k",
+        "name": "북평산단제2공원(1호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2000,13 +2000,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w777513519",
-        "name": "도림천 체육공원-신림지구",
-        "score": 0,
+        "id": "park-41220-00297-ba72t",
+        "name": "수변공원 3호(고덕국제화지구 해창리)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2016,13 +2016,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r7876553",
-        "name": "덕풍천 리버워크 공원",
-        "score": 0,
+        "id": "park-44810-00053-1xroj",
+        "name": "내포1(애향공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2032,13 +2032,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w554488403",
-        "name": "낙동 가람끝 공원",
-        "score": 0,
+        "id": "park-28237-00035-o3drj",
+        "name": "함봉공원(1단계)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2048,13 +2048,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w781495410",
-        "name": "고덕 수변생태공원",
-        "score": 0,
+        "id": "park-11170-00015-kxv2m",
+        "name": "동빙고공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2064,13 +2064,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w687170687",
-        "name": "팔봉3공원",
-        "score": 0,
+        "id": "park-11380-00072-77hg6",
+        "name": "제각말문화공원 (은평뉴타운제2호 문화공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2080,13 +2080,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w548869986",
-        "name": "송평천 생태공원",
-        "score": 0,
+        "id": "park-30230-00074-rgr6b",
+        "name": "동춘당",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2096,13 +2096,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w791134379",
-        "name": "방축공원",
-        "score": 0,
+        "id": "park-36110-00016-oeos1",
+        "name": "새뜰 근린공원(근1-14)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2112,13 +2112,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1155812219",
-        "name": "유적공원",
-        "score": 0,
+        "id": "park-44131-00011-3ty1n",
+        "name": "생활권공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2128,13 +2128,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w520962688",
-        "name": "마들근린공원",
-        "score": 0,
+        "id": "park-51130-00087-mzk2b",
+        "name": "버들만이근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2144,13 +2144,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r19175488",
-        "name": "청계천공원",
-        "score": 0,
+        "id": "park-31200-00654-1pxww",
+        "name": "신천공원(신천자연마당)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2160,13 +2160,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1213236705",
-        "name": "푸르미환경공원",
-        "score": 0,
+        "id": "park-48250-00021-jeskt",
+        "name": "대창들공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2176,13 +2176,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w548869984",
-        "name": "송평천 수변공원",
-        "score": 0,
+        "id": "park-41360-00115-1g8kb",
+        "name": "중앙근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2192,13 +2192,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w991629935",
-        "name": "따스하리 공원",
-        "score": 0,
+        "id": "park-48170-00060-1ugmz",
+        "name": "정촌꽃맞이공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2208,13 +2208,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w640279134",
-        "name": "대신체육공원",
-        "score": 0,
+        "id": "park-27230-00004-racdk",
+        "name": "태전공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2224,13 +2224,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w469691185",
-        "name": "동산꽃맞이공원",
-        "score": 0,
+        "id": "park-48170-00082-rdb4o",
+        "name": "가좌희망공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2240,13 +2240,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9775286",
-        "name": "명륜 온천천시민공원",
-        "score": 0,
+        "id": "park-28110-00118-phj0e",
+        "name": "영종하늘도시 35호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2256,13 +2256,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w975423482",
-        "name": "삼신당공원",
-        "score": 0,
+        "id": "park-26440-00031-pd74b",
+        "name": "송정공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2272,13 +2272,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1293643930",
-        "name": "천전공원",
-        "score": 0,
+        "id": "park-52113-00072-ocq31",
+        "name": "만성수변",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2288,13 +2288,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w452833911",
-        "name": "팔각정공원",
-        "score": 0,
+        "id": "park-52111-00119-om7dz",
+        "name": "백로공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2304,13 +2304,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1159873413",
-        "name": "대구어린이대공원",
-        "score": 0,
+        "id": "park-52130-00006-s0lgd",
+        "name": "흥남공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2320,13 +2320,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1079383881",
-        "name": "남원애견놀이공원",
-        "score": 0,
+        "id": "park-43760-00006-1ur2v",
+        "name": "제2호근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2336,13 +2336,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1028824192",
-        "name": "바다공원",
-        "score": 0,
+        "id": "park-52140-00007-qx9cn",
+        "name": "춘포공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2352,13 +2352,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w790984710",
-        "name": "하길문화공원",
-        "score": 0,
+        "id": "park-28110-00121-phj0g",
+        "name": "영종하늘도시 38호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2368,13 +2368,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w589879644",
-        "name": "맑은물공원",
-        "score": 0,
+        "id": "park-41360-00052-1lor3",
+        "name": "바람근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2384,13 +2384,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w647085261",
-        "name": "밸리근린공원",
-        "score": 0,
+        "id": "park-36110-00015-gd3ze",
+        "name": "푸른뜰 근린공원(근1-13)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2400,13 +2400,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w469905829",
-        "name": "울산문화공원",
-        "score": 0,
+        "id": "park-50110-00043-piile",
+        "name": "신엄공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2416,13 +2416,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w224899181",
-        "name": "서운체육공원",
-        "score": 0,
+        "id": "park-41360-00086-12erl",
+        "name": "별내택지 근린공원7",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2432,13 +2432,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w904660661",
-        "name": "잠두봉공원",
-        "score": 0,
+        "id": "park-41480-00026-14otf",
+        "name": "북부근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2448,13 +2448,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w766264880",
-        "name": "탄금대레포츠공원",
-        "score": 0,
+        "id": "park-52710-00045-hdd3m",
+        "name": "만경강수변생태공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2464,13 +2464,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1311932047",
-        "name": "홍천읍생활체육공원",
-        "score": 0,
+        "id": "park-41650-00012-1vgqw",
+        "name": "소흘체육공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2480,13 +2480,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w238973930",
-        "name": "노루목공원",
-        "score": 0,
+        "id": "park-41135-00027-pbvts",
+        "name": "수내공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2496,13 +2496,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w472328047",
-        "name": "추풍령급수탑공원",
-        "score": 0,
+        "id": "park-41450-00058-1wqwi",
+        "name": "미사 누리 2호 공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2512,13 +2512,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w693846461",
-        "name": "붓꽃수변공원",
-        "score": 0,
+        "id": "park-51110-00125-voive",
+        "name": "동내체육공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2528,13 +2528,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1042800507",
-        "name": "양강섬공원",
-        "score": 0,
+        "id": "park-43112-00005-sdj2p",
+        "name": "사직2공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2544,13 +2544,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1150921323",
-        "name": "넓은들",
-        "score": 0,
+        "id": "park-44131-00060-1ar95",
+        "name": "청수2공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2560,13 +2560,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w566754338",
-        "name": "함주공원",
-        "score": 0,
+        "id": "park-47170-00047-1wglx",
+        "name": "근린공원2",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2576,13 +2576,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w681865488",
-        "name": "장지1호공원",
-        "score": 0,
+        "id": "park-29155-00023-rpgjk",
+        "name": "풀빛공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2592,13 +2592,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1188262891",
-        "name": "고가제 호수 공원",
-        "score": 0,
+        "id": "park-47111-00084-13f8x",
+        "name": "지곡근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2608,13 +2608,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w479024188",
-        "name": "탐진강둔치공원",
-        "score": 0,
+        "id": "park-29200-00094-4iio4",
+        "name": "수문1공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2624,13 +2624,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1188029705",
-        "name": "토월체육공원",
-        "score": 0,
+        "id": "park-29200-00092-tfrmy",
+        "name": "수문1",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2640,13 +2640,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1028391725",
-        "name": "창선생활체육공원",
-        "score": 0,
+        "id": "park-41220-00219-egipk",
+        "name": "견산 근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2656,13 +2656,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w129833978",
-        "name": "초원근린공원",
-        "score": 0,
+        "id": "park-43130-00023-102v1",
+        "name": "근린공원/18(삼봉공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2672,13 +2672,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w665592038",
-        "name": "삼계근린공원",
-        "score": 0,
+        "id": "park-47170-00068-3umj4",
+        "name": "학봉역사문화공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2688,13 +2688,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1106563054",
-        "name": "송학동 미세먼지 차단 숲",
-        "score": 0,
+        "id": "park-41173-00022-1prpa",
+        "name": "학운공원(7호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2704,13 +2704,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r10804175",
-        "name": "백범공원",
-        "score": 0,
+        "id": "park-46770-00009-n44ow",
+        "name": "남계공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2720,13 +2720,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475263495",
-        "name": "고례댐 공원",
-        "score": 0,
+        "id": "park-41630-00079-1vuri",
+        "name": "옥정체육공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2736,13 +2736,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r9788331",
-        "name": "장전 온천천시민공원",
-        "score": 0,
+        "id": "park-41190-00084-p6893",
+        "name": "산들역사",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2752,13 +2752,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w475891886",
-        "name": "부곡 온천천시민공원",
-        "score": 0,
+        "id": "park-41210-00075-1kwes",
+        "name": "기형도문화공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2768,13 +2768,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w469128454",
-        "name": "새터근린공원",
-        "score": 0,
+        "id": "park-28200-00152-pbl0i",
+        "name": "석촌공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2784,13 +2784,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w409632767",
-        "name": "중앙공원 7지구 (문화예술회관 지구)",
-        "score": 0,
+        "id": "park-41113-00002-uqdr",
+        "name": "구운",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2800,13 +2800,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w847009183",
-        "name": "반월체육공원",
-        "score": 0,
+        "id": "park-52130-00030-1yc2x",
+        "name": "37호 근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2816,13 +2816,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w471684177",
-        "name": "용정근린공원",
-        "score": 0,
+        "id": "park-41220-00408-m4tyn",
+        "name": "금곡 근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2832,13 +2832,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1219698087",
-        "name": "통진레코파크",
-        "score": 0,
+        "id": "park-41570-00097-l8bn5",
+        "name": "인향제1공원(고촌25호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2848,13 +2848,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1185229082",
-        "name": "생초체육공원",
-        "score": 0,
+        "id": "park-41590-00057-aga8d",
+        "name": "남양1호 근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2864,13 +2864,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1311664430",
-        "name": "합덕제지구농어촌테마공원",
-        "score": 0,
+        "id": "park-51130-00127-hyuch",
+        "name": "영산근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2880,13 +2880,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r10094821",
-        "name": "서울장미공원",
-        "score": 0,
+        "id": "park-43150-00005-1p5yk",
+        "name": "청전근린공원(시민공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2896,13 +2896,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w720444785",
-        "name": "A51",
-        "score": 0,
+        "id": "park-29200-00067-8fqq8",
+        "name": "역사근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2912,13 +2912,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w679620518",
-        "name": "양재천 공원",
-        "score": 0,
+        "id": "park-41390-00112-ugfui",
+        "name": "옥구가람공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2928,13 +2928,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1296059113",
-        "name": "석탈해왕탄강유허지",
-        "score": 0,
+        "id": "park-51790-00001-jhinz",
+        "name": "사내근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2944,13 +2944,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1418255229",
-        "name": "상신도시숲",
-        "score": 0,
+        "id": "park-52130-00005-rc4ge",
+        "name": "통매공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2960,13 +2960,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w514518435",
-        "name": "모현공원",
-        "score": 0,
+        "id": "park-41390-00149-a8l27",
+        "name": "한울(3)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2976,13 +2976,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w692794396",
-        "name": "솔바람공원",
-        "score": 0,
+        "id": "park-48330-00006-bsjrp",
+        "name": "유산근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -2992,13 +2992,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w635875988",
-        "name": "성산포해변공원",
-        "score": 0,
+        "id": "park-44270-00004-1nb87",
+        "name": "공원:107(당진:06 남산공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3008,13 +3008,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w472068048",
-        "name": "금오정",
-        "score": 0,
+        "id": "park-44270-00024-f24f9",
+        "name": "공원:129(대덕수청지구 도시개발사업:32/봉암)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3024,13 +3024,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1151399552",
-        "name": "평내1호공원",
-        "score": 0,
+        "id": "park-41285-00052-y8ky",
+        "name": "식골",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3040,13 +3040,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w891383895",
-        "name": "진영역사공원",
-        "score": 0,
+        "id": "park-46170-00018-1vp34",
+        "name": "근린공원 제10호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3056,13 +3056,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w999813846",
-        "name": "박수근공원",
-        "score": 0,
+        "id": "park-46150-00099-ka2y9",
+        "name": "제1수변공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3072,13 +3072,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1524805268",
-        "name": "미단시티1호소공원",
-        "score": 0,
+        "id": "park-41133-00009-oikam",
+        "name": "여수지구3호(시청)공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3088,13 +3088,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r8131239",
-        "name": "대상공원",
-        "score": 0,
+        "id": "park-26320-00073-1inwb",
+        "name": "화명근린공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3104,13 +3104,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w645933714",
-        "name": "수향7경문화광장",
-        "score": 0,
+        "id": "park-41113-00016-cso6t",
+        "name": "호매실공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3120,13 +3120,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-r19368018",
-        "name": "맑은물빛공원",
-        "score": 0,
+        "id": "park-41450-00069-1ohxm",
+        "name": "위례근린공원9호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3136,13 +3136,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w806233685",
-        "name": "전주 자연생태체험학습원",
-        "score": 0,
+        "id": "park-41570-00005-1a3qa",
+        "name": "고촌근린공원(고촌11호)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3152,13 +3152,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1050656714",
-        "name": "등락지구 유소년체육시설",
-        "score": 0,
+        "id": "park-41480-00038-80tin",
+        "name": "한빛공원 7호",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3168,13 +3168,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w576222767",
-        "name": "만수공원",
-        "score": 0,
+        "id": "park-41131-00008-pfjzc",
+        "name": "수진공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3184,13 +3184,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1523909117",
-        "name": "제9호 근린공원",
-        "score": 0,
+        "id": "park-52140-00079-phiu5",
+        "name": "쌍릉공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3200,13 +3200,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1561498405",
-        "name": "반송체육공원",
-        "score": 0,
+        "id": "park-31710-00013-ry3o4",
+        "name": "화산공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3216,13 +3216,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w63558013",
-        "name": "들의공원",
-        "score": 0,
+        "id": "park-48720-00002-q806a",
+        "name": "중동공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3232,13 +3232,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w1104434292",
-        "name": "영전수변공원",
-        "score": 0,
+        "id": "park-44800-00076-ofldt",
+        "name": "만해공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3248,13 +3248,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w169235690",
-        "name": "성내유수지 체육공원",
-        "score": 0,
+        "id": "park-44230-00003-rr20r",
+        "name": "강경 2호 근린공원(북옥공원)",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3264,13 +3264,13 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       },
       {
-        "id": "osm-w804101244",
-        "name": "대소생활체육공원",
-        "score": 0,
+        "id": "park-26380-00066-17t1f",
+        "name": "감천 문화마을 공원",
+        "score": 2,
         "gap_score": 156,
         "gaps": [
           "photo",
@@ -3280,34 +3280,34 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 13.5,
+        "social_age_days": 12.6,
         "web_age_days": null
       }
     ]
   },
   "sources": {
     "social": {
-      "last_run_at": "2026-12-05T10:05:00+09:00",
-      "searched": 886,
+      "last_run_at": "2026-12-07T00:50:00+09:00",
+      "searched": 2015,
       "failed": 0,
-      "calls": 7974,
+      "calls": 18135,
       "max_calls": 18200,
-      "tracked_camps": 3160,
+      "tracked_camps": 4753,
       "error_count": 13,
       "latest_errors": []
     },
     "youtube": {
-      "last_run_at": "2026-12-04T19:38:00+09:00",
-      "searched": 3000,
+      "last_run_at": "2026-12-06T11:18:00+09:00",
+      "searched": 2733,
       "failed": 0,
       "calls": null,
       "max_calls": 9000,
-      "tracked_camps": 7819,
+      "tracked_camps": 7820,
       "error_count": 0,
       "latest_errors": []
     },
     "youtube_facts": {
-      "last_run_at": "2026-12-04T19:53:00+09:00",
+      "last_run_at": "2026-12-06T11:28:00+09:00",
       "searched": null,
       "failed": null,
       "calls": null,
