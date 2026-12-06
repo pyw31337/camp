@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T19:37:42.611Z",
+ "generated_at": "2026-12-06T23:37:52.479Z",
  "date": "2026-12-07",
  "totals": {
-  "campgrounds": 7820,
-  "facts": 308687,
-  "pairs": 242261,
+  "campgrounds": 7821,
+  "facts": 308689,
+  "pairs": 242263,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.8,
   "corroborated": 5753,
@@ -766,7 +766,7 @@
    }
   },
   "OPERATOR_TYPE": {
-   "coverage": 6570,
+   "coverage": 6571,
    "coverage_pct": 84,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -774,7 +774,7 @@
    "conflicts": 1,
    "weak": 0,
    "status": {
-    "CONFIRMED": 6560,
+    "CONFIRMED": 6561,
     "VERIFIED": 9,
     "CONFLICT": 1
    }
@@ -1002,7 +1002,7 @@
   },
   "REVIEW_PRO_PET_FRIENDLY": {
    "coverage": 1959,
-   "coverage_pct": 25.1,
+   "coverage_pct": 25,
    "mean_confidence": 0.385,
    "confirmed_pct": 0,
    "corroborated": 0,
@@ -1594,7 +1594,7 @@
    }
   },
   "OPERATING_STATUS": {
-   "coverage": 7820,
+   "coverage": 7821,
    "coverage_pct": 100,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -1602,7 +1602,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7820
+    "CONFIRMED": 7821
    }
   },
   "SEASONAL_CLOSURE": {
@@ -1963,7 +1963,7 @@
   },
   "MANNER_TIME": {
    "coverage": 3101,
-   "coverage_pct": 39.7,
+   "coverage_pct": 39.6,
    "mean_confidence": 0.395,
    "confirmed_pct": 5.1,
    "corroborated": 163,

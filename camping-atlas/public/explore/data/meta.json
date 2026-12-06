@@ -682,7 +682,7 @@
     "with_social": 7833,
     "with_self_hosted_photo": 2375,
     "with_nearby": 3126,
-    "field_conditions": 7820,
+    "field_conditions": 7821,
     "electricity_registered": 3851,
     "shelter_setup_registered": 0,
     "site_size_registered": 1239,
@@ -693,7 +693,7 @@
     "official_notice_items": 0,
     "verified_condition_facts": 24,
     "surveyed_condition_facts": 2926,
-    "confirmed_condition_facts": 4870,
+    "confirmed_condition_facts": 4871,
     "parking_tent_side": 1353,
     "parking_cart_required": 194,
     "parking_shared": 26,
@@ -706,9 +706,9 @@
     "with_no_tags": 2343,
     "with_notices": 205
   },
-  "updated_at": "2026-12-06T19:34:54.229Z",
+  "updated_at": "2026-12-06T23:35:30.909Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-06T19:34:54.985Z",
+    "generated_at": "2026-12-06T23:35:31.727Z",
     "campgrounds": 239,
     "w": 77,
     "pk": 67,
@@ -721,7 +721,7 @@
     "sites_read": 1189
   },
   "spec_sheet": {
-    "generated_at": "2026-12-06T19:34:55.391Z",
+    "generated_at": "2026-12-06T23:35:32.109Z",
     "campgrounds_with_spec": 4645,
     "roundup_reviews_skipped": 15923,
     "fields": {
@@ -820,7 +820,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-06T19:35:30.119Z",
+    "generated_at": "2026-12-06T23:35:58.768Z",
     "campgrounds": 5690,
     "with_pros": 5083,
     "with_cons": 1697,
@@ -828,13 +828,13 @@
     "sanity_dropped": 1744
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-06T19:35:36.178Z",
+    "generated_at": "2026-12-06T23:36:03.034Z",
     "campgrounds": 7756,
     "details": 7756
   },
   "profiles": {
-    "generated_at": "2026-12-06T19:35:43.683Z",
-    "total": 7820,
+    "generated_at": "2026-12-06T23:36:09.338Z",
+    "total": 7821,
     "fields": {
       "TYPE": {
         "any": 2337,
@@ -935,7 +935,7 @@
       "CAR_CAMPING": 13
     },
     "facts_distribution": {
-      "0-5": 5034,
+      "0-5": 5035,
       "6-9": 2155,
       "10-13": 502,
       "14-18": 129
@@ -947,8 +947,8 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-06T19:37:23.566Z",
-    "total": 7820,
+    "measured_at": "2026-12-06T23:37:35.483Z",
+    "total": 7821,
     "goal": 2500,
     "fields": {
       "price": {

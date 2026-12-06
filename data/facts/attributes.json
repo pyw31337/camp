@@ -1578,9 +1578,9 @@
    },
    "filter": "in",
    "coverage": {
-    "campgrounds": 7820,
+    "campgrounds": 7821,
     "by_grade": {
-     "CONFIRMED": 7820
+     "CONFIRMED": 7821
     }
    }
   },
@@ -1629,9 +1629,9 @@
    "pref": "공공 캠핑장을 선호하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 6570,
+    "campgrounds": 6571,
     "by_grade": {
-     "CONFIRMED": 6580,
+     "CONFIRMED": 6581,
      "VERIFIED": 5
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-06T19:37:24.310Z"
+ "generated_at": "2026-12-06T23:37:36.175Z"
 }
