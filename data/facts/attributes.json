@@ -210,10 +210,10 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 103,
+    "campgrounds": 104,
     "by_grade": {
      "OPERATOR": 64,
-     "MENTION": 16,
+     "MENTION": 17,
      "VERIFIED": 24
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4253,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2457,
+     "MENTION": 2475,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4170,
     "by_grade": {
-     "MENTION": 22311
+     "MENTION": 22317
     }
    }
   },
@@ -714,7 +714,7 @@
     "by_grade": {
      "CONFIRMED": 2578,
      "OPERATOR": 162,
-     "MENTION": 2,
+     "MENTION": 3,
      "VERIFIED": 24
     }
    }
@@ -755,7 +755,7 @@
     "by_grade": {
      "CONFIRMED": 1082,
      "OPERATOR": 195,
-     "MENTION": 102,
+     "MENTION": 104,
      "VERIFIED": 34
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-06T00:56:19.602Z"
+ "generated_at": "2026-12-06T02:52:45.892Z"
 }

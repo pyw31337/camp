@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T00:56:42.841Z",
+ "generated_at": "2026-12-06T02:53:09.277Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 236,
+ "count": 238,
  "items": [
   {
    "cid": "2179",
@@ -7144,6 +7144,48 @@
    }
   },
   {
+   "cid": "3231",
+   "name": "편백힐(치유의숲)",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/glrmq2323/224403602208",
+      "at": "2026-09-07",
+      "quote": "️애견동반가능"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=vvvKGKE-JCQ",
+      "at": "2026-12-06T11:28:00+09:00",
+      "quote": "van 캠핑카 campingcar 원목캠핑카 애견동반캠핑 트럭차박 yeonyoo 드로잉캠핑 노지차박 pleinairpainting campingwithdog 그림캠핑 oilpainting 그림 paintin"
+     }
+    ]
+   }
+  },
+  {
    "cid": "648",
    "name": "늘푸른 체험학교",
    "attr": "PET_POLICY",
@@ -7629,6 +7671,48 @@
       "url": "https://www.youtube.com/watch?v=Gle92Msy4iI",
       "at": "2026-12-05T11:54:00+09:00",
       "quote": "전세캠!! /#반려견과캠핑#캠핑플래닛 포천에 애견동반 캠핑플래닛 캠핑장 입니다. 10월 말경에 갔엇는데.. 그지역에 지나가는 태풍으로 새벽에 천둥 번개 소나기가 왔엇는데요 . 다행히 제가 스카이라인 96번"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "2990",
+   "name": "춘천숲자연휴양림",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.643,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=ptBuQohJJdA",
+      "at": "2026-12-06",
+      "quote": "림 / 백컨트리280&로제떼 / 솔로스토브 #애견동반 #양꼬치 #애견캠핑 20.11.21-22 개인개수대 개인화장실이 마련되어 있는 춘천숲자연휴양림 다녀왔습니다 자연속에서 힐링하고 왔습니다 춘천숲자얀휴양림"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=ptBuQohJJdA",
+      "at": "2026-12-06T11:28:00+09:00",
+      "quote": "림 / 백컨트리280&로제떼 / 솔로스토브 #애견동반 #양꼬치 #애견캠핑 20.11.21-22 개인개수대 개인화장실이 마련되어 있는 춘천숲자연휴양림 다녀왔습니다 자연속에서 힐링하고 왔습니다 춘천숲자얀휴양림"
      }
     ]
    }
