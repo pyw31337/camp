@@ -56,10 +56,19 @@ async function statsCandidate(x) {
 const need = camps.filter((c) => !c.img && !c.ph && !(official[c.id]?.length));
 const out = {};
 let picked = 0, none = 0, kept = 0;
+// Keep human-reviewed pins in the fallback ledger even when a camp already has
+// a primary image. A primary image excludes the camp from `need`, but must not
+// erase the verified fallback source from the canonical registry.
+for (const [id, entry] of Object.entries(pins)) {
+  if (!entry?.pin) continue;
+  out[id] = { ...entry.pin, at: entry.at ?? null, pinned: true };
+  kept++;
+}
 const queue = [...need];
 async function worker() {
   while (queue.length) {
     const c = queue.shift();
+    if (pins[c.id]?.pin) continue;
     const path = join(dataDir, "camps", `${c.id}.json`);
     if (!existsSync(path)) continue;
     let d; try { d = JSON.parse(readFileSync(path, "utf8")); } catch { continue; }
@@ -68,7 +77,6 @@ async function worker() {
       .filter((x) => x?.thumb && x?.url)
       .map((x) => ({ thumb: x.thumb, img: null, url: x.url, src: x.src ?? "블로그 후기", date: x.date ?? null, title: x.title ?? "", snippet: x.snippet ?? "" }));
     const pin = pins[c.id];
-    if (pin?.pin) { out[c.id] = { ...pin.pin, at: pin.at ?? null, pinned: true }; kept++; continue; }
     const rejected = new Set(pin?.reject ?? []);
     const contextual = [...(d.sns_images ?? []), ...posts].map((x) => {
       const identity = candidateIdentity({ campName: c.name, title: x.title, snippet: x.snippet, source: x.src });
