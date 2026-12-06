@@ -706,9 +706,9 @@
     "with_no_tags": 2343,
     "with_notices": 205
   },
-  "updated_at": "2026-12-05T23:28:12.693Z",
+  "updated_at": "2026-12-06T00:53:32.826Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-05T23:28:13.543Z",
+    "generated_at": "2026-12-06T00:53:33.693Z",
     "campgrounds": 239,
     "w": 77,
     "pk": 67,
@@ -721,9 +721,9 @@
     "sites_read": 1189
   },
   "spec_sheet": {
-    "generated_at": "2026-12-05T23:28:14.072Z",
+    "generated_at": "2026-12-06T00:53:34.173Z",
     "campgrounds_with_spec": 4645,
-    "roundup_reviews_skipped": 15914,
+    "roundup_reviews_skipped": 15922,
     "fields": {
       "CHECKIN_TIME": {
         "official": 897,
@@ -743,7 +743,7 @@
       },
       "MANNER_TIME": {
         "official": 669,
-        "mention": 2766
+        "mention": 2767
       },
       "MIN_STAY": {
         "official": 30,
@@ -771,7 +771,7 @@
       },
       "POWER_W": {
         "official": 594,
-        "mention": 454
+        "mention": 453
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-05T23:28:48.299Z",
+    "generated_at": "2026-12-06T00:54:08.388Z",
     "campgrounds": 5690,
     "with_pros": 5083,
     "with_cons": 1697,
-    "reviews": 124224,
+    "reviews": 124242,
     "sanity_dropped": 1744
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-05T23:28:54.362Z",
+    "generated_at": "2026-12-06T00:54:14.466Z",
     "campgrounds": 7756,
     "details": 7756
   },
   "profiles": {
-    "generated_at": "2026-12-05T23:29:02.939Z",
+    "generated_at": "2026-12-06T00:54:23.142Z",
     "total": 7820,
     "fields": {
       "TYPE": {
@@ -849,7 +849,7 @@
         "facts": 698
       },
       "MANNER": {
-        "any": 2855,
+        "any": 2856,
         "facts": 433
       },
       "PRICE": {
@@ -861,7 +861,7 @@
         "facts": 282
       },
       "POWER": {
-        "any": 711,
+        "any": 710,
         "facts": 370
       },
       "PARKING": {
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-05T23:30:55.201Z",
+    "measured_at": "2026-12-06T00:56:18.703Z",
     "total": 7820,
     "goal": 2500,
     "fields": {
@@ -964,7 +964,7 @@
         "confirmed": 914
       },
       "manner": {
-        "any": 3100,
+        "any": 3101,
         "confirmed": 669
       },
       "extra_fee": {
@@ -980,7 +980,7 @@
         "confirmed": 2209
       },
       "power_w": {
-        "any": 981,
+        "any": 980,
         "confirmed": 602
       },
       "site_types": {
@@ -992,7 +992,7 @@
         "confirmed": 0
       },
       "rich5": {
-        "any": 3311,
+        "any": 3310,
         "confirmed": 0
       }
     }
