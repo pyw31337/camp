@@ -2414,6 +2414,57 @@
       }
     },
     {
+      "id": "102330",
+      "name": "(주)라플란드 체험 관광농원",
+      "sido": "강원",
+      "sigungu": "평창군",
+      "kind": "campground",
+      "priority": 164,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 7,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-06T16:31:00+09:00",
+        "last_web_at": "2026-12-06T16:30:44.658Z",
+        "next_social_due": "2026-12-20T07:31:00.000Z",
+        "next_web_due": "2026-12-20T16:30:44.658Z",
+        "priority_score": 105
+      }
+    },
+    {
       "id": "loc-2966b27c",
       "name": "(주)에이치엠제이",
       "sido": "충북",
