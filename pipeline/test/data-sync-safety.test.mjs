@@ -80,3 +80,22 @@ test("Pages 배포는 오래된 대기 작업을 취소해 updating_pages 교착
   assert.match(y, /group: github-pages/);
   assert.match(y, /cancel-in-progress:\s*true/);
 });
+
+test("media guard는 R2 장애로 빠진 사진 정보를 직전 매니페스트에서 되살린다", async () => {
+  const { restoreMissingPhotos } = await import("../../.github/scripts/media-guard.mjs");
+  const e = (n) => ({ thumb: `t${n}`, large: `l${n}`, src_url: `s${n}` });
+  const prev = { camps: { a: [e(1), e(2), e(3)], b: [e(4)] } };
+  const next = { camps: { a: [e(2), e(3)], b: [e(4)], c: [] } };
+  const restored = restoreMissingPhotos(prev, next);
+  assert.equal(restored, 1, "사라진 사진 1장을 되살린다");
+  assert.deepEqual(next.camps.a.map((x) => x.thumb), ["t1", "t2", "t3"]);
+  assert.deepEqual(next.camps.c, [], "새 캠핑장은 건드리지 않는다");
+});
+
+test("media guard는 캠핑장이 통째로 빠지면 되살리지 않는다", async () => {
+  const { restoreMissingPhotos } = await import("../../.github/scripts/media-guard.mjs");
+  const e = (n) => ({ thumb: `t${n}`, large: `l${n}` });
+  const prev = { camps: { a: [e(1)], gone: [e(9)] } };
+  const next = { camps: { a: [e(1)] } };
+  assert.equal(restoreMissingPhotos(prev, next), 0);
+});
