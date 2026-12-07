@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:39:25.723Z",
+ "generated_at": "2026-12-07T22:32:49.105Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 242,
  "items": [
@@ -48,6 +48,55 @@
       "url": "https://everytravelmoment.bdmstv.com/235",
       "at": "2026-09-14",
       "quote": "근교 명소: 신륵사 & 여주 프리미엄 아울렛 여주참숯마을에서 개운하게 땀을 뺀 뒤 차로 15분 거리의 남한강변 ‘신륵사’를 찾아 강월헌 정자에서 남한강 절경...이용 시간 피크닉 캠프: 09:30 ~ 20:00/ 오토캠핑장: 입실 14:00"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "3519",
+   "name": "호수캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "https://www.hosucaravancamping.com/",
+      "at": "2026-12-04T23:31:51.867Z",
+      "quote": "숙박·야간숙박·단체 캠핑은 애견 출입이 불가합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.958,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "https://www.hosucaravancamping.com/",
+      "at": "2026-12-04T23:31:51.867Z",
+      "quote": "당일 캠핑만 애견 동반 가능"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=JlZ4BOIJmO0",
+      "at": "2026-12-07",
+      "quote": "️ 도로가 근처라 차량 소음 살짝 있음! 📌애견동반 가능(대형견은 별도 문의 추천) -------------------------------------------------------------------"
      }
     ]
    }
@@ -893,7 +942,7 @@
    "ui": true,
    "top": {
     "value": "12:00",
-    "confidence": 0.939,
+    "confidence": 0.938,
     "sources": 2,
     "evidence": [
      {
@@ -1581,48 +1630,6 @@
       "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
       "at": "2026-10-15T23:27:41.483Z",
       "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불받을 수 없습니다."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "3519",
-   "name": "호수캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_discovered",
-      "url": "https://www.hosucaravancamping.com/",
-      "at": "2026-12-04T23:31:51.867Z",
-      "quote": "숙박·야간숙박·단체 캠핑은 애견 출입이 불가합니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_discovered",
-      "url": "https://www.hosucaravancamping.com/",
-      "at": "2026-12-04T23:31:51.867Z",
-      "quote": "당일 캠핑만 애견 동반 가능"
      }
     ]
    }
@@ -6787,7 +6794,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.818,
+    "confidence": 0.817,
     "sources": 2,
     "evidence": [
      {
@@ -6955,7 +6962,7 @@
    },
    "rival": {
     "value": "SMALL_ONLY",
-    "confidence": 0.748,
+    "confidence": 0.747,
     "sources": 1,
     "evidence": [
      {
@@ -7291,7 +7298,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.731,
+    "confidence": 0.73,
     "sources": 1,
     "evidence": [
      {
@@ -7494,7 +7501,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.682,
+    "confidence": 0.681,
     "sources": 1,
     "evidence": [
      {
@@ -8180,48 +8187,6 @@
    }
   },
   {
-   "cid": "1984",
-   "name": "아빠가 만든 캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.601,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/hukcc/223857623290",
-      "at": "2025-05-07",
-      "quote": "영월 아빠가 만든 캠핑장ㅣD1 반려견 가능 한적한 숲캠핑장."
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=pIyXJaKKbJg",
-      "at": "2026-12-04T06:05:00+09:00",
-      "quote": "스 경량체어 캠핑장 : 영월 아빠가만든캠핑장(반려견동반 가능) 텐트 : 캔버스홀릭 오페라쉘터+타프어닝 해든이용품 : 쿠키유르 댕댕해먹&리드선패치 #폭우캠핑 #우중캠핑 #구독자이벤트 #닥터버들치약 #캔버스홀릭"
-     }
-    ]
-   }
-  },
-  {
    "cid": "12",
    "name": "어반슬로우시티",
    "attr": "PET_POLICY",
@@ -8322,6 +8287,48 @@
       "url": "https://blog.naver.com/hyunzzhyungg/224470774538",
       "at": "2026-11-09",
       "quote": "반려견 : 동반 가능 (1팀당 1마리, 10kg 이하)"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "1984",
+   "name": "아빠가 만든 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.6,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/hukcc/223857623290",
+      "at": "2025-05-07",
+      "quote": "영월 아빠가 만든 캠핑장ㅣD1 반려견 가능 한적한 숲캠핑장."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=pIyXJaKKbJg",
+      "at": "2026-12-04T06:05:00+09:00",
+      "quote": "스 경량체어 캠핑장 : 영월 아빠가만든캠핑장(반려견동반 가능) 텐트 : 캔버스홀릭 오페라쉘터+타프어닝 해든이용품 : 쿠키유르 댕댕해먹&리드선패치 #폭우캠핑 #우중캠핑 #구독자이벤트 #닥터버들치약 #캔버스홀릭"
      }
     ]
    }

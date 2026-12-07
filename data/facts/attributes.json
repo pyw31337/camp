@@ -210,10 +210,10 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 104,
+    "campgrounds": 106,
     "by_grade": {
      "OPERATOR": 64,
-     "MENTION": 17,
+     "MENTION": 19,
      "VERIFIED": 24
     }
    }
@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 75,
+    "campgrounds": 76,
     "by_grade": {
      "OPERATOR": 48,
-     "MENTION": 3,
+     "MENTION": 4,
      "VERIFIED": 24
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4259,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2524,
+     "MENTION": 2535,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4190,
     "by_grade": {
-     "MENTION": 22485
+     "MENTION": 22490
     }
    }
   },
@@ -573,7 +573,7 @@
     "campgrounds": 4122,
     "by_grade": {
      "REFERENCE": 500,
-     "MENTION": 5848,
+     "MENTION": 5852,
      "OPERATOR": 895,
      "CONFIRMED": 6
     }
@@ -590,7 +590,7 @@
     "campgrounds": 4074,
     "by_grade": {
      "REFERENCE": 495,
-     "MENTION": 5944,
+     "MENTION": 5948,
      "OPERATOR": 852,
      "CONFIRMED": 3
     }
@@ -714,7 +714,7 @@
     "by_grade": {
      "CONFIRMED": 2585,
      "OPERATOR": 162,
-     "MENTION": 3,
+     "MENTION": 4,
      "VERIFIED": 24
     }
    }
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1089,
+    "campgrounds": 1091,
     "by_grade": {
      "CONFIRMED": 1082,
      "OPERATOR": 195,
-     "MENTION": 111,
+     "MENTION": 116,
      "VERIFIED": 34
     }
    }
@@ -767,10 +767,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1684,
+    "campgrounds": 1685,
     "by_grade": {
      "CONFIRMED": 1985,
-     "MENTION": 765,
+     "MENTION": 767,
      "OPERATOR": 869,
      "VERIFIED": 45
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-07T08:39:09.798Z"
+ "generated_at": "2026-12-07T22:32:25.026Z"
 }
