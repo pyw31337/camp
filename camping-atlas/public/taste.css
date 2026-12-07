@@ -1,0 +1,61 @@
+/* 렛츠 캠핑 — 내 취향 (taste.css)
+   A 포스터 톤(밝은 종이 · 잉크 · 초록 강조)을 그대로 쓴다. 박스 안 박스 없이 구분선과 여백으로 나눈다. */
+.ct-wrap { max-width: 1080px; margin: 0 auto; padding: clamp(84px, 11vw, 128px) var(--space-md) 80px; }
+.ct-head .ct-ey { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.ct-head h1 { margin: 8px 0 10px; font-size: clamp(30px, 4.6vw, 48px); font-weight: var(--title-w1); letter-spacing: -.04em; line-height: 1.14; color: var(--ink); }
+.ct-lead { max-width: 64ch; color: var(--ink-2); font-size: 15px; line-height: 1.7; }
+.ct-skel { display: flex; align-items: center; gap: 10px; padding: 40px 0; color: var(--ink-3); }
+
+.ct-prof { padding: 34px 0 26px; border-top: 1px solid var(--line); margin-top: 28px; }
+.ct-prof h2 { font-size: clamp(22px, 3vw, 32px); font-weight: 800; letter-spacing: -.035em; line-height: 1.3; color: var(--ink); }
+.ct-sub2 { color: var(--ink-3); font-size: 14px; margin-top: 8px; }
+.ct-sub2 b { color: var(--ink); }
+.ct-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.ct-kw { font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-tint); border-radius: 999px; padding: 6px 12px; }
+.ct-hint { margin-top: 14px; color: var(--part); font-size: 13.5px; font-weight: 600; }
+.ct-mut { color: var(--ink-3); font-size: 13px; }
+
+.ct-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px 44px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ct-col h3 { font-size: 12px; font-weight: 800; letter-spacing: .1em; color: var(--ink-3); margin-bottom: 10px; }
+.ct-bar { display: grid; grid-template-columns: 92px 1fr 40px; align-items: center; gap: 10px; padding: 3px 0; }
+.ct-bl { font-size: 13.5px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ct-bt { height: 7px; border-radius: 99px; background: var(--soft-2); overflow: hidden; }
+.ct-bt i { display: block; height: 100%; border-radius: 99px; background: var(--accent); }
+.ct-bv { font-size: 11.5px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+
+.ct-empty { padding: 30px 0 10px; border-top: 1px solid var(--line); margin-top: 26px; }
+.ct-empty h2 { font-size: clamp(21px, 2.8vw, 28px); font-weight: 800; letter-spacing: -.03em; }
+.ct-empty p { margin-top: 10px; max-width: 66ch; color: var(--ink-2); font-size: 15px; line-height: 1.75; }
+.ct-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+.ct-btn { display: inline-flex; align-items: center; height: 46px; padding: 0 22px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 14px; font-weight: 800; }
+.ct-btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+
+.ct-sec { padding-top: 34px; }
+.ct-sec-h h2, .ct-sec > h2 { font-size: clamp(19px, 2.4vw, 24px); font-weight: 800; letter-spacing: -.03em; }
+.ct-sec-h h2 small { color: var(--ink-3); font-size: 13px; font-weight: 600; margin-left: 6px; }
+.ct-sec-h p { color: var(--ink-3); font-size: 14px; margin-top: 6px; }
+.ct-list { margin-top: 16px; }
+.ct-row { display: grid; grid-template-columns: 108px 1fr auto; gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid var(--line); }
+.ct-row:first-child { border-top: 0; }
+.ct-thumb { display: block; width: 108px; height: 84px; border-radius: var(--r-s); overflow: hidden; background: var(--soft); }
+.ct-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ct-name { font-size: 16.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.ct-name:hover { color: var(--accent); }
+.ct-sub { color: var(--ink-3); font-size: 13px; margin-top: 3px; }
+.ct-whys { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ct-why { font-size: 11.5px; font-weight: 700; color: var(--accent); background: var(--accent-tint); border-radius: 999px; padding: 3px 9px; }
+.ct-acts { display: flex; align-items: center; gap: 8px; }
+.ct-acts .heart { width: 42px; height: 42px; }
+
+.ct-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.ct-chip { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 13.5px; font-weight: 700; color: var(--ink); background: var(--paper); }
+.ct-chip b { color: var(--ink-3); font-weight: 600; font-size: 12px; }
+
+@media (max-width: 720px) {
+  .ct-wrap { padding-top: 88px; }
+  .ct-grid2 { grid-template-columns: 1fr; gap: 18px; }
+  .ct-row { grid-template-columns: 84px 1fr; gap: 12px; }
+  .ct-thumb { width: 84px; height: 68px; }
+  .ct-acts { grid-column: 2; }
+  .ct-name { font-size: 15.5px; }
+}
