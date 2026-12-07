@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:00:35.216Z",
+ "generated_at": "2026-12-07T03:21:47.854Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 242,
  "items": [
@@ -6803,6 +6803,48 @@
       "url": "https://blogsailing.com/13940",
       "at": "2026-03-26",
       "quote": "반려견 동반 입장이 가능하며, 이 경우 목줄 착용…"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "101196",
+   "name": "도솔 캠핑 & 그릴",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.802,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping_intro",
+      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=101196",
+      "at": "2024-12-02T00:00:00+09:00",
+      "quote": "이용 시간은 3시간이며, 반려동물 동반 입장이 가능하다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ch3877/224347273168",
+      "at": "2026-07-15",
+      "quote": "천안 야외바베큐 추천 애견동반 가능한 도솔 캠핑&그릴 글램핑 후기."
      }
     ]
    }

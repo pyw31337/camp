@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:36:00.307Z",
+  "generated_at": "2026-12-07T03:21:17.520Z",
   "summary": {
     "total": 7821,
     "queued": 6645,
@@ -607,7 +607,7 @@
         "last_web_at": "2026-11-18T02:12:37.661Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:12:37.661Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -978,7 +978,7 @@
         "last_web_at": "2026-11-18T02:09:50.369Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:09:50.369Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -1137,7 +1137,7 @@
         "last_web_at": "2026-11-20T01:59:25.166Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:59:25.166Z",
-        "priority_score": 58
+        "priority_score": 59
       }
     },
     {
@@ -2414,57 +2414,6 @@
       }
     },
     {
-      "id": "102330",
-      "name": "(주)라플란드 체험 관광농원",
-      "sido": "강원",
-      "sigungu": "평창군",
-      "kind": "campground",
-      "priority": 164,
-      "gaps": [
-        "thumbnail",
-        "price",
-        "checkin",
-        "checkout",
-        "manner",
-        "operator",
-        "contact"
-      ],
-      "missing": [
-        "카드 대표 썸네일",
-        "1박 요금",
-        "입실",
-        "퇴실",
-        "매너타임",
-        "운영자 링크",
-        "연락처"
-      ],
-      "sources": [
-        "공식 고캠핑·TourAPI 사진",
-        "운영자 홈페이지 허용 OG/대표 이미지",
-        "검증된 후기 후보(내용 판정 후)",
-        "공공 표준·인허가 데이터",
-        "운영자 홈페이지·공지(robots 허용 경로)",
-        "TourAPI 공식 상세",
-        "운영자 홈페이지·예약 안내",
-        "지자체 공개 안내",
-        "이용자 제보 후 원문 확인"
-      ],
-      "current": {
-        "iq": 7,
-        "has_photo": false,
-        "has_card_photo": false,
-        "has_booking": false,
-        "has_homepage": false
-      },
-      "collection": {
-        "last_social_at": "2026-12-06T16:31:00+09:00",
-        "last_web_at": "2026-12-06T16:30:44.658Z",
-        "next_social_due": "2026-12-20T07:31:00.000Z",
-        "next_web_due": "2026-12-20T16:30:44.658Z",
-        "priority_score": 105
-      }
-    },
-    {
       "id": "loc-2966b27c",
       "name": "(주)에이치엠제이",
       "sido": "충북",
@@ -2509,7 +2458,7 @@
         "last_web_at": "2026-11-20T01:49:41.838Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:49:41.838Z",
-        "priority_score": 58
+        "priority_score": 59
       }
     },
     {
@@ -3121,7 +3070,7 @@
         "last_web_at": "2026-11-18T02:11:16.924Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:11:16.924Z",
-        "priority_score": 36
+        "priority_score": 37
       }
     },
     {
@@ -3931,7 +3880,7 @@
         "last_web_at": "2026-11-20T01:57:50.039Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:57:50.039Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -4132,7 +4081,7 @@
         "last_web_at": "2026-11-18T01:58:59.757Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T01:58:59.757Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -4180,7 +4129,7 @@
         "last_web_at": "2026-11-18T02:04:17.016Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:04:17.016Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -4327,7 +4276,7 @@
         "last_web_at": "2026-11-20T01:54:38.916Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:54:38.916Z",
-        "priority_score": 58
+        "priority_score": 59
       }
     },
     {
@@ -4579,7 +4528,7 @@
         "last_web_at": "2026-11-18T02:12:00.309Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:12:00.309Z",
-        "priority_score": 36
+        "priority_score": 37
       }
     },
     {
@@ -4885,7 +4834,7 @@
         "last_web_at": "2026-11-20T02:02:04.646Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T02:02:04.646Z",
-        "priority_score": 42
+        "priority_score": 43
       }
     },
     {
@@ -5440,7 +5389,7 @@
         "last_web_at": "2026-11-18T02:02:09.643Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:02:09.643Z",
-        "priority_score": 52
+        "priority_score": 53
       }
     },
     {
@@ -5590,7 +5539,7 @@
         "last_web_at": "2026-11-28T01:50:19.814Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-12T01:50:19.814Z",
-        "priority_score": 54
+        "priority_score": 55
       }
     },
     {
@@ -5794,7 +5743,7 @@
         "last_web_at": "2026-11-18T02:10:52.013Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:10:52.013Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -5845,7 +5794,7 @@
         "last_web_at": "2026-11-20T02:02:42.697Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T02:02:42.697Z",
-        "priority_score": 42
+        "priority_score": 43
       }
     },
     {
@@ -5998,7 +5947,7 @@
         "last_web_at": "2026-11-18T02:00:08.968Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:00:08.968Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -6400,7 +6349,7 @@
         "last_web_at": "2026-11-20T02:02:10.880Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:02:10.880Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -6604,7 +6553,7 @@
         "last_web_at": "2026-11-26T02:55:32.209Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:55:32.209Z",
-        "priority_score": 32
+        "priority_score": 33
       }
     },
     {
@@ -8890,7 +8839,7 @@
         "last_web_at": "2026-11-20T01:55:55.713Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:55:55.713Z",
-        "priority_score": 34
+        "priority_score": 35
       }
     },
     {
@@ -9031,7 +8980,7 @@
         "last_web_at": "2026-11-20T01:48:39.182Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:48:39.182Z",
-        "priority_score": 50
+        "priority_score": 51
       }
     },
     {
@@ -9316,7 +9265,7 @@
         "last_web_at": "2026-11-18T02:08:09.575Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:08:09.575Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -9730,7 +9679,7 @@
         "last_web_at": "2026-11-18T02:12:06.178Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:12:06.178Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -10513,7 +10462,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 3,
+        "iq": 5,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -13126,9 +13075,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:27:51.457Z",
+        "last_web_at": "2026-12-07T02:20:31.859Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:27:51.457Z",
+        "next_web_due": "2026-12-21T02:20:31.859Z",
         "priority_score": 52
       }
     },
@@ -14546,9 +14495,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-05T17:23:04.038Z",
+        "last_web_at": "2026-12-07T02:17:43.560Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-19T17:23:04.038Z",
+        "next_web_due": "2026-12-21T02:17:43.560Z",
         "priority_score": 32
       }
     },
@@ -15605,9 +15554,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-05T17:22:57.860Z",
+        "last_web_at": "2026-12-07T02:17:37.429Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-19T17:22:57.860Z",
+        "next_web_due": "2026-12-21T02:17:37.429Z",
         "priority_score": 42
       }
     },
@@ -15987,7 +15936,7 @@
         "last_web_at": "2026-11-20T01:48:32.854Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:48:32.854Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -16083,7 +16032,7 @@
         "last_web_at": "2026-11-18T02:06:10.014Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:06:10.014Z",
-        "priority_score": 59
+        "priority_score": 60
       }
     },
     {
@@ -19085,7 +19034,7 @@
         "last_web_at": "2026-11-20T01:58:47.335Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:58:47.335Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -19131,7 +19080,7 @@
         "last_web_at": "2026-11-28T01:56:45.557Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-12T01:56:45.557Z",
-        "priority_score": 54
+        "priority_score": 55
       }
     },
     {
@@ -19269,7 +19218,7 @@
         "last_web_at": "2026-11-20T01:54:14.054Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:54:14.054Z",
-        "priority_score": 58
+        "priority_score": 59
       }
     },
     {
@@ -20066,7 +20015,7 @@
         "last_web_at": "2026-11-18T01:58:10.776Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:58:10.776Z",
-        "priority_score": 52
+        "priority_score": 53
       }
     },
     {
@@ -20207,7 +20156,7 @@
         "last_web_at": "2026-11-20T02:00:35.985Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:00:35.985Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -20437,7 +20386,7 @@
         "last_web_at": "2026-11-20T01:59:57.266Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:59:57.266Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -22440,7 +22389,7 @@
         "last_web_at": "2026-11-28T01:53:39.602Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-12T01:53:39.602Z",
-        "priority_score": 30
+        "priority_score": 31
       }
     },
     {
@@ -22701,9 +22650,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:34:42.388Z",
+        "last_web_at": "2026-12-07T02:27:15.083Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:34:42.388Z",
+        "next_web_due": "2026-12-21T02:27:15.083Z",
         "priority_score": 34
       }
     },
@@ -22789,10 +22738,10 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-11-18T02:09:12.310Z",
+        "last_web_at": "2026-12-07T02:21:57.921Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-02T02:09:12.310Z",
-        "priority_score": 35
+        "next_web_due": "2026-12-21T02:21:57.921Z",
+        "priority_score": 26
       }
     },
     {
@@ -23150,7 +23099,7 @@
         "last_web_at": "2026-11-18T02:11:41.695Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:11:41.695Z",
-        "priority_score": 52
+        "priority_score": 53
       }
     },
     {
@@ -23596,7 +23545,7 @@
         "last_web_at": "2026-11-18T02:08:35.236Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:08:35.236Z",
-        "priority_score": 52
+        "priority_score": 53
       }
     },
     {
@@ -24136,7 +24085,7 @@
         "last_web_at": "2026-11-20T01:50:26.788Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:50:26.788Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -25119,7 +25068,7 @@
         "last_web_at": "2026-11-20T01:55:49.290Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:55:49.290Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -25163,7 +25112,7 @@
         "last_web_at": "2026-11-28T01:56:27.426Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-12T01:56:27.426Z",
-        "priority_score": 30
+        "priority_score": 31
       }
     },
     {
@@ -25823,7 +25772,7 @@
         "last_web_at": "2026-11-26T02:51:02.683Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:02.683Z",
-        "priority_score": 47
+        "priority_score": 48
       }
     },
     {
@@ -26137,7 +26086,7 @@
         "last_web_at": "2026-11-18T02:07:56.608Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:07:56.608Z",
-        "priority_score": 44
+        "priority_score": 45
       }
     },
     {
@@ -26404,7 +26353,7 @@
         "last_web_at": "2026-11-18T02:11:10.653Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:11:10.653Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -26712,7 +26661,7 @@
         "last_web_at": "2026-11-20T01:49:10.512Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:49:10.512Z",
-        "priority_score": 34
+        "priority_score": 35
       }
     },
     {
@@ -26932,7 +26881,7 @@
         "last_web_at": "2026-11-18T02:08:41.352Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:08:41.352Z",
-        "priority_score": 51
+        "priority_score": 52
       }
     },
     {
@@ -27108,7 +27057,7 @@
         "last_web_at": "2026-11-26T02:58:00.454Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:58:00.454Z",
-        "priority_score": 32
+        "priority_score": 33
       }
     },
     {
@@ -28751,7 +28700,7 @@
         "last_web_at": "2026-11-26T02:59:23.826Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:23.826Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -31860,7 +31809,7 @@
         "last_web_at": "2026-11-18T02:05:51.708Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:05:51.708Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -32727,7 +32676,7 @@
         "last_web_at": "2026-11-26T02:55:20.171Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:55:20.171Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -33186,7 +33135,7 @@
         "last_web_at": "2026-11-26T03:01:04.915Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:04.915Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -33732,7 +33681,7 @@
         "last_web_at": "2026-11-28T01:55:37.893Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-12T01:55:37.893Z",
-        "priority_score": 30
+        "priority_score": 31
       }
     },
     {
@@ -34410,7 +34359,7 @@
         "last_web_at": "2026-11-26T03:02:52.080Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:02:52.080Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -34494,7 +34443,7 @@
         "last_web_at": "2026-11-26T02:53:50.308Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-10T02:53:50.308Z",
-        "priority_score": 31
+        "priority_score": 32
       }
     },
     {
@@ -35349,7 +35298,7 @@
         "last_web_at": "2026-11-20T01:59:31.838Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-04T01:59:31.838Z",
-        "priority_score": 50
+        "priority_score": 51
       }
     },
     {
@@ -35517,7 +35466,7 @@
         "last_web_at": "2026-11-18T02:08:28.996Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:08:28.996Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -36225,7 +36174,7 @@
         "last_web_at": "2026-11-28T01:56:15.270Z",
         "next_social_due": "2026-12-11T01:56:00.000Z",
         "next_web_due": "2026-12-12T01:56:15.270Z",
-        "priority_score": 38
+        "priority_score": 39
       }
     },
     {
@@ -37563,7 +37512,7 @@
         "last_web_at": "2026-11-26T02:55:56.046Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:55:56.046Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -38658,7 +38607,7 @@
         "last_web_at": "2026-11-26T02:56:08.017Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:08.017Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -38745,7 +38694,7 @@
         "last_web_at": "2026-11-18T02:03:26.601Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:03:26.601Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -39621,7 +39570,7 @@
         "last_web_at": "2026-11-26T02:56:14.079Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:14.079Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -39912,7 +39861,7 @@
         "last_web_at": "2026-11-26T02:52:02.363Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:02.363Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -40323,7 +40272,7 @@
         "last_web_at": "2026-11-26T02:52:56.373Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:56.373Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -40698,10 +40647,10 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-11-30T00:16:57.523Z",
+        "last_web_at": "2026-12-07T02:23:24.443Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-14T00:16:57.523Z",
-        "priority_score": 30
+        "next_web_due": "2026-12-21T02:23:24.443Z",
+        "priority_score": 26
       }
     },
     {
@@ -41184,7 +41133,7 @@
         "last_web_at": "2026-11-20T01:48:51.699Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:48:51.699Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -41394,7 +41343,7 @@
         "last_web_at": "2026-11-18T02:03:39.055Z",
         "next_social_due": "2026-12-16T15:18:00.000Z",
         "next_web_due": "2026-12-02T02:03:39.055Z",
-        "priority_score": 33
+        "priority_score": 34
       }
     },
     {
@@ -41691,7 +41640,7 @@
         "last_web_at": "2026-11-26T02:58:42.213Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:58:42.213Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -42111,7 +42060,7 @@
         "last_web_at": "2026-11-18T02:05:13.865Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:05:13.865Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -42810,7 +42759,7 @@
         "last_web_at": "2026-11-18T02:05:01.120Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:05:01.120Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -44067,7 +44016,7 @@
         "last_web_at": "2026-11-20T02:01:26.652Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:01:26.652Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -44107,7 +44056,7 @@
         "last_web_at": "2026-11-26T02:52:32.259Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:32.259Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -44347,7 +44296,7 @@
         "last_web_at": "2026-11-18T02:01:06.200Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:01:06.200Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -46323,7 +46272,7 @@
         "last_web_at": "2026-11-20T01:59:13.004Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:59:13.004Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -46440,10 +46389,10 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-11-30T00:15:57.156Z",
+        "last_web_at": "2026-12-07T02:22:28.277Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-14T00:15:57.156Z",
-        "priority_score": 22
+        "next_web_due": "2026-12-21T02:22:28.277Z",
+        "priority_score": 18
       }
     },
     {
@@ -47840,7 +47789,7 @@
         "last_web_at": "2026-11-20T01:51:05.132Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:51:05.132Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -47880,7 +47829,7 @@
         "last_web_at": "2026-11-26T02:59:17.879Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:17.879Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -48280,7 +48229,7 @@
         "last_web_at": "2026-11-18T02:12:31.470Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:12:31.470Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -48360,7 +48309,7 @@
         "last_web_at": "2026-11-26T03:00:05.351Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:00:05.351Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -48757,7 +48706,7 @@
         "last_web_at": "2026-11-26T03:02:10.253Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:02:10.253Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -48877,7 +48826,7 @@
         "last_web_at": "2026-11-26T02:52:20.092Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:20.092Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -48917,7 +48866,7 @@
         "last_web_at": "2026-11-26T03:00:47.538Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:00:47.538Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -49157,7 +49106,7 @@
         "last_web_at": "2026-11-26T03:02:28.285Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:02:28.285Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -49274,7 +49223,7 @@
         "last_web_at": "2026-11-18T01:59:43.730Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:59:43.730Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -49394,7 +49343,7 @@
         "last_web_at": "2026-11-26T02:51:08.641Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:08.641Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -49434,7 +49383,7 @@
         "last_web_at": "2026-11-26T02:50:20.923Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:20.923Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -49554,7 +49503,7 @@
         "last_web_at": "2026-11-18T02:10:21.136Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:10:21.136Z",
-        "priority_score": 44
+        "priority_score": 45
       }
     },
     {
@@ -49988,7 +49937,7 @@
         "last_web_at": "2026-11-26T03:01:10.844Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:10.844Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -51062,7 +51011,7 @@
         "last_web_at": "2026-11-26T02:52:44.411Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:44.411Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -51619,7 +51568,7 @@
         "last_web_at": "2026-11-26T02:51:14.527Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:14.527Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -53244,7 +53193,7 @@
         "last_web_at": "2026-11-26T03:01:16.760Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:16.760Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -53684,7 +53633,7 @@
         "last_web_at": "2026-11-26T03:01:45.937Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:45.937Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -54198,7 +54147,7 @@
         "last_web_at": "2026-11-20T02:01:32.980Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:01:32.980Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -54318,7 +54267,7 @@
         "last_web_at": "2026-11-26T02:56:55.881Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:55.881Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -54441,7 +54390,7 @@
         "last_web_at": "2026-11-20T01:55:16.786Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:55:16.786Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -55041,7 +54990,7 @@
         "last_web_at": "2026-11-26T03:01:28.208Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:28.208Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -55121,7 +55070,7 @@
         "last_web_at": "2026-11-18T01:57:58.380Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:57:58.380Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -55555,7 +55504,7 @@
         "last_web_at": "2026-11-26T02:50:44.852Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:44.852Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -55903,7 +55852,7 @@
         "last_web_at": "2026-11-26T02:57:48.760Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:57:48.760Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -55983,7 +55932,7 @@
         "last_web_at": "2026-11-26T02:57:19.252Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:57:19.252Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -56291,7 +56240,7 @@
         "last_web_at": "2026-11-18T02:05:45.576Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": "2026-12-02T02:05:45.576Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -56805,7 +56754,7 @@
         "last_web_at": "2026-11-18T02:02:41.447Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:02:41.447Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -57076,7 +57025,7 @@
         "last_web_at": "2026-11-20T01:57:24.278Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:57:24.278Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -57159,7 +57108,7 @@
         "last_web_at": "2026-11-18T02:07:19.184Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:07:19.184Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -57399,7 +57348,7 @@
         "last_web_at": "2026-11-18T02:04:10.916Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:04:10.916Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -57836,7 +57785,7 @@
         "last_web_at": "2026-11-18T02:06:28.687Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:06:28.687Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -58076,7 +58025,7 @@
         "last_web_at": "2026-11-26T02:52:50.426Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:50.426Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -58793,7 +58742,7 @@
         "last_web_at": "2026-11-26T03:00:11.601Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:00:11.601Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -59787,7 +59736,7 @@
         "last_web_at": "2026-11-26T02:51:56.462Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:56.462Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -59984,7 +59933,7 @@
         "last_web_at": "2026-11-26T02:59:35.648Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:35.648Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -61692,7 +61641,7 @@
         "last_web_at": "2026-11-20T01:58:28.078Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:58:28.078Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -62083,7 +62032,7 @@
         "last_web_at": "2026-11-26T02:50:03.116Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:03.116Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -62563,7 +62512,7 @@
         "last_web_at": "2026-11-26T02:58:48.052Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:58:48.052Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -63166,7 +63115,7 @@
         "last_web_at": "2026-11-26T02:50:56.757Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:56.757Z",
-        "priority_score": 40
+        "priority_score": 41
       }
     },
     {
@@ -63192,7 +63141,7 @@
         "TourAPI 공식 상세"
       ],
       "current": {
-        "iq": 33,
+        "iq": 32,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
@@ -63360,7 +63309,7 @@
         "last_web_at": "2026-11-18T02:01:57.038Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:01:57.038Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -63800,9 +63749,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-04T08:00:57.947Z",
+        "last_web_at": "2026-12-07T02:21:39.476Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-18T08:00:57.947Z",
+        "next_web_due": "2026-12-21T02:21:39.476Z",
         "priority_score": 26
       }
     },
@@ -63923,7 +63872,7 @@
         "last_web_at": "2026-11-28T01:53:46.228Z",
         "next_social_due": "2026-12-19T01:05:00.000Z",
         "next_web_due": "2026-12-12T01:53:46.228Z",
-        "priority_score": 12
+        "priority_score": 13
       }
     },
     {
@@ -64936,7 +64885,7 @@
         "last_web_at": "2026-11-26T03:03:28.753Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:28.753Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -64976,7 +64925,7 @@
         "last_web_at": "2026-11-26T02:53:38.265Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:53:38.265Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -65056,7 +65005,7 @@
         "last_web_at": "2026-11-26T02:52:08.309Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:08.309Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -65139,7 +65088,7 @@
         "last_web_at": "2026-11-26T02:49:57.156Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:57.156Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -69234,7 +69183,7 @@
         "last_web_at": "2026-11-18T02:00:46.801Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:00:46.801Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -70780,7 +70729,7 @@
         "last_web_at": "2026-11-20T02:01:14.090Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:01:14.090Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -70818,7 +70767,7 @@
         "last_web_at": "2026-11-26T02:49:32.639Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:32.639Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -71040,9 +70989,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:30:26.400Z",
+        "last_web_at": "2026-12-07T02:23:05.561Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:30:26.400Z",
+        "next_web_due": "2026-12-21T02:23:05.561Z",
         "priority_score": 18
       }
     },
@@ -71195,7 +71144,7 @@
         "last_web_at": "2026-11-20T01:58:09.131Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:58:09.131Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -71309,7 +71258,7 @@
         "last_web_at": "2026-11-26T02:53:20.445Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:53:20.445Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -72326,7 +72275,7 @@
         "last_web_at": "2026-11-20T01:56:52.633Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:56:52.633Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -72516,7 +72465,7 @@
         "last_web_at": "2026-11-20T01:51:42.910Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:51:42.910Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -72589,7 +72538,7 @@
         "last_web_at": "2026-11-20T02:03:20.865Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:03:20.865Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -72665,7 +72614,7 @@
         "last_web_at": "2026-11-26T03:03:34.697Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:34.697Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -74264,7 +74213,7 @@
         "TourAPI 공식 상세"
       ],
       "current": {
-        "iq": 38,
+        "iq": 37,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -74272,9 +74221,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T02:11:00+09:00",
-        "last_web_at": "2026-12-06T00:27:00.946Z",
+        "last_web_at": "2026-12-07T02:19:42.372Z",
         "next_social_due": "2026-12-20T17:11:00.000Z",
-        "next_web_due": "2026-12-20T00:27:00.946Z",
+        "next_web_due": "2026-12-21T02:19:42.372Z",
         "priority_score": 8
       }
     },
@@ -74728,7 +74677,7 @@
         "last_web_at": "2026-11-26T03:02:46.279Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:02:46.279Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -74880,7 +74829,7 @@
         "last_web_at": "2026-11-20T01:50:45.933Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:50:45.933Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -75184,7 +75133,7 @@
         "last_web_at": "2026-11-26T02:55:38.208Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:55:38.208Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -75298,7 +75247,7 @@
         "last_web_at": "2026-11-26T03:02:34.247Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:02:34.247Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -75336,7 +75285,7 @@
         "last_web_at": "2026-11-18T02:06:35.302Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:06:35.302Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -76537,9 +76486,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:26:35.639Z",
+        "last_web_at": "2026-12-07T02:19:17.379Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:26:35.639Z",
+        "next_web_due": "2026-12-21T02:19:17.379Z",
         "priority_score": 8
       }
     },
@@ -76578,7 +76527,7 @@
         "last_web_at": "2026-11-26T03:03:46.705Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:46.705Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -76955,7 +76904,7 @@
         "last_web_at": "2026-11-26T03:00:29.746Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:00:29.746Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -77031,7 +76980,7 @@
         "last_web_at": "2026-11-26T02:54:37.910Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:54:37.910Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -77522,7 +77471,7 @@
         "last_web_at": "2026-11-18T02:07:44.262Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:07:44.262Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -77560,7 +77509,7 @@
         "last_web_at": "2026-11-26T02:56:37.914Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:37.914Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -77823,7 +77772,7 @@
         "last_web_at": "2026-11-26T03:03:04.641Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:04.641Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -78919,7 +78868,7 @@
         "last_web_at": "2026-11-20T01:59:19.136Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:59:19.136Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -78995,7 +78944,7 @@
         "last_web_at": "2026-11-26T02:51:26.643Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:26.643Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -80243,7 +80192,7 @@
         "last_web_at": "2026-11-26T02:50:26.948Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:26.948Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -80357,7 +80306,7 @@
         "last_web_at": "2026-11-18T01:58:47.482Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:58:47.482Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -81970,7 +81919,7 @@
         "last_web_at": "2026-11-26T02:54:25.894Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:54:25.894Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -82008,7 +81957,7 @@
         "last_web_at": "2026-11-26T02:56:50.077Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:50.077Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -82160,7 +82109,7 @@
         "last_web_at": "2026-11-18T01:59:31.112Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:59:31.112Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -82198,7 +82147,7 @@
         "last_web_at": "2026-11-20T01:53:04.939Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:53:04.939Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -82274,7 +82223,7 @@
         "last_web_at": "2026-11-26T02:50:33.043Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:33.043Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -82613,7 +82562,7 @@
         "last_web_at": "2026-11-20T01:57:05.132Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:57:05.132Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -83545,7 +83494,7 @@
         "last_web_at": "2026-11-26T02:54:19.903Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:54:19.903Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -83583,7 +83532,7 @@
         "last_web_at": "2026-11-20T01:52:33.304Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:52:33.304Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -84106,7 +84055,7 @@
         "last_web_at": "2026-11-26T03:03:10.709Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:10.709Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -84144,7 +84093,7 @@
         "last_web_at": "2026-11-26T02:52:14.198Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:52:14.198Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -84638,7 +84587,7 @@
         "last_web_at": "2026-11-20T02:00:16.929Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T02:00:16.929Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -85091,7 +85040,7 @@
         "last_web_at": "2026-11-26T03:01:40.095Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:40.095Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -85129,7 +85078,7 @@
         "last_web_at": "2026-11-20T01:56:58.915Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:56:58.915Z",
-        "priority_score": 27
+        "priority_score": 28
       }
     },
     {
@@ -85506,7 +85455,7 @@
         "last_web_at": "2026-11-26T02:59:11.911Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:11.911Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -85769,7 +85718,7 @@
         "last_web_at": "2026-11-18T01:58:53.688Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:58:53.688Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -85959,7 +85908,7 @@
         "last_web_at": "2026-11-28T02:01:15.842Z",
         "next_social_due": "2026-12-11T01:56:00.000Z",
         "next_web_due": "2026-12-12T02:01:15.842Z",
-        "priority_score": 38
+        "priority_score": 39
       }
     },
     {
@@ -86900,7 +86849,7 @@
         "last_web_at": "2026-11-26T02:59:29.699Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:29.699Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -87277,7 +87226,7 @@
         "last_web_at": "2026-11-26T02:50:09.098Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:09.098Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -89279,7 +89228,7 @@
         "last_web_at": "2026-11-26T02:56:20.081Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:20.081Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -90553,7 +90502,7 @@
         "last_web_at": "2026-11-26T02:56:43.888Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:43.888Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -91000,7 +90949,7 @@
         "last_web_at": "2026-11-26T02:49:50.773Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:50.773Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -91418,7 +91367,7 @@
         "last_web_at": "2026-11-20T01:52:08.260Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:52:08.260Z",
-        "priority_score": 43
+        "priority_score": 44
       }
     },
     {
@@ -91570,7 +91519,7 @@
         "last_web_at": "2026-11-26T03:03:22.652Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:03:22.652Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -92932,7 +92881,7 @@
         "last_web_at": "2026-11-26T02:56:31.884Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:31.884Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -93309,7 +93258,7 @@
         "last_web_at": "2026-11-18T02:11:29.448Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T02:11:29.448Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -95524,7 +95473,7 @@
         "last_web_at": "2026-11-26T02:48:50.961Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:48:50.961Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -96281,7 +96230,7 @@
         "last_web_at": "2026-11-18T01:59:49.928Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:59:49.928Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -97026,7 +96975,7 @@
         "last_web_at": "2026-11-26T02:49:38.659Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:38.659Z",
-        "priority_score": 24
+        "priority_score": 25
       }
     },
     {
@@ -97356,7 +97305,7 @@
         "last_web_at": "2026-11-18T01:58:41.374Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-02T01:58:41.374Z",
-        "priority_score": 28
+        "priority_score": 29
       }
     },
     {
@@ -98355,7 +98304,7 @@
         "last_web_at": "2026-11-20T01:58:21.703Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:58:21.703Z",
-        "priority_score": 35
+        "priority_score": 36
       }
     },
     {
@@ -100200,9 +100149,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:27:07.216Z",
+        "last_web_at": "2026-12-07T02:19:48.645Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:27:07.216Z",
+        "next_web_due": "2026-12-21T02:19:48.645Z",
         "priority_score": 0
       }
     },
@@ -100665,7 +100614,7 @@
         "last_web_at": "2026-11-26T02:51:38.632Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:51:38.632Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -100797,7 +100746,7 @@
         "last_web_at": "2026-11-26T02:54:31.912Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:54:31.912Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -102084,7 +102033,7 @@
         "last_web_at": "2026-11-26T02:56:25.944Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:56:25.944Z",
-        "priority_score": 32
+        "priority_score": 33
       }
     },
     {
@@ -102282,7 +102231,7 @@
         "last_web_at": "2026-11-26T02:49:44.789Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:44.789Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -102315,7 +102264,7 @@
         "last_web_at": "2026-11-20T01:58:34.649Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:58:34.649Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -103005,9 +102954,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T00:50:00+09:00",
-        "last_web_at": "2026-12-06T00:27:19.823Z",
+        "last_web_at": "2026-12-07T02:20:01.081Z",
         "next_social_due": "2026-12-20T15:50:00.000Z",
-        "next_web_due": "2026-12-20T00:27:19.823Z",
+        "next_web_due": "2026-12-21T02:20:01.081Z",
         "priority_score": 0
       }
     },
@@ -104889,7 +104838,7 @@
         "last_web_at": "2026-11-20T01:49:16.699Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:49:16.699Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -104922,7 +104871,7 @@
         "last_web_at": "2026-11-20T01:49:54.362Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:49:54.362Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -105219,7 +105168,7 @@
         "last_web_at": "2026-11-26T02:53:26.282Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:53:26.282Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -106176,7 +106125,7 @@
         "last_web_at": "2026-11-26T02:53:02.426Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:53:02.426Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -116505,7 +116454,7 @@
         "last_web_at": "2026-11-26T02:50:50.807Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:50:50.807Z",
-        "priority_score": 32
+        "priority_score": 33
       }
     },
     {
@@ -117000,7 +116949,7 @@
         "last_web_at": "2026-11-26T02:49:14.788Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:49:14.788Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -120993,7 +120942,7 @@
         "last_web_at": "2026-11-20T01:50:39.427Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:50:39.427Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -121455,7 +121404,7 @@
         "last_web_at": "2026-11-26T02:59:05.870Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:59:05.870Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -121488,7 +121437,7 @@
         "last_web_at": "2026-11-26T03:00:41.515Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:00:41.515Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -124722,7 +124671,7 @@
         "last_web_at": "2026-11-26T02:58:06.341Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:58:06.341Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -124755,7 +124704,7 @@
         "last_web_at": "2026-11-26T03:01:58.229Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T03:01:58.229Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -126270,9 +126219,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-07T02:11:00+09:00",
-        "last_web_at": "2026-12-06T00:27:38.994Z",
+        "last_web_at": "2026-12-07T02:20:19.672Z",
         "next_social_due": "2026-12-20T17:11:00.000Z",
-        "next_web_due": "2026-12-20T00:27:38.994Z",
+        "next_web_due": "2026-12-21T02:20:19.672Z",
         "priority_score": 0
       }
     },
@@ -127494,7 +127443,7 @@
         "last_web_at": "2026-11-26T02:54:13.991Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:54:13.991Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -128253,7 +128202,7 @@
         "last_web_at": "2026-11-20T01:54:32.853Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:54:32.853Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -128715,7 +128664,7 @@
         "last_web_at": "2026-11-20T01:53:42.817Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-04T01:53:42.817Z",
-        "priority_score": 19
+        "priority_score": 20
       }
     },
     {
@@ -128913,7 +128862,7 @@
         "last_web_at": "2026-11-26T02:58:18.534Z",
         "next_social_due": "2026-12-10T01:50:00.000Z",
         "next_web_due": "2026-12-10T02:58:18.534Z",
-        "priority_score": 16
+        "priority_score": 17
       }
     },
     {
@@ -207914,7 +207863,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 5,
+        "iq": 6,
         "has_photo": false,
         "has_card_photo": false,
         "has_booking": false,
@@ -263558,7 +263507,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 13,
+        "iq": 15,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -276663,7 +276612,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 8,
+        "iq": 9,
         "has_photo": false,
         "has_card_photo": false,
         "has_booking": false,
@@ -284815,7 +284764,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 17,
+        "iq": 18,
         "has_photo": false,
         "has_card_photo": false,
         "has_booking": false,
@@ -287429,7 +287378,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 9,
+        "iq": 13,
         "has_photo": false,
         "has_card_photo": false,
         "has_booking": false,
@@ -291175,7 +291124,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 20,
+        "iq": 21,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
