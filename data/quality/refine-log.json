@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T03:21:26.415Z",
+ "generated_at": "2026-12-07T05:11:10.574Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 331,
+ "dropped": 330,
  "recoded": 214,
  "scoped": 963,
  "items": [
@@ -4423,16 +4423,6 @@
    "quote": "방문 전 확인할...독채, 놀이터, 샤워실 반려동물 동반 불가 보증금 방마다 2만원 입실·퇴실 시간 캠핏에서 확인 흡연 주차장 옆 …",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "rf-14xm2hg",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://koreatravel-guide.tistory.com/106",
-   "quote": "동절기 12~3월 영업 안 함&middot;카라반&middot;광한루원 연계&middot;남원 추어탕&middot;반려견 불가&middot;방문 전 체크리스트&middot;FAQ",
-   "action": "drop",
-   "why": "홍보·목록 제목(규칙 아님)"
   },
   {
    "cid": "rf-xuijdf",
