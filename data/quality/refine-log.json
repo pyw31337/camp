@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T23:37:36.175Z",
+ "generated_at": "2026-12-07T01:05:00.561Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 328,
+ "dropped": 331,
  "recoded": 211,
- "scoped": 959,
+ "scoped": 963,
  "items": [
   {
    "cid": "7360",
@@ -54,6 +54,16 @@
    "src": "review_search",
    "url": "https://blog.naver.com/magarini/224484522740",
    "quote": "반려견 동반 불가 예약은...30,000원 개별 화장실 추가 10,000원 한편, 조용한 캠핑장을 표…",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "102392",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/bradleyguy/224501139990",
+   "quote": "안내: 매너타임 22:00~07:00, 전 구역 금연, 반려동물 동반 불가 오시는 길: 내비게이션에서 대성리968을 검색하면 편리하며, 네이버 내비게이션 외에 T맵과 카카오내비도 이용할 수 있습니다.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -4217,6 +4227,16 @@
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
+   "cid": "park-41430-00012-1uj25",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/travelnews/224506046725",
+   "quote": "운반용 카트 이용 반려동물 동반 금지, 시각장애인 보조견 예외 대중교통 수도권 전철 1호선 의왕역에서 도보·버스·택시 연계 주변 관광지 왕송호수공원, 의왕레일바이크, 조류생태과학관, 철도박물관 레일바이크 거리 약 4.3km 추천 일정 호수 산책→캠핑…",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "park-41220-00067-101pu",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4360,6 +4380,16 @@
    "quote": "입실 :오후 1시부터 퇴실: 다음날 오전 11시까지 10kg 이하 애견 동반 가능 매너 타임: 오후 10시 30 ~오전 06...",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "osm-w682668137",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/camfit/224501627590",
+   "quote": "방문 전 확인할...독채, 놀이터, 샤워실 반려동물 동반 불가 보증금 방마다 2만원 입실·퇴실 시간 캠핏에서 확인 흡연 주차장 옆 …",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "rf-14xm2hg",
