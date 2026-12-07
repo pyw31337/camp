@@ -618,9 +618,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 212,
+    "campgrounds": 213,
     "by_grade": {
-     "MENTION": 208,
+     "MENTION": 209,
      "OPERATOR": 37
     }
    }
@@ -1811,9 +1811,9 @@
    "review_label": "아이들 놀기 좋음",
    "pref": "‘아이들 놀기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 832,
+    "campgrounds": 830,
     "by_grade": {
-     "MENTION": 832
+     "MENTION": 830
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-07T02:37:38.079Z"
+ "generated_at": "2026-12-07T02:52:47.921Z"
 }
