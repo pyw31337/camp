@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T02:52:47.921Z",
+ "generated_at": "2026-12-07T03:00:19.058Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 331,
- "recoded": 211,
+ "recoded": 214,
  "scoped": 963,
  "items": [
   {
@@ -443,6 +443,39 @@
    "quote": "C D 사이트는 애견 동반가능 사이트로서 애견캠퍼도 이용할수 있는 캠핑장 입니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "3330",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=JKwxJl85b3k",
+   "quote": "- 피플앤독힐링캠프 1편 충남 예산에 있는 애견 캠핑장 피플앤독힐링캠프(느티캠핑장) 폐교가 캠핑장으로 변신한 이 곳은 중소형견과 대형견 사이트를 분리해서 양쪽 모두 만족도가 높은 곳이에요. 각각 사이트에",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "3330",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=uFCEIVfbtrE",
+   "quote": "맘껏 뛰어 놀아라｜애견캠핑｜애견동반｜캠핑장추천｜애견캠핑장｜애견전용캠핑장｜노르디스크이든｜감성캠핑｜캠핑브이로그｜충청도캠핑장｜노견｜피플앤독힐링캠핑장｜커플캠핑｜잔디캠핑장｜소형견｜말티즈 반",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "3330",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=R_xWriVk2I0",
+   "quote": "캠핑장 | 소형견캠핑장 | 애견전용캠핑장 | 애견캠핑 | 캠핑장추천 | 애견캠핑장 | 감성캠핑 | 캠핑장 | 잔디캠핑장 #피플앤독힐링캠핑장 #애견전용캠핑장 #캠핑 #캠핑장추천 우디 사랑해주셔서 감사합니다.",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "3436",

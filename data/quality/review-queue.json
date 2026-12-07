@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T02:53:09.360Z",
+ "generated_at": "2026-12-07T03:00:35.216Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 238,
+ "count": 242,
  "items": [
   {
    "cid": "2179",
@@ -7186,6 +7186,90 @@
    }
   },
   {
+   "cid": "3369",
+   "name": "하얀여울",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/nice_2hyun/224325536703",
+      "at": "2026-06-24",
+      "quote": "애견 동반 가능"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=xbtyyE2ySZ8",
+      "at": "2026-12-07T11:36:00+09:00",
+      "quote": "영월 하얀여울캠핑장 영월 하얀여울캠핑장 #애견캠핑"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "3459",
+   "name": "해솔길캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/goggulma/224319063140",
+      "at": "2026-06-17",
+      "quote": "😂 해솔길캠핑장 경기도 안산시 단원구 연목이길 11-1 해솔길캠핑장 입실 13:00 퇴실 11:00 매너타임 22:00 애견동반 가능 캠핑장 전자레인지, …"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=IzoXEkpGAzA",
+      "at": "2026-12-07T11:36:00+09:00",
+      "quote": "어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 혼자서 우중 캠핑 하고 왔어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 #캠핑 #우중캠핑 #campin"
+     }
+    ]
+   }
+  },
+  {
    "cid": "648",
    "name": "늘푸른 체험학교",
    "attr": "PET_POLICY",
@@ -7718,6 +7802,48 @@
    }
   },
   {
+   "cid": "3333",
+   "name": "물가솔솔캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.643,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ertyuj25/224440842054",
+      "at": "2026-10-14",
+      "quote": "대전 근교 영동 물한계곡 캠핑장 후기 추천 반려동물 동반가능 [물가솔솔캠핑장]."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=PnLHIdnAKD0",
+      "at": "2026-12-07T11:36:00+09:00",
+      "quote": "UB] 계곡캠핑/내린천/홍천군/물가솔솔캠핑장/반려견동반차박/레이차박/솔로캠핑 안녕하세요 (수지.바라.지나.) 수바지 입니다 7월말 폭염과 열대야를 피해 떠난 캠핑, 그러나… 한여름에 난로를…. 너무 추워서"
+     }
+    ]
+   }
+  },
+  {
    "cid": "434",
    "name": "그린스톤오토캠핑장&펜션",
    "attr": "PET_POLICY",
@@ -8007,6 +8133,48 @@
       "url": "https://www.youtube.com/watch?v=rnO9uE9kDcM",
       "at": "2026-12-05T11:54:00+09:00",
       "quote": "천천히 친해졌던 진돗개 미소 드디어 함께 첫 애견동반 캠핑을 다녀왔습니다 늘 혼자였던 솔로캠핑과는 또 다른 긴장과 준비 그리고 예상치 못한 변수들까지… 하지만 미소가 함께라 든든했던 시간이었습니다 근처 사격"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "3352",
+   "name": "하늘아래첫동네캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.61,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=DKwrA0oA-VA",
+      "at": "2026-12-07",
+      "quote": "2 김천 하늘아래 첫동네 캠핑장 소개합니다. 반려견 동반 가능 캠핑장입니다. 뷰좋은 산책로와 넓은 수영장, 물놀이 가능한 계곡, 트램폴린, 널찍한 사이트크기를 자랑하는 캠핑장입니다. 캠핑장주소: 경북 김천시"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=DKwrA0oA-VA",
+      "at": "2026-12-07T11:36:00+09:00",
+      "quote": "2 김천 하늘아래 첫동네 캠핑장 소개합니다. 반려견 동반 가능 캠핑장입니다. 뷰좋은 산책로와 넓은 수영장, 물놀이 가능한 계곡, 트램폴린, 널찍한 사이트크기를 자랑하는 캠핑장입니다. 캠핑장주소: 경북 김천시"
      }
     ]
    }
