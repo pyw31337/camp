@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:30:27.971Z",
+  "generated_at": "2026-12-07T03:14:49.335Z",
   "count": 3131,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "한국관광공사 고캠핑",
       "url": "https://www.data.go.kr/data/15101933/openapi.do",
       "tier": "A",
-      "fetched_at": "2026-12-07T09:13:00+09:00"
+      "fetched_at": "2026-12-07T10:57:00+09:00"
     },
     {
       "id": "pilot-condition-facts",
@@ -21,35 +21,35 @@
       "name": "행정안전부 공중화장실정보 · OpenStreetMap",
       "url": "https://file.localdata.go.kr/file/public_restroom_info/info",
       "tier": "A",
-      "fetched_at": "2026-12-07T09:17:00+09:00"
+      "fetched_at": "2026-12-07T11:01:00+09:00"
     },
     {
       "id": "tour-fees",
       "name": "한국관광공사 TourAPI 소개정보(안내 요금 문구)",
       "url": "https://www.data.go.kr/data/15101578/openapi.do",
       "tier": "B",
-      "fetched_at": "2026-12-07T10:27:00+09:00"
+      "fetched_at": "2026-12-07T12:12:00+09:00"
     },
     {
       "id": "seoul-yeyak",
       "name": "서울시 공공서비스예약 정보(접수 상태)",
       "url": "https://data.seoul.go.kr/dataList/OA-20497/S/1/datasetView.do",
       "tier": "A",
-      "fetched_at": "2026-12-07T01:29:20.867Z"
+      "fetched_at": "2026-12-07T03:13:57.393Z"
     },
     {
       "id": "nearby",
       "name": "주변 정보: 한국관광공사 TourAPI · OpenStreetMap(ODbL) · 도로공사/졸음쉼터",
       "url": "https://www.openstreetmap.org/copyright",
       "tier": "B",
-      "fetched_at": "2026-12-07T10:27:00+09:00"
+      "fetched_at": "2026-12-07T12:11:00+09:00"
     },
     {
       "id": "calendar",
       "name": "렛츠 캠핑 예약 규칙 레지스트리",
       "url": "https://github.com/pyw31337/camp/blob/main/pipeline/registry/booking-rules.json",
       "tier": "B",
-      "fetched_at": "2026-12-07T00:13:46.446Z"
+      "fetched_at": "2026-12-07T01:57:15.952Z"
     }
   ],
   "providers": [
@@ -672,14 +672,14 @@
     "with_no_tags": 2343,
     "with_notices": 205
   },
-  "updated_at": "2026-12-07T02:58:13.268Z",
+  "updated_at": "2026-12-07T03:17:03.274Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-07T02:58:13.899Z",
-    "campgrounds": 239,
-    "w": 77,
-    "pk": 67,
-    "fire": 68,
-    "cc": 27,
+    "generated_at": "2026-12-07T03:17:03.991Z",
+    "campgrounds": 211,
+    "w": 63,
+    "pk": 65,
+    "fire": 58,
+    "cc": 21,
     "conflicts": 2,
     "stale": 0,
     "shared_host": 96,
@@ -687,9 +687,9 @@
     "sites_read": 1189
   },
   "spec_sheet": {
-    "generated_at": "2026-12-07T02:58:14.287Z",
-    "campgrounds_with_spec": 4653,
-    "roundup_reviews_skipped": 16061,
+    "generated_at": "2026-12-07T03:17:04.357Z",
+    "campgrounds_with_spec": 3216,
+    "roundup_reviews_skipped": 9121,
     "fields": {
       "CHECKIN_TIME": {
         "official": 897,
@@ -736,8 +736,8 @@
         "mention": 845
       },
       "POWER_W": {
-        "official": 594,
-        "mention": 454
+        "official": 520,
+        "mention": 298
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -786,21 +786,21 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-07T02:58:41.757Z",
-    "campgrounds": 5702,
-    "with_pros": 5095,
-    "with_cons": 1700,
-    "reviews": 124659,
-    "sanity_dropped": 1739
+    "generated_at": "2026-12-07T03:17:30.191Z",
+    "campgrounds": 3982,
+    "with_pros": 3515,
+    "with_cons": 1040,
+    "reviews": 77005,
+    "sanity_dropped": 1229
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-07T02:58:45.985Z",
-    "campgrounds": 7756,
-    "details": 7756
+    "generated_at": "2026-12-07T03:17:35.504Z",
+    "campgrounds": 6413,
+    "details": 6405
   },
   "profiles": {
-    "generated_at": "2026-12-07T02:58:52.284Z",
-    "total": 7821,
+    "generated_at": "2026-12-07T03:17:42.263Z",
+    "total": 6483,
     "fields": {
       "TYPE": {
         "any": 2337,
@@ -827,8 +827,8 @@
         "facts": 282
       },
       "POWER": {
-        "any": 711,
-        "facts": 370
+        "any": 515,
+        "facts": 307
       },
       "PARKING": {
         "any": 2217,
@@ -913,7 +913,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-07T03:00:18.382Z",
+    "measured_at": "2026-12-07T03:21:14.241Z",
     "total": 7821,
     "goal": 2500,
     "fields": {
@@ -942,11 +942,11 @@
         "confirmed": 1008
       },
       "parking": {
-        "any": 2231,
-        "confirmed": 2217
+        "any": 2236,
+        "confirmed": 2223
       },
       "power_w": {
-        "any": 983,
+        "any": 984,
         "confirmed": 602
       },
       "site_types": {
