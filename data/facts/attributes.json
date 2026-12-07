@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 74,
+    "campgrounds": 75,
     "by_grade": {
      "OPERATOR": 48,
-     "MENTION": 2,
+     "MENTION": 3,
      "VERIFIED": 24
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4256,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2480,
+     "MENTION": 2513,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4176,
     "by_grade": {
-     "MENTION": 22348
+     "MENTION": 22358
     }
    }
   },
@@ -573,7 +573,7 @@
     "campgrounds": 4115,
     "by_grade": {
      "REFERENCE": 500,
-     "MENTION": 5819,
+     "MENTION": 5823,
      "OPERATOR": 895,
      "CONFIRMED": 6
     }
@@ -590,7 +590,7 @@
     "campgrounds": 4066,
     "by_grade": {
      "REFERENCE": 495,
-     "MENTION": 5911,
+     "MENTION": 5920,
      "OPERATOR": 852,
      "CONFIRMED": 3
     }
@@ -632,10 +632,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3107,
+    "campgrounds": 3106,
     "by_grade": {
      "REFERENCE": 513,
-     "MENTION": 4270,
+     "MENTION": 4271,
      "CONFIRMED": 8,
      "OPERATOR": 162
     }
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1086,
+    "campgrounds": 1089,
     "by_grade": {
      "CONFIRMED": 1082,
      "OPERATOR": 195,
-     "MENTION": 104,
+     "MENTION": 111,
      "VERIFIED": 34
     }
    }
@@ -770,7 +770,7 @@
     "campgrounds": 1684,
     "by_grade": {
      "CONFIRMED": 1985,
-     "MENTION": 760,
+     "MENTION": 764,
      "OPERATOR": 869,
      "VERIFIED": 45
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-07T02:52:47.921Z"
+ "generated_at": "2026-12-07T03:00:19.058Z"
 }
