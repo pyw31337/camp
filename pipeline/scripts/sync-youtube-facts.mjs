@@ -22,6 +22,7 @@ const PINS_PATH = join(ROOT, "pipeline/registry/curated-pins.json");
 const argVal = (prefix) => process.argv.find((a) => a.startsWith(prefix))?.slice(prefix.length) ?? null;
 const LIMIT = Number(argVal("--limit=") ?? process.env.YT_FACT_MAX ?? 150);
 const ONLY_CAMP = argVal("--camp=");
+const REGISTRY_ONLY = process.argv.includes("--registry-only") || process.env.YT_FACT_REG_ONLY === "1";
 const GAP_MS = Number(process.env.YT_FACT_GAP_MS ?? 800);
 const YT_KEY = process.env.YOUTUBE_API_KEY || "";
 const STATUS_PATH = join(ROOT, "pipeline/registry/collection-status.json");
@@ -201,8 +202,10 @@ async function main() {
   }
 
   let updatedCamps = 0;
-  for (const [cid, facts] of campUpdates.entries()) {
-    if (applyFactsToCampFile(cid, facts)) updatedCamps++;
+  if (!REGISTRY_ONLY) {
+    for (const [cid, facts] of campUpdates.entries()) {
+      if (applyFactsToCampFile(cid, facts)) updatedCamps++;
+    }
   }
 
   reg.updated_at = checkedAt;

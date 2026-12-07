@@ -213,3 +213,23 @@ export function fireRow(it) {
   const byShare = share.every((x) => x != null) ? LABEL[[3, 2, 1, 0].find((i) => share[i] >= 10) ?? 0] : null;
   return { name, idx: Math.round(idx), grade: byShare ?? fireGrade(idx), at: it.analdate ?? null };
 }
+
+/** 날짜 키(`YYYY-MM-DD`) 객체에서 `today` 이상만 남긴다. */
+export function filterFutureDays(byDay, today) {
+  return Object.fromEntries(Object.entries(byDay ?? {}).filter(([d]) => d >= today));
+}
+
+/** 중기예보 API가 일시 실패했을 때 직전 유효 날짜(오늘 이후)만 보존한다. */
+export function preserveMidForecast(prevMid, today) {
+  if (!prevMid) return null;
+  const trim = (table) =>
+    Object.fromEntries(
+      Object.entries(table ?? {})
+        .map(([code, days]) => [code, filterFutureDays(days, today)])
+        .filter(([, days]) => Object.keys(days).length > 0),
+    );
+  const land = trim(prevMid.land);
+  const ta = trim(prevMid.ta);
+  if (!Object.keys(land).length) return null;
+  return { ...prevMid, land, ta, stale: true };
+}

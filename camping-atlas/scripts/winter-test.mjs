@@ -46,10 +46,17 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
     await page.waitForSelector(".d-bdgs", { timeout: 20000 });
     const t = await page.$eval(".d-bdgs", (e) => e.textContent);
     if (!/난방 글램핑/.test(t)) fails.push(`${tag} 상세(${hid}): 난방 글램핑 배지 없음`);
-    // 주간 날씨 칸 주말 강조(.fc-day.we) 확인
+    // 주간 날씨 칸 주말 강조(.fc-day.we) 확인 — 예보에 토·일 날짜가 포함된 경우에만 검증
     await page.waitForSelector(".fc-day", { timeout: 20000 }).catch(() => null);
+    const hasWeekendDay = await page.$$eval(".fc-day[data-fc-date]", (days) =>
+      days.some((el) => {
+        const d = el.getAttribute("data-fc-date");
+        const w = d ? new Date(`${d}T12:00:00+09:00`).getUTCDay() : -1;
+        return w === 0 || w === 6;
+      }),
+    ).catch(() => false);
     const weDayCount = await page.$$eval(".fc-day.we", (days) => days.length).catch(() => 0);
-    if (!weDayCount) fails.push(`${tag} 상세(${hid}): 주간 날씨 주말 강조(.fc-day.we) 없음`);
+    if (hasWeekendDay && !weDayCount) fails.push(`${tag} 상세(${hid}): 주간 날씨 주말 강조(.fc-day.we) 없음`);
     if (shots) await page.screenshot({ path: `${shots}/winter-detail-${tag}.png` });
   }
   if (errs.length) fails.push(`${tag} pageerror: ${errs.slice(0, 3).join(" | ")}`);

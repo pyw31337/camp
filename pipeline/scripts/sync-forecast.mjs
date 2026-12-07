@@ -8,7 +8,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchDataGoKr } from "../lib/datagokr.mjs";
 import { landslideBySgg, landslideFor } from "../lib/trip-extras.mjs";
-import { airBySido, apiProblem, itemsOf, midTmFc, shortBase, sidoKey, summarizeAir, summarizeMid, summarizeShort, summarizeTide, isoDay, upcomingWeekend } from "../lib/conditions.mjs";
+import { airBySido, apiProblem, filterFutureDays, itemsOf, midTmFc, preserveMidForecast, shortBase, sidoKey, summarizeAir, summarizeMid, summarizeShort, summarizeTide, isoDay, upcomingWeekend } from "../lib/conditions.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const outDir = join(root, "camping-atlas/public/conditions");
@@ -161,14 +161,16 @@ for (const [id, m] of camps) {
   const ls = landslide ? landslideFor(landslide, m.sido, m.sigungu) : null;
   if (ls) landOut[id] = [ls.level, new Date(ls.at).toISOString()];
 }
+const preservedMid = mid ? null : preserveMidForecast(prev?.mid, today);
+if (preservedMid) status.mid = `${status.mid ?? "FALLBACK"} (직전 중기 유지)`;
 const out = {
   generated_at: new Date(now).toISOString(), today, status, calls,
   sources: {
     short: "기상청 단기예보(공공데이터포털 15084084)", mid: "기상청 중기예보(15059468)", warn: "기상청 기상특보(15000415)", landslide: "산림청 산사태예측정보(15074800)", tide: "국립해양조사원 조석예보 고·저조(15156018)",
     air: "한국환경공단 에어코리아 대기오염정보(15073861)", sun: "일출·일몰·달: 화면에서 천문 계산(근사, ±2분)",
   },
-  short: short ?? (prev?.short ? { ...prev.short, grids: Object.fromEntries(Object.entries(prev.short.grids ?? {}).map(([g, d]) => [g, Object.fromEntries(Object.entries(d).filter(([x]) => x >= today))])), stale: true } : null),
-  mid: mid ?? null,
+  short: short ?? (prev?.short ? { ...prev.short, grids: Object.fromEntries(Object.entries(prev.short.grids ?? {}).map(([g, d]) => [g, filterFutureDays(d, today)])), stale: true } : null),
+  mid: mid ?? preservedMid,
   warn: warn?.text ? { text: warn.text.slice(0, 4000), at: warn.at } : null,
   air: airOut,
   landslide: landslide ? landOut : null,
