@@ -50,18 +50,23 @@ const supabaseUrl = process.env.SUPABASE_URL || "https://zgnetdxqzsnmzdvoxzbw.su
 const supabaseAnonKey = process.env.SUPABASE_ANON_KEY || process.env.SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "";
 
 // 원본(HTML·CSS·JS)은 design/renewal 하나만 관리하며, 여기서는 경로별 산출물만 만든다.
-const [renewalIndex, shellCss, renewalCss, renewalApp] = await Promise.all([
+const [renewalIndex, shellCss, renewalCss, renewalApp, tasteCss, tasteJs] = await Promise.all([
   readFile(`${root}design/renewal/index.html`, "utf8"),
   readFile(`${root}design/renewal/shell.css`, "utf8"),
   readFile(`${root}design/renewal/style.css`, "utf8"),
   readFile(`${root}design/renewal/app.js`, "utf8"),
+  // 내 취향 화면(찜한 캠핑장 분석·추천) — app.js 라우터가 window.CampTaste 를 부른다
+  readFile(`${root}design/renewal/taste.css`, "utf8"),
+  readFile(`${root}design/renewal/taste.js`, "utf8"),
 ]);
 // Pages CDN/PWA가 이전 CSS·JS를 계속 잡고 있어 루트에 구 UI가 남는 일을 막는다.
 // 내용이 바뀔 때만 URL이 바뀌므로 캐시 효율도 유지한다.
-const shellVersion = createHash("sha256").update(shellCss).update(renewalCss).update(renewalApp).digest("hex").slice(0, 12);
+const shellVersion = createHash("sha256").update(shellCss).update(renewalCss).update(renewalApp).update(tasteCss).update(tasteJs).digest("hex").slice(0, 12);
 const versionedShell = (html) => html
   .replace('href="./shell.css"', `href="./shell.css?v=${shellVersion}"`)
   .replace('href="./style.css"', `href="./style.css?v=${shellVersion}"`)
+  .replace('href="./taste.css"', `href="./taste.css?v=${shellVersion}"`)
+  .replace('src="./taste.js"', `src="./taste.js?v=${shellVersion}"`)
   .replace('src="./app.js"', `src="./app.js?v=${shellVersion}"`);
 
 // 1. 루트 메인 화면(https://pyw31337.github.io/camp/): 어떤 리다이렉트도 없이 즉시 열리는 메인 앱 셸
@@ -77,6 +82,8 @@ await writeFile(`${rootOut}index.html`, rootIndex);
 await writeFile(`${rootOut}style.css`, rootCss);
 await writeFile(`${rootOut}shell.css`, shellCss);
 await writeFile(`${rootOut}app.js`, renewalApp);
+await writeFile(`${rootOut}taste.css`, tasteCss);
+await writeFile(`${rootOut}taste.js`, tasteJs);
 
 // 1-1. 공통 틀(헤더·푸터·하단 탭)을 앱 밖 쪽(/log/)에도 그대로 넣는다. 원본은 design/renewal/index.html의 shell:* 표시 사이 하나뿐.
 const shellPart = (name) => {

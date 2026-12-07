@@ -11245,7 +11245,7 @@ async function render() {
   TIPS.clear(); $("#pop").hidden = true;
   const h = curHash();
   const v = $("#view");
-  const name = h.startsWith("#/place/") ? "detail" : h.startsWith("#/map") ? "map" : h.startsWith("#/saves-log") ? "saves-log" : h.startsWith("#/compare") ? "compare" : h.startsWith("#/saved") ? "saved" : h.startsWith("#/themes") ? "themes" : h.startsWith("#/region/") ? "region" : h.startsWith("#/theme/") ? "theme" : h.startsWith("#/list") ? "list" : "home";
+  const name = h.startsWith("#/place/") ? "detail" : h.startsWith("#/map") ? "map" : h.startsWith("#/saves-log") ? "saves-log" : h.startsWith("#/compare") ? "compare" : h.startsWith("#/saved") ? "saved" : h.startsWith("#/taste") ? "taste" : h.startsWith("#/themes") ? "themes" : h.startsWith("#/region/") ? "region" : h.startsWith("#/theme/") ? "theme" : h.startsWith("#/list") ? "list" : "home";
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === (name === "detail" || name === "list" ? "home" : name === "theme" ? "themes" : name)));
   document.body.dataset.view = name;
   if (name === "home") { v.innerHTML = homeView(); bindHome(); }
@@ -11263,6 +11263,8 @@ async function render() {
   // 찜 목록은 이 기기 찜으로 바로 그리고, 서버(공용 찜)를 읽어 달라졌을 때만 다시 그린다(서버가 느려도 기다리지 않음).
   else if (name === "saved") { v.innerHTML = await savedView(); bindSaved(); loadSharedSaves().then((ok) => { if (ok === "changed" && curHash().startsWith("#/saved")) route(); }); }
   else if (name === "compare") { v.innerHTML = await compareView(); bindCompare(); }
+  // 내 취향 — 찜한 캠핑장으로 취향을 읽고 맞춤 추천 (taste.js 가 그림)
+  else if (name === "taste") { v.innerHTML = window.CampTaste ? window.CampTaste.view() : `<div class="loading"></div>`; window.CampTaste?.bind(v); }
   else if (name === "list") { v.innerHTML = listView(); bindList(); }
   else { v.innerHTML = mapView(); bindMap(); }
   initDraggableRails(v);
@@ -11288,7 +11290,7 @@ async function route() {
 }
 addEventListener("popstate", route);
 // 앱 안 링크(같은 APP_BASE의 화면 경로)는 새로고침 없이 pushState로 연다. 새 탭·수정 키·다른 페이지(/log/ 등)는 브라우저에 맡긴다.
-const APP_ROUTE = /^(?:$|\?|list(?:[/?]|$)|map\/?$|themes\/?$|theme\/|region\/|compare\/?$|saved\/?$|saves-log\/?$|place\/)/;
+const APP_ROUTE = /^(?:$|\?|list(?:[/?]|$)|map\/?$|themes\/?$|theme\/|region\/|compare\/?$|saved\/?$|saves-log\/?$|taste\/?$|place\/)/;
 document.addEventListener("click", (e) => {
   if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest?.("a[href]");

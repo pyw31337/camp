@@ -26,6 +26,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
     <link rel="stylesheet" href="./shell.css" />
     <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./taste.css" />
+    <!-- 렛츠 통합 계정 (로그인·마이페이지·좋아요·최근 본·알림·다크모드) -->
+    <script src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3"></script>
 <!-- brand:brand-2026-12-07 -->
 <link rel="icon" href="/camp/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="/camp/favicon-16.png">
@@ -170,6 +173,7 @@
           <a href="./themes" data-nav="themes">테마</a>
           <a href="./compare" data-nav="compare">비교</a>
           <a href="./saved" data-nav="saved">찜 <b class="nav-count" data-saved-count hidden>0</b></a>
+          <a href="./taste" data-nav="taste">취향</a>
         </nav>
       </div>
     </header>
@@ -195,6 +199,7 @@
       <a href="./themes" data-nav="themes"><svg><use href="#i-themes"/></svg><span>테마</span></a>
       <a href="./compare" data-nav="compare"><svg><use href="#i-compare"/></svg><span>비교</span></a>
       <a href="./saved" data-nav="saved"><svg><use href="#i-heart"/></svg><span>찜</span><b class="nav-count" data-saved-count hidden>0</b></a>
+      <a href="./taste" data-nav="taste"><svg><use href="#i-spark"/></svg><span>취향</span></a>
     </nav>
     <!-- /shell:tabbar -->
 
@@ -202,6 +207,7 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="./taste.js" defer></script>
     <script type="module" src="./app.js"></script>
   </body>
 </html>
