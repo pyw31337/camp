@@ -38,8 +38,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko">
-      <head><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></head>
+    <html lang="ko" data-lets-app="camp">
+      <head><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+        {/* 렛츠 통합 계정·활동 SDK — 로그인·마이페이지·최근 본·좋아요·댓글·알림·다크모드 */}
+        <script src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso2" />
+      </head>
       <body className="antialiased">{children}</body>
     </html>
   );
