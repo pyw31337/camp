@@ -181,6 +181,7 @@ if (jobs.length) {
 const mergedManifest = mergeManifest(prev, desired, results, {
   now: startedAt,
   preserveUnseen: true,
+  preserveReplaced: !ALLOW_SHRINK,
   refreshedImageListIds: [...refreshedImageListIds],
 });
 const manifest = limitManifestPerCamp(mergedManifest, STORED_CAP);

@@ -12,13 +12,23 @@ test("고정 사진(pin)은 카드 대체 사진과 목록에 그대로 반영�
   assert.match(src, /Object\.entries\(pins\)/, "고정 사진은 대체 사진 수집 대상에서 빠져도 원장에 남아야 한다");
   for (const [id, p] of Object.entries(pins)) {
     if (!p.pin) continue;
-    assert.equal(fb[id]?.t, p.pin.t, `${id} card-fallback`);
     const c = camps.find((x) => String(x.id) === id);
-    if (c && !c.img && !c.ph) assert.equal(c.pt?.t, p.pin.t, `${id} campgrounds.pt`);
+    if (c && (c.img || c.ph)) {
+      assert.equal(c.img || c.ph, p.pin.t, `${id} campgrounds.img`);
+    } else {
+      assert.equal(fb[id]?.t, p.pin.t, `${id} card-fallback`);
+      if (c) assert.equal(c.pt?.t, p.pin.t, `${id} campgrounds.pt`);
+    }
   }
 });
 test("제외(reject)한 사진은 다시 고르지 않는다", () => {
-  for (const [id, p] of Object.entries(pins)) for (const r of p.reject ?? []) assert.notEqual(fb[id]?.t, r);
+  for (const [id, p] of Object.entries(pins)) {
+    const c = camps.find((x) => String(x.id) === id);
+    for (const r of p.reject ?? []) {
+      assert.notEqual(fb[id]?.t, r);
+      if (c) assert.notEqual(c.img, r);
+    }
+  }
   assert.match(src, /card-photo-pins\.json/);
   assert.match(src, /rejected\.has/);
 });
