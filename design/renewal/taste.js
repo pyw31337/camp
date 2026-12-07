@@ -277,15 +277,49 @@
     });
   }
 
+  /** 렛츠 통합 계정 SDK — 취향 화면을 열 때만 받는다 (첫 화면·레일 동작에 손대지 않게) */
+  function ensureSdk() {
+    if (window.LetsAuth) return Promise.resolve(window.LetsAuth);
+    if (sdkPromise) return sdkPromise;
+    sdkPromise = new Promise((res) => {
+      const s = document.createElement("script");
+      s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3";
+      s.defer = true;
+      s.onload = () => res(window.LetsAuth || null);
+      s.onerror = () => res(null);
+      document.head.appendChild(s);
+      setTimeout(() => res(window.LetsAuth || null), 6000);
+    });
+    return sdkPromise;
+  }
+  let sdkPromise = null;
+
+  /** 이 기기의 찜을 계정 좋아요로 올린다 (로그인했을 때만, 한 번에 60곳까지) */
+  async function syncSavedToAccount(A) {
+    if (!A || !A.token) return;
+    const ids = savedIds().filter((id) => A.value(id) !== 1).slice(0, 60);
+    for (const id of ids) {
+      const c = S.byId.get(id);
+      await A.setReaction(id, 1, {
+        title: c ? c.name : "캠핑장",
+        subtitle: c ? `${c.sido || ""} ${c.sigungu || ""}`.trim() : "",
+        target_url: location.origin + location.pathname + "#/place/" + id,
+        image_url: (c && c.img) || "",
+      }).catch(() => null);
+    }
+  }
+
   function bind(root) {
     render();
-    // 로그인·좋아요가 늦게 도착하면(다른 기기에서 찜한 곳) 한 번 더 그린다
-    const A = window.LetsAuth;
-    if (A && !A.__campTasteOn) {
-      A.__campTasteOn = true;
-      A.on("reactions", () => { if (location.hash.startsWith("#/taste")) render(); });
-      A.on("auth", () => { if (location.hash.startsWith("#/taste")) render(); });
-    }
+    ensureSdk().then((A) => {
+      if (!A || !location.hash.startsWith("#/taste")) return;
+      if (!A.__campTasteOn) {
+        A.__campTasteOn = true;
+        A.on("reactions", () => { if (location.hash.startsWith("#/taste")) render(); });
+        A.on("auth", () => { if (location.hash.startsWith("#/taste")) { render(); } });
+      }
+      A.init().then(() => syncSavedToAccount(A)).then(() => { if (location.hash.startsWith("#/taste")) render(); }).catch(() => {});
+    });
     // 찜을 누르면 취향·추천을 다시 계산 (앱이 저장한 뒤에 읽는다)
     if (window.__campTasteBound) return;
     window.__campTasteBound = true;
