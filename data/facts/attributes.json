@@ -2273,9 +2273,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "편의점이 가까워야 하나요?",
    "coverage": {
-    "campgrounds": 7704,
+    "campgrounds": 7767,
     "by_grade": {
-     "CONFIRMED": 7704
+     "CONFIRMED": 7767
     }
    }
   },
@@ -2289,9 +2289,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "아이 동반·밤에 상비약을 살 곳이 필요하나요?",
    "coverage": {
-    "campgrounds": 7703,
+    "campgrounds": 7766,
     "by_grade": {
-     "CONFIRMED": 7703
+     "CONFIRMED": 7766
     }
    }
   },
@@ -2305,9 +2305,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "현지에서 장을 볼 건가요?",
    "coverage": {
-    "campgrounds": 7706,
+    "campgrounds": 7769,
     "by_grade": {
-     "CONFIRMED": 7706
+     "CONFIRMED": 7769
     }
    }
   },
@@ -2321,9 +2321,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "고기를 현지에서 살 건가요?",
    "coverage": {
-    "campgrounds": 7703,
+    "campgrounds": 7766,
     "by_grade": {
-     "CONFIRMED": 7703
+     "CONFIRMED": 7766
     }
    }
   },
@@ -2336,9 +2336,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 7702,
+    "campgrounds": 7765,
     "by_grade": {
-     "CONFIRMED": 7702
+     "CONFIRMED": 7765
     }
    }
   },
@@ -2351,9 +2351,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 7694,
+    "campgrounds": 7757,
     "by_grade": {
-     "CONFIRMED": 7694
+     "CONFIRMED": 7757
     }
    }
   },
@@ -2367,9 +2367,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "반려견과 가나요(비상시 동물병원)?",
    "coverage": {
-    "campgrounds": 7556,
+    "campgrounds": 7619,
     "by_grade": {
-     "CONFIRMED": 7556
+     "CONFIRMED": 7619
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-08T00:52:01.564Z"
+ "generated_at": "2026-12-08T05:59:59.936Z"
 }
