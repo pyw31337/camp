@@ -2292,7 +2292,7 @@ scrollbar-width: none;
 .layout-links a, .source-list a { padding: 10px; }
 .gallery-head { display: none; }
 .finder-go { grid-column: 1 / -1; } /* 날짜·조건 두 칸 아래 한 줄(2026-10-19 조건 칸 추가) */
-  .tabbar { grid-template-columns: repeat(5, 1fr); }
+  .tabbar { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
 .filter-zone { margin-bottom: 24px; }
 .filter-zone-head, .filter-zone .type-filter, .filter-zone .fee-filter { padding-left: 12px; padding-right: 12px; }
 .operator-grid { grid-template-columns: 1fr; }
