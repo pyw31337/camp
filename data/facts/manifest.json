@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T07:41:54.849Z",
+ "generated_at": "2026-12-08T09:09:21.450Z",
  "campgrounds": 7821,
- "facts": 310839,
+ "facts": 310840,
  "row": "{cid, attr, value, grade, src, url?, at?, quote?, text?, n?, period?, label?, num?, count?} — src=gocamping에서 url·at이 없으면 campgrounds.ndjson의 gc_url·gc_at",
  "files": {
   "campgrounds.ndjson": 7821,
@@ -11,7 +11,7 @@
   "fire.ndjson": 14223,
   "vehicle.ndjson": 6463,
   "pet.ndjson": 7118,
-  "price.ndjson": 31876,
+  "price.ndjson": 31877,
   "fee.ndjson": 1136,
   "time.ndjson": 20332,
   "policy.ndjson": 1547,
@@ -35,7 +35,7 @@
   "review_search": 69290,
   "gocamping_intro": 793,
   "localdata": 73954,
-  "booking_engine": 3158,
+  "booking_engine": 3159,
   "kakao_local": 3952,
   "naver_local": 3449,
   "operator_homepage": 4646,
@@ -54,7 +54,7 @@
   "CONFIRMED": 211919,
   "MENTION": 79213,
   "REFERENCE": 2025,
-  "OPERATOR": 17293,
+  "OPERATOR": 17294,
   "VERIFIED": 389
  },
  "sources": {
