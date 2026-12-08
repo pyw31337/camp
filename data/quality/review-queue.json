@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T07:10:35.997Z",
+ "generated_at": "2026-12-08T07:42:18.593Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 242,
+ "count": 246,
  "items": [
   {
    "cid": "2179",
@@ -6899,6 +6899,55 @@
    }
   },
   {
+   "cid": "7029",
+   "name": "용인반딧불캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.99,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3007029",
+      "at": "2026-10-20T01:02:52.266Z",
+      "quote": "반려동물 출입 불가능"
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.786,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/happy_nanaland/224424839580",
+      "at": "2026-09-28",
+      "quote": "캠핑장은 #용인반딧불캠핑장 입니다 장점 화장실, 개수대 너무너무 깨끗 단체캠가능 반려견가능 (대형견..."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=ol7oW34qPY0",
+      "at": "2026-12-08",
+      "quote": "딧불캠핑장 #신혼부부일상 #용인반딧불캠핑장 #애견동반캠핑장 ep.09 캠핑으로 그리는 100일차 신혼부부 일상 브이로그 이번 목적지는 #용인반딧불캠핑장 🏕 저의 솔직한 후기는요.... 자리 배치가 선착순인"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100816",
    "name": "트리팜 관광농원",
    "attr": "PET_POLICY",
@@ -7277,6 +7326,48 @@
    }
   },
   {
+   "cid": "7057",
+   "name": "지리산 벚꽃 카라반 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/dbfladl1229/224376468036",
+      "at": "2026-08-12",
+      "quote": "넓어서 물놀이하기 좋은데, 애견동반도 가능해요 (숙소문의) 벚꽃시즌 아니더라도 힐링 가득하실 수 있을 거예요 ☺️ 지리산벚꽃카라반캠핑장 홈페이지 사진 지리산벚꽃카라반캠핑장 경상남도 하동군 화개면 화개로 946-8 다음날 날씨가 엄청 맑아서 계곡에서 …"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=uRmijNUeEe0",
+      "at": "2026-12-08T16:18:00+09:00",
+      "quote": "----------------------- #애견캠핑#감성캠핑#힐링영상#커플캠핑#부부캠핑#캠핑브이로그#오토캠핑#초보캠핑#가을캠핑#캠핑쿡#캠핑요리#캠핑먹방#커크햄#스프링바6#하동캠핑장#지리산캠핑장#경남캠핑장#"
+     }
+    ]
+   }
+  },
+  {
    "cid": "648",
    "name": "늘푸른 체험학교",
    "attr": "PET_POLICY",
@@ -7349,6 +7440,55 @@
       "url": "https://www.youtube.com/watch?v=L760--Drji4",
       "at": "2026-12-04",
       "quote": "고 짐은 전동차로 옮겨야해요. 입실은 14시 퇴실은11시 입니다~ 그럼 다들 메리 크리스마스~ 행복한 하루 되세요🎅🏻🎄❤️ 듀랑고R2 경남캠핑장 추천 동계캠핑 김해캠핑장 김해 신어산 자연숲 캠핑장 캠핑"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "7029",
+   "name": "용인반딧불캠핑장",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "12:00",
+    "confidence": 0.96,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1609&res_dt=20261212",
+      "at": "2026-12-08",
+      "quote": ""
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ja_yeonhee/224485061383",
+      "at": "2026-11-20",
+      "quote": "양평에 가족끼리 혹은 단체캠핑으로 가기 좋은 반딧불캠핑장 소개해드릴게요 빙문일 26.11.06(금) ~ 26.11.08일) 입실/퇴실 시간 14:00 - 12:00 사이트 …"
+     }
+    ]
+   },
+   "rival": {
+    "value": "11:00",
+    "confidence": 0.725,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/jihun11393/224462913561",
+      "at": "2026-11-03",
+      "quote": "지금도 충분한데 작년엔 얼마나 더 예뻤을지 감도 안 와요 평창반딧불캠핑장 사이트부터 보시면 이렇게 구성되어 있는데 전 저기 주황색 스톤존 3번에 자리...공용 냉장고도 4개로 넉넉 전자레인지도 있습니당 입실 14:00 퇴실 11:00 평창애견동반캠핑…"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=ol7oW34qPY0",
+      "at": "2026-12-08",
+      "quote": "이젠 필수!!❄️) 여기 캠핑장을 12시에 퇴실인데 대부분 11시면 모두 퇴실을 하기때문에 체크인 시간이 2시여도 미리 와서 자리를 찜해놓으시는게 좋은 것 같아요!! 저희의 오늘 캠핑 메뉴는 👩🏻‍🍳"
      }
     ]
    }
@@ -8182,6 +8322,48 @@
       "url": "https://www.youtube.com/watch?v=DKwrA0oA-VA",
       "at": "2026-12-07T11:36:00+09:00",
       "quote": "2 김천 하늘아래 첫동네 캠핑장 소개합니다. 반려견 동반 가능 캠핑장입니다. 뷰좋은 산책로와 넓은 수영장, 물놀이 가능한 계곡, 트램폴린, 널찍한 사이트크기를 자랑하는 캠핑장입니다. 캠핑장주소: 경북 김천시"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "6795",
+   "name": "목사골야영장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.61,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/bomm_b/224357462097",
+      "at": "2026-07-25",
+      "quote": "광주근교 캠핑장 추천 곡성 목사골 캠핑장 어린이동반 가능 키즈존 애견동반 가능."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=RrD-ZbkZUbQ",
+      "at": "2026-12-08T16:18:00+09:00",
+      "quote": "ping 차박 셀토스 차박 heavyrain 애견동반캠핑 korea camping raincamping thunder 미니멀캠핑"
      }
     ]
    }

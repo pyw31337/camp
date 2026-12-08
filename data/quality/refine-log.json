@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T07:10:17.425Z",
+ "generated_at": "2026-12-08T07:41:54.849Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 331,
+ "dropped": 333,
  "recoded": 215,
  "scoped": 967,
  "items": [
@@ -96,6 +96,26 @@
    "src": "operator_homepage",
    "url": "http://xn--oi2bp5sdra72k93co0mw7f.kr/",
    "quote": "– 반려동물 동반 불가 객실에 반려동물을 동반하는 행위",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "6975",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=wopMsZl1muk",
+   "quote": "양림 오토캠핑장 1.코ㅇㅇ예방수칙 지키기 2.애견동반불가 3.화로대&스토브 모닥불 불가 (불멍불가) 다만, 숯사용은 조리시에만 가능 4.취사장,화장실,샤워장 깔끔 5.자리가 남아있을시 현장결재 가능 6.관리",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "6975",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=wopMsZl1muk",
+   "quote": "양림 오토캠핑장 1.코ㅇㅇ예방수칙 지키기 2.애견동반불가 3.화로대&스토브 모닥불 불가 (불멍불가) 다만, 숯사용은 조리시에만 가능 4.취사장,화장실,샤워장 깔끔 5.자리가 남아있을시 현장결재 가능 6.관리",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },

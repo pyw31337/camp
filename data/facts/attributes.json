@@ -210,10 +210,10 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 106,
+    "campgrounds": 107,
     "by_grade": {
      "OPERATOR": 64,
-     "MENTION": 19,
+     "MENTION": 20,
      "VERIFIED": 24
     }
    }
@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 76,
+    "campgrounds": 77,
     "by_grade": {
      "OPERATOR": 48,
-     "MENTION": 4,
+     "MENTION": 5,
      "VERIFIED": 24
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4259,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2535,
+     "MENTION": 2549,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4191,
+    "campgrounds": 4193,
     "by_grade": {
-     "MENTION": 22491
+     "MENTION": 22500
     }
    }
   },
@@ -570,10 +570,10 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4123,
+    "campgrounds": 4124,
     "by_grade": {
      "REFERENCE": 500,
-     "MENTION": 5854,
+     "MENTION": 5856,
      "OPERATOR": 895,
      "CONFIRMED": 6
     }
@@ -587,10 +587,10 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4075,
+    "campgrounds": 4076,
     "by_grade": {
      "REFERENCE": 495,
-     "MENTION": 5950,
+     "MENTION": 5956,
      "OPERATOR": 852,
      "CONFIRMED": 3
     }
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1091,
+    "campgrounds": 1092,
     "by_grade": {
      "CONFIRMED": 1082,
      "OPERATOR": 195,
-     "MENTION": 116,
+     "MENTION": 125,
      "VERIFIED": 34
     }
    }
@@ -767,10 +767,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1685,
+    "campgrounds": 1686,
     "by_grade": {
      "CONFIRMED": 1985,
-     "MENTION": 767,
+     "MENTION": 771,
      "OPERATOR": 869,
      "VERIFIED": 45
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-08T07:10:17.425Z"
+ "generated_at": "2026-12-08T07:41:54.849Z"
 }
