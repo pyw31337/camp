@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T09:09:45.486Z",
+ "generated_at": "2026-12-08T11:32:12.535Z",
  "date": "2026-12-08",
  "totals": {
   "campgrounds": 7821,
-  "facts": 309873,
-  "pairs": 243040,
+  "facts": 309883,
+  "pairs": 243042,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.8,
-  "corroborated": 5786,
+  "corroborated": 5785,
   "conflicts": 246,
   "decisions": 69
  },
@@ -1053,15 +1053,15 @@
    }
   },
   "REVIEW_PRO_QUIET": {
-   "coverage": 2676,
+   "coverage": 2677,
    "coverage_pct": 34.2,
    "mean_confidence": 0.381,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2479,
+   "weak": 2480,
    "status": {
-    "WEAK": 2479,
+    "WEAK": 2480,
     "SINGLE": 197
    }
   },
@@ -1642,17 +1642,17 @@
    }
   },
   "SITE_SIZE": {
-   "coverage": 1686,
+   "coverage": 1687,
    "coverage_pct": 21.6,
    "mean_confidence": 0.804,
    "confirmed_pct": 83.8,
    "corroborated": 446,
    "conflicts": 0,
-   "weak": 231,
+   "weak": 232,
    "status": {
     "CONFIRMED": 1212,
     "VERIFIED": 201,
-    "WEAK": 231,
+    "WEAK": 232,
     "CORROBORATED": 13,
     "SINGLE": 29
    }
@@ -1934,14 +1934,14 @@
    "confirmed_pct": 17.8,
    "corroborated": 809,
    "conflicts": 60,
-   "weak": 1900,
+   "weak": 1899,
    "status": {
     "VERIFIED": 322,
     "CORROBORATED": 224,
-    "WEAK": 1900,
+    "WEAK": 1899,
     "CONFIRMED": 379,
     "CONFLICT": 60,
-    "SINGLE": 1051
+    "SINGLE": 1052
    }
   },
   "CHECKOUT_TIME": {
@@ -1951,13 +1951,13 @@
    "confirmed_pct": 18.1,
    "corroborated": 940,
    "conflicts": 35,
-   "weak": 1939,
+   "weak": 1938,
    "status": {
     "VERIFIED": 337,
     "CORROBORATED": 321,
-    "WEAK": 1939,
+    "WEAK": 1938,
     "CONFIRMED": 385,
-    "SINGLE": 979,
+    "SINGLE": 980,
     "CONFLICT": 35
    }
   },
@@ -1966,14 +1966,14 @@
    "coverage_pct": 39.8,
    "mean_confidence": 0.395,
    "confirmed_pct": 5.1,
-   "corroborated": 164,
+   "corroborated": 163,
    "conflicts": 0,
-   "weak": 2427,
+   "weak": 2428,
    "status": {
-    "WEAK": 2427,
+    "WEAK": 2428,
     "CONFIRMED": 144,
     "SINGLE": 456,
-    "CORROBORATED": 74,
+    "CORROBORATED": 73,
     "VERIFIED": 14
    }
   },

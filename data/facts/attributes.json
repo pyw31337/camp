@@ -181,7 +181,7 @@
     "campgrounds": 4953,
     "by_grade": {
      "CONFIRMED": 6395,
-     "MENTION": 8988,
+     "MENTION": 8990,
      "OPERATOR": 1546
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4259,
     "by_grade": {
      "CONFIRMED": 4070,
-     "MENTION": 2549,
+     "MENTION": 2550,
      "OPERATOR": 412,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4193,
     "by_grade": {
-     "MENTION": 22500
+     "MENTION": 22503
     }
    }
   },
@@ -573,7 +573,7 @@
     "campgrounds": 4124,
     "by_grade": {
      "REFERENCE": 500,
-     "MENTION": 5856,
+     "MENTION": 5857,
      "OPERATOR": 895,
      "CONFIRMED": 6
     }
@@ -590,7 +590,7 @@
     "campgrounds": 4076,
     "by_grade": {
      "REFERENCE": 495,
-     "MENTION": 5956,
+     "MENTION": 5957,
      "OPERATOR": 852,
      "CONFIRMED": 3
     }
@@ -767,10 +767,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1686,
+    "campgrounds": 1687,
     "by_grade": {
      "CONFIRMED": 1985,
-     "MENTION": 771,
+     "MENTION": 772,
      "OPERATOR": 869,
      "VERIFIED": 45
     }
@@ -1827,9 +1827,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2676,
+    "campgrounds": 2677,
     "by_grade": {
-     "MENTION": 2676
+     "MENTION": 2677
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-08T09:09:21.450Z"
+ "generated_at": "2026-12-08T11:31:55.570Z"
 }
