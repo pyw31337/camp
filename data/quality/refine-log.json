@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T09:09:21.450Z",
+ "generated_at": "2026-12-08T11:31:55.570Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 333,
- "recoded": 215,
+ "recoded": 216,
  "scoped": 967,
  "items": [
   {
@@ -3872,6 +3872,17 @@
    "quote": "11시 반려견 입실 불가 A타입: 2인 기준(최대인원 4인/ 기준인원 추가 시 추가금액 없음) 자쿠지 이용: 무료 바베큐&숯 그릴: 2만 원 표충사에서 밀양펜션 은하수리조트까지는 차로 10분 정도 거리다.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101296",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/rnwkgjs7034/223545751826",
+   "quote": "대전/캠핑,글램핑 체험 바비큐 팩토리 가수원점(애견 동반 가능).",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "7152",
