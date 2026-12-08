@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T05:07:07.562Z",
+  "generated_at": "2026-12-08T06:06:37.219Z",
   "registry_version": 1,
   "range": {
-    "from": "2026-12-07T00:00:00+09:00",
-    "to": "2027-04-05T23:59:00+09:00"
+    "from": "2026-12-08T00:00:00+09:00",
+    "to": "2027-04-06T23:59:00+09:00"
   },
   "events": [
     {
@@ -959,6 +959,52 @@
         "tier": "C"
       },
       "needs_verification": true
+    },
+    {
+      "id": "knps-campground-lottery:LOTTERY_APPLY_END:2027-04-06T10:00:00+09:00",
+      "rule_id": "knps-campground-lottery",
+      "provider_id": "knps",
+      "campground_ids": [],
+      "type": "LOTTERY_APPLY_END",
+      "at": "2027-04-06T10:00:00+09:00",
+      "date": "2027-04-06",
+      "time_known": true,
+      "label": "국립공원 야영장 추첨 접수",
+      "stay": {
+        "month": "2027-05",
+        "months": 2
+      },
+      "note": "6일 10:00 마감",
+      "source": {
+        "url": "https://reservation.knps.or.kr/reservation/selectCampLottery.do",
+        "title": "국립공원공단 예약시스템 추첨제 안내(2026.10 회차: 10.01 10:00~10.06 10:00 신청, 11.01~12.31 이용분) · 예약·환불정책 표",
+        "checked_at": "2026-10-13",
+        "tier": "A"
+      },
+      "needs_verification": false
+    },
+    {
+      "id": "knps-campground-lottery:LOTTERY_RESULT:2027-04-06T16:00:00+09:00",
+      "rule_id": "knps-campground-lottery",
+      "provider_id": "knps",
+      "campground_ids": [],
+      "type": "LOTTERY_RESULT",
+      "at": "2027-04-06T16:00:00+09:00",
+      "date": "2027-04-06",
+      "time_known": true,
+      "label": "국립공원 야영장 추첨 접수",
+      "stay": {
+        "month": "2027-05",
+        "months": 2
+      },
+      "note": "16:00 발표, 7일 22:00까지 결제, 8일 10:00 잔여 선착순",
+      "source": {
+        "url": "https://reservation.knps.or.kr/reservation/selectCampLottery.do",
+        "title": "국립공원공단 예약시스템 추첨제 안내(2026.10 회차: 10.01 10:00~10.06 10:00 신청, 11.01~12.31 이용분) · 예약·환불정책 표",
+        "checked_at": "2026-10-13",
+        "tier": "A"
+      },
+      "needs_verification": false
     }
   ],
   "recurring": [
