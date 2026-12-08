@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T00:52:19.858Z",
+ "generated_at": "2026-12-08T06:00:18.134Z",
  "date": "2026-12-08",
  "totals": {
   "campgrounds": 7821,
-  "facts": 309370,
-  "pairs": 242580,
+  "facts": 309811,
+  "pairs": 243021,
   "mean_confidence": 0.77,
-  "confirmed_pct": 81.7,
+  "confirmed_pct": 81.8,
   "corroborated": 5777,
   "conflicts": 242,
   "decisions": 69
@@ -644,87 +644,87 @@
    }
   },
   "NEARBY_BUTCHER_M": {
-   "coverage": 7703,
-   "coverage_pct": 98.5,
+   "coverage": 7766,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7703
+    "CONFIRMED": 7766
    }
   },
   "NEARBY_CONVENIENCE_M": {
-   "coverage": 7704,
-   "coverage_pct": 98.5,
+   "coverage": 7767,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7704
+    "CONFIRMED": 7767
    }
   },
   "NEARBY_FUEL_M": {
-   "coverage": 7702,
-   "coverage_pct": 98.5,
+   "coverage": 7765,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7702
+    "CONFIRMED": 7765
    }
   },
   "NEARBY_MART_M": {
-   "coverage": 7706,
-   "coverage_pct": 98.5,
+   "coverage": 7769,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7706
+    "CONFIRMED": 7769
    }
   },
   "NEARBY_OTC_MEDICINE_M": {
-   "coverage": 7703,
-   "coverage_pct": 98.5,
+   "coverage": 7766,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7703
+    "CONFIRMED": 7766
    }
   },
   "NEARBY_PHARMACY_M": {
-   "coverage": 7694,
-   "coverage_pct": 98.4,
+   "coverage": 7757,
+   "coverage_pct": 99.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7694
+    "CONFIRMED": 7757
    }
   },
   "NEARBY_VET_M": {
-   "coverage": 7556,
-   "coverage_pct": 96.6,
+   "coverage": 7619,
+   "coverage_pct": 97.4,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7556
+    "CONFIRMED": 7619
    }
   },
   "HOMEPAGE": {
@@ -1934,14 +1934,14 @@
    "confirmed_pct": 17.8,
    "corroborated": 808,
    "conflicts": 60,
-   "weak": 1897,
+   "weak": 1899,
    "status": {
     "VERIFIED": 322,
     "CORROBORATED": 223,
-    "WEAK": 1897,
+    "WEAK": 1899,
     "CONFIRMED": 379,
     "CONFLICT": 60,
-    "SINGLE": 1053
+    "SINGLE": 1051
    }
   },
   "CHECKOUT_TIME": {
