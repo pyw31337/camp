@@ -71,3 +71,25 @@ body[data-view="detail"] .site-footer { padding-bottom: calc(clamp(28px, 3.5vw, 
   .tabbar [aria-current] svg { box-sizing: content-box; padding: 3px 14px; border-radius: 999px; background: var(--accent-tint, #e4f4ea); }
   .tabbar .nav-count { position: absolute; top: 6px; left: calc(50% + 6px); min-width: 18px; height: 18px; font-size: .66rem; }
 }
+
+/* 더보기 시트 — 하단 탭바 5개 상한(LDS v5 §7) */
+.tab-sheet { position: fixed; inset: 0; z-index: 950; }
+.tab-sheet__scrim { position: absolute; inset: 0; background: rgba(16, 18, 22, .42); }
+.tab-sheet__panel {
+  position: absolute; left: 0; right: 0; bottom: 0; background: var(--paper, #fff);
+  border-radius: 18px 18px 0 0; padding: 8px 14px calc(14px + env(safe-area-inset-bottom));
+  box-shadow: 0 -12px 40px rgba(16, 18, 22, .18);
+  display: grid; gap: 2px;
+}
+.tab-sheet__grip { width: 40px; height: 4px; border-radius: 2px; background: var(--line, #e3e3df); margin: 4px auto 10px; }
+.tab-sheet__panel a {
+  display: grid; grid-template-columns: 32px minmax(0, 1fr); grid-template-rows: auto auto;
+  column-gap: 10px; align-items: center; min-height: 56px; padding: 8px 10px; border-radius: 12px;
+  color: var(--ink, #16181d); text-decoration: none;
+}
+.tab-sheet__panel a:active { background: var(--accent-tint, #e4f4ea); }
+.tab-sheet__panel a svg { grid-row: 1 / span 2; width: 22px; height: 22px; fill: currentColor; opacity: .8; }
+.tab-sheet__panel a b { font-size: .95rem; font-weight: 800; }
+.tab-sheet__panel a span { font-size: .78rem; color: var(--ink-3, #6c717b); font-weight: 600; }
+.tab-sheet__close { width: 100%; min-height: 48px; margin-top: 6px; border-radius: 12px; border: 0; background: var(--accent-tint, #eef0f2); font: inherit; font-weight: 800; color: var(--ink, #16181d); }
+.tabbar button { appearance: none; border: 0; background: none; font: inherit; }
