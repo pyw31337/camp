@@ -189,7 +189,7 @@ body[data-view="theme"] .top .gear-chip { background: rgba(8,18,30,.42); color: 
 [data-v="b"] .btn { border-radius: 4px; }
 .icon-btn { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; background: var(--paper); box-shadow: var(--shadow); }
 [data-v="b"] .icon-btn, [data-v="c"] .icon-btn { box-shadow: none; border: 1px solid var(--line); }
-.chip { display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 16px; border-radius: 999px; background: var(--paper); color: var(--ink-2); font-weight: 700; font-size: .92rem; white-space: nowrap; flex: none; box-shadow: var(--shadow); }
+.chip { justify-content:center; line-height:1; display: inline-flex; align-items: center; gap: 6px; min-height:38px; padding: 0 16px; border-radius: 999px; background: var(--paper); color: var(--ink-2); font-weight: 700; font-size: .92rem; white-space: nowrap; flex: none; box-shadow: var(--shadow); }
 [data-v="b"] .chip, [data-v="c"] .chip { box-shadow: none; border: 1px solid var(--line); }
 .chip[aria-pressed="true"], .chip.on { background: var(--sel); color: var(--on-sel); border-color: var(--sel); }
 .chip .ic { width: round(1em, 1px); height: round(1em, 1px); }
@@ -849,7 +849,7 @@ align-items: center; justify-content: center; transition: all .15s ease;
 .card-price .gd { align-self: center; }
 /* 등급 점: 사용자 요청으로 원형·반원 모양 제거 (출처 정보는 i 툴팁으로 확인) */
 .gd, .legend { display: none !important; }
-.badge-check { display: inline-flex; align-items: center; padding: 1px 5px; margin-left: 5px; font-size: var(--fs-min); font-weight: 700; color: var(--ink-2); background: var(--paper-2, #f3f4f6); border: 1px solid var(--line, #e5e7eb); border-radius: 999px; padding: 1px 7px; vertical-align: middle; line-height: 1.25; } /* 확인필요 등 배지는 캡슐(소유자 2026-10-22) */
+.badge-check { justify-content:center; display: inline-flex; align-items: center; padding: 1px 5px; margin-left: 5px; font-size: var(--fs-min); font-weight: 700; color: var(--ink-2); background: var(--paper-2, #f3f4f6); border: 1px solid var(--line, #e5e7eb); border-radius: 999px; padding: 1px 7px; vertical-align: middle; line-height: 1; } /* 확인필요 등 배지는 캡슐(소유자 2026-10-22) */
 .rows .gd { margin: 0; justify-self: end; }
 .vd { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 999px; font-size: var(--fs-min); font-weight: 800; white-space: nowrap; }
 .vd-ok { background: var(--accent-tint); color: var(--ok); }
@@ -4718,3 +4718,23 @@ height: 14px;
   [data-v="b"] .d-title { font-size: clamp(1.9rem, 1.2rem + 4vw, 2.6rem); }
 }
 
+
+/* ============================================================================
+   LDS §17 — 배지·칩·태그 정렬 (2026-12-08 · 절대 규칙 · docs/DESIGN_SYSTEM.md §17)
+   테두리 안에서 글자는 가로·세로 정중앙에 둔다.
+   · display:inline-flex + align-items:center + justify-content:center + line-height:1
+   · 상하 여백은 상하 같은 값, 좌우 여백은 좌우 같은 값 (예: 4px 10px)
+   · 고정 높이는 height 대신 min-height (글자가 커지거나 줄바꿈해도 잘리지 않는다)
+   · 금지: align-items:baseline, padding-bottom 으로 baseline 보정, 칩마다 margin 으로 간격 내기(컨테이너 gap 만)
+   · 숫자가 붙는 칩은 숫자에 font-variant-numeric:tabular-nums, 위첨자(sup·vertical-align)로 올리지 않는다
+   · 다크모드도 같은 규칙 — 바뀌는 것은 배경·테두리 토큰뿐
+   :where() 로 특이성을 0 으로 둔 기본값이라, 서비스가 이미 정의한 규칙이 있으면 그것이 이긴다.
+   ========================================================================== */
+:where(.lds-chip, .lds-badge, .lds-chipbar__toggle, .chip, .badge, .tag, .pill) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  box-sizing: border-box;
+}
+:where(.lds-chip, .lds-badge, .chip, .badge) { font-variant-numeric: tabular-nums; }
