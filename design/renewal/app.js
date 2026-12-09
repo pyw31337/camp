@@ -11513,12 +11513,27 @@ addEventListener("error", (e) => {
   grid.className = `gal-grid n${cells.length}`;
   if (!cells.length) grid.remove();
 }, true);
+// 첫 화면 필수 데이터: 시간 제한(15초)과 오류 화면. 실패하면 끝나지 않는 로딩 대신 안내와 다시 시도를 보여 준다.
+const fetchJsonWithin = (url, ms = 15000) => {
+  const ac = new AbortController();
+  const t = setTimeout(() => ac.abort(), ms);
+  return fetch(url, { signal: ac.signal }).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).finally(() => clearTimeout(t));
+};
+function renderBootError() {
+  const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+  $("#view").innerHTML = `<section class="boot-error" role="alert" style="box-sizing:border-box;max-width:440px;margin:15vh auto 0;padding:28px 20px;text-align:center;word-break:keep-all;line-height:1.6">
+    <h2 style="margin:0 0 8px;font-size:1.15rem">캠핑장 정보를 불러오지 못했습니다</h2>
+    <p style="margin:0 0 20px;opacity:.78">${offline ? "인터넷 연결이 끊겨 있습니다. 연결을 확인한 뒤 다시 시도해 주세요." : "일시적인 네트워크 문제일 수 있습니다. 잠시 후 다시 시도해 주세요."}</p>
+    <button type="button" data-boot-retry style="min-height:44px;padding:0 22px;border-radius:12px;border:0;background:#0f8a5f;color:#fff;font:inherit;font-weight:700;cursor:pointer">다시 시도</button>
+  </section>`;
+  $("#view").querySelector("[data-boot-retry]")?.addEventListener("click", () => location.reload());
+}
 (async function boot() {
-  $("#view").innerHTML = `<div class="loading"></div>`;
+  $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 정보를 불러오는 중"></div>`;
   const configReady = ensureSupabaseConfig();
   const [camps, photos, openings, cards, fcast, entityQuality] = await Promise.all([
     // 가벼운 판(campgrounds.lite.json, scripts/split-catalog.mjs)이 있으면 그것을, 없으면 원본을 받는다.
-    fetch(`${DATA}campgrounds.lite.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((j) => (j?.camps ? (CATX.v = j.v, CATX.n = j.n, j.camps) : fetch(`${DATA}campgrounds.json`).then((r) => r.json()))),
+    fetchJsonWithin(`${DATA}campgrounds.lite.json`).catch(() => null).then((j) => (j?.camps ? (CATX.v = j.v, CATX.n = j.n, j.camps) : fetchJsonWithin(`${DATA}campgrounds.json`, 20000))).catch(() => null),
     fetch(`${DATA}photos.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
     fetch(`${DATA}openings.json`).then((r) => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] })),
     fetch(`${MEDIA}cards/index.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
@@ -11528,6 +11543,7 @@ addEventListener("error", (e) => {
   // 권리자 요청으로 내린 사진·글(takedowns.json)과 운영자 확인 캠핑장(operator-verified.json) — export-operator-submissions.mjs. 늦게 와도 된다.
   fetch(`${DATA}takedowns.json`).then((r) => (r.ok ? r.json() : null)).then((j) => { for (const it of j?.items ?? []) { TAKEN.add(it.url); DEAD.add(photoUrl(it.url)); } }).catch(() => {});
   fetch(`${DATA}operator-verified.json`).then((r) => (r.ok ? r.json() : null)).then((j) => { for (const id of j?.cids ?? []) OP_VERIFIED.add(String(id)); }).catch(() => {});
+  if (!Array.isArray(camps) || !camps.length) { renderBootError(); return; }
   S.camps = camps.filter((c) => c.status !== "폐업");
   for (const c of S.camps) if (entityQuality?.[String(c.id)]) c.quality = { ...(c.quality ?? {}), ...entityQuality[String(c.id)] };
   for (const c of S.camps) { cleanCampTel(c); cleanCampFee(c); } // 표시층 정리(원본 파일은 그대로)
