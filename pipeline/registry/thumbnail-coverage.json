@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T08:25:12.787Z",
+  "generated_at": "2026-12-09T01:12:33.570Z",
   "summary": {
-    "total": 7758,
-    "official": 2419,
-    "fallback": 2394,
-    "pending": 2572,
-    "no_candidate": 373,
+    "total": 7821,
+    "official": 2424,
+    "fallback": 2420,
+    "pending": 2597,
+    "no_candidate": 380,
     "rejected": 0,
     "broken_media_refs": 0
   },
@@ -14,6 +14,11 @@
       "id": "102390",
       "name": "노을 캠프",
       "candidates": 27
+    },
+    {
+      "id": "102399",
+      "name": "섬이림 오토캠핑장",
+      "candidates": 1
     },
     {
       "id": "102160",
@@ -43,7 +48,7 @@
     {
       "id": "102374",
       "name": "삼상리마켓 캠프닉",
-      "candidates": 27
+      "candidates": 56
     },
     {
       "id": "102376",
@@ -61,19 +66,9 @@
       "candidates": 5
     },
     {
-      "id": "102340",
-      "name": "캠핑 마루",
-      "candidates": 61
-    },
-    {
       "id": "102262",
       "name": "토교힐링파크",
-      "candidates": 6
-    },
-    {
-      "id": "102364",
-      "name": "포레스트 하움",
-      "candidates": 3
+      "candidates": 7
     },
     {
       "id": "102358",
@@ -84,11 +79,6 @@
       "id": "102269",
       "name": "농업회사법인(주) 탑그린",
       "candidates": 9
-    },
-    {
-      "id": "102334",
-      "name": "주식회사 불멍빌리지",
-      "candidates": 39
     },
     {
       "id": "102335",
@@ -113,7 +103,7 @@
     {
       "id": "102316",
       "name": "춘천 가평 카라반 글램핑 블루",
-      "candidates": 28
+      "candidates": 30
     },
     {
       "id": "102321",
@@ -123,7 +113,7 @@
     {
       "id": "102313",
       "name": "강화바다캠핑장",
-      "candidates": 51
+      "candidates": 52
     },
     {
       "id": "102296",
@@ -196,14 +186,9 @@
       "candidates": 2
     },
     {
-      "id": "102151",
-      "name": "42ft CAMP",
-      "candidates": 5
-    },
-    {
       "id": "102158",
       "name": "백운레이크캠핑장",
-      "candidates": 6
+      "candidates": 10
     },
     {
       "id": "102135",
@@ -216,11 +201,6 @@
       "candidates": 3
     },
     {
-      "id": "102127",
-      "name": "그린지글램핑(애월 상귀리 관광농원)",
-      "candidates": 11
-    },
-    {
       "id": "102111",
       "name": "비욘더블루 관광농원",
       "candidates": 1
@@ -231,9 +211,19 @@
       "candidates": 1
     },
     {
+      "id": "101170",
+      "name": "빌리지 스톤",
+      "candidates": 29
+    },
+    {
+      "id": "101733",
+      "name": "안녕 라브리사",
+      "candidates": 1
+    },
+    {
       "id": "102029",
       "name": "캠프빌리지 345",
-      "candidates": 4
+      "candidates": 5
     },
     {
       "id": "102020",
@@ -246,11 +236,6 @@
       "candidates": 2
     },
     {
-      "id": "100619",
-      "name": "HJ",
-      "candidates": 1
-    },
-    {
       "id": "101488",
       "name": "별누리 천문펜션 야영장",
       "candidates": 1
@@ -261,9 +246,9 @@
       "candidates": 3
     },
     {
-      "id": "101638",
-      "name": "계수나무 힐링숲",
-      "candidates": 2
+      "id": "101852",
+      "name": "주식회사 풀싸이드",
+      "candidates": 35
     },
     {
       "id": "100430",
@@ -283,7 +268,7 @@
     {
       "id": "101765",
       "name": "산내들 관광농원",
-      "candidates": 3
+      "candidates": 5
     },
     {
       "id": "101662",
@@ -311,11 +296,6 @@
       "candidates": 13
     },
     {
-      "id": "101390",
-      "name": "하동플레이",
-      "candidates": 26
-    },
-    {
       "id": "100723",
       "name": "그라디언트",
       "candidates": 36
@@ -323,7 +303,12 @@
     {
       "id": "101345",
       "name": "희락농원",
-      "candidates": 6
+      "candidates": 7
+    },
+    {
+      "id": "100444",
+      "name": "불국사 한옥 글램핑",
+      "candidates": 53
     },
     {
       "id": "pilot-002-sureui",
@@ -333,7 +318,7 @@
     {
       "id": "pilot-003-duruwell",
       "name": "[공립] 철원 두루웰자연휴양림 야영장",
-      "candidates": 10
+      "candidates": 11
     },
     {
       "id": "pilot-004-haengun",
@@ -348,7 +333,7 @@
     {
       "id": "pilot-009-ninehills",
       "name": "[사설] 용인 나인힐스캠핑장",
-      "candidates": 2
+      "candidates": 3
     },
     {
       "id": "pilot-010-yumyeongsan",
@@ -363,57 +348,52 @@
     {
       "id": "hangang-gwangnaru",
       "name": "광나루한강공원",
-      "candidates": 27
-    },
-    {
-      "id": "hangang-jamsil",
-      "name": "잠실한강공원",
-      "candidates": 27
+      "candidates": 29
     },
     {
       "id": "hangang-banpo",
       "name": "반포한강공원",
-      "candidates": 28
+      "candidates": 30
     },
     {
       "id": "hangang-ichon",
       "name": "이촌한강공원",
-      "candidates": 26
+      "candidates": 28
     },
     {
       "id": "hangang-yeouido",
       "name": "여의도한강공원",
-      "candidates": 30
+      "candidates": 32
     },
     {
       "id": "hangang-gangseo",
       "name": "강서한강공원",
-      "candidates": 66
+      "candidates": 69
     },
     {
       "id": "imjingak-peace-nuri",
       "name": "임진각 평화누리 / 평화누리캠핑장",
-      "candidates": 51
+      "candidates": 59
     },
     {
       "id": "pdu-mysticcamp-yeongjong",
       "name": "미스틱캠프 (실내캠핑·테라스)",
-      "candidates": 12
+      "candidates": 15
     },
     {
       "id": "pdu-rooftopthesim-goyang",
       "name": "루프탑 더 쉼 (셀프 바베큐·당일 글램핑)",
-      "candidates": 39
+      "candidates": 42
     },
     {
       "id": "pdu-amazing-paju",
       "name": "어메이징빌리지 파주",
-      "candidates": 39
+      "candidates": 44
     },
     {
       "id": "park-44210-00001-jv3kl",
       "name": "옥녀봉공원",
-      "candidates": 24
+      "candidates": 25
     },
     {
       "id": "park-26710-00010-c5qvf",
@@ -428,7 +408,7 @@
     {
       "id": "park-31140-00001-o0jv1",
       "name": "울산대공원",
-      "candidates": 25
+      "candidates": 35
     },
     {
       "id": "park-28185-00088-9piwc",
@@ -448,12 +428,12 @@
     {
       "id": "park-41171-00008-191kz",
       "name": "생태예술공원(1호)",
-      "candidates": 23
+      "candidates": 26
     },
     {
       "id": "park-41250-00042-vbta5",
       "name": "소요산 도시자연공원",
-      "candidates": 25
+      "candidates": 28
     },
     {
       "id": "park-43113-00148-sp6np",
@@ -463,7 +443,7 @@
     {
       "id": "park-52113-00061-muta4",
       "name": "기린공원",
-      "candidates": 24
+      "candidates": 25
     },
     {
       "id": "park-31140-00091-i3ljd",
@@ -473,32 +453,32 @@
     {
       "id": "park-52130-00001-pythb",
       "name": "월명공원",
-      "candidates": 28
+      "candidates": 29
     },
     {
       "id": "park-52113-00009-dtlh2",
       "name": "황방산공원",
-      "candidates": 25
+      "candidates": 27
     },
     {
       "id": "park-26140-00003-s6xek",
       "name": "중앙공원(대신공원)",
-      "candidates": 24
+      "candidates": 25
     },
     {
       "id": "park-29170-00010-qaqd3",
       "name": "중외공원",
-      "candidates": 26
+      "candidates": 30
     },
     {
       "id": "park-51190-00021-nkrix",
       "name": "태백도시자연공원",
-      "candidates": 24
+      "candidates": 25
     },
     {
       "id": "park-47190-00045-2jwde",
       "name": "천생산공원(마제지)",
-      "candidates": 24
+      "candidates": 25
     },
     {
       "id": "park-50110-00004-9stol",
@@ -509,13 +489,29 @@
       "id": "park-52111-00006-p7wwg",
       "name": "산성공원",
       "candidates": 27
+    },
+    {
+      "id": "park-48740-00004-1mpv5",
+      "name": "작약공원(함박산테마공원)",
+      "candidates": 6
+    },
+    {
+      "id": "park-51110-00124-1odqf",
+      "name": "의암체육공원",
+      "candidates": 30
+    },
+    {
+      "id": "park-51110-00124-6ytu0",
+      "name": "송암체육공원",
+      "candidates": 24
+    },
+    {
+      "id": "park-47170-00036-1nsy8",
+      "name": "하프콤밸리공원",
+      "candidates": 1
     }
   ],
   "no_candidate": [
-    {
-      "id": "102399",
-      "name": "섬이림 오토캠핑장"
-    },
     {
       "id": "2496",
       "name": "월촌캠핑야영장 농업회사법인(주)대웅영농산업개발"
@@ -585,10 +581,6 @@
       "name": "텐리단길"
     },
     {
-      "id": "101733",
-      "name": "안녕 라브리사"
-    },
-    {
       "id": "101401",
       "name": "마마루스 야영장"
     },
@@ -605,6 +597,10 @@
       "name": "수락산<시공원>"
     },
     {
+      "id": "park-41135-00031-1jy9d",
+      "name": "판교제4호(판교)"
+    },
+    {
       "id": "park-11350-00018-1nsk3",
       "name": "초안산<시공원>"
     },
@@ -617,6 +613,10 @@
       "name": "동망공원"
     },
     {
+      "id": "park-41131-00009-1dvnn",
+      "name": "위례(제10호)"
+    },
+    {
       "id": "park-36110-00009-1szz8",
       "name": "오가낭뜰 근린공원(근1-7)"
     },
@@ -625,8 +625,12 @@
       "name": "진 관"
     },
     {
-      "id": "park-41570-00114-7pzxg",
-      "name": "한강주제6"
+      "id": "park-48330-00090-1v7zs",
+      "name": "부부총공원(북정9근린공원)"
+    },
+    {
+      "id": "park-41135-00026-s9vis",
+      "name": "맹산2"
     },
     {
       "id": "park-36110-00199-1g26e",
@@ -639,6 +643,10 @@
     {
       "id": "park-51190-00019-m0p58",
       "name": "국민안전체험테마파크"
+    },
+    {
+      "id": "park-41135-00036-osv6x",
+      "name": "판교제10호(낙생대)"
     },
     {
       "id": "park-46230-00045-1nzng",
@@ -655,6 +663,10 @@
     {
       "id": "park-36110-00012-1kuui",
       "name": "우람뜰 근린공원(근1-10)"
+    },
+    {
+      "id": "park-41135-00009-z4f3",
+      "name": "점골"
     },
     {
       "id": "park-11350-00026-1vhex",
@@ -729,6 +741,10 @@
       "name": "산이 근린공원"
     },
     {
+      "id": "park-41135-00020-oc4na",
+      "name": "머내과학"
+    },
+    {
       "id": "park-36110-00011-1ocfl",
       "name": "기쁨뜰 근린공원(근1-9)"
     },
@@ -739,6 +755,10 @@
     {
       "id": "park-43113-00078-1utmu",
       "name": "화계공원(61호)"
+    },
+    {
+      "id": "park-41135-00032-1kt8l",
+      "name": "판교제6호(붓들)"
     },
     {
       "id": "park-47850-00051-4rjyj",
@@ -817,6 +837,10 @@
       "name": "태전5지구 1호근린공원"
     },
     {
+      "id": "park-41135-00034-1luyu",
+      "name": "판교제8호(화랑)"
+    },
+    {
       "id": "park-41117-00024-opn64",
       "name": "번암가족"
     },
@@ -873,10 +897,6 @@
       "name": "전통농경문화테마파크"
     },
     {
-      "id": "park-11650-00127-px8yg",
-      "name": "청  계"
-    },
-    {
       "id": "park-28110-00109-phiyt",
       "name": "영종하늘도시 11호"
     },
@@ -891,34 +911,14 @@
     {
       "id": "park-43113-00077-1kj83",
       "name": "남촌공원(64호)"
-    },
-    {
-      "id": "park-47850-00038-73kxo",
-      "name": "석적-근린공원1(동락공원)"
-    },
-    {
-      "id": "park-46820-00007-13x4h",
-      "name": "산이 근린공원"
-    },
-    {
-      "id": "park-41590-00034-1w1ke",
-      "name": "4호근린 너른 고향 들"
-    },
-    {
-      "id": "park-46820-00006-13x4h",
-      "name": "산이 근린공원"
-    },
-    {
-      "id": "park-43113-00074-1s2k8",
-      "name": "상신공원(58호)"
     }
   ],
   "previous": {
-    "total": 6419,
-    "official": 2383,
-    "fallback": 1260,
-    "pending": 2383,
-    "no_candidate": 393,
+    "total": 7758,
+    "official": 2419,
+    "fallback": 2394,
+    "pending": 2572,
+    "no_candidate": 373,
     "rejected": 0,
     "broken_media_refs": 0
   }
