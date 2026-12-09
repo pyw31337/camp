@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T07:37:39.252Z",
+ "updated_at": "2026-12-09T00:54:40.069Z",
  "policy": "robots.txt 준수·봇 이름 공개·호스트별 1초 간격. 자동 확인이 막힌 플랫폼은 열지 않음(UNVERIFIED).",
  "urls": {
   "https://naver.me/xMn4Y4iw": {
@@ -5613,7 +5613,7 @@
   "http://www.myeonghakcamp.com/bbs/board.php?bo_table=0502": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:20.400Z",
+   "at": "2026-12-09T00:51:47.775Z",
    "camps": [
     "1066"
    ]
@@ -5645,7 +5645,7 @@
   "http://www.orcamping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:19.305Z",
+   "at": "2026-12-09T00:51:47.874Z",
    "camps": [
     "2230"
    ]
@@ -5745,7 +5745,7 @@
   "http://xn--911bu29b9fbp3j/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:29:28.636Z",
+   "at": "2026-12-09T00:51:49.065Z",
    "camps": [
     "1803",
     "7167",
@@ -5771,9 +5771,9 @@
    ]
   },
   "http://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121200&parkNavGb=park_facView&vnewsId=173": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:44.840Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:47.052Z",
    "camps": [
     "1903"
    ]
@@ -5798,7 +5798,7 @@
   "http://xn--950bt9s8xi/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:29:29.247Z",
+   "at": "2026-12-09T00:51:49.065Z",
    "camps": [
     "101599",
     "101495",
@@ -5850,7 +5850,7 @@
   "http://thankqcamping.com/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:59.821Z",
+   "at": "2026-12-09T00:52:02.208Z",
    "camps": [
     "100367"
    ]
@@ -5858,7 +5858,7 @@
   "http://xn--950bt9s8xi/%20%EC%B2%9C%EC%82%AC%EC%84%AC%EC%BA%A0%ED%95%91": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:29:30.324Z",
+   "at": "2026-12-09T00:51:51.090Z",
    "camps": [
     "7896"
    ]
@@ -5890,7 +5890,7 @@
   "http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "s": "FLAKY",
    "why": "ECONNRESET",
-   "at": "2026-12-02T07:29:26.397Z",
+   "at": "2026-12-09T00:51:50.486Z",
    "camps": [
     "7204",
     "3145",
@@ -5924,7 +5924,7 @@
   "http://xn--950bt9s8xi/%20%ED%99%94%EC%88%9C%EB%8F%94%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EA%B2%80%EC%83%89": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:29:31.629Z",
+   "at": "2026-12-09T00:51:52.093Z",
    "camps": [
     "100191"
    ]
@@ -5938,9 +5938,9 @@
    ]
   },
   "http://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121300&amp;parkNavGb=park_facView&amp;vnewsId=172": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:56.324Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:49.490Z",
    "camps": [
     "462"
    ]
@@ -5964,7 +5964,7 @@
   "https://camp.xticket.kr/web/main?shopEncode=8918d7dcb333ee50b6d26bbef7501b526cd576f4a91f2f5bf82278f6096f486f": {
    "s": "FLAKY",
    "why": "fetch failed",
-   "at": "2026-12-02T07:29:13.074Z",
+   "at": "2026-12-09T00:51:54.160Z",
    "camps": [
     "8103"
    ]
@@ -5972,7 +5972,7 @@
   "http://xn--xc7b85j/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:28:40.615Z",
+   "at": "2026-12-09T00:51:43.367Z",
    "camps": [
     "100179",
     "101669",
@@ -5984,7 +5984,7 @@
   "http://siseol.dssiseol.or.kr/bisulsan/camp/online_List_all_t2.php": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:30.576Z",
+   "at": "2026-12-09T00:51:50.306Z",
    "camps": [
     "1441"
    ]
@@ -5992,7 +5992,7 @@
   "http://www.knps.or.kr/front/portal/open/campingfacList.do?menuNo=7020014": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:57.325Z",
+   "at": "2026-12-09T00:51:50.490Z",
    "camps": [
     "810",
     "1715"
@@ -6009,7 +6009,7 @@
   "http://camping.junggu.ulsan.kr/": {
    "s": "FLAKY",
    "why": "ECONNRESET",
-   "at": "2026-12-02T07:29:28.235Z",
+   "at": "2026-12-09T00:51:52.043Z",
    "camps": [
     "7204",
     "3145",
@@ -6052,7 +6052,7 @@
   "https://www.knps.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:59.259Z",
+   "at": "2026-12-09T00:51:51.630Z",
    "camps": [
     "3389",
     "101101",
@@ -6062,7 +6062,7 @@
   "http://siseol.dssiseol.or.kr/bisulsan/html/main.html": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:31.577Z",
+   "at": "2026-12-09T00:51:51.306Z",
    "camps": [
     "1441"
    ]
@@ -6086,7 +6086,7 @@
   "http://www.knps.or.kr/portal/main/contents.do?menuNo=7020043": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:29.427Z",
+   "at": "2026-12-09T00:51:41.465Z",
    "camps": [
     "1704"
    ]
@@ -6118,7 +6118,7 @@
   "http://www.knps.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:30.427Z",
+   "at": "2026-12-09T00:51:42.465Z",
    "camps": [
     "1704",
     "350",
@@ -6161,7 +6161,7 @@
   "https://camp.xticket.kr/web/main?shopEncode=5f9422e223671b122a7f2c94f4e15c6f71cd1a49141314cf19adccb98162b5b0": {
    "s": "FLAKY",
    "why": "fetch failed",
-   "at": "2026-12-02T07:29:17.139Z",
+   "at": "2026-12-09T00:51:58.090Z",
    "camps": [
     "141"
    ]
@@ -6169,7 +6169,7 @@
   "http://www.riverguide.go.kr/campingTour/areaCamp.do?RIVER_CD=RVRK&FAC_NO=1231": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:33.878Z",
+   "at": "2026-12-09T00:51:53.330Z",
    "camps": [
     "2571"
    ]
@@ -6209,7 +6209,7 @@
   "http://www.riverguide.go.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:34.878Z",
+   "at": "2026-12-09T00:51:54.331Z",
    "camps": [
     "2220"
    ]
@@ -6257,7 +6257,7 @@
   "http://www.knps.or.kr/knpshp/visit/reservation/camp.jsp?menuid=P10610&depth=3": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:31.428Z",
+   "at": "2026-12-09T00:51:43.466Z",
    "camps": [
     "350",
     "2488",
@@ -6268,15 +6268,15 @@
   "http://www.riverguide.go.kr/camp/saengrim/index.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:35.878Z",
+   "at": "2026-12-09T00:51:55.331Z",
    "camps": [
     "1601"
    ]
   },
   "http://www.yjcharmsoot.co.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:44.772Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:55.161Z",
    "camps": [
     "2179"
    ]
@@ -6284,7 +6284,7 @@
   "http://www.riverguide.go.kr/camp/duri/index.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:36.879Z",
+   "at": "2026-12-09T00:51:56.331Z",
    "camps": [
     "7134"
    ]
@@ -6356,7 +6356,7 @@
   "https://camp.xticket.kr/web/main?shopEncode=f27ad3485cf140b64341e2cc975c376d14561a12aca07349ae393d97379882c7": {
    "s": "FLAKY",
    "why": "fetch failed",
-   "at": "2026-12-02T07:29:21.400Z",
+   "at": "2026-12-09T00:52:02.072Z",
    "camps": [
     "6765"
    ]
@@ -6400,7 +6400,7 @@
   "http://www.pohang.go.kr/camping": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:50.767Z",
+   "at": "2026-12-09T00:52:14.193Z",
    "camps": [
     "7778"
    ]
@@ -6504,7 +6504,7 @@
   "http://xn--950bt9s8xi34g9zg/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:29:39.663Z",
+   "at": "2026-12-09T00:51:53.885Z",
    "camps": [
     "543",
     "7740"
@@ -6645,7 +6645,7 @@
   "http://heritageglamping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:41.245Z",
+   "at": "2026-12-09T00:51:55.441Z",
    "camps": [
     "101530"
    ]
@@ -6653,7 +6653,7 @@
   "https://camp.xticket.kr/web/main?shopEncode=08f2d6ac872d55a829cd62de5a910ff0922eeb57506d4ddbe021224fce47d006": {
    "s": "FLAKY",
    "why": "fetch failed",
-   "at": "2026-12-02T07:29:28.327Z",
+   "at": "2026-12-09T00:52:05.965Z",
    "camps": [
     "100274"
    ]
@@ -6829,7 +6829,7 @@
   "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec": {
    "s": "FLAKY",
    "why": "fetch failed",
-   "at": "2026-12-02T07:29:08.394Z",
+   "at": "2026-12-09T00:51:50.210Z",
    "camps": [
     "101167"
    ]
@@ -6837,7 +6837,7 @@
   "https://gccamp.kr:59427/reservation/guide.htm": {
    "s": "FLAKY",
    "why": "연결 거부",
-   "at": "2026-12-02T07:29:34.710Z",
+   "at": "2026-12-09T00:51:54.030Z",
    "camps": [
     "6732"
    ]
@@ -6891,9 +6891,9 @@
    ]
   },
   "https://camfit.onelink.me/y0My/ac9au0g2": {
-   "s": "UNVERIFIED",
-   "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:47.955Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:56.233Z",
    "camps": [
     "100293"
    ]
@@ -6923,9 +6923,9 @@
    ]
   },
   "https://starluvdream.modoo.ro/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:06.748Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:56.884Z",
    "camps": [
     "101094"
    ]
@@ -6949,15 +6949,15 @@
   "https://wolmyeong612.cafe24.com/612/bbs/board.php?bo_table=booking&cp_code=#none": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:47.969Z",
+   "at": "2026-12-09T00:51:56.978Z",
    "camps": [
     "100255"
    ]
   },
   "https://camfit.onelink.me/y0My/znz8793k": {
-   "s": "UNVERIFIED",
-   "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:49.358Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:57.876Z",
    "camps": [
     "3370"
    ]
@@ -6965,7 +6965,7 @@
   "http://jiri.knps.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:52.780Z",
+   "at": "2026-12-09T00:51:57.900Z",
    "camps": [
     "804",
     "6764"
@@ -7022,7 +7022,7 @@
   "http://xn--950bt9s58g4pa00d/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:28:58.077Z",
+   "at": "2026-12-09T00:51:45.654Z",
    "camps": [
     "102260"
    ]
@@ -7071,7 +7071,7 @@
   "http://xn--950bt9s58g4pa00d/%20%ED%8F%89%EC%95%94189%20%EA%B2%80%EC%83%89": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:28:59.082Z",
+   "at": "2026-12-09T00:51:46.657Z",
    "camps": [
     "8196"
    ]
@@ -7079,7 +7079,7 @@
   "https://www.hgscamp.kr:454/sbd/intro.asp": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:36.411Z",
+   "at": "2026-12-09T00:51:54.368Z",
    "camps": [
     "101490"
    ]
@@ -7119,7 +7119,7 @@
   "http://familypicnic.blog.me/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:47.836Z",
+   "at": "2026-12-09T00:52:00.211Z",
    "camps": [
     "7110"
    ]
@@ -7183,7 +7183,7 @@
   "http://igangdong.or.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:53.265Z",
+   "at": "2026-12-09T00:52:10.699Z",
    "camps": [
     "141"
    ]
@@ -7240,7 +7240,7 @@
   "http://dosa.jsimc.or.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:55.306Z",
+   "at": "2026-12-09T00:52:00.014Z",
    "camps": [
     "833"
    ]
@@ -7248,7 +7248,7 @@
   "http://www.thestonehill.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:55.379Z",
+   "at": "2026-12-09T00:51:59.637Z",
    "camps": [
     "1893"
    ]
@@ -7337,7 +7337,7 @@
   "https://starville.ninebridges.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:56.507Z",
+   "at": "2026-12-09T00:52:00.245Z",
    "camps": [
     "8170"
    ]
@@ -7361,7 +7361,7 @@
   "https://www.sjfmc.or.kr/camping/sub02_01.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:59.790Z",
+   "at": "2026-12-09T00:52:03.146Z",
    "camps": [
     "7541"
    ]
@@ -7393,7 +7393,7 @@
   "http://worak.knps.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:00.241Z",
+   "at": "2026-12-09T00:52:03.616Z",
    "camps": [
     "2488",
     "2490"
@@ -7402,7 +7402,7 @@
   "https://cheongpyeongsa.ticketplay.zone/portal/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:59.996Z",
+   "at": "2026-12-09T00:52:03.594Z",
    "camps": [
     "8159"
    ]
@@ -7418,7 +7418,7 @@
   "https://www.sjfmc.or.kr/camping.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:00.790Z",
+   "at": "2026-12-09T00:52:04.146Z",
    "camps": [
     "1698"
    ]
@@ -7507,7 +7507,7 @@
   "http://singihan.goheung.go.kr/orderP.php": {
    "s": "FLAKY",
    "why": "HTTP 500",
-   "at": "2026-12-02T07:28:31.848Z",
+   "at": "2026-12-09T00:51:43.658Z",
    "camps": [
     "3209"
    ]
@@ -7555,7 +7555,7 @@
   "http://singihan.goheung.go.kr/": {
    "s": "FLAKY",
    "why": "HTTP 500",
-   "at": "2026-12-02T07:28:32.974Z",
+   "at": "2026-12-09T00:51:44.807Z",
    "camps": [
     "3209"
    ]
@@ -7571,7 +7571,7 @@
   "https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030051&menuId=001001": {
    "s": "UNVERIFIED",
    "why": "HTTP 401(봇 차단)",
-   "at": "2026-12-02T07:29:40.503Z",
+   "at": "2026-12-09T00:53:15.545Z",
    "camps": [
     "8149"
    ]
@@ -7585,9 +7585,9 @@
    ]
   },
   "http://gsglamping.com/content/03reservation/02_01.php": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:09.744Z",
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:52:01.807Z",
    "camps": [
     "76"
    ]
@@ -7619,7 +7619,7 @@
   "https://tickets.interpark.com/goods/21009223": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:06.956Z",
+   "at": "2026-12-09T00:51:40.755Z",
    "camps": [
     "2837"
    ]
@@ -7634,8 +7634,8 @@
   },
   "http://worak.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121400&parkNavGb=park_facView&vnewsId=169": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:14.740Z",
+   "why": "연결 거부",
+   "at": "2026-12-09T00:52:05.599Z",
    "camps": [
     "2491"
    ]
@@ -7659,7 +7659,7 @@
   "https://tickets.interpark.com/contents/search?keyword=%EC%B2%9C%EC%99%95%EC%82%B0%EA%B0%80%EC%A1%B1%EC%BA%A0%ED%95%91%EC%9E%A5": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:07.957Z",
+   "at": "2026-12-09T00:51:41.756Z",
    "camps": [
     "7967"
    ]
@@ -7684,7 +7684,7 @@
   "https://tickets.interpark.com/goods/22016459": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:08.958Z",
+   "at": "2026-12-09T00:51:42.757Z",
    "camps": [
     "2200"
    ]
@@ -7700,7 +7700,7 @@
   "https://tickets.interpark.com/goods/20003623,%20%EB%B0%94%EB%B9%84%ED%81%90(%EB%86%80%ED%8B%B0%EC%BC%93)%20%20https://tickets.interpark.com/goods/21001160": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:09.958Z",
+   "at": "2026-12-09T00:51:43.756Z",
    "camps": [
     "357"
    ]
@@ -7724,15 +7724,15 @@
   "https://tickets.interpark.com/goods/20004468": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:10.959Z",
+   "at": "2026-12-09T00:51:44.757Z",
    "camps": [
     "2031"
    ]
   },
   "https://m.thankqcamping.com/resv/view.hbb?cseq=14838&disc_per=&": {
-   "s": "FLAKY",
-   "why": "timeout",
-   "at": "2026-12-02T07:29:52.612Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:45.991Z",
    "camps": [
     "101411"
    ]
@@ -7748,15 +7748,15 @@
   "https://tickets.interpark.com/goods/20004637": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:11.960Z",
+   "at": "2026-12-09T00:51:45.757Z",
    "camps": [
     "7913"
    ]
   },
   "http://gsglamping.com/": {
-   "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:30:13.990Z",
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:52:02.807Z",
    "camps": [
     "76"
    ]
@@ -7860,7 +7860,7 @@
   "http://gahak.haenam.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:12.242Z",
+   "at": "2026-12-09T00:52:21.683Z",
    "camps": [
     "123"
    ]
@@ -7876,7 +7876,7 @@
   "http://www.hantan.co.kr/index.php?PageID=ht_a03_b01": {
    "s": "FLAKY",
    "why": "HTTP 405",
-   "at": "2026-12-02T07:30:11.776Z",
+   "at": "2026-12-09T00:52:08.632Z",
    "camps": [
     "3423"
    ]
@@ -7892,7 +7892,7 @@
   "https://sjfmc.moonhwain.net:451/rsvc/rsv_srm.html?b_id=jeonwolsan#": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:29:59.042Z",
+   "at": "2026-12-09T00:52:02.656Z",
    "camps": [
     "7541"
    ]
@@ -7965,7 +7965,7 @@
   "http://dscamp.co.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:11.243Z",
+   "at": "2026-12-09T00:52:18.686Z",
    "camps": [
     "722"
    ]
@@ -7989,15 +7989,15 @@
   "https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0047&shopcode=0001": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:28:58.857Z",
+   "at": "2026-12-09T00:52:11.014Z",
    "camps": [
     "1601"
    ]
   },
   "http://worak.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120100&parkNavGb=park_facView&vnewsId=184": {
    "s": "FLAKY",
-   "why": "ECONNRESET",
-   "at": "2026-12-02T07:30:22.416Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:16.688Z",
    "camps": [
     "1266"
    ]
@@ -8118,7 +8118,7 @@
   "https://www.danhosand.or.kr:1002/coding/sub4/sub2.asp": {
    "s": "FLAKY",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "at": "2026-12-02T07:30:05.917Z",
+   "at": "2026-12-09T00:52:05.418Z",
    "camps": [
     "689"
    ]
@@ -8165,8 +8165,8 @@
   },
   "https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0048&shopcode=0001": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:47.836Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:52:00.001Z",
    "camps": [
     "1208"
    ]
@@ -8239,7 +8239,7 @@
   "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=16014395": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:20.401Z",
+   "at": "2026-12-09T00:52:11.592Z",
    "camps": [
     "3120"
    ]
@@ -8247,7 +8247,7 @@
   "http://www.thatscamping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:30:19.830Z",
+   "at": "2026-12-09T00:52:06.703Z",
    "camps": [
     "56"
    ]
@@ -8255,7 +8255,7 @@
   "http://www.instargram.com/damteo_oz_glamping": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:21.288Z",
+   "at": "2026-12-09T00:52:12.475Z",
    "camps": [
     "100068"
    ]
@@ -8271,7 +8271,7 @@
   "http://www.theariut.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:30:20.749Z",
+   "at": "2026-12-09T00:52:12.274Z",
    "camps": [
     "101486"
    ]
@@ -8287,15 +8287,15 @@
   "https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030116&menuId=001001": {
    "s": "UNVERIFIED",
    "why": "HTTP 401(봇 차단)",
-   "at": "2026-12-02T07:30:53.321Z",
+   "at": "2026-12-09T00:53:18.301Z",
    "camps": [
     "100411"
    ]
   },
   "https://www.namwon.go.kr/reserve/index.do?menuUid=9be51b1391d6df5e01920d03041d4c2c&historyPage=1&beginDateStr=2025-10-29&endDateStr=2025-10-30": {
    "s": "FLAKY",
-   "why": "HTTP 400",
-   "at": "2026-12-02T07:30:20.774Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:27.179Z",
    "camps": [
     "101589"
    ]
@@ -8311,7 +8311,7 @@
   "https://sjfmc.moonhwain.net:451/rsvc/rsv_srm.html?b_id=hapgang": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:00.042Z",
+   "at": "2026-12-09T00:52:03.660Z",
    "camps": [
     "1698"
    ]
@@ -8319,7 +8319,7 @@
   "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=14009928": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:21.401Z",
+   "at": "2026-12-09T00:52:12.593Z",
    "camps": [
     "92"
    ]
@@ -8343,7 +8343,7 @@
   "http://www.gys.or.kr/subpage/index/274": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:21.246Z",
+   "at": "2026-12-09T00:52:12.604Z",
    "camps": [
     "3120"
    ]
@@ -8359,7 +8359,7 @@
   "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=20010339": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:22.402Z",
+   "at": "2026-12-09T00:52:13.593Z",
    "camps": [
     "3005"
    ]
@@ -8390,8 +8390,8 @@
   },
   "http://www.namwon.go.kr/reserve/facilitie/room/scheduleAll.do?facilitieSid=7&menuCd=DOM_000000502001004000&contentsSid=5455&cpath=%2Freserve": {
    "s": "FLAKY",
-   "why": "HTTP 400",
-   "at": "2026-12-02T07:30:23.176Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:49.162Z",
    "camps": [
     "6965"
    ]
@@ -8407,7 +8407,7 @@
   "http://xn--299a941ap1h.com/content/03reservation/02_01.php": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:22.625Z",
+   "at": "2026-12-09T00:52:12.571Z",
    "camps": [
     "1318"
    ]
@@ -8415,7 +8415,7 @@
   "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=18006149": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:23.402Z",
+   "at": "2026-12-09T00:52:14.593Z",
    "camps": [
     "7154"
    ]
@@ -8423,7 +8423,7 @@
   "http://r2.camperstory.com/?1419": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:42.721Z",
+   "at": "2026-12-09T00:52:32.672Z",
    "camps": [
     "930"
    ]
@@ -8479,7 +8479,7 @@
   "http://r2.camperstory.com/?1607": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:54.213Z",
+   "at": "2026-12-09T00:52:44.161Z",
    "camps": [
     "913"
    ]
@@ -8487,7 +8487,7 @@
   "http://xn--299a941ap1h.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:23.625Z",
+   "at": "2026-12-09T00:52:13.571Z",
    "camps": [
     "1318"
    ]
@@ -8495,7 +8495,7 @@
   "https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030022&menuId=001001": {
    "s": "UNVERIFIED",
    "why": "HTTP 401(봇 차단)",
-   "at": "2026-12-02T07:30:57.205Z",
+   "at": "2026-12-09T00:53:20.752Z",
    "camps": [
     "100615"
    ]
@@ -8535,7 +8535,7 @@
   "http://www.buyun2fv.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:26.316Z",
+   "at": "2026-12-09T00:52:14.115Z",
    "camps": [
     "101344"
    ]
@@ -8599,7 +8599,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=100443": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:47.857Z",
+   "at": "2026-12-09T00:51:45.351Z",
    "camps": [
     "101249"
    ]
@@ -8629,9 +8629,9 @@
    ]
   },
   "http://campinggo.kr/html/new_fcal.php?seq=171": {
-   "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:30:34.529Z",
+   "s": "DEAD",
+   "why": "DNS 없음",
+   "at": "2026-12-09T00:52:28.948Z",
    "camps": [
     "7084"
    ]
@@ -8647,7 +8647,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=104946": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:49.037Z",
+   "at": "2026-12-09T00:51:46.638Z",
    "camps": [
     "101756"
    ]
@@ -8663,15 +8663,15 @@
   "http://eanhealingland.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:30:27.693Z",
+   "at": "2026-12-09T00:52:17.454Z",
    "camps": [
     "101419"
    ]
   },
   "http://campinggo.kr/html/new_fcal.php?seq=126": {
-   "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:30:38.339Z",
+   "s": "DEAD",
+   "why": "DNS 없음",
+   "at": "2026-12-09T00:52:37.198Z",
    "camps": [
     "6790"
    ]
@@ -8695,7 +8695,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=104388": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:50.432Z",
+   "at": "2026-12-09T00:51:47.677Z",
    "camps": [
     "8054"
    ]
@@ -8719,15 +8719,15 @@
   "https://www.puc.or.kr/business/jinweepark.do": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:26.730Z",
+   "at": "2026-12-09T00:52:25.182Z",
    "camps": [
     "2837"
    ]
   },
   "http://campinggo.kr/html/new_fcal.php?seq=108": {
    "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:30:42.111Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:48.662Z",
    "camps": [
     "1023"
    ]
@@ -8751,7 +8751,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=15281": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:51.468Z",
+   "at": "2026-12-09T00:51:48.722Z",
    "camps": [
     "100711"
    ]
@@ -8759,7 +8759,7 @@
   "https://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=5015&sslcvt=1": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:52.143Z",
+   "at": "2026-12-09T00:51:46.197Z",
    "camps": [
     "3227"
    ]
@@ -8775,7 +8775,7 @@
   "http://www.huiln.com/?r=home&m=camp&themacode=5&mode=view&campcode=12": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:48.716Z",
+   "at": "2026-12-09T00:52:34.171Z",
    "camps": [
     "597"
    ]
@@ -8799,7 +8799,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=13543": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:52.503Z",
+   "at": "2026-12-09T00:51:50.030Z",
    "camps": [
     "7956"
    ]
@@ -8823,7 +8823,7 @@
   "http://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=6178": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:53.982Z",
+   "at": "2026-12-09T00:51:47.642Z",
    "camps": [
     "6721"
    ]
@@ -8855,7 +8855,7 @@
   "https://booking.ddnayo.com/booking-calendar?accommodationId=104609": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:54.007Z",
+   "at": "2026-12-09T00:51:51.130Z",
    "camps": [
     "101724"
    ]
@@ -8871,7 +8871,7 @@
   "http://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=4342": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:55.007Z",
+   "at": "2026-12-09T00:51:48.719Z",
    "camps": [
     "3201"
    ]
@@ -8887,7 +8887,7 @@
   "http://newpension.logosweb.or.kr/reservation/reservation2.php?id=mulnaechigi": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:31.852Z",
+   "at": "2026-12-09T00:52:25.458Z",
    "camps": [
     "1152"
    ]
@@ -8911,7 +8911,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=105634": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:55.042Z",
+   "at": "2026-12-09T00:51:52.167Z",
    "camps": [
     "101989"
    ]
@@ -8919,7 +8919,7 @@
   "http://www.ddnayo.com/RsvSys/?id_hotel=151": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:56.032Z",
+   "at": "2026-12-09T00:51:50.025Z",
    "camps": [
     "7839"
    ]
@@ -8967,7 +8967,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=103943": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:56.431Z",
+   "at": "2026-12-09T00:51:53.921Z",
    "camps": [
     "101358"
    ]
@@ -8975,7 +8975,7 @@
   "https://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=8402&sslcvt=1": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:57.066Z",
+   "at": "2026-12-09T00:51:51.142Z",
    "camps": [
     "1632"
    ]
@@ -8999,7 +8999,7 @@
   "https://booking.ddnayo.com/booking-calendar?accommodationId=103731": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:57.481Z",
+   "at": "2026-12-09T00:51:55.225Z",
    "camps": [
     "101483"
    ]
@@ -9015,7 +9015,7 @@
   "https://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=11860": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:51.007Z",
+   "at": "2026-12-09T00:51:44.971Z",
    "camps": [
     "7828"
    ]
@@ -9038,8 +9038,8 @@
   },
   "http://www.1894.or.kr/n_camp/reservation/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:54.212Z",
+   "why": "timeout",
+   "at": "2026-12-09T00:52:40.825Z",
    "camps": [
     "100819"
    ]
@@ -9055,7 +9055,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=14370": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:58.746Z",
+   "at": "2026-12-09T00:51:56.341Z",
    "camps": [
     "100040"
    ]
@@ -9071,7 +9071,7 @@
   "http://r6.camperstory.com/?941": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:58.703Z",
+   "at": "2026-12-09T00:52:36.169Z",
    "camps": [
     "301"
    ]
@@ -9079,7 +9079,7 @@
   "http://www.danhosand.or.kr:1002/cording/main.asp": {
    "s": "FLAKY",
    "why": "ECONNRESET",
-   "at": "2026-12-02T07:30:09.295Z",
+   "at": "2026-12-09T00:52:06.991Z",
    "camps": [
     "689"
    ]
@@ -9119,7 +9119,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=13714": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:59.779Z",
+   "at": "2026-12-09T00:51:57.650Z",
    "camps": [
     "100278"
    ]
@@ -9143,7 +9143,7 @@
   "http://r6.camperstory.com/?1908": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:10.184Z",
+   "at": "2026-12-09T00:52:47.661Z",
    "camps": [
     "800"
    ]
@@ -9159,7 +9159,7 @@
   "https://ok.yumcorp.or.kr/index.php#": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:00.201Z",
+   "at": "2026-12-09T00:52:38.665Z",
    "camps": [
     "477"
    ]
@@ -9191,7 +9191,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=15613": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:00.813Z",
+   "at": "2026-12-09T00:51:58.866Z",
    "camps": [
     "100755"
    ]
@@ -9207,7 +9207,7 @@
   "http://www.1894.or.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:05.692Z",
+   "at": "2026-12-09T00:52:52.163Z",
    "camps": [
     "100819"
    ]
@@ -9223,7 +9223,7 @@
   "http://r6.camperstory.com/?1865": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:56.115Z",
+   "at": "2026-12-09T00:53:33.633Z",
    "camps": [
     "2399"
    ]
@@ -9247,15 +9247,15 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=15138&groupId=": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:02.063Z",
+   "at": "2026-12-09T00:52:00.034Z",
    "camps": [
     "100468"
    ]
   },
   "http://xn--bv5bzjqy/": {
    "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:30:55.917Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:43.661Z",
    "camps": [
     "1681"
    ]
@@ -9271,7 +9271,7 @@
   "http://r6.camperstory.com/?2066": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:21.666Z",
+   "at": "2026-12-09T00:52:59.162Z",
    "camps": [
     "1096"
    ]
@@ -9295,7 +9295,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=104279": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:03.249Z",
+   "at": "2026-12-09T00:52:02.197Z",
    "camps": [
     "101657"
    ]
@@ -9327,7 +9327,7 @@
   "http://www.dokdocamping.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:46.330Z",
+   "at": "2026-12-09T00:52:27.103Z",
    "camps": [
     "1681"
    ]
@@ -9351,7 +9351,7 @@
   "http://r6.camperstory.com/?1917": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:33.147Z",
+   "at": "2026-12-09T00:53:10.655Z",
    "camps": [
     "1534"
    ]
@@ -9359,7 +9359,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=100400": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:04.283Z",
+   "at": "2026-12-09T00:52:03.233Z",
    "camps": [
     "101012"
    ]
@@ -9383,7 +9383,7 @@
   "http://r6.camperstory.com/?2047": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:44.630Z",
+   "at": "2026-12-09T00:53:22.147Z",
    "camps": [
     "710"
    ]
@@ -9399,7 +9399,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=100394": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:05.325Z",
+   "at": "2026-12-09T00:52:04.272Z",
    "camps": [
     "101085"
    ]
@@ -9431,7 +9431,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=12770&groupId=": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:06.365Z",
+   "at": "2026-12-09T00:52:06.221Z",
    "camps": [
     "7916"
    ]
@@ -9487,7 +9487,7 @@
   "http://sjccglamping.co.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:07.189Z",
+   "at": "2026-12-09T00:52:47.661Z",
    "camps": [
     "1846"
    ]
@@ -9557,9 +9557,9 @@
    ]
   },
   "http://campyegreena.com/test-booking-system/": {
-   "s": "UNVERIFIED",
-   "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:03.205Z",
+   "s": "FLAKY",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:57.660Z",
    "camps": [
     "3045"
    ]
@@ -9605,9 +9605,9 @@
    ]
   },
   "http://campyegreena.com/": {
-   "s": "UNVERIFIED",
-   "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:04.327Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:09.654Z",
    "camps": [
     "3045"
    ]
@@ -9647,7 +9647,7 @@
   "http://www.hcmcamping.com/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:24.662Z",
+   "at": "2026-12-09T00:52:57.660Z",
    "camps": [
     "3471"
    ]
@@ -9726,8 +9726,8 @@
   },
   "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=TheALL": {
    "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:31:11.997Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:52:45.162Z",
    "camps": [
     "2622"
    ]
@@ -9775,7 +9775,7 @@
   "http://www.mulnaechigi.com/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:30:49.216Z",
+   "at": "2026-12-09T00:52:35.669Z",
    "camps": [
     "1152"
    ]
@@ -9871,15 +9871,15 @@
   "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=campingoak": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:23.163Z",
+   "at": "2026-12-09T00:52:56.660Z",
    "camps": [
     "7228"
    ]
   },
   "http://www.jayeoncaravan.com/": {
-   "s": "UNVERIFIED",
-   "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:20.376Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:02.811Z",
    "camps": [
     "7843"
    ]
@@ -9943,7 +9943,7 @@
   "https://rev.yapen.co.kr/external?ypIdx=57817": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:23.715Z",
+   "at": "2026-12-09T00:53:07.349Z",
    "camps": [
     "8015"
    ]
@@ -9951,7 +9951,7 @@
   "http://getbol.muan.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:09.185Z",
+   "at": "2026-12-09T00:52:43.661Z",
    "camps": [
     "1107"
    ]
@@ -9967,7 +9967,7 @@
   "http://bwmt.gwangyang.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:04.695Z",
+   "at": "2026-12-09T00:52:40.664Z",
    "camps": [
     "1279"
    ]
@@ -9983,7 +9983,7 @@
   "http://ok.yeosu.go.kr/ok/home/bongForest/BongForest_camp_rsvInsertCalView.do?menuId=OKONLINE0205030000": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:26.289Z",
+   "at": "2026-12-09T00:52:21.184Z",
    "camps": [
     "1389"
    ]
@@ -9991,7 +9991,7 @@
   "http://rev.yapen.co.kr/external?ypIdx=33587": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:24.947Z",
+   "at": "2026-12-09T00:53:08.453Z",
    "camps": [
     "699"
    ]
@@ -10007,15 +10007,15 @@
   "http://yeyak.suncheon.go.kr/yeyak/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:07.688Z",
+   "at": "2026-12-09T00:52:47.162Z",
    "camps": [
     "1849"
    ]
   },
   "http://www.campingzone.co.kr/BOOKING/reserv/reservation_step_01.asp?member_id=susanac": {
    "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:31:34.491Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:53:08.156Z",
    "camps": [
     "1830"
    ]
@@ -10103,7 +10103,7 @@
   "http://tour.muan.go.kr/lotus/camping": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:26.289Z",
+   "at": "2026-12-09T00:52:11.199Z",
    "camps": [
     "7442"
    ]
@@ -10119,7 +10119,7 @@
   "http://www.jangtaesan.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:30:57.490Z",
+   "at": "2026-12-09T00:52:35.894Z",
    "camps": [
     "2670"
    ]
@@ -10159,7 +10159,7 @@
   "http://tour.muan.go.kr/lotus": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:37.777Z",
+   "at": "2026-12-09T00:52:22.683Z",
    "camps": [
     "7442"
    ]
@@ -10167,7 +10167,7 @@
   "http://jindo.go.kr/sambyeolcho": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:23.662Z",
+   "at": "2026-12-09T00:52:56.160Z",
    "camps": [
     "2825"
    ]
@@ -10271,7 +10271,7 @@
   "http://gamamibeach.co.kr/book_caravan.php": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:27.157Z",
+   "at": "2026-12-09T00:52:58.661Z",
    "camps": [
     "7109"
    ]
@@ -10295,7 +10295,7 @@
   "http://www.bitolove-naju.co.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:32.366Z",
+   "at": "2026-12-09T00:53:08.249Z",
    "camps": [
     "100727"
    ]
@@ -10317,9 +10317,9 @@
    ]
   },
   "https://www.cample336.com/bbs/board.php?bo_table=yb_room01": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:52.120Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:11.481Z",
    "camps": [
     "100699"
    ]
@@ -10351,7 +10351,7 @@
   "http://bwmt.gwangyang.go.kr/bmt/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:16.174Z",
+   "at": "2026-12-09T00:52:52.163Z",
    "camps": [
     "1279"
    ]
@@ -10367,7 +10367,7 @@
   "http://ok.yeosu.go.kr/ok/stay/woongcheon/reservation/page.ok": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:14.805Z",
+   "at": "2026-12-09T00:52:09.699Z",
    "camps": [
     "2459"
    ]
@@ -10381,9 +10381,9 @@
    ]
   },
   "https://www.cample336.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:03.604Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:13.193Z",
    "camps": [
     "100699"
    ]
@@ -10399,7 +10399,7 @@
   "https://caravanpark.kr/rsv/status?pension_id=elpark246&link=no&manual=no": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:36.656Z",
+   "at": "2026-12-09T00:53:46.628Z",
    "camps": [
     "101612"
    ]
@@ -10423,7 +10423,7 @@
   "http://yeyak.suncheon.go.kr/yeyak/stay/camp/0011/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:19.169Z",
+   "at": "2026-12-09T00:52:58.661Z",
    "camps": [
     "1849"
    ]
@@ -10455,15 +10455,15 @@
   "http://xn--bj0b14h95d04n12w.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:41.678Z",
+   "at": "2026-12-09T00:53:08.013Z",
    "camps": [
     "101602"
    ]
   },
   "http://www.solnaeum0099.modoo.at/": {
    "s": "FLAKY",
-   "why": "timeout",
-   "at": "2026-12-02T07:31:43.543Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:53:00.661Z",
    "camps": [
     "7444"
    ]
@@ -10495,7 +10495,7 @@
   "http://www.narospacecamp.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:41.689Z",
+   "at": "2026-12-09T00:53:08.524Z",
    "camps": [
     "101737"
    ]
@@ -10535,7 +10535,7 @@
   "http://bitolove-yeosu.co.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:40.991Z",
+   "at": "2026-12-09T00:53:08.450Z",
    "camps": [
     "101666",
     "1356"
@@ -10576,7 +10576,7 @@
   "http://www.1004cam.modoo.at/": {
    "s": "FLAKY",
    "why": "timeout",
-   "at": "2026-12-02T07:31:48.904Z",
+   "at": "2026-12-09T00:53:10.161Z",
    "camps": [
     "7896"
    ]
@@ -10663,8 +10663,8 @@
   },
   "http://xn--sk4bt5io2bh9k8odzya/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:09.101Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:53:10.923Z",
    "camps": [
     "102234"
    ]
@@ -10696,7 +10696,7 @@
   "http://www.xn--289aq8ybjbpyj91hy5b57ptonl3b.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:31:48.696Z",
+   "at": "2026-12-09T00:53:11.265Z",
    "camps": [
     "102149"
    ]
@@ -10710,9 +10710,9 @@
    ]
   },
   "https://dc.hwasun.go.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:47.626Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:09.123Z",
    "camps": [
     "8012"
    ]
@@ -10720,7 +10720,7 @@
   "http://www.urbanstream.co.kr/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:31:49.642Z",
+   "at": "2026-12-09T00:53:11.473Z",
    "camps": [
     "102147"
    ]
@@ -10776,7 +10776,7 @@
   "http://gamamibeach.co.kr/index.php": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:38.638Z",
+   "at": "2026-12-09T00:53:10.154Z",
    "camps": [
     "7109"
    ]
@@ -10824,7 +10824,7 @@
   "https://gwgs.pubcamping.kr/@song/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:54.784Z",
+   "at": "2026-12-09T00:53:10.944Z",
    "camps": [
     "1802"
    ]
@@ -10856,7 +10856,7 @@
   "https://gwgs.pubcamping.kr/@baekdo/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:55.784Z",
+   "at": "2026-12-09T00:53:11.944Z",
    "camps": [
     "1260"
    ]
@@ -10912,7 +10912,7 @@
   "https://gwgs.pubcamping.kr/@oho/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:56.784Z",
+   "at": "2026-12-09T00:53:12.945Z",
    "camps": [
     "100496"
    ]
@@ -10928,7 +10928,7 @@
   "https://eden797.com/Reservation": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:32:01.214Z",
+   "at": "2026-12-09T00:53:11.213Z",
    "camps": [
     "101513"
    ]
@@ -10936,15 +10936,15 @@
   "https://gwgs.pubcamping.kr/@myeongpa/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:57.785Z",
+   "at": "2026-12-09T00:53:13.946Z",
    "camps": [
     "7594"
    ]
   },
   "http://xn--ok0bv8sh3jqvbj5oxnkzqa.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:59.609Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:11.459Z",
    "camps": [
     "101400"
    ]
@@ -10952,7 +10952,7 @@
   "https://eden797.com/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:32:10.551Z",
+   "at": "2026-12-09T00:53:12.529Z",
    "camps": [
     "101513"
    ]
@@ -10960,7 +10960,7 @@
   "https://gwgs.pubcamping.kr/@jajakdo/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:31:58.786Z",
+   "at": "2026-12-09T00:53:14.946Z",
    "camps": [
     "100033"
    ]
@@ -10968,7 +10968,7 @@
   "http://%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8%20DM:%20@joypool/": {
    "s": "FLAKY",
    "why": "Request cannot be constructed from a URL that includes crede",
-   "at": "2026-12-02T07:32:11.099Z",
+   "at": "2026-12-09T00:53:10.976Z",
    "camps": [
     "101278"
    ]
@@ -11072,7 +11072,7 @@
   "https://www.lovingyoutourcaravan.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:14.248Z",
+   "at": "2026-12-09T00:53:11.902Z",
    "camps": [
     "8054"
    ]
@@ -11103,8 +11103,8 @@
   },
   "http://xn--w80bz29awpb/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:35.075Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:53:11.568Z",
    "camps": [
     "1503"
    ]
@@ -11136,7 +11136,7 @@
   "https://www.suncheon.go.kr/tour/worcation/0004/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:31:54.117Z",
+   "at": "2026-12-09T00:53:14.151Z",
    "camps": [
     "100824"
    ]
@@ -11160,7 +11160,7 @@
   "http://www.mujusolbat.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:21.247Z",
+   "at": "2026-12-09T00:53:11.964Z",
    "camps": [
     "1114"
    ]
@@ -11208,7 +11208,7 @@
   "https://linktr.ee/yeoncamp": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:24.841Z",
+   "at": "2026-12-09T00:53:12.549Z",
    "camps": [
     "2573"
    ]
@@ -11240,7 +11240,7 @@
   "http://www.satgatpension.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:25.949Z",
+   "at": "2026-12-09T00:53:13.404Z",
    "camps": [
     "7607"
    ]
@@ -11264,7 +11264,7 @@
   "http://mj9000.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:24.855Z",
+   "at": "2026-12-09T00:53:12.941Z",
    "camps": [
     "379"
    ]
@@ -11296,15 +11296,15 @@
   "http://www.bambyul.co.kr/default/app/app_online.php": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:32:26.711Z",
+   "at": "2026-12-09T00:53:13.667Z",
    "camps": [
     "1234"
    ]
   },
   "https://www.gbe.kr/ydcamping/main.do": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:36.572Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:06.050Z",
    "camps": [
     "100267"
    ]
@@ -11318,9 +11318,9 @@
    ]
   },
   "http://www.xn--camp-9t8pp08e2ekkte.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:01.607Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:10.718Z",
    "camps": [
     "101747"
    ]
@@ -11336,7 +11336,7 @@
   "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EC%86%8C%EC%95%BC%EC%BA%A0%ED%94%84&ackey=c25q4sil": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:43.622Z",
+   "at": "2026-12-09T00:51:45.541Z",
    "camps": [
     "102136"
    ]
@@ -11376,7 +11376,7 @@
   "http://www.xn--2r5b1f27r1nh.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:18.037Z",
+   "at": "2026-12-09T00:51:47.907Z",
    "camps": [
     "101383"
    ]
@@ -11384,7 +11384,7 @@
   "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EA%B0%80%ED%99%942372&ackey=d0gztx0s": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:44.623Z",
+   "at": "2026-12-09T00:51:46.542Z",
    "camps": [
     "101325"
    ]
@@ -11400,7 +11400,7 @@
   "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1193": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:27.719Z",
+   "at": "2026-12-09T00:53:13.507Z",
    "camps": [
     "549"
    ]
@@ -11408,7 +11408,7 @@
   "http://www.bambyul.co.kr/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:32:31.605Z",
+   "at": "2026-12-09T00:53:15.573Z",
    "camps": [
     "1234"
    ]
@@ -11416,7 +11416,7 @@
   "https://search.naver.com/search.naver?sm=tab_sug.top&where=nexearch&query=%EC%82%B0%EC%B2%AD+%EC%98%A4%EC%8A%A4%ED%85%8C%EC%9D%B4&oquery=%EA%B3%A0%EC%BA%A0%ED%95%91&tqi=i5MQjsprvOsssiyMSZRsssssskd-479645&acq=dhtmxpdl&acr=5&qdt=0": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:45.624Z",
+   "at": "2026-12-09T00:51:47.544Z",
    "camps": [
     "100683"
    ]
@@ -11448,7 +11448,7 @@
   "https://search.naver.com/search.naver?where=nexearch&sm=top_sly.hst&fbm=0&acr=2&ie=utf8&query=%ED%8E%AB%EB%B0%80%EB%A6%AC%EC%95%A0%EA%B2%AC%ED%8C%8C%ED%81%AC%ED%83%80%EC%9A%B4": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:42.622Z",
+   "at": "2026-12-09T00:51:44.542Z",
    "camps": [
     "100361"
    ]
@@ -11464,7 +11464,7 @@
   "http://www.dssiseol.or.kr/pages/sisul/page.html?mc=0635": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:31.072Z",
+   "at": "2026-12-09T00:53:15.178Z",
    "camps": [
     "550"
    ]
@@ -11504,7 +11504,7 @@
   "http://www.dssiseol.or.kr/pages/reservation/page.html?mc=0451": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:32.072Z",
+   "at": "2026-12-09T00:53:16.178Z",
    "camps": [
     "550"
    ]
@@ -11616,7 +11616,7 @@
   "http://wcpark.gunwi.go.kr/page/reservation": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:12.596Z",
+   "at": "2026-12-09T00:53:30.136Z",
    "camps": [
     "7256"
    ]
@@ -11624,7 +11624,7 @@
   "http://susanac.eplus-m.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:13.594Z",
+   "at": "2026-12-09T00:53:30.136Z",
    "camps": [
     "1830"
    ]
@@ -11704,7 +11704,7 @@
   "https://hcjypark.com/yeyak": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:38.933Z",
+   "at": "2026-12-09T00:53:14.226Z",
    "camps": [
     "2700"
    ]
@@ -11728,7 +11728,7 @@
   "https://hcjypark.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:40.056Z",
+   "at": "2026-12-09T00:53:15.373Z",
    "camps": [
     "2700"
    ]
@@ -11752,7 +11752,7 @@
   "https://knps.or.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:39.905Z",
+   "at": "2026-12-09T00:53:14.521Z",
    "camps": [
     "1717"
    ]
@@ -11784,7 +11784,7 @@
   "https://maisondeglam.co.kr/res": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:41.525Z",
+   "at": "2026-12-09T00:53:15.048Z",
    "camps": [
     "102015"
    ]
@@ -11792,7 +11792,7 @@
   "http://bitolove3.co.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:39.925Z",
+   "at": "2026-12-09T00:53:13.895Z",
    "camps": [
     "1356"
    ]
@@ -11800,7 +11800,7 @@
   "http://www.bongsan.kr/html/sub.php?menu=page&menu_id=16": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:42.273Z",
+   "at": "2026-12-09T00:53:15.578Z",
    "camps": [
     "627"
    ]
@@ -11912,7 +11912,7 @@
   "https://guriuc.or.kr/cmsManage/contents.do?cmsSeq=101": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:47.555Z",
+   "at": "2026-12-09T00:53:33.133Z",
    "camps": [
     "357"
    ]
@@ -11928,7 +11928,7 @@
   "http://www.cheongam.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:43.802Z",
+   "at": "2026-12-09T00:53:15.610Z",
    "camps": [
     "2929"
    ]
@@ -11952,7 +11952,7 @@
   "https://www.yeoncheon.go.kr/reserve/contents.do?key=4963": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:45.512Z",
+   "at": "2026-12-09T00:53:16.355Z",
    "camps": [
     "7826"
    ]
@@ -11992,7 +11992,7 @@
   "http://www.aramirresort.com/reserve.html?reserve=rv": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:47.017Z",
+   "at": "2026-12-09T00:53:16.542Z",
    "camps": [
     "7908"
    ]
@@ -12008,7 +12008,7 @@
   "http://wcpark.gunwi.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:24.085Z",
+   "at": "2026-12-09T00:53:41.626Z",
    "camps": [
     "7256"
    ]
@@ -12016,7 +12016,7 @@
   "http://www.aramirresort.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:48.139Z",
+   "at": "2026-12-09T00:53:17.674Z",
    "camps": [
     "7908"
    ]
@@ -12032,7 +12032,7 @@
   "https://banam.zapza.me/Home/realtime/R10100/productSearch": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:46.965Z",
+   "at": "2026-12-09T00:53:16.551Z",
    "camps": [
     "101041"
    ]
@@ -12143,8 +12143,8 @@
   },
   "http://xn--om2b15an0oca372dm0sh0d/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:32:59.543Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:53:16.052Z",
    "camps": [
     "101767"
    ]
@@ -12208,7 +12208,7 @@
   "http://www.gucheondongcamp.com/default/app/app_01.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:52.059Z",
+   "at": "2026-12-09T00:53:17.058Z",
    "camps": [
     "1112"
    ]
@@ -12232,7 +12232,7 @@
   "http://www.gucheondongcamp.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:53.182Z",
+   "at": "2026-12-09T00:53:18.197Z",
    "camps": [
     "1112"
    ]
@@ -12265,7 +12265,7 @@
   "https://tfmc.huyang.co.kr:452/reservation.asp?wloc=B01": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:40.731Z",
+   "at": "2026-12-09T00:53:15.201Z",
    "camps": [
     "101950"
    ]
@@ -12290,7 +12290,7 @@
   "https://www.gjgcamp2.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:55.183Z",
+   "at": "2026-12-09T00:53:16.716Z",
    "camps": [
     "101301"
    ]
@@ -12298,7 +12298,7 @@
   "https://gugog.ticketplay.zone/portal/index": {
    "s": "FLAKY",
    "why": "연결 거부",
-   "at": "2026-12-02T07:32:55.579Z",
+   "at": "2026-12-09T00:53:16.964Z",
    "camps": [
     "7879"
    ]
@@ -12402,7 +12402,7 @@
   "http://mongsanporesort.cafe24.com/?page_id=951": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:32:58.672Z",
+   "at": "2026-12-09T00:53:17.385Z",
    "camps": [
     "1095"
    ]
@@ -12434,7 +12434,7 @@
   "https://www.jgcamp.kr:456/introduce.asp?location=001": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:43.855Z",
+   "at": "2026-12-09T00:53:16.085Z",
    "camps": [
     "2794"
    ]
@@ -12587,7 +12587,7 @@
   "http://www.donghwacamping.com/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:33:06.515Z",
+   "at": "2026-12-09T00:53:18.313Z",
    "camps": [
     "101973"
    ]
@@ -12611,7 +12611,7 @@
   "http://www.o-stay.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:06.125Z",
+   "at": "2026-12-09T00:53:17.821Z",
    "camps": [
     "100683"
    ]
@@ -12731,7 +12731,7 @@
   "http://xn--950bs4kn3dizh6tgca274v/": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:33:20.861Z",
+   "at": "2026-12-09T00:53:27.640Z",
    "camps": [
     "101266"
    ]
@@ -12755,7 +12755,7 @@
   "http://sbfarmcamp.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:09.455Z",
+   "at": "2026-12-09T00:53:18.272Z",
    "camps": [
     "101259"
    ]
@@ -12843,7 +12843,7 @@
   "https://www.pyeongtaek.go.kr/camp/main.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:09.204Z",
+   "at": "2026-12-09T00:53:18.450Z",
    "camps": [
     "1736"
    ]
@@ -12905,9 +12905,9 @@
    ]
   },
   "https://youtube.com/@%EC%8B%A0%EB%91%90%EB%A6%AC%EC%98%A4%EB%A0%8C%EC%A7%80%EC%BA%A0%ED%95%91%EC%9E%A5": {
-   "s": "FLAKY",
-   "why": "UND_ERR_HEADERS_OVERFLOW",
-   "at": "2026-12-02T07:33:16.861Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:18.161Z",
    "camps": [
     "101524"
    ]
@@ -13083,7 +13083,7 @@
   "http://xn--bj0b46pgtl9jdc7t.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:18.342Z",
+   "at": "2026-12-09T00:53:19.004Z",
    "camps": [
     "7502"
    ]
@@ -13171,7 +13171,7 @@
   "http://www.fireflycamping.com/default/app/app_online.php?topmenu=3&submenu=2": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:25.605Z",
+   "at": "2026-12-09T00:53:21.550Z",
    "camps": [
     "6948"
    ]
@@ -13193,9 +13193,9 @@
    ]
   },
   "http://bandicamp.co.kr/": {
-   "s": "UNVERIFIED",
-   "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:22.980Z",
+   "s": "FLAKY",
+   "why": "인증서 오류",
+   "at": "2026-12-09T00:53:21.803Z",
    "camps": [
     "1222"
    ]
@@ -13235,7 +13235,7 @@
   "http://www.fireflycamping.com/default/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:28.689Z",
+   "at": "2026-12-09T00:53:24.025Z",
    "camps": [
     "6948"
    ]
@@ -13283,7 +13283,7 @@
   "http://rete573.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:27.234Z",
+   "at": "2026-12-09T00:53:21.559Z",
    "camps": [
     "100040"
    ]
@@ -13403,7 +13403,7 @@
   "https://nahttps//naver.me/FqWVrhg0ver.me/FHl8AaAb": {
    "s": "FLAKY",
    "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:33:39.234Z",
+   "at": "2026-12-09T00:53:21.057Z",
    "camps": [
     "101475"
    ]
@@ -13419,7 +13419,7 @@
   "https://instargram.com/flaner_camp": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:33:29.513Z",
+   "at": "2026-12-09T00:53:21.532Z",
    "camps": [
     "102032"
    ]
@@ -13507,7 +13507,7 @@
   "http://www.jgcamp.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:32:46.178Z",
+   "at": "2026-12-09T00:53:17.430Z",
    "camps": [
     "2794"
    ]
@@ -13515,7 +13515,7 @@
   "http://www.xn--299ayvs34asler5hkqbr0af7j7vnoqhb1k.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:30.724Z",
+   "at": "2026-12-09T00:53:21.135Z",
    "camps": [
     "100475",
     "101233"
@@ -13588,7 +13588,7 @@
   "http://gangchonfarm.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:33.639Z",
+   "at": "2026-12-09T00:53:21.920Z",
    "camps": [
     "163"
    ]
@@ -13596,7 +13596,7 @@
   "http://yanggu.ticketplay.zone/portal/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:33.040Z",
+   "at": "2026-12-09T00:53:22.084Z",
    "camps": [
     "408"
    ]
@@ -13628,7 +13628,7 @@
   "https://www.geumsan.go.kr/cherrycamping/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:34.347Z",
+   "at": "2026-12-09T00:53:23.628Z",
    "camps": [
     "1473"
    ]
@@ -13668,7 +13668,7 @@
   "http://xn--oy2b27mhsar7i4qbz53booc.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:38.680Z",
+   "at": "2026-12-09T00:53:25.489Z",
    "camps": [
     "7642"
    ]
@@ -13684,7 +13684,7 @@
   "http://r4.camperstory.com/?1380": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:08.313Z",
+   "at": "2026-12-09T00:52:13.694Z",
    "camps": [
     "7216"
    ]
@@ -13700,7 +13700,7 @@
   "https://dongback.brsisul.or.kr:451/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:19.080Z",
+   "at": "2026-12-09T00:53:19.514Z",
    "camps": [
     "2373"
    ]
@@ -13716,7 +13716,7 @@
   "http://r4.camperstory.com/?185": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:56.824Z",
+   "at": "2026-12-09T00:52:02.209Z",
    "camps": [
     "131"
    ]
@@ -13788,7 +13788,7 @@
   "http://r4.camperstory.com/?1651": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:19.795Z",
+   "at": "2026-12-09T00:52:25.181Z",
    "camps": [
     "7200"
    ]
@@ -13813,7 +13813,7 @@
   "http://r4.camperstory.com/?1676": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:31.282Z",
+   "at": "2026-12-09T00:52:36.668Z",
    "camps": [
     "7206"
    ]
@@ -13861,17 +13861,9 @@
   "https://www.cjfmc.or.kr/camping/cjcamp/campsite": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:39.603Z",
+   "at": "2026-12-09T00:53:25.915Z",
    "camps": [
     "100812"
-   ]
-  },
-  "http://daeduncamp.modoo.at/": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:33:45.923Z",
-   "camps": [
-    "739"
    ]
   },
   "http://xn--910bt4kf5azy1c.kr/": {
@@ -13885,7 +13877,7 @@
   "http://resome.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:43.093Z",
+   "at": "2026-12-09T00:53:25.701Z",
    "camps": [
     "100891"
    ]
@@ -13917,7 +13909,7 @@
   "https://www.cjfmc.or.kr/camp/index.html": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:40.602Z",
+   "at": "2026-12-09T00:53:26.915Z",
    "camps": [
     "100812"
    ]
@@ -13987,9 +13979,9 @@
    ]
   },
   "http://www.xn--ok0b89o1wdewg8r0a2qc.kr/member/member.asp": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:04.487Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:53:26.481Z",
    "camps": [
     "3458"
    ]
@@ -14021,7 +14013,7 @@
   "http://www.violinglamping.co.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:33:38.005Z",
+   "at": "2026-12-09T00:53:39.130Z",
    "camps": [
     "101460"
    ]
@@ -14069,7 +14061,7 @@
   "http://www.suwonudc.co.kr/ggcamping": {
    "s": "FLAKY",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "at": "2026-12-02T07:33:49.722Z",
+   "at": "2026-12-09T00:53:27.669Z",
    "camps": [
     "320"
    ]
@@ -14139,9 +14131,9 @@
    ]
   },
   "http://www.xn--ok0b89o1wdewg8r0a2qc.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:15.982Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:30.075Z",
    "camps": [
     "3458"
    ]
@@ -14189,15 +14181,15 @@
   "http://humanauto.co.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:51.955Z",
+   "at": "2026-12-09T00:53:26.711Z",
    "camps": [
     "8138"
    ]
   },
   "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/bbs/board.php?bo_table=yb_info01&wr_id=1": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:04.987Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:27.588Z",
    "camps": [
     "101503"
    ]
@@ -14205,7 +14197,7 @@
   "http://healingcampjnl.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:33:51.621Z",
+   "at": "2026-12-09T00:53:26.944Z",
    "camps": [
     "100386"
    ]
@@ -14253,7 +14245,7 @@
   "http://www.goldpetresort.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:33:52.709Z",
+   "at": "2026-12-09T00:53:27.229Z",
    "camps": [
     "8049"
    ]
@@ -14291,9 +14283,9 @@
    ]
   },
   "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:16.481Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:29.714Z",
    "camps": [
     "101503"
    ]
@@ -14309,7 +14301,7 @@
   "http://xn--bj0bw3p2dq74gd1h.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:33:45.998Z",
+   "at": "2026-12-09T00:53:40.128Z",
    "camps": [
     "101372"
    ]
@@ -14381,7 +14373,7 @@
   "http://www.andongtour.com/sub3/sub3_1.htm": {
    "s": "FLAKY",
    "why": "HTTP 520",
-   "at": "2026-12-02T07:33:58.721Z",
+   "at": "2026-12-09T00:53:28.664Z",
    "camps": [
     "238"
    ]
@@ -14437,7 +14429,7 @@
   "http://www.andongtour.com/": {
    "s": "FLAKY",
    "why": "HTTP 520",
-   "at": "2026-12-02T07:34:00.096Z",
+   "at": "2026-12-09T00:53:30.061Z",
    "camps": [
     "238"
    ]
@@ -14517,7 +14509,7 @@
   "http://www.xn--bj0bw3p2d48lc56b.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:00.531Z",
+   "at": "2026-12-09T00:53:28.763Z",
    "camps": [
     "7539"
    ]
@@ -14709,15 +14701,15 @@
   "http://tour.hadong.go.kr/02feel/03_05.asp": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:33:55.489Z",
+   "at": "2026-12-09T00:53:43.125Z",
    "camps": [
     "3357"
    ]
   },
   "http://theproudresort.co.kr/web/home.php?go=Bmenu_01": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.472Z",
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:53:30.999Z",
    "camps": [
     "797"
    ]
@@ -14731,25 +14723,25 @@
    ]
   },
   "http://www.healpoint.co.kr/main/index.html": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.972Z",
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:53:32.107Z",
    "camps": [
     "3636"
    ]
   },
   "http://xn--2q1bm3lxva24mp3fhta25gr7y1rfgqb.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:38.459Z",
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:53:33.351Z",
    "camps": [
     "2810"
    ]
   },
   "http://gaya.knps.or.kr/": {
-   "s": "FLAKY",
-   "why": "timeout",
-   "at": "2026-12-02T07:34:32.480Z",
+   "s": "UNVERIFIED",
+   "why": "robots.txt 차단",
+   "at": "2026-12-09T00:53:32.527Z",
    "camps": [
     "7067"
    ]
@@ -14763,9 +14755,9 @@
    ]
   },
   "https://www.stxresort.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:17.979Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:30.591Z",
    "camps": [
     "100990"
    ]
@@ -14779,33 +14771,33 @@
    ]
   },
   "http://healpoint.co.kr/pension/reserve.html?pid=25": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.973Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:53:32.921Z",
    "camps": [
     "3636"
    ]
   },
   "https://www.campfarm.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:38.459Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:34.836Z",
    "camps": [
     "6771"
    ]
   },
   "https://www.choochoopark.com/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.472Z",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "at": "2026-12-09T00:53:32.503Z",
    "camps": [
     "3376"
    ]
   },
   "https://www.eoeundolhealing.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:37.960Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:34.472Z",
    "camps": [
     "100329"
    ]
@@ -14819,17 +14811,17 @@
    ]
   },
   "http://camp.changwon.go.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.472Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:30.219Z",
    "camps": [
     "704"
    ]
   },
   "http://rest.gyeongju.go.kr/reservation/login.php": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:28.467Z",
+   "why": "EHOSTUNREACH",
+   "at": "2026-12-09T00:53:41.362Z",
    "camps": [
     "3157"
    ]
@@ -14876,8 +14868,8 @@
   },
   "http://rest.gyeongju.go.kr/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:39.958Z",
+   "why": "EHOSTUNREACH",
+   "at": "2026-12-09T00:53:44.435Z",
    "camps": [
     "3157"
    ]
@@ -14907,9 +14899,9 @@
    ]
   },
   "http://dotcampingcaravan.dothome.co.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:39.458Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:39.919Z",
    "camps": [
     "7991"
    ]
@@ -14917,7 +14909,7 @@
   "https://kukmincamp.boeun.go.kr/bbs/board.php?bo_table=reservation&mode=info": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:43.780Z",
+   "at": "2026-12-09T00:53:37.294Z",
    "camps": [
     "101025"
    ]
@@ -14956,8 +14948,8 @@
   },
   "http://haegeumgang.co.kr/sub05_03.php": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:24.472Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:53:48.249Z",
    "camps": [
     "7091"
    ]
@@ -14965,7 +14957,7 @@
   "http://www.eoeundol.net/theme/sample06/html/reservation.php": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:04.987Z",
+   "at": "2026-12-09T00:53:44.124Z",
    "camps": [
     "2116",
     "100330"
@@ -14982,7 +14974,7 @@
   "https://kukmincamp.boeun.go.kr/main.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:44.908Z",
+   "at": "2026-12-09T00:53:38.442Z",
    "camps": [
     "101025"
    ]
@@ -15006,7 +14998,7 @@
   "http://www.the-village.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:44.752Z",
+   "at": "2026-12-09T00:53:38.131Z",
    "camps": [
     "100278"
    ]
@@ -15070,7 +15062,7 @@
   "http://www.wangsancamp.co.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:47.361Z",
+   "at": "2026-12-09T00:53:38.113Z",
    "camps": [
     "100377"
    ]
@@ -15084,9 +15076,9 @@
    ]
   },
   "http://www.xn--sk4b78fdsau01b.net/sub04/sub04_1": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:05.917Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:53:39.402Z",
    "camps": [
     "2232"
    ]
@@ -15142,7 +15134,7 @@
   "http://xn--vk1bv68awvau5dk8ix7k60b.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:24.973Z",
+   "at": "2026-12-09T00:53:49.621Z",
    "camps": [
     "100637"
    ]
@@ -15180,17 +15172,17 @@
    ]
   },
   "http://www.yssisul.or.kr/dwhuyang/cmm/main/mainPage.do": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:25.473Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:53:32.930Z",
    "camps": [
     "763"
    ]
   },
   "http://www.xn--sk4b78fdsau01b.net/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:17.396Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:42.142Z",
    "camps": [
     "2232"
    ]
@@ -15238,7 +15230,7 @@
   "http://haegeumgang.co.kr/sub02_04.php": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:35.461Z",
+   "at": "2026-12-09T00:53:59.612Z",
    "camps": [
     "7091"
    ]
@@ -15276,9 +15268,9 @@
    ]
   },
   "http://www.yssisul.or.kr/stms/hs": {
-   "s": "FLAKY",
-   "why": "timeout",
-   "at": "2026-12-02T07:34:41.475Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:38.766Z",
    "camps": [
     "3578"
    ]
@@ -15334,7 +15326,7 @@
   "http://xn--bj0b46pfrh10hs6awy7bdhb.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:53.264Z",
+   "at": "2026-12-09T00:53:38.181Z",
    "camps": [
     "100286"
    ]
@@ -15374,7 +15366,7 @@
   "http://baboglamping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:34:54.646Z",
+   "at": "2026-12-09T00:53:40.625Z",
    "camps": [
     "7494"
    ]
@@ -15382,7 +15374,7 @@
   "http://museumnamhae@naver.com/": {
    "s": "FLAKY",
    "why": "Request cannot be constructed from a URL that includes crede",
-   "at": "2026-12-02T07:34:55.839Z",
+   "at": "2026-12-09T00:53:41.580Z",
    "camps": [
     "8086"
    ]
@@ -15406,7 +15398,7 @@
   "http://zimakcamp.com/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:13.903Z",
+   "at": "2026-12-09T00:53:59.613Z",
    "camps": [
     "1534"
    ]
@@ -15485,8 +15477,8 @@
   },
   "http://www.xn--9d0b43h4yg0qv71iwjbnza.com/plugin/_ypension101/status.index.php?mode=step1": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:14.902Z",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "at": "2026-12-09T00:53:42.477Z",
    "camps": [
     "648"
    ]
@@ -15502,7 +15494,7 @@
   "http://www.glamhi.co.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:34:55.706Z",
+   "at": "2026-12-09T00:53:41.612Z",
    "camps": [
     "100935"
    ]
@@ -15534,7 +15526,7 @@
   "http://www.jakgacamp.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:00.757Z",
+   "at": "2026-12-09T00:53:42.035Z",
    "camps": [
     "100829"
    ]
@@ -15550,7 +15542,7 @@
   "http://www.havesol.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:00.591Z",
+   "at": "2026-12-09T00:53:42.025Z",
    "camps": [
     "100803"
    ]
@@ -15565,8 +15557,8 @@
   },
   "http://www.xn--9d0b43h4yg0qv71iwjbnza.com/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:26.380Z",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "at": "2026-12-09T00:53:46.038Z",
    "camps": [
     "648"
    ]
@@ -15574,7 +15566,7 @@
   "http://www.eoeundol.net/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:16.482Z",
+   "at": "2026-12-09T00:53:55.615Z",
    "camps": [
     "2116",
     "100330"
@@ -15798,8 +15790,8 @@
   },
   "http://xn--bj0bw3p2d313dx8niqc4wb.com/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:27.878Z",
+   "why": "EHOSTUNREACH",
+   "at": "2026-12-09T00:53:45.272Z",
    "camps": [
     "100755"
    ]
@@ -16039,7 +16031,7 @@
   "http://dusonggreen.kr/html/online.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:13.012Z",
+   "at": "2026-12-09T00:53:46.469Z",
    "camps": [
     "100865"
    ]
@@ -16071,7 +16063,7 @@
   "http://dusonggreen.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:14.149Z",
+   "at": "2026-12-09T00:53:47.627Z",
    "camps": [
     "100865"
    ]
@@ -16087,7 +16079,7 @@
   "http://pension.x-y.net/prs/skins/skin-ex/index.html?mode=window&pensionId=sogeumgang&menuId=": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:08.912Z",
+   "at": "2026-12-09T00:53:56.115Z",
    "camps": [
     "1703"
    ]
@@ -16167,7 +16159,7 @@
   "http://www.luxuryraffine.kr/html/index.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:17.613Z",
+   "at": "2026-12-09T00:53:46.432Z",
    "camps": [
     "101152"
    ]
@@ -16183,7 +16175,7 @@
   "http://gjgcamp2.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:19.239Z",
+   "at": "2026-12-09T00:53:45.196Z",
    "camps": [
     "101647"
    ]
@@ -16263,15 +16255,15 @@
   "http://www.ycfamilypark.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:21.520Z",
+   "at": "2026-12-09T00:53:48.567Z",
    "camps": [
     "101453"
    ]
   },
   "http://ttps//blog.naver.com/haeranghae123/223584371966": {
    "s": "FLAKY",
-   "why": "EAI_AGAIN",
-   "at": "2026-12-02T07:35:21.432Z",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "at": "2026-12-09T00:54:06.106Z",
    "camps": [
     "101386"
    ]
@@ -16351,7 +16343,7 @@
   "http://www.thebestcamp.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:28.235Z",
+   "at": "2026-12-09T00:51:41.199Z",
    "camps": [
     "2755"
    ]
@@ -16359,7 +16351,7 @@
   "http://www.wavesunset.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:17.895Z",
+   "at": "2026-12-09T00:54:01.111Z",
    "camps": [
     "101008"
    ]
@@ -16391,7 +16383,7 @@
   "http://eoeundol.net/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:18.893Z",
+   "at": "2026-12-09T00:54:01.610Z",
    "camps": [
     "101223"
    ]
@@ -16485,9 +16477,9 @@
    ]
   },
   "https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_booking07": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:41.898Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:53.321Z",
    "camps": [
     "7124"
    ]
@@ -16511,7 +16503,7 @@
   "http://www.marine-camping.co.kr/reserve.html": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:35:34.126Z",
+   "at": "2026-12-09T00:53:50.018Z",
    "camps": [
     "100266"
    ]
@@ -16559,7 +16551,7 @@
   "http://www.marine-camping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:35:35.126Z",
+   "at": "2026-12-09T00:53:51.018Z",
    "camps": [
     "100266"
    ]
@@ -16597,9 +16589,9 @@
    ]
   },
   "https://xn--or3bi6l41bh8kz2i.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:53.377Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:59.516Z",
    "camps": [
     "7124"
    ]
@@ -16639,7 +16631,7 @@
   "http://www.hglamping.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:40.845Z",
+   "at": "2026-12-09T00:53:56.664Z",
    "camps": [
     "3440"
    ]
@@ -16647,7 +16639,7 @@
   "http://www.sanddune.co.kr/reserve/index.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:42.704Z",
+   "at": "2026-12-09T00:53:50.207Z",
    "camps": [
     "7027"
    ]
@@ -16679,7 +16671,7 @@
   "http://dscamp.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:45.697Z",
+   "at": "2026-12-09T00:53:56.677Z",
    "camps": [
     "3627"
    ]
@@ -16711,7 +16703,7 @@
   "http://www.sanddune.co.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:35:43.723Z",
+   "at": "2026-12-09T00:53:51.245Z",
    "camps": [
     "7027"
    ]
@@ -16783,7 +16775,7 @@
   "http://tongpensionapplecamping.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:35:48.660Z",
+   "at": "2026-12-09T00:53:57.906Z",
    "camps": [
     "101447"
    ]
@@ -16791,7 +16783,7 @@
   "https://ioms.foresttrip.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:31.374Z",
+   "at": "2026-12-09T00:54:03.108Z",
    "camps": [
     "1184"
    ]
@@ -16837,9 +16829,9 @@
    ]
   },
   "http://www.pinenongwon.com/intro/intro.html": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:08.853Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:54:02.309Z",
    "camps": [
     "7078"
    ]
@@ -17143,7 +17135,7 @@
   "http://cmng.camperstory.com/?1779": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:15.843Z",
+   "at": "2026-12-09T00:54:13.095Z",
    "camps": [
     "7760"
    ]
@@ -17159,7 +17151,7 @@
   "https://www.cnstc.or.kr/gjcamping/main/member/login.action?q=67186b77773f38debc028c1b1fedbb0ca0bbd7900fa0b5b8f393f748aab61c60": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:28:52.329Z",
+   "at": "2026-12-09T00:52:00.212Z",
    "camps": [
     "101166"
    ]
@@ -17191,7 +17183,7 @@
   "http://camping.iksan.go.kr/": {
    "s": "FLAKY",
    "why": "HTTP 502",
-   "at": "2026-12-02T07:35:59.051Z",
+   "at": "2026-12-09T00:54:04.702Z",
    "camps": [
     "2460"
    ]
@@ -17391,7 +17383,7 @@
   "https://camp.dytc.or.kr:452/": {
    "s": "FLAKY",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "at": "2026-12-02T07:35:47.232Z",
+   "at": "2026-12-09T00:53:57.763Z",
    "camps": [
     "1723"
    ]
@@ -17399,7 +17391,7 @@
   "http://www.munduri.co.kr/home/reservePage.do": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:24.832Z",
+   "at": "2026-12-09T00:54:19.586Z",
    "camps": [
     "100457"
    ]
@@ -17415,7 +17407,7 @@
   "http://www.haman.go.kr/main/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:35:43.395Z",
+   "at": "2026-12-09T00:54:07.105Z",
    "camps": [
     "138"
    ]
@@ -17423,7 +17415,7 @@
   "http://www.munduri.co.kr/index.jsp": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:36.322Z",
+   "at": "2026-12-09T00:54:31.075Z",
    "camps": [
     "100457"
    ]
@@ -17437,9 +17429,9 @@
    ]
   },
   "http://www.xn--ok0b92m99epnnjpixnk.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:23.333Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:07.425Z",
    "camps": [
     "100366"
    ]
@@ -17463,7 +17455,7 @@
   "https://www.simchuncampingland.com/reservation/reserlist": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:35:59.726Z",
+   "at": "2026-12-09T00:54:04.385Z",
    "camps": [
     "100257"
    ]
@@ -17519,23 +17511,23 @@
   "https://www.bookingplay.co.kr/partner/item/2818/calendar_main/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:07.895Z",
+   "at": "2026-12-09T00:54:04.801Z",
    "camps": [
     "100503"
    ]
   },
   "https://campriverpark.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:25.831Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:06.358Z",
    "camps": [
     "100479"
    ]
   },
   "http://xn--bj0b46p1nc8ujd70a.com/main.html": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:27.332Z",
+   "why": "EAI_AGAIN",
+   "at": "2026-12-09T00:54:05.877Z",
    "camps": [
     "100503"
    ]
@@ -17551,7 +17543,7 @@
   "https://www.simchuncampingland.com/index": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:36:01.687Z",
+   "at": "2026-12-09T00:54:05.933Z",
    "camps": [
     "100257"
    ]
@@ -17599,7 +17591,7 @@
   "https://www.sangju.go.kr/tour/sights/detail.tc?mn=4105&pageSeq=2695&pageIndex=&idx=714&fromList=1&paramIdx=TOU0050005&skin=list&searchCondition=1&searchKeyword=": {
    "s": "FLAKY",
    "why": "HTTP 500",
-   "at": "2026-12-02T07:36:10.460Z",
+   "at": "2026-12-09T00:54:06.590Z",
    "camps": [
     "100494"
    ]
@@ -17629,9 +17621,9 @@
    ]
   },
   "http://sj-camping.com/bbs/board.php?bo_table=yb_booking02": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:25.831Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:07.654Z",
    "camps": [
     "100474"
    ]
@@ -17663,7 +17655,7 @@
   "http://xn--bj0b46p1mnckn6d.com/reserinfo.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:16.499Z",
+   "at": "2026-12-09T00:54:06.143Z",
    "camps": [
     "100561"
    ]
@@ -17695,15 +17687,15 @@
   "http://xn--bj0b46p1mnckn6d.com/prolog_2.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:17.625Z",
+   "at": "2026-12-09T00:54:07.276Z",
    "camps": [
     "100561"
    ]
   },
   "https://samsai.modoo.at/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:27.332Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:08.371Z",
    "camps": [
     "100589"
    ]
@@ -17719,7 +17711,7 @@
   "https://www.cnstc.or.kr/gjcamping/main/main.action": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:03.816Z",
+   "at": "2026-12-09T00:52:11.697Z",
    "camps": [
     "101166"
    ]
@@ -17741,9 +17733,9 @@
    ]
   },
   "https://boeun.go.kr/samgacamp/bbs/board.php?bo_table=reservation": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:36.323Z",
+   "s": "DEAD",
+   "why": "HTTP 404",
+   "at": "2026-12-09T00:54:10.469Z",
    "camps": [
     "100600"
    ]
@@ -17789,9 +17781,9 @@
    ]
   },
   "http://sj-camping.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:37.320Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:12.516Z",
    "camps": [
     "100474"
    ]
@@ -17806,8 +17798,8 @@
   },
   "http://www.poolbeachcaravan.com/": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:40.317Z",
+   "why": "EHOSTUNREACH",
+   "at": "2026-12-09T00:54:09.509Z",
    "camps": [
     "100635"
    ]
@@ -17879,7 +17871,7 @@
   "http://market.outbackstory.com/camp_1140/user/common/calender.php": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:43.204Z",
+   "at": "2026-12-09T00:54:10.040Z",
    "camps": [
     "2420"
    ]
@@ -17903,7 +17895,7 @@
   "http://www.xn--9y2bn0k9ybo6gsoa784avxlmle.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:40.916Z",
+   "at": "2026-12-09T00:54:09.675Z",
    "camps": [
     "2534"
    ]
@@ -17919,7 +17911,7 @@
   "http://www.jchclub.co.kr/camping/reserve_guide.html?pid=24": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:42.059Z",
+   "at": "2026-12-09T00:54:09.496Z",
    "camps": [
     "2734"
    ]
@@ -17959,7 +17951,7 @@
   "http://www.jchclub.co.kr/jccamp/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:43.059Z",
+   "at": "2026-12-09T00:54:10.495Z",
    "camps": [
     "2734"
    ]
@@ -17973,9 +17965,9 @@
    ]
   },
   "http://campmap.co.kr/vr/raonvalley/": {
-   "s": "FLAKY",
-   "why": "timeout",
-   "at": "2026-12-02T07:36:33.415Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:09.494Z",
    "camps": [
     "100526"
    ]
@@ -17983,7 +17975,7 @@
   "http://goldoceanglamping.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:44.561Z",
+   "at": "2026-12-09T00:54:10.289Z",
    "camps": [
     "101322"
    ]
@@ -17999,7 +17991,7 @@
   "http://www.yedaumcamping.co.kr/online/onlinebd02": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:36:58.294Z",
+   "at": "2026-12-09T00:54:27.577Z",
    "camps": [
     "2257"
    ]
@@ -18015,7 +18007,7 @@
   "http://r5.camperstory.com/?2045": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:04.287Z",
+   "at": "2026-12-09T00:54:29.076Z",
    "camps": [
     "2783"
    ]
@@ -18031,7 +18023,7 @@
   "http://www.haehaegogo.com/": {
    "s": "FLAKY",
    "why": "timeout",
-   "at": "2026-12-02T07:37:14.439Z",
+   "at": "2026-12-09T00:54:38.426Z",
    "camps": [
     "101316"
    ]
@@ -18039,7 +18031,7 @@
   "http://happy.pen-ple.com/reservation/reserve.php?ps_code=5d06f8a024db": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:45.641Z",
+   "at": "2026-12-09T00:54:10.461Z",
    "camps": [
     "7227"
    ]
@@ -18095,7 +18087,7 @@
   "http://www.yedaumcamping.co.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:09.781Z",
+   "at": "2026-12-09T00:54:39.069Z",
    "camps": [
     "2257"
    ]
@@ -18111,7 +18103,7 @@
   "http://xn--9t4bi8e0skupa.kr/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:46.418Z",
+   "at": "2026-12-09T00:54:10.863Z",
    "camps": [
     "101291"
    ]
@@ -18135,7 +18127,7 @@
   "http://hamacamping.netfu1234.gethompy.com/netfu_rpension/res/realtime.html": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:36:47.561Z",
+   "at": "2026-12-09T00:54:11.248Z",
    "camps": [
     "3361"
    ]
@@ -18143,7 +18135,7 @@
   "https://www.cleanwatercamp.modoo.at/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:36:44.118Z",
+   "at": "2026-12-09T00:54:10.330Z",
    "camps": [
     "6980"
    ]
@@ -18183,7 +18175,7 @@
   "https://choripunggyeong1.campingt.me/3568/home/index": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:48.471Z",
+   "at": "2026-12-09T00:54:11.294Z",
    "camps": [
     "100269"
    ]
@@ -18231,7 +18223,7 @@
   "https://choripunggyeong1.campingt.me/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:49.471Z",
+   "at": "2026-12-09T00:54:12.294Z",
    "camps": [
     "100269"
    ]
@@ -18279,7 +18271,7 @@
   "http://campwithpet.campingt.me/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:51.898Z",
+   "at": "2026-12-09T00:54:12.428Z",
    "camps": [
     "100595"
    ]
@@ -18349,9 +18341,9 @@
    ]
   },
   "http://www.xn--9y2bk8m6xcn4pg9h.kr/index.php": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:09.781Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:13.774Z",
    "camps": [
     "100517"
    ]
@@ -18471,7 +18463,7 @@
   "https://farmhousecamp.com/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:36:58.504Z",
+   "at": "2026-12-09T00:54:12.277Z",
    "camps": [
     "2709"
    ]
@@ -18535,7 +18527,7 @@
   "https://hwarangcamp.ansanuc.net/index.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:01.502Z",
+   "at": "2026-12-09T00:54:13.123Z",
    "camps": [
     "2022"
    ]
@@ -18599,7 +18591,7 @@
   "https://www.coupang.com/np/search?q=%EA%B0%80%ED%8F%89+%EC%84%B8%EB%9D%BC%ED%95%8C+%EA%B8%80%EB%9E%A8%ED%95%91&channel=relate": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:37:03.810Z",
+   "at": "2026-12-09T00:54:12.707Z",
    "camps": [
     "1696"
    ]
@@ -18671,7 +18663,7 @@
   "https://jindongri.zapza.me/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:24.370Z",
+   "at": "2026-12-09T00:54:16.211Z",
    "camps": [
     "8175"
    ]
@@ -18679,7 +18671,7 @@
   "http://www.j-glamping.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:52.243Z",
+   "at": "2026-12-09T00:51:45.016Z",
    "camps": [
     "7828"
    ]
@@ -18727,7 +18719,7 @@
   "http://www.mjdcamp.kr/reservation.asp?location=002": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:46.138Z",
+   "at": "2026-12-09T00:54:10.430Z",
    "camps": [
     "1141"
    ]
@@ -18735,7 +18727,7 @@
   "http://songhotour.yd21.go.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:02.294Z",
+   "at": "2026-12-09T00:54:13.766Z",
    "camps": [
     "1807"
    ]
@@ -18743,7 +18735,7 @@
   "http://www.xn--2z1bu2wkvcf5b.com/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:09.781Z",
+   "at": "2026-12-09T00:54:31.575Z",
    "camps": [
     "100462"
    ]
@@ -18751,7 +18743,7 @@
   "https://www.the-village.co.kr/": {
    "s": "FLAKY",
    "why": "인증서 오류",
-   "at": "2026-12-02T07:37:30.158Z",
+   "at": "2026-12-09T00:54:17.869Z",
    "camps": [
     "8137"
    ]
@@ -18759,7 +18751,7 @@
   "http://www.cyfarm.kr/index.php": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:14.775Z",
+   "at": "2026-12-09T00:54:32.075Z",
    "camps": [
     "100700"
    ]
@@ -18767,7 +18759,7 @@
   "https://www.geochang.go.kr/ssd/Index.do": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:20.268Z",
+   "at": "2026-12-09T00:54:32.575Z",
    "camps": [
     "1833"
    ]
@@ -18775,7 +18767,7 @@
   "http://www.mjdcamp.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:36:47.139Z",
+   "at": "2026-12-09T00:54:11.430Z",
    "camps": [
     "1141"
    ]
@@ -18872,7 +18864,7 @@
   "https://www.bisco.or.kr/northportwaterfrontpark": {
    "s": "FLAKY",
    "why": "ECONNRESET",
-   "at": "2026-12-02T07:37:09.412Z",
+   "at": "2026-12-09T00:54:14.356Z",
    "camps": [
     "osm-w1562454530"
    ]
@@ -18956,7 +18948,7 @@
   "http://marinepark.cwsisul.or.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:31.256Z",
+   "at": "2026-12-09T00:54:34.572Z",
    "camps": [
     "osm-w1185185173"
    ]
@@ -18979,8 +18971,8 @@
   },
   "https://www.cwg.go.kr/dmz_tracking/index.do": {
    "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:24.266Z",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "at": "2026-12-09T00:54:19.478Z",
    "camps": [
     "osm-w1181262295"
    ]
@@ -19066,9 +19058,9 @@
    ]
   },
   "https://www.hanam.go.kr/www/contents.do?key=3356": {
-   "s": "UNVERIFIED",
-   "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:10.470Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:17.899Z",
    "camps": [
     "osm-r14567012"
    ]
@@ -19084,23 +19076,23 @@
   "http://sunsa.gangdong.go.kr/": {
    "s": "FLAKY",
    "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:35.752Z",
+   "at": "2026-12-09T00:54:38.569Z",
    "camps": [
     "osm-w419363587"
    ]
   },
   "https://www.hanam.go.kr/www/selectMisaWaterParkResveWeb.do?key=8024": {
-   "s": "UNVERIFIED",
-   "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:11.470Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:21.387Z",
    "camps": [
     "osm-n12120242227"
    ]
   },
   "https://www.hanam.go.kr/www/contents.do?key=8023": {
-   "s": "UNVERIFIED",
-   "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:12.470Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:24.381Z",
    "camps": [
     "osm-n14219544690",
     "osm-n14219544691",
@@ -19359,7 +19351,7 @@
   "http://hwawon.dssiseol.or.kr/hwawon/html/main.html": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:14.493Z",
+   "at": "2026-12-09T00:54:14.575Z",
    "camps": [
     "rf-cpx1a2"
    ]
@@ -19416,7 +19408,7 @@
   "https://hoengseong.fowi.or.kr/": {
    "s": "FLAKY",
    "why": "연결 거부",
-   "at": "2026-12-02T07:37:16.577Z",
+   "at": "2026-12-09T00:54:15.166Z",
    "camps": [
     "rf-1ffgtai"
    ]
@@ -19424,7 +19416,7 @@
   "https://www.chungbuk.go.kr/forest/contents.do?key=2110": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:17.434Z",
+   "at": "2026-12-09T00:54:16.183Z",
    "camps": [
     "rf-s1vjrv"
    ]
@@ -19504,7 +19496,7 @@
   "http://www.daejeon.go.kr/par/index.do": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:37:19.569Z",
+   "at": "2026-12-09T00:54:16.304Z",
    "camps": [
     "rf-zysmxs"
    ]
@@ -19608,9 +19600,9 @@
    ]
   },
   "http://www.hakasan.co.kr/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:37:38.251Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:54:19.293Z",
    "camps": [
     "rf-1tnjahc"
    ]
@@ -19888,14 +19880,6 @@
     "810"
    ]
   },
-  "http://r.camperstory.com/?1419": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:28:44.833Z",
-   "camps": [
-    "930"
-   ]
-  },
   "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B04&deptId=B042004": {
    "s": "OK",
    "why": "HTTP 200",
@@ -19918,14 +19902,6 @@
    "at": "2026-12-02T07:28:49.168Z",
    "camps": [
     "301"
-   ]
-  },
-  "http://r.camperstory.com/?1607": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:28:50.505Z",
-   "camps": [
-    "913"
    ]
   },
   "https://www.foresttrip.go.kr/0192": {
@@ -19952,14 +19928,6 @@
    "at": "2026-12-02T07:28:59.492Z",
    "camps": [
     "7060"
-   ]
-  },
-  "http://r.camperstory.com/?1908": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:28:57.264Z",
-   "camps": [
-    "800"
    ]
   },
   "https://www.foresttrip.go.kr/0141": {
@@ -20034,14 +20002,6 @@
     "6973"
    ]
   },
-  "http://r.camperstory.com/?185": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:28:38.288Z",
-   "camps": [
-    "131"
-   ]
-  },
   "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B09&deptId=B091004": {
    "s": "OK",
    "why": "HTTP 200",
@@ -20082,14 +20042,6 @@
     "3210"
    ]
   },
-  "http://r.camperstory.com/?1917": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:29:09.212Z",
-   "camps": [
-    "1534"
-   ]
-  },
   "https://www.foresttrip.go.kr/0242": {
    "s": "OK",
    "why": "HTTP 200",
@@ -20104,14 +20056,6 @@
    "at": "2026-12-02T07:29:28.590Z",
    "camps": [
     "2765"
-   ]
-  },
-  "http://r.camperstory.com/?2047": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:29:15.297Z",
-   "camps": [
-    "710"
    ]
   },
   "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B12&deptId=B122001": {
@@ -20201,14 +20145,6 @@
    "at": "2026-12-02T07:29:39.962Z",
    "camps": [
     "2490"
-   ]
-  },
-  "http://r.camperstory.com/?2045": {
-   "s": "OK",
-   "why": "HTTP 200",
-   "at": "2026-12-02T07:29:27.955Z",
-   "camps": [
-    "2783"
    ]
   },
   "https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B11&deptId=B111004": {
@@ -20622,7 +20558,7 @@
   "http://xn--bj0b34h65dgwlo6h58v.com/": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:30.979Z",
+   "at": "2026-12-09T00:51:42.759Z",
    "camps": [
     "811"
    ]
@@ -20718,7 +20654,7 @@
   "https://daeheungcamping.com/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:35.939Z",
+   "at": "2026-12-09T00:51:42.815Z",
    "camps": [
     "102194"
    ]
@@ -20774,7 +20710,7 @@
   "http://www.jspark.co.kr/": {
    "s": "UNVERIFIED",
    "why": "robots.txt 차단",
-   "at": "2026-12-02T07:28:39.601Z",
+   "at": "2026-12-09T00:51:42.891Z",
    "camps": [
     "2662"
    ]
@@ -20886,7 +20822,7 @@
   "https://booking.ddnayo.com/booking-calendar-status?accommodationId=107076": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:28:46.456Z",
+   "at": "2026-12-09T00:51:44.308Z",
    "camps": [
     "3252"
    ]
@@ -21166,7 +21102,7 @@
   "http://xn--o39aob029hpre93b82e5rls9fbsj4xa.com/?r=home&c=5/19": {
    "s": "UNVERIFIED",
    "why": "HTTP 403(봇 차단)",
-   "at": "2026-12-02T07:29:08.169Z",
+   "at": "2026-12-09T00:51:48.093Z",
    "camps": [
     "1682"
    ]
@@ -21212,9 +21148,9 @@
    ]
   },
   "http://www.solddeul.com/": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:29:09.811Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:46.141Z",
    "camps": [
     "1750"
    ]
@@ -22945,9 +22881,9 @@
    ]
   },
   "https://www.foresttrip.go.kr/0181": {
-   "s": "FLAKY",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
-   "at": "2026-12-02T07:34:18.977Z",
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:53:22.381Z",
    "camps": [
     "rf-147aa2s",
     "rf-5w7m1m"
@@ -23048,6 +22984,91 @@
    "at": "2026-12-02T07:37:27.027Z",
    "camps": [
     "loc-872363c1"
+   ]
+  },
+  "https://cafe.naver.com/daeduncamp": {
+   "s": "UNVERIFIED",
+   "why": "자동 확인 차단 플랫폼",
+   "at": null
+  },
+  "http://forestown.geumsan.go.kr/html/kr/": {
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:51:39.652Z",
+   "camps": [
+    "471"
+   ]
+  },
+  "https://gaeddongine.pages.dev/": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:39.734Z",
+   "camps": [
+    "7360"
+   ]
+  },
+  "https://tickets.interpark.com/goods/21000833": {
+   "s": "UNVERIFIED",
+   "why": "robots.txt 차단",
+   "at": "2026-12-09T00:51:39.755Z",
+   "camps": [
+    "8135"
+   ]
+  },
+  "http://forestown.geumsan.go.kr/html/kr/index.html": {
+   "s": "DEAD",
+   "why": "DNS 없음(도메인 없음)",
+   "at": "2026-12-09T00:51:40.653Z",
+   "camps": [
+    "471"
+   ]
+  },
+  "http://www.wonscamp.co.kr/": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:40.670Z",
+   "camps": [
+    "7728"
+   ]
+  },
+  "https://www.seoul.go.kr/storyw/campingjang/ui.do": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:43.418Z",
+   "camps": [
+    "8135"
+   ]
+  },
+  "https://www.gaeddongine.com/": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:43.418Z",
+   "camps": [
+    "7360"
+   ]
+  },
+  "http://www.gumihy.com/reserve/calendar_forest.php": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:43.550Z",
+   "camps": [
+    "2327"
+   ]
+  },
+  "https://m.thankqcamping.com/resv/view.hbb?cseq=17656&chk=sns": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:43.974Z",
+   "camps": [
+    "100724"
+   ]
+  },
+  "http://www.gumihy.com/": {
+   "s": "OK",
+   "why": "HTTP 200",
+   "at": "2026-12-09T00:51:44.649Z",
+   "camps": [
+    "2327"
    ]
   }
  }
