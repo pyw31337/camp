@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:51:08.454Z",
+ "generated_at": "2026-12-09T04:40:49.737Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 246,
  "items": [
@@ -3637,7 +3637,7 @@
    "ui": true,
    "top": {
     "value": "14:00",
-    "confidence": 0.935,
+    "confidence": 0.945,
     "sources": 2,
     "evidence": [
      {
@@ -3650,9 +3650,9 @@
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/thdnjs2ro/224250628521",
-      "at": "2026-04-13",
-      "quote": "청주 노리터 키즈캠핑장 입실 오후2시 퇴실 11시 사이트 옆 주차X (짐 옮길때 잠시 주차 가능) 온라인 예약 필수"
+      "url": "https://blog.naver.com/speed1355/224301430516",
+      "at": "2026-05-31",
+      "quote": "39 입실/퇴실시간 : 14시/12시 전화문의 : 0507-1306-0604 네이버 플레이스 결론부터 말씀드리자면, 청주 노리터키즈캠핑장의 장점은 깨끗하다..."
      }
     ]
    },
@@ -7011,7 +7011,7 @@
    },
    "rival": {
     "value": "SMALL_ONLY",
-    "confidence": 0.747,
+    "confidence": 0.746,
     "sources": 1,
     "evidence": [
      {
