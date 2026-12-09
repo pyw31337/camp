@@ -27,7 +27,7 @@
 
   /* A 포스터(기본) */
   --bg: #f5f6f4; --paper: #fff; --soft: #eef1ed; --soft-2: #e4e8e3; --line: #e3e7e2;
---ink: #101414; --ink-2: #4b5350; --ink-3: #747c78;
+--ink: #101414; --ink-2: #4b5350; --ink-3: #616763;
 --accent: #00875a; --on-accent: #fff; --accent-tint: #e4f4ea;
 --sel: #101414; --on-sel: #fff;
 --rs-bg: #fff3ea; --rs-line: transparent;
@@ -42,7 +42,7 @@ color-scheme: light;
 /* B 필드북: 따뜻한 종이, 머리줄 선, 녹슨 주황 액센트, 아주 큰 제목 */
 [data-v="b"] {
 --bg: #f1ece3; --paper: #faf6ef; --soft: #e9e2d6; --soft-2: #ded5c6; --line: #d6ccbc;
---ink: #1c1814; --ink-2: #4f463c; --ink-3: #82776a;
+--ink: #1c1814; --ink-2: #4f463c; --ink-3: #6d6355;
 --accent: #b4532a; --on-accent: #fff; --accent-tint: #f4e1d4;
 --sel: #1c1814;
 --rs-bg: #f6e4d6; --rs-line: #e1c3ad;
@@ -55,7 +55,7 @@ color-scheme: light;
 /* C 인덱스: 흰 바탕, 1px 선, 검정 버튼, 내용 위주 */
 [data-v="c"] {
 --bg: #fff; --paper: #fff; --soft: #f4f4f2; --soft-2: #ebebe8; --line: #e6e6e3;
---ink: #111; --ink-2: #4d4d4d; --ink-3: #8a8a8a;
+--ink: #111; --ink-2: #4d4d4d; --ink-3: #6b6b6b;
 --accent: #111; --on-accent: #fff; --accent-tint: #f4f4f2;
 --sel: #111;
 --rs-bg: #fff2ea; --rs-line: transparent;
@@ -438,7 +438,7 @@ transition: background 0.15s, border-color 0.15s;
 background: #eaedf1;
 }
 .finder-field small {
-color: #64748b;
+color: #565f6b;
 font-size: var(--fs-min);
 font-weight: 700;
 margin-bottom: 0;
@@ -887,7 +887,7 @@ align-items: center; justify-content: center; transition: all .15s ease;
 .bdg-deck { --c: #854d0e; }
 .bdg-tarp { --c: #0284c7; }
 .bdg-car { --c: #0891b2; }
-.bdg-site { --c: #64748b; }
+.bdg-site { --c: #565f6b; }
 .bdg-size { --c: #4b5563; }
 /* 눈·영하 예보(기상청 7일) */
 .bdg-wx { --c: #0284c7; }
@@ -1977,7 +1977,7 @@ body[data-view="detail"] { padding-bottom: 0; }
 .site-table td.text-price .price-val { font-variant-numeric: tabular-nums; }
 .site-table td.text-price .ib { margin-left: 2px; flex-shrink: 0; }
 .sig.closed { background: rgba(30, 41, 59, .92); color: #fff; border: 1px solid rgba(255, 255, 255, .25); box-shadow: 0 2px 8px rgba(0, 0, 0, .28); }
-.sig.closed .ic { color: #94a3b8; }
+.sig.closed .ic { color: #616763; }
 .card.is-closed .car-track img, .card.is-closed .car-img, .card.is-closed .card-media > img { filter: grayscale(1); opacity: .88; }
 .theme-card.is-closed img { filter: grayscale(1); }
 .theme-closed-badge { position: absolute; top: 10px; right: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 3px; padding: 3px 8px; border-radius: 999px; background: rgba(15, 23, 42, .88); color: #fff; font-size: var(--fs-min); font-weight: 800; letter-spacing: -0.02em; border: 1px solid rgba(255, 255, 255, .2); backdrop-filter: blur(4px); box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
@@ -2775,7 +2775,7 @@ dialog.weather-modal::backdrop { background: rgba(16, 20, 20, .55); backdrop-fil
 .w-icon.w-snow { color: #60a5fa; }
 .w-icon.w-lightning { color: #8b5cf6; }
 .w-icon.w-lightning .w-bolt { color: #f59e0b; fill: #f59e0b; }
-.w-icon.w-mist { color: #94a3b8; }
+.w-icon.w-mist { color: #616763; }
 .w-icon.w-sun .w-sun-rays { transform-origin: 12px 12px; animation: w-spin 14s linear infinite; }
 .w-icon.w-sun .w-sun-core { transform-origin: 12px 12px; animation: w-pulse 3s ease-in-out infinite; }
 .w-icon.w-sun-cloud .w-sun-peeking { transform-origin: 16.5px 7.5px; animation: w-sun-peek 4s ease-in-out infinite; }
