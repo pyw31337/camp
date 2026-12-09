@@ -5881,7 +5881,7 @@ function renderResults({ reset = true } = {}) {
     const html = list.length ? defs.map((dd, i) => { const h = themeRow(dd, list, i === 0, used, shownRows); if (h) shownRows++; return h; }).filter(Boolean) : [];
     rows.innerHTML = html.length
       ? html.slice(0, ROWS_FIRST).join("") + (html.length > ROWS_FIRST ? `<div class="trow-extra" hidden>${html.slice(ROWS_FIRST).join("")}</div><div class="more-wrap trow-more-wrap"><button type="button" class="btn ghost" data-rows-more>${ic("down")}테마 ${fmt(html.length - ROWS_FIRST)}개 더 보기</button></div>` : "")
-      : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
+      : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><span>${emptyHint()}</span><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
     $("[data-rows-more]", rows)?.addEventListener("click", (e) => { const x = $(".trow-extra", rows); x.hidden = false; e.currentTarget.closest(".trow-more-wrap").remove(); initCarousels(x); initDraggableRails(x); watchLazyRows(rows); });
     grid.innerHTML = ""; noph.innerHTML = "";
     $("[data-more]").hidden = true;
@@ -5897,7 +5897,7 @@ function renderResults({ reset = true } = {}) {
   // 업장을 포스터처럼 진열하지 않는 기존 원칙을 유지한다.
   const renderable = parkTheme ? list : shown;
   const rc = $("[data-res-count]"); if (rc) rc.textContent = `검색된 결과 ${fmt(renderable.length)}건`;
-  grid.innerHTML = renderable.length ? renderable.slice(0, S.shown).map((c, i) => isPublicPark(c) ? publicParkCard(c) : card(c, i)).join("") : bare.length ? "" : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
+  grid.innerHTML = renderable.length ? renderable.slice(0, S.shown).map((c, i) => isPublicPark(c) ? publicParkCard(c) : card(c, i)).join("") : bare.length ? "" : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><span>${emptyHint()}</span><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
   $("[data-more]").hidden = renderable.length <= S.shown;
   noph.innerHTML = !parkTheme && S.q && bare.length ? `<h4>사진 없는 곳 ${fmt(bare.length)}</h4><ul>${bare.slice(0, 30).map((c) => `<li><a href="${APP_BASE}place/${encodeURIComponent(c.id)}"><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></a>${heartBtn(c)}</li>`).join("")}</ul>` : "";
   initCarousels(grid);
@@ -6273,13 +6273,18 @@ function listView() {
     <div class="more-wrap"><button class="btn ghost" type="button" data-list-more>더 보기</button></div>
   </section>`;
 }
+// 2단계: 0건일 때 무엇을 하면 되는지 알려 준다. 이름 검색이면 검색어 기준, 아니면 조건 기준으로 안내한다.
+function emptyHint() {
+  if (S.q) return `“${esc(S.q)}” 검색 결과가 없어요. 이름의 일부만 입력하거나 시·군 이름으로 찾아보세요.`;
+  return "조건에 맞는 곳이 없어요. 추가한 조건을 하나씩 빼거나 지역을 넓혀 보세요.";
+}
 function renderList({ reset = true } = {}) {
   const box = $("[data-lrows]");
   if (!box) return;
   const { shown } = listResults(listParams());
   if (reset) { S.listN = LIST_PAGE; box.innerHTML = ""; }
   const from = box.children.length, to = Math.min(S.listN, shown.length);
-  box.insertAdjacentHTML("beforeend", shown.slice(from, to).map((x, i) => listRow(x, from + i)).join("") || (reset ? `<p class="empty">조건에 맞는 캠핑장이 없어요. 지역이나 요금대를 바꿔 보세요.</p>` : ""));
+  box.insertAdjacentHTML("beforeend", shown.slice(from, to).map((x, i) => listRow(x, from + i)).join("") || (reset ? `<p class="empty">${emptyHint()}</p>` : ""));
   const rc = $("[data-list-count]"); if (rc) rc.textContent = `검색된 결과 ${fmt(shown.length)}건`;
   if (S.q) logEvent(shown.length ? "search" : "search_zero", { q: S.q, once: `s:${S.q}:${shown.length ? 1 : 0}` });
   const cp = $("[data-cond-pills]"); if (cp) cp.innerHTML = condBadgeRow() + (curHash().startsWith("#/list") ? listMobilePills() : "");

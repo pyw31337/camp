@@ -582,6 +582,7 @@ border-top: 1px solid var(--line);
 .empty { grid-column: 1 / -1; display: grid; justify-items: center; gap: 12px; padding: 64px 16px; color: var(--ink-3); text-align: center; }
 .empty > .ic { width: 40px; height: 40px; }
 .empty b { color: var(--ink); font-size: 1.1rem; }
+.empty > span { max-width: 32em; line-height: 1.55; word-break: keep-all; }
 /* ── 카드 ─────────────────────────────────────────── */
 .card { position: relative; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; background: var(--card-bg); border: 1px solid var(--card-line); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; }
 .card-hit { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
