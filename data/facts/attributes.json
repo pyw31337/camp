@@ -467,9 +467,9 @@
    "filter": "max",
    "note": "항목별 1행. 성수기·평일 구분은 period/label",
    "coverage": {
-    "campgrounds": 1722,
+    "campgrounds": 1723,
     "by_grade": {
-     "OPERATOR": 9374,
+     "OPERATOR": 9376,
      "CONFIRMED": 3
     }
    }
@@ -570,11 +570,11 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4123,
+    "campgrounds": 4124,
     "by_grade": {
      "MENTION": 5857,
+     "OPERATOR": 896,
      "REFERENCE": 500,
-     "OPERATOR": 895,
      "CONFIRMED": 6
     }
    }
@@ -587,11 +587,11 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4075,
+    "campgrounds": 4076,
     "by_grade": {
      "MENTION": 5957,
+     "OPERATOR": 853,
      "REFERENCE": 495,
-     "OPERATOR": 852,
      "CONFIRMED": 3
     }
    }
@@ -767,11 +767,11 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1685,
+    "campgrounds": 1686,
     "by_grade": {
      "CONFIRMED": 1985,
      "MENTION": 779,
-     "OPERATOR": 869,
+     "OPERATOR": 870,
      "VERIFIED": 45
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-09T06:10:37.769Z"
+ "generated_at": "2026-12-09T08:44:02.359Z"
 }
