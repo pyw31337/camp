@@ -5130,6 +5130,57 @@
       }
     },
     {
+      "id": "102402",
+      "name": "인천소공원 글램핑장",
+      "sido": "인천",
+      "sigungu": "남동구",
+      "kind": "campground",
+      "priority": 164,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 4,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-08T15:10:00+09:00",
+        "last_web_at": "2026-12-07T00:44:44.380Z",
+        "next_social_due": "2026-12-22T06:10:00.000Z",
+        "next_web_due": "2026-12-21T00:44:44.380Z",
+        "priority_score": 105
+      }
+    },
+    {
       "id": "loc-82b76557",
       "name": "자이언트레저",
       "sido": "경기",
@@ -28089,6 +28140,53 @@
         "next_social_due": "2026-12-15T08:47:00.000Z",
         "next_web_due": "2026-11-02T05:19:52.566Z",
         "priority_score": 46
+      }
+    },
+    {
+      "id": "102407",
+      "name": "캠프쥬니어 178",
+      "sido": "강원",
+      "sigungu": "횡성군",
+      "kind": "campground",
+      "priority": 135,
+      "gaps": [
+        "price",
+        "manner",
+        "operator",
+        "contact",
+        "nearby"
+      ],
+      "missing": [
+        "1박 요금",
+        "매너타임",
+        "운영자 링크",
+        "연락처",
+        "주변 시설"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
+      ],
+      "current": {
+        "iq": null,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-08T15:10:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-22T06:10:00.000Z",
+        "next_web_due": null,
+        "priority_score": 38
       }
     },
     {
@@ -59220,6 +59318,43 @@
         "next_social_due": "2026-12-15T08:47:00.000Z",
         "next_web_due": "2026-11-02T08:17:24.260Z",
         "priority_score": 44
+      }
+    },
+    {
+      "id": "101942",
+      "name": "장성 맑은물 캠핑장",
+      "sido": "전남",
+      "sigungu": "장성군",
+      "kind": "campground",
+      "priority": 121,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 32,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-08T15:10:00+09:00",
+        "last_web_at": "2026-12-08T06:42:18.683Z",
+        "next_social_due": "2026-12-22T06:10:00.000Z",
+        "next_web_due": "2026-12-22T06:42:18.683Z",
+        "priority_score": 24
       }
     },
     {
@@ -254770,6 +254905,57 @@
       }
     },
     {
+      "id": "park-41133-00055-1phx3",
+      "name": "하이테크밸리",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 99,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 8,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 115
+      }
+    },
+    {
       "id": "park-41133-00055-1uf7z",
       "name": "하이테크밸리 근린공원",
       "sido": "경기",
@@ -274298,6 +274484,53 @@
       }
     },
     {
+      "id": "park-41135-00142-qg1hp",
+      "name": "굿모닝",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 85,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "manner",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "매너타임",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 10,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
+      }
+    },
+    {
       "id": "osm-w532537698",
       "name": "근린공원",
       "sido": "전남",
@@ -275413,6 +275646,53 @@
       }
     },
     {
+      "id": "park-11380-00057-sa71x",
+      "name": "마실길",
+      "sido": "서울",
+      "sigungu": "은평구",
+      "kind": "day-use",
+      "priority": 85,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "manner",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "매너타임",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 7,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-08T15:10:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-22T06:10:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
+      }
+    },
+    {
       "id": "park-52720-00005-2f1ks",
       "name": "마이돈농촌테마공원",
       "sido": "전북",
@@ -276261,6 +276541,50 @@
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": null,
         "priority_score": 62
+      }
+    },
+    {
+      "id": "102374",
+      "name": "삼상리마켓 캠프닉",
+      "sido": "경기",
+      "sigungu": "양주시",
+      "kind": "day-use",
+      "priority": 85,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 3,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-08T15:10:00+09:00",
+        "last_web_at": "2026-12-06T17:17:15.602Z",
+        "next_social_due": "2026-12-22T06:10:00.000Z",
+        "next_web_due": "2026-12-20T17:17:15.602Z",
+        "priority_score": 50
       }
     },
     {
@@ -280651,6 +280975,51 @@
       }
     },
     {
+      "id": "park-41135-00025-uo9f",
+      "name": "구미",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 78,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 14,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
+      }
+    },
+    {
       "id": "park-41273-00008-mrts6",
       "name": "구봉공원",
       "sido": "경기",
@@ -282265,6 +282634,51 @@
       }
     },
     {
+      "id": "park-41135-00007-y41i",
+      "name": "성지",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 78,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 11,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
+      }
+    },
+    {
       "id": "osm-r9734480",
       "name": "세종호수공원",
       "sido": "세종",
@@ -283027,6 +283441,96 @@
         "next_social_due": "2026-12-20T15:50:00.000Z",
         "next_web_due": null,
         "priority_score": 73
+      }
+    },
+    {
+      "id": "park-41131-00004-yuty",
+      "name": "양지",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 78,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 13,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
+      }
+    },
+    {
+      "id": "park-41133-00002-yvhv",
+      "name": "여수",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 78,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 14,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 107
       }
     },
     {
@@ -290830,6 +291334,49 @@
         "next_social_due": "2026-12-22T06:10:00.000Z",
         "next_web_due": null,
         "priority_score": 28
+      }
+    },
+    {
+      "id": "park-41135-00002-z08o",
+      "name": "율동",
+      "sido": "경기",
+      "sigungu": "성남시",
+      "kind": "day-use",
+      "priority": 56,
+      "gaps": [
+        "thumbnail",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 23,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-03T00:18:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-16T15:18:00.000Z",
+        "next_web_due": null,
+        "priority_score": 73
       }
     },
     {
