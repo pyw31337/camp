@@ -7178,7 +7178,7 @@
    "name": "글램비글램핑",
    "status": "FETCH_FAILED",
    "url": "https://www.glambcamp.com",
-   "checked_at": "2026-12-10T13:30:56.625Z",
+   "checked_at": "2026-12-10T19:38:56.114Z",
    "error": "403"
   },
   "448": {
@@ -12561,7 +12561,7 @@
    "name": "느티나무 캠핑장",
    "status": "NO_RELEVANT_TEXT",
    "url": "https://campblox.co.kr/home",
-   "checked_at": "2026-12-10T13:30:54.274Z",
+   "checked_at": "2026-12-10T19:38:54.144Z",
    "pages": [
     "https://campblox.co.kr/home"
    ],
@@ -48708,7 +48708,7 @@
    "name": "원주두리캠핑장",
    "status": "OK",
    "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
-   "checked_at": "2026-12-10T13:31:00.465Z",
+   "checked_at": "2026-12-10T19:39:02.185Z",
    "discovered": true,
    "pages": [
     "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
@@ -150891,7 +150891,7 @@
    "name": "라플란드",
    "status": "FETCH_FAILED",
    "url": "https://oneoneone.kr/content/d6a7b05a",
-   "checked_at": "2026-12-10T13:30:54.275Z",
+   "checked_at": "2026-12-10T19:38:54.148Z",
    "error": "404"
   },
   "100126": {
@@ -244761,7 +244761,7 @@
    "name": "골든쌔들 캠핑장",
    "status": "FETCH_FAILED",
    "url": "https://www.goldensaddlecamping.kr/",
-   "checked_at": "2026-12-10T13:31:01.930Z",
+   "checked_at": "2026-12-10T19:39:02.223Z",
    "error": "403"
   },
   "101270": {
@@ -313813,7 +313813,7 @@
    "name": "WonderWood Glamping(원더우드 글램핑)",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://campingfriend.co.kr/listing-camp-detail/9414",
-   "checked_at": "2026-12-10T13:30:59.668Z",
+   "checked_at": "2026-12-10T19:38:59.994Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -314212,7 +314212,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2026-12-10T13:30:54.275Z",
+    "at": "2026-12-10T19:38:54.149Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -318833,13 +318833,13 @@
   "102377": {
    "name": "평택캠핑성",
    "status": "DISCOVERED_NOT_OPERATOR",
-   "url": "https://baebaecamping.com/camps/gocamp-web-808",
-   "checked_at": "2026-12-10T13:30:54.229Z",
+   "url": "http://www.koreatriptips.com/leisure-sports/3010874.html",
+   "checked_at": "2026-12-10T19:38:54.111Z",
    "discovered": true,
    "check": {
     "ok": false,
-    "named": false,
-    "rules": 6
+    "named": true,
+    "rules": 2
    }
   },
   "102378": {
@@ -362039,7 +362039,7 @@
    "name": "범바위포레스트",
    "status": "OK",
    "url": "https://link.inpock.co.kr/bumbawi",
-   "checked_at": "2026-12-10T13:31:04.310Z",
+   "checked_at": "2026-12-10T19:39:02.994Z",
    "discovered": true,
    "pages": [
     "https://link.inpock.co.kr/bumbawi",
@@ -422395,6 +422395,6 @@
    "snippets": []
   }
  },
- "generated_at": "2026-12-10T13:31:24.165Z",
+ "generated_at": "2026-12-10T19:40:22.105Z",
  "policy": "운영자 자체 홈페이지·예약 페이지만, robots.txt 준수, 봇 이름 공개, 문장(≤140자)·원문 URL·확인 시각만 저장. 플랫폼 페이지는 수집하지 않음."
 }
