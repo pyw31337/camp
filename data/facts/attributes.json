@@ -210,10 +210,10 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 110,
+    "campgrounds": 112,
     "by_grade": {
      "OPERATOR": 64,
-     "MENTION": 24,
+     "MENTION": 27,
      "VERIFIED": 24
     }
    }
@@ -438,7 +438,7 @@
     "by_grade": {
      "CONFIRMED": 4072,
      "OPERATOR": 412,
-     "MENTION": 2646,
+     "MENTION": 2647,
      "VERIFIED": 64
     }
    }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4201,
     "by_grade": {
-     "MENTION": 22699
+     "MENTION": 22712
     }
    }
   },
@@ -573,7 +573,7 @@
     "campgrounds": 4127,
     "by_grade": {
      "OPERATOR": 896,
-     "MENTION": 5882,
+     "MENTION": 5887,
      "REFERENCE": 500,
      "CONFIRMED": 6
     }
@@ -590,7 +590,7 @@
     "campgrounds": 4078,
     "by_grade": {
      "OPERATOR": 853,
-     "MENTION": 5975,
+     "MENTION": 5978,
      "REFERENCE": 495,
      "CONFIRMED": 3
     }
@@ -665,7 +665,7 @@
    "coverage": {
     "campgrounds": 1037,
     "by_grade": {
-     "OPERATOR": 914,
+     "OPERATOR": 910,
      "REFERENCE": 517,
      "CONFIRMED": 1,
      "MENTION": 117
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1094,
+    "campgrounds": 1095,
     "by_grade": {
      "CONFIRMED": 1083,
      "OPERATOR": 195,
-     "MENTION": 130,
+     "MENTION": 141,
      "VERIFIED": 34
     }
    }
@@ -767,11 +767,11 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1692,
+    "campgrounds": 1693,
     "by_grade": {
      "CONFIRMED": 1992,
-     "MENTION": 788,
-     "OPERATOR": 870,
+     "MENTION": 795,
+     "OPERATOR": 871,
      "VERIFIED": 45
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-10T10:03:12.928Z"
+ "generated_at": "2026-12-10T12:14:13.405Z"
 }
