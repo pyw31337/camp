@@ -6470,7 +6470,7 @@ function themeView(themeKey) {
       </div>
     </div>
     <div class="theme-body">
-      ${isWp ? `<div class="theme-closed-alert">${ic("info")}<div><strong>여름 시즌 물놀이터 운영 종료 안내</strong><p>전국 물놀이터·야영장 수영장 정보입니다. 현재는 하절기 운영이 종료된 상태입니다. 렛츠 캠핑에서 미리 시설 정보를 확인하시고 다음 시즌 피서 계획에 참고해 보세요!</p></div></div>` : ""}
+      ${isWp ? `<div class="theme-closed-alert">${ic("info")}<div><strong>여름 시즌 물놀이터 운영 종료 안내</strong></div></div>` : ""}
       ${themeKey === "MY_TASTE" ? myTasteBoxHtml() : ""}
       <div class="theme-uq-bar${themeKey === "UNIQUE" ? "" : " sort-only"}">
         ${themeKey === "UNIQUE" ? `<div class="rail chips theme-uq" aria-label="이색 분류 (여러 개 선택)">
