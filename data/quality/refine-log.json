@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T10:03:12.928Z",
+ "generated_at": "2026-12-10T12:14:13.405Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 336,
+ "dropped": 338,
  "recoded": 220,
  "scoped": 975,
  "items": [
@@ -2101,6 +2101,26 @@
    "quote": "카라반 6동(애견동반불가)",
    "action": "drop",
    "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "7561",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=dblYqbsTbTY",
+   "quote": "취해보세요! 영상에 소개된 글램핑장 중에는 애견동반도 함께 할 수 있는 곳이 있어 우리집 강아지와 함께 캠핑을 즐기기도 좋답니다. 강릉글램핑 BEST 5 실시간 가격 확인하고 예약하기 스테이123 http",
+   "action": "drop",
+   "why": "홍보·목록 제목(규칙 아님)"
+  },
+  {
+   "cid": "7561",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=dblYqbsTbTY",
+   "quote": "취해보세요! 영상에 소개된 글램핑장 중에는 애견동반도 함께 할 수 있는 곳이 있어 우리집 강아지와 함께 캠핑을 즐기기도 좋답니다. 강릉글램핑 BEST 5 실시간 가격 확인하고 예약하기 스테이123 http",
+   "action": "drop",
+   "why": "홍보·목록 제목(규칙 아님)"
   },
   {
    "cid": "960",
