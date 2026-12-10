@@ -9,7 +9,7 @@ import {
   ThumbsDown, ThumbsUp,
 } from "lucide-react";
 import { SITE_HEADER_HTML, SITE_HEADER_JS, SITE_TABBAR_HTML } from "./site-header.generated";
-import { FormEvent, memo, useEffect, useMemo, useState, type ReactNode } from "react";
+import { FormEvent, memo, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 type CampType = "오토캠핑" | "카라반";
 type Camp = {
@@ -63,7 +63,16 @@ function kstDate() {
 // 출처·기준 문구는 화면에 늘어놓지 않고 (i)를 눌렀을 때만 말풍선으로 보인다(소유자 요청 2026-10-16).
 function InfoTip({ label, children }: { label: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
-  return <span className="may-tip"><button type="button" aria-label={label} aria-expanded={open} onClick={() => setOpen((v) => !v)}><Info size={14} /></button>{open && <span className="may-tip-pop" role="tooltip">{children}</span>}</span>;
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (event: MouseEvent) => { if (ref.current && !ref.current.contains(event.target as Node)) setOpen(false); };
+    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpen(false); };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('keydown', onKey); };
+  }, [open ]);
+  return <span className="may-tip" ref={ref}><button type="button" aria-label={label} aria-expanded={open} onClick={() => setOpen((v) => !v)}><Info size={14} /></button>{open && <span className="may-tip-pop" role="tooltip">{children}</span>}</span>;
 }
 const SiteChrome = memo(function SiteChrome({ html }: { html: string }) { return <div className="sh-host" dangerouslySetInnerHTML={{ __html: html }} suppressHydrationWarning />; });
 
