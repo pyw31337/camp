@@ -1,63 +1,11 @@
 {
-  "generated_at": "2026-12-09T03:45:38.883Z",
+  "generated_at": "2026-12-10T07:38:28.204Z",
   "registry_version": 1,
   "range": {
-    "from": "2026-12-09T00:00:00+09:00",
-    "to": "2027-04-07T23:59:00+09:00"
+    "from": "2026-12-10T00:00:00+09:00",
+    "to": "2027-04-08T23:59:00+09:00"
   },
   "events": [
-    {
-      "id": "foresttrip-national-weekday-fcfs:OPEN:2026-12-09T09:00:00+09:00",
-      "rule_id": "foresttrip-national-weekday-fcfs",
-      "provider_id": "foresttrip",
-      "campground_ids": [],
-      "type": "OPEN",
-      "at": "2026-12-09T09:00:00+09:00",
-      "date": "2026-12-09",
-      "time_known": true,
-      "label": "국립자연휴양림 비수기 주중 선착순 오픈",
-      "stay": {
-        "from": "2027-01-18",
-        "to": "2027-01-24",
-        "day_types": [
-          "SUN",
-          "MON",
-          "TUE",
-          "WED",
-          "THU"
-        ]
-      },
-      "note": null,
-      "source": {
-        "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&ctgryCd=&hmpgId=FRIP&nowPage=1&srwrd=%EC%A3%BC%EC%A4%91&twbbsId=",
-        "title": "숲나들e 자주 묻는 질문 — 주중 예약",
-        "checked_at": "2026-10-12",
-        "tier": "B"
-      },
-      "needs_verification": false
-    },
-    {
-      "id": "foresttrip-national-weekend-lottery:LOTTERY_APPLY_END:2026-12-09T18:00:00+09:00",
-      "rule_id": "foresttrip-national-weekend-lottery",
-      "provider_id": "foresttrip",
-      "campground_ids": [],
-      "type": "LOTTERY_APPLY_END",
-      "at": "2026-12-09T18:00:00+09:00",
-      "date": "2026-12-09",
-      "time_known": true,
-      "label": "국립자연휴양림 주말·공휴일 추첨 신청",
-      "stay": {
-        "month": "2027-01"
-      },
-      "note": null,
-      "source": {
-        "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&ctgryCd=&hmpgId=FRIP&nowPage=1&srwrd=%EC%A3%BC%EC%A4%91&twbbsId=",
-        "title": "숲나들e 자주 묻는 질문 — 주말 추첨·미결제분 전환 절차(일자는 공지 재확인 필요)",
-        "checked_at": "2026-10-12",
-        "tier": "C"
-      },
-      "needs_verification": true
-    },
     {
       "id": "foresttrip-national-weekend-lottery:LOTTERY_RESULT:2026-12-10T00:00:00+09:00",
       "rule_id": "foresttrip-national-weekend-lottery",
