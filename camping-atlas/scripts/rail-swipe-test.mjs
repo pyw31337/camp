@@ -113,6 +113,29 @@ for (const mode of ["mouse", "touch"]) {
     }
     console.log(`${mode} ok? ${name} scrollLeft=${s1}`);
   }
+  // 3-b) 공통 로그인 SDK(lets-auth.js)는 <html data-theme="light"> 를 쓴다. 그 속성을 테마 칩으로
+  //      오인하면 빈 곳을 눌러도 홈이 다시 그려지며 아래 레일들이 사라진다(t57, 2026-12-10).
+  {
+    const before = await page.$$eval(".rail[data-rt]", (rs) => rs.length);
+    const pt = await page.evaluate(() => {
+      const v = document.querySelector("#view") || document.body;
+      const b = v.getBoundingClientRect();
+      for (let y = Math.max(b.top, 0) + 6; y < Math.min(b.bottom, innerHeight) - 6; y += 11) {
+        for (let x = Math.max(b.left, 0) + 6; x < Math.min(b.right, innerWidth) - 6; x += 43) {
+          const el = document.elementFromPoint(x, y);
+          if (!el || el.closest("a,button,input,select,textarea,.rail,.car,header,[data-href]")) continue;
+          return { x, y };
+        }
+      }
+      return null;
+    });
+    if (pt) {
+      if (mode === "touch") await page.touchscreen.tap(pt.x, pt.y); else await page.mouse.click(pt.x, pt.y);
+      await page.waitForTimeout(500);
+      const after = await page.$$eval(".rail[data-rt]", (rs) => rs.length);
+      if (after < before) fails.push(`${mode}: 빈 곳을 누르면 홈이 다시 그려짐(레일 표시 ${before}→${after})`);
+    }
+  }
   // 4) 끌지 않고 누르면 카드가 열려야 함
   {
     const first = page.locator(`.rail[data-rt="${ids[0]}"]`);

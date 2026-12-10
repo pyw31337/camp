@@ -6714,8 +6714,11 @@ document.addEventListener("click", async (e) => {
 function homeClicks(e) {
   const a = e.target.closest("[data-area]");
   if (a) { toggleRegion(a.dataset.area); $$("[data-area]").forEach((x) => x.setAttribute("aria-pressed", String(regionSelected(x.dataset.area)))); renderResults(); return; }
-  const t = e.target.closest("[data-theme]");
-  if (t) { S.theme = S.theme === t.dataset.theme ? null : t.dataset.theme; $$("[data-theme]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.theme === S.theme))); renderResults(); return; }
+  // 테마 칩(#view 안 [data-theme="THEME_KEY"])만 고른다. 공통 로그인 SDK(lets-auth.js)는
+  // <html data-theme="light|dark"> 를 쓰므로, 문서 전체를 훑는 closest 로 [data-theme] 을 찾으면
+  // 그 속성이 테마 칩으로 잡혀 페이지 어디를 눌러도 홈이 다시 그려진다(t57: 레일 33→8, 2026-12-10).
+  const t = e.target.closest("#view [data-theme]");
+  if (t && THEMES.some(([k]) => k === t.dataset.theme)) { S.theme = S.theme === t.dataset.theme ? null : t.dataset.theme; $$("#view [data-theme]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.theme === S.theme))); renderResults(); return; }
   const all = e.target.closest("[data-theme-all]");
   if (all) {
     const k = all.dataset.themeAll;
