@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T07:30:49.700Z",
+ "generated_at": "2026-12-10T08:45:51.988Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 334,
- "recoded": 219,
- "scoped": 968,
+ "dropped": 336,
+ "recoded": 220,
+ "scoped": 975,
  "items": [
   {
    "cid": "100984",
@@ -4572,6 +4572,16 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "rf-kfbqip",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/dal4829/224502131153",
+   "quote": "반려동물은 입장이 불가하고 위반 시 강제 …",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "rf-2btyj6",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4883,6 +4893,17 @@
    "quote": "가평 오하브 글램핑 가든 웨스턴 프라이빗 풀램핑 차이 할인 방법(애견동반 가능).",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-9a0e6b16",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/simple_pd/224487565797",
+   "quote": "추가요금 - 추가인원: 1인당 2만원(12개월 이상) - 애견 동반: 가능 7kg초과시 입실불가 7kg 이하 1박기준 1마리당 2만원 현장결제(문의 필수) 별똥별글램핑&카라반 경기도 가평군 설악면 유명산길 124-12",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "loc-5820857d",
@@ -5447,6 +5468,16 @@
    "quote": "경상남도 반려동물 동반 가능 글램핑장.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-f4c03b8f",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ccccccc111222/224506186719",
+   "quote": "첫날은 고현시장에서 장을 보고 글램핑장...화장실 반려동물 동반 불가 2.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "loc-f9234382",
