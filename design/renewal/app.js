@@ -2071,6 +2071,11 @@ function syncCondUi() {
   if (!curHash().startsWith("#/list")) $$("[data-cond-pills]").forEach((x) => (x.innerHTML = condBadgeRow()));
   $$("[data-cond-label]").forEach((x) => (x.textContent = condSummary()));
   $$("[data-preset]").forEach((b) => b.setAttribute("aria-pressed", String(presetOn(Number(b.dataset.preset)))));
+  // 홈: 조건 시트 적용·프리셋·칩 제거 뒤에 개수·줄을 바로 다시 그린다.
+  // renderResults()는 홈([data-grid])에서만 동작하고, 지도·목록·테마·상세에는
+  // 그리드가 없어 즉시 반환한다. (2026-12-11 3차 후속: 시트 적용 시 칩만 뜨고
+  // 개수·줄이 안 바뀌던 문제 — onCondApply가 syncCondUi(칩·라벨만)였다)
+  if ($("[data-rows]")) renderResults();
 }
 document.addEventListener("click", (e) => {
   const cx = e.target.closest("[data-cond-x]");
@@ -5832,7 +5837,11 @@ function watchLazyRows(root) {
   secs.forEach((sec) => lazyIO.observe(sec));
 }
 function themeRow([k, label, test], list, first, used, idx = 0) {
-  const all = qualityOrder(list.filter(test));
+  // 가까운순이 켜져 있으면 줄도 거리순으로 보인다. qualityOrder는 기본 품질순이라
+  // results()의 거리 순서를 뒤집어 버린다. distance 모드는 입력 순서(거리순)를
+  // 그대로 두고 동계 휴장만 뒤로 보낸다 — 테마 격자의 가까운순과 같은 방식.
+  // 꺼져 있으면 기존 품질순 그대로다. (2026-12-11 3차 후속)
+  const all = qualityOrder(list.filter(test), { distance: S.sort === "near" && Boolean(nearPt) });
   // 같은 캠핑장이 여러 줄 맨 앞에 반복되지 않게, 앞줄에 나온 곳은 뺀다 (테마별 8개로 경량화).
   const items = all.filter((c) => hasPhoto(c) && !used.has(c.id)).slice(0, 8);
   if (items.length < 3) return "";
