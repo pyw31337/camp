@@ -49,7 +49,7 @@ const STYLE = `.fc-strip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;
 .fc-day .ic{display:flex;align-items:center;justify-content:center;height:30px;margin:1px 0}
 .fc-day .t{font-weight:750;font-size:15px}
 .fc-day .lbl{display:block;font-size:12px;font-weight:800;color:var(--ink-2,#374151)}
-.fc-day .t-sub{display:block;font-size:11px;font-weight:700;color:var(--muted,#6b7280);margin-top:1px;white-space:nowrap}
+.fc-day .t-sub{display:block;font-size:12px;font-weight:700;color:var(--muted,#6b7280);margin-top:1px;white-space:nowrap}
 .fc-detail-meta{display:block;margin:4px 0 0;color:var(--muted,#6b7280);font-size:12px;font-weight:600;line-height:1.45}
 .fc-dt-sub{font-size:.82em;font-weight:600;color:var(--muted,#6b7280);margin-left:2px}
 .w-icon{display:inline-block;vertical-align:middle;flex:none;overflow:visible}
@@ -129,7 +129,7 @@ const STYLE = `.fc-strip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 850;
   line-height: 1;
   padding: 2.5px 7px;
