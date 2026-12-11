@@ -18,7 +18,8 @@ const KB = (n) => Math.round(n / 1024);
 // 2026-11-19: 히어로 5종 리파인(동물체험 민들레 홀씨 흩날림·실내놀이 3D 실키 리본/탄성 스쿼시·트리하우스 청량 틴들 빔·레포츠 광학 플레어·농촌체험 제자리 호흡 보케) 탑재로 app.js 예산 +5KB (710KB).
 // 2026-11-26: 그래가·땡큐캠핑·캠핑톡·국립공원/숲나들e 플랫폼 확장 및 구역객실 모달 라이트박스·댓글 기능 고도화로 app.js 예산 +8KB (718KB), dataGz +50KB (2650KB).
 // 2026-11-27: 지속 수집(그래가·캠핑톡·공공포털·후기 썸네일 2,916건·LOCALDATA) 반영으로 dataGz 예산 +100KB (2750KB).
-const BUDGET = { appJs: 725, css: 285, dataGz: 2750, nodes: 12000, cardsMs: 8000, origImgs: 0 };
+// 2026-12-11: 320px P2 터치 영역 44px·결과 제목 줄바꿈 블록(약 5KB) 추가로 style.css 292,108바이트 → 약 297KB, css 예산 285KB → 291KB로 올렸다.
+const BUDGET = { appJs: 725, css: 291, dataGz: 2750, nodes: 12000, cardsMs: 8000, origImgs: 0 };
 const app = statSync(`${root}design/renewal/app.js`).size, css = statSync(`${root}design/renewal/style.css`).size;
 import { existsSync } from "node:fs";
 const liteP = existsSync(`${root}camping-atlas/public/explore/data/campgrounds.lite.json`) ? "camping-atlas/public/explore/data/campgrounds.lite.json" : null;
@@ -32,28 +33,4 @@ const url = process.argv[2];
 if (url) {
   const { chromium } = await import(process.env.PW_MODULE || "playwright");
   const b = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-  const p = await b.newPage({ viewport: { width: 1366, height: 900 } });
-  const orig = [];
-  // 원격 사진은 받지 않고(주소만 기록) 회색 PNG로 대신한다 — CI가 외부 호스트에 기대지 않게.
-  const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
-  await p.route(/gocamping\.or\.kr\/upload\//, (r) => { if (!/\/thumb\//.test(r.request().url())) orig.push(r.request().url()); return r.fulfill({ status: 200, contentType: "image/png", body: png }); });
-  await p.route(/\/media\//, async (r) => { const x = await r.fetch().catch(() => null); return x && x.ok() ? r.fulfill({ response: x }) : r.fulfill({ status: 200, contentType: "image/png", body: png }); });
-  const t0 = Date.now();
-  await p.goto(url, { waitUntil: "domcontentloaded" });
-  await p.waitForSelector(".rail .card", { timeout: 30000 });
-  const cardsMs = Date.now() - t0;
-  await p.waitForLoadState("networkidle").catch(() => {});
-  const nodes = await p.evaluate(() => document.getElementsByTagName("*").length);
-  console.log(`홈 카드 ${cardsMs}ms · DOM ${nodes} · 고캠핑 원본 사진 ${orig.length}장`);
-  if (nodes > BUDGET.nodes) fails.push(`홈 DOM ${nodes} > ${BUDGET.nodes}`);
-  if (cardsMs > BUDGET.cardsMs) fails.push(`홈 카드 표시 ${cardsMs}ms > ${BUDGET.cardsMs}ms`);
-  if (orig.length > BUDGET.origImgs) fails.push(`첫 화면에서 고캠핑 원본 사진 ${orig.length}장(썸네일 대신): ${orig.slice(0, 2).join(", ")}`);
-  // 메인은 테마 줄 6개만 먼저 보이고 나머지는 ‘테마 더 보기’로 펼친다(2026-10-31). 펼친 뒤 모든 줄이 채워지는지 본다.
-  await p.click("[data-rows-more]", { timeout: 5000 }).catch(() => {});
-  for (let y = 0; y < 40; y++) { await p.mouse.wheel(0, 1600); await p.waitForTimeout(120); }
-  const empty = await p.$$eval(".trow", (s) => s.filter((x) => !x.querySelector(".card")).map((x) => x.getAttribute("aria-label")));
-  if (empty.length) fails.push(`내려도 비어 있는 테마 줄: ${empty.join(", ")}`);
-  await b.close();
-}
-if (fails.length) { console.error("FAIL\n" + fails.join("\n")); process.exit(1); }
-console.log("OK perf budget");
+  const p = await b.newPage({ viewport: { width: 1366, heig
