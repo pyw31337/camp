@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T09:03:33.417Z",
+ "generated_at": "2026-12-11T10:12:47.104Z",
  "date": "2026-12-11",
  "totals": {
   "campgrounds": 7826,
-  "facts": 311033,
-  "pairs": 243700,
+  "facts": 311044,
+  "pairs": 243706,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
   "corroborated": 5840,
@@ -558,7 +558,7 @@
    }
   },
   "CHARCOAL_ALLOWED": {
-   "coverage": 4249,
+   "coverage": 4250,
    "coverage_pct": 54.3,
    "mean_confidence": 0.851,
    "confirmed_pct": 100,
@@ -566,7 +566,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 4225,
+    "CONFIRMED": 4226,
     "VERIFIED": 24
    }
   },
@@ -583,7 +583,7 @@
    }
   },
   "FIREWOOD_ALLOWED": {
-   "coverage": 4249,
+   "coverage": 4250,
    "coverage_pct": 54.3,
    "mean_confidence": 0.851,
    "confirmed_pct": 100,
@@ -591,7 +591,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 4225,
+    "CONFIRMED": 4226,
     "VERIFIED": 24
    }
   },
@@ -883,7 +883,7 @@
    }
   },
   "POWER_AVAILABLE": {
-   "coverage": 3863,
+   "coverage": 3864,
    "coverage_pct": 49.4,
    "mean_confidence": 0.851,
    "confirmed_pct": 100,
@@ -891,7 +891,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 3839,
+    "CONFIRMED": 3840,
     "VERIFIED": 24
    }
   },
@@ -1001,16 +1001,16 @@
    }
   },
   "REVIEW_PRO_PET_FRIENDLY": {
-   "coverage": 1989,
+   "coverage": 1990,
    "coverage_pct": 25.4,
    "mean_confidence": 0.386,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1765,
+   "weak": 1766,
    "status": {
     "SINGLE": 224,
-    "WEAK": 1765
+    "WEAK": 1766
    }
   },
   "REVIEW_PRO_EASY_PARKING": {
@@ -1279,15 +1279,15 @@
    }
   },
   "REVIEW_PRO_KIND_HOST": {
-   "coverage": 351,
+   "coverage": 352,
    "coverage_pct": 4.5,
    "mean_confidence": 0.347,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 351,
+   "weak": 352,
    "status": {
-    "WEAK": 351
+    "WEAK": 352
    }
   },
   "REVIEW_PRO_WELL_KEPT": {
@@ -1711,16 +1711,16 @@
    }
   },
   "SITE_TYPE": {
-   "coverage": 4959,
+   "coverage": 4960,
    "coverage_pct": 63.4,
    "mean_confidence": 0.686,
    "confirmed_pct": 66.5,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1657,
+   "weak": 1658,
    "status": {
     "CONFIRMED": 3296,
-    "WEAK": 1657,
+    "WEAK": 1658,
     "SINGLE": 6
    }
   },
