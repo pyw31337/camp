@@ -2627,6 +2627,9 @@ padding: 2px 1px 6px;
 .themes-head h1 em { color: var(--accent); font-style: normal; }
 .themes-head p:not(.eyebrow):not(.sec-sub) { margin: 10px 0 0; color: var(--ink-2); font-weight: 650; }
 .themes-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.5vw, 20px); padding-bottom: clamp(52px, 7vw, 96px); }
+@media (min-width: 640px) and (max-width: 1023px) {
+     .themes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .themes-grid .theme-card { width: 100%; min-width: 0; aspect-ratio: 5 / 4; }
 .theme-hero { position: relative; background-size: cover; background-position: center 38%; border-radius: 0; overflow: hidden; min-height: 250px; padding-top: calc(var(--head-h) + env(safe-area-inset-top)); display: flex; align-items: flex-end; color: #fff; }
 .theme-hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,18,32,0.55) 0%, rgba(8,18,32,0.88) 100%); }

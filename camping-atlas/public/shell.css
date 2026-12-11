@@ -93,4 +93,4 @@ body[data-view="detail"] .site-footer { padding-bottom: calc(clamp(28px, 3.5vw, 
 .tab-sheet__panel a b { font-size: .95rem; font-weight: 800; }
 .tab-sheet__panel a span { font-size: max(12px, .78rem); color: var(--ink-3, #6c717b); font-weight: 600; }
 .tab-sheet__close { width: 100%; min-height: 48px; margin-top: 6px; border-radius: 12px; border: 0; background: var(--accent-tint, #eef0f2); font: inherit; font-weight: 800; color: var(--ink, #16181d); }
-.tabbar button { appearance: none; border: 0; background: none; font: inherit; }
+.tabbar button { appearance: none; border: 0; background: none; }

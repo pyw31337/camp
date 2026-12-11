@@ -5746,16 +5746,11 @@ document.addEventListener("click", (e) => {
 });
 
 function homeView() {
-  const openings = S.camps.map((c) => [c, openingOf(c)]).filter(([c, o]) => o && showcaseEligible(c)).sort((a, b) => a[1].dd - b[1].dd);
   const themeItems = THEMES.map(([key, label, test]) => {
     const imgSrc = themeImg(key);
     const isWp = key === "WATER_PLAY";
     return `<a class="theme-card${isWp ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${imgSrc}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${isWp ? `<span class="theme-closed-badge">운영종료</span>` : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
   }).join("");
-  const openingSection = openings.length ? `<section class="opens" aria-labelledby="op-t">
-    <div class="sec-head"><h2 id="op-t">곧 <em>오픈</em></h2><div class="sec-side"><a class="link more-link" href="${APP_BASE}theme/OPEN">더보기 ${ic("right")}</a></div></div>
-    <div class="rail opens-rail">${openings.map(([c, o]) => `<a class="open-card" href="${APP_BASE}place/${encodeURIComponent(c.id)}" draggable="false">${imageTag(photosOf(c)[0] ?? "", "", { sizes: "250px" })}<span class="open-dd">${esc(o.txt)}</span><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))} · ${esc(o.platform ?? "")}</i></a>`).join("")}</div>
-  </section>` : "";
   const themeSection = themeItems ? `<section class="themes-catalog" aria-labelledby="theme-t">
     <div class="sec-head"><h2 id="theme-t">테마로 <em>고르기</em></h2><div class="sec-side"><a class="link more-link" href="${APP_BASE}theme/ALL">더보기 ${ic("right")}</a></div></div>
     <div class="rail theme-catalog-rail">${themeItems}</div>
@@ -5778,15 +5773,10 @@ function homeView() {
       <p class="hero-summary" data-hero-summary>전국 <b class="hero-n" data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(initialTheme.summary)}</p>
       <div class="finder"><div class="rail chips finder-regions" aria-label="지역">${AREAS.map(([k, l]) => `<button type="button" class="chip" data-area="${k}" aria-pressed="${regionSelected(k)}">${l}</button>`).join("")}</div>${commonFinderForm({ formAttr: "data-search", isList: false })}</div>
       <p class="hero-guide">지역·조건을 골라 캠핑장을 찾으세요.</p>
-      <div class="hero-ctas">
-        <button type="button" class="btn primary hero-cta" data-hero-near>${ic("pin")}내 주변에서 찾기</button>
-        <a class="btn ghost hero-cta" href="${APP_BASE}theme/OPEN?weekend=1">${ic("clock")}이번 주말 접수 오픈</a>
-      </div>
     </div>
   </section>
 
   ${todaySection()}
-  ${openingSection}
   ${trendingShell()}
   ${myTasteSection()}
   ${themeSection}
@@ -6356,7 +6346,7 @@ function themesView() {
     return `<a class="theme-card${closed ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${themeImg(key)}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${closed ? '<span class="theme-closed-badge">운영종료</span>' : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
   }).join("");
 
-  return `<section class="themes-page"><header class="themes-head shell"><h1>캠핑 테마별 <em>캠핑장 찾기</em></h1><p class="sec-sub">원하는 캠핑 스타일과 분위기부터 골라보세요.</p></header><div class="theme-grid shell">${cards}</div></section>`;
+  return `<section class="themes-page"><header class="themes-head shell"><h1>캠핑 테마별 <em>캠핑장 찾기</em></h1><p class="sec-sub">원하는 캠핑 스타일과 분위기부터 골라보세요.</p></header><div class="themes-grid shell">${cards}</div></section>`;
 }
 
 // ── 화면: 시·도 / 시·군·구 랜딩(t39 #40) ────
@@ -6787,13 +6777,6 @@ function homeClicks(e) {
   }
   const q = e.target.closest("[data-quick]");
   if (q) { const k = q.dataset.quick; if (S.quick.has(k)) S.quick.delete(k); else S.quick.add(k); q.setAttribute("aria-pressed", String(S.quick.has(k))); renderResults(); return; }
-  const hn = e.target.closest("[data-hero-near]");
-  if (hn) {
-    // ‘내 주변에서 찾기’: 위치 고르기 시트(GPS 또는 장소 검색 — 이미 있는 nearSheet)를
-    // 열고, 고른 기준 위치에서 가까운 순으로 홈 결과를 다시 그린다.
-    nearSheet(() => { S.sort = "near"; renderResults(); $("#results")?.scrollIntoView({ block: "start" }); });
-    return;
-  }
   const cl = e.target.closest("[data-clear]");
   if (cl) {
     const k = cl.dataset.clear;
