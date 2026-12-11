@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T20:21:10.631Z",
+ "generated_at": "2026-12-11T05:01:34.644Z",
  "date": "2026-12-11",
  "totals": {
   "campgrounds": 7826,
-  "facts": 311010,
-  "pairs": 243697,
+  "facts": 311033,
+  "pairs": 243700,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
-  "corroborated": 5834,
+  "corroborated": 5840,
   "conflicts": 252,
   "decisions": 69
  },
@@ -546,15 +546,15 @@
    }
   },
   "PROMOTION": {
-   "coverage": 8,
+   "coverage": 6,
    "coverage_pct": 0.1,
    "mean_confidence": 0.35,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 8,
+   "weak": 6,
    "status": {
-    "WEAK": 8
+    "WEAK": 6
    }
   },
   "CHARCOAL_ALLOWED": {
@@ -936,15 +936,15 @@
    }
   },
   "PRICE_NIGHT": {
-   "coverage": 1723,
-   "coverage_pct": 22,
+   "coverage": 1728,
+   "coverage_pct": 22.1,
    "mean_confidence": 0.906,
    "confirmed_pct": 100,
    "corroborated": 117,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 1606,
+    "CONFIRMED": 1611,
     "VERIFIED": 117
    }
   },
@@ -1931,34 +1931,34 @@
   "CHECKIN_TIME": {
    "coverage": 3943,
    "coverage_pct": 50.4,
-   "mean_confidence": 0.533,
-   "confirmed_pct": 17.8,
-   "corroborated": 814,
+   "mean_confidence": 0.534,
+   "confirmed_pct": 17.9,
+   "corroborated": 816,
    "conflicts": 60,
-   "weak": 1889,
+   "weak": 1886,
    "status": {
     "VERIFIED": 324,
-    "CORROBORATED": 230,
-    "WEAK": 1889,
-    "CONFIRMED": 378,
+    "CORROBORATED": 231,
+    "WEAK": 1886,
+    "CONFIRMED": 382,
     "CONFLICT": 60,
-    "SINGLE": 1062
+    "SINGLE": 1060
    }
   },
   "CHECKOUT_TIME": {
    "coverage": 4003,
    "coverage_pct": 51.2,
-   "mean_confidence": 0.531,
-   "confirmed_pct": 18.1,
-   "corroborated": 941,
+   "mean_confidence": 0.532,
+   "confirmed_pct": 18.2,
+   "corroborated": 945,
    "conflicts": 35,
-   "weak": 1929,
+   "weak": 1927,
    "status": {
-    "VERIFIED": 340,
+    "VERIFIED": 341,
     "CORROBORATED": 322,
-    "WEAK": 1929,
-    "CONFIRMED": 383,
-    "SINGLE": 994,
+    "WEAK": 1927,
+    "CONFIRMED": 387,
+    "SINGLE": 991,
     "CONFLICT": 35
    }
   },
