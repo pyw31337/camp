@@ -4794,3 +4794,7 @@ height: 14px;
      (트리거가 화면 상단 근처 + 팝오버가 클 때).
    - 닫기 버튼 `.pop .pop-x` 28px (style.css L4067) — 44px 미달.
      공용 coarse 규칙 대상이 아니라 별도 대응이 필요하면 app.js 쪽과 함께 처리할 것. */
+
+/* 후기 알약: 라벨 13px > 숫자 12px (최소 글자 12px 유지 + 숫자는 라벨보다 작게) */
+.c-rv-pill { font-size: 13px; }
+.c-rv-pill > i:not(.ic) { font-size: 12px !important; }
