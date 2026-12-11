@@ -4728,3 +4728,69 @@ height: 14px;
   box-sizing: border-box;
 }
 :where(.lds-chip, .lds-badge, .chip, .badge) { font-variant-numeric: tabular-nums; }
+
+/* ─────────────────────────────────────────────────────────────
+   320px P2 (2026-12-11, fix/camp-320-p2) — camping-atlas/public/style.css 맨 끝에 추가할 것
+   (별도 파일로 link하는 대신 style.css에 합치는 것을 권장 — index.html의 link 순서를 바꾸지 않아도 된다.)
+
+   재대조 2026-12-11 18:11 KST (main HEAD 89768130):
+   - main style.css는 검토 기준 04687b2와 바이트 단위로 동일하다
+     (sha256 동일 — 04687b2→89768130 사이 style.css 변경 없음).
+     따라서 아래 선택자 재확인은 HEAD 89768130 = 검토 기준과 같다.
+   - C-05 제외: `.hero h1 em`은 ≤759px에서 이미 `white-space: normal`
+     (style.css L1909, "320px 안전장치" 주석 포함) — 검토 파일의
+     "nowrap" 인용은 ≤759px 오버라이드를 빠뜨린 오류였다.
+   - C-03 축소: 아래 "이미 44px" 항목은 main의 `@media (pointer: coarse)`
+     공용 탭 확장 규칙(style.css L3798-3807, `--tap: 44px`)이 이미
+     `::after`로 44px를 보장하므로 이 블록에서 뺐다. (실기기=터치 환경 기준.
+     마우스+좁은 창에서는 해당 규칙이 적용되지 않으니, 실측은 실기기에서 할 것.)
+   - C-04 수정안 없음(유지): #pop 클램프·뒤집기는 app.js showTipPop에 이미
+     있다. 잔여 엣지(위로 뒤집힐 때 상단 잘림 가능, 닫기 X 28px)는
+     NOTES.md 참조 — 라이브 320px 실측 필요.
+   - P0 2건(C-01 조건 파인더, C-02 빠른 조건)은 이미 배포된 CSS에서 확인돼 완료 처리됐으므로
+     이 블록에서 건드리지 않는다.
+   - app.js는 건드리지 않는다 (camping-atlas/public/app.js 동기화 사본이 바이트 단위로 동일해야 함, CI).
+   ───────────────────────────────────────────────────────────── */
+
+/* C-03: 44px 미만 터치 영역 — 보이는 크기는 유지하고 투명 영역으로 44px까지 넓힌다.
+   아래는 공용 (pointer: coarse) 규칙이 커버하지 못하는 선택자만 남겼다. */
+.hero-theme-chip,.hero-auto-toggle,.cmp,
+.c-cmt-write-btn,.c-cmt-btn,.comment-image-trigger{position:relative}
+.hero-theme-chip::before{content:"";position:absolute;inset:-8px} /* ≤759px 28px → 44px */
+.hero-auto-toggle::before{content:"";position:absolute;inset:-6px} /* 32px → 44px */
+.cmp::before{content:"";position:absolute;inset:-7px} /* .mi .cmp 30px → 44px (기본 .cmp 36px → 50px, 투명 영역이라 무해) */
+.c-cmt-write-btn::before{content:"";position:absolute;inset:-11px} /* 높이 미지정(약 23px 추정) → 약 45px, 추정치라 실측 필요 */
+.c-cmt-btn::before,.comment-image-trigger::before{content:"";position:absolute;inset:-8px} /* 30px → 46px */
+.sort{min-height:44px} /* 38px → 44px */
+.unique-card-summary{min-height:44px} /* 38px → 44px */
+
+/* C-03 — 공용 규칙이 이미 44px를 보장하므로 이 블록에서 제외 (재대조 확인):
+   `@media (pointer: coarse)` (style.css L3798-3807)가
+   `.chip::after`, `.ib::after`, `.c-act-btn::after`, `.car-nav::after`로
+   `width/height: max(100%, var(--tap))` (= 44px)를 적용한다.
+   해당: .finder-regions .chip (≤759px 32px), .finder-presets .chip (≤759px 30px),
+   .active-chips .chip (34px), .chip-with-info .ib ((i) 20px),
+   .c-act-btn (24px), .car-nav (32px).
+   준비 당시 수치(34px/32px)는 기본 규칙 기준이었고, 320px에서는 ≤759px
+   규칙이 적용돼 더 작아지지만 공용 ::after가 44px까지 넓혀준다. */
+
+/* C-05 제외: `.hero h1 em`은 ≤759px에서 이미 white-space: normal
+   (style.css L1909). 이 블록에 넣지 않는다. */
+
+/* C-06: 결과 머리 제목 줄바꿈 허용 (320px에서만; 데스크톱 nowrap 유지)
+   `.res-head h2` 기본은 여전히 nowrap (style.css L574).
+   ≤759px 오버라이드(L2326 min-width, L2359 font-size)는 줄바꿈을 바꾸지 않는다. */
+@media (max-width:559px){
+  .res-head h2{white-space:normal}
+}
+
+/* C-04 (i) 툴팁 #pop: app.js showTipPop(app.js L1659-1669, main 확인)이 이미
+   가로 클램프(left 12px~innerWidth-pw-12, pw=min(300, innerWidth-24))와
+   아래 공간 부족 시 위로 뒤집기를 한다. `.pop` CSS 규칙도 style.css에 있다
+   (L1622 position: fixed 등 — 검토 파일의 "규칙 없음" 인용은 오류).
+   CSS만으로 고칠 것은 없어 수정안을 넣지 않는다.
+   잔여 확인 사항(라이브 320px 실측):
+   - 위로 뒤집힐 때 top이 음수가 되어 상단이 잘릴 수 있는 엣지
+     (트리거가 화면 상단 근처 + 팝오버가 클 때).
+   - 닫기 버튼 `.pop .pop-x` 28px (style.css L4067) — 44px 미달.
+     공용 coarse 규칙 대상이 아니라 별도 대응이 필요하면 app.js 쪽과 함께 처리할 것. */
