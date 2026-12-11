@@ -363,6 +363,11 @@ z-index: 3;
 .hero h1 em { color: var(--volt); white-space: nowrap; transition: opacity 0.3s ease, transform 0.3s ease; }
 .hero-summary { color: rgba(255,255,255,.84); font-size: clamp(.82rem, .76rem + .18vw, 1rem); font-weight: 650; transition: opacity 0.3s ease, transform 0.3s ease; }
 .hero-summary b { color: #fff; font-weight: 900; }
+
+/* 히어로 고정 안내 + 1차 바로가기(2026-12-11 3차 개선): 감성 문구는 접속마다 바뀌지만
+   이 안내와 버튼은 고정이다. 버튼은 기존 .btn을 재사용한다. */
+.hero-guide { color: #fff; font-weight: 800; font-size: 1.02rem; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
 [data-v="b"] .hero h1 { font-size: clamp(2.6rem, 1.2rem + 5.4vw, 6.2rem); line-height: 1.1; }
 [data-v="b"] .hero { border-bottom: 1px solid var(--line); }
 [data-v="c"] .hero h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.6rem); }

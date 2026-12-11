@@ -34,7 +34,7 @@ body > main { flex: 1 0 auto; }
 body.map-mode .map-header-count:not([hidden]) { display: inline-flex; align-items: center; }
 .top-nav { display: flex; gap: 4px; }
 .top-nav a { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
-.top-nav a[aria-current] { color: var(--ink); background: var(--soft); }
+.top-nav a[aria-current] { color: var(--accent, #00875a); background: var(--accent-tint, #e4f4ea); font-weight: 800; }
 .nav-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--flame); color: #fff; font-size: .72rem; font-weight: 800; }
 .tabbar { display: none; }
 
@@ -53,6 +53,7 @@ body.map-mode .map-header-count:not([hidden]) { display: inline-flex; align-item
 .site-footer p { margin: 0; }
 .site-footer-desc { font-size: .9rem; color: var(--ink-2); }
 .site-footer-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; /* 줄바꿈 때 두 문장 사이를 좁게(t39 #20) */ font-size: .82rem; color: var(--ink-3); }
+.site-footer-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: .92rem; font-weight: 800; color: var(--accent, #00875a); }
 .site-footer-copy { font-size: .8rem; color: var(--ink-3); margin-top: 8px; }
 /* 상세의 아래 고정 도크(예약·찜·공유)에 푸터 끝이 가리지 않게 */
 body[data-view="detail"] .site-footer { padding-bottom: calc(clamp(28px, 3.5vw, 40px) + 68px + env(safe-area-inset-bottom)); }

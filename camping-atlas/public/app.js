@@ -933,8 +933,14 @@ function results() {
   // 도시공원 원장은 당일 나들이 맥락을 위한 별도 데이터다. 캠핑장처럼
   // 사이트·요금·규칙·사진이 충분하지 않은 공원은 기본 탐색에 섞지 않고,
   // 공원 테마 또는 이름으로 직접 찾았을 때만 읽게 한다.
-  const list = S.camps.filter((c) => matches(c) && (coreBrowseEligible(c) || S.theme === "PARK"));
-  if (S.sort === "name") list.sort((a, b) => nameOf(a).name.localeCompare(nameOf(b).name, "ko"));
+  // ‘조건 추가’ 시트(S.cond)도 홈 결과에 먹힌다: 목록(listResults)·지도(mapPool)는
+  // 이미 condTest/condEval로 거르는데 홈 results()만 빼먹고 있었다(2026-12-11 3차 검수).
+  // 조건이 없으면 condTest는 항상 참이라 기본 홈은 그대로다.
+  const list = S.camps.filter((c) => matches(c) && condTest(c) && (coreBrowseEligible(c) || S.theme === "PARK"));
+  if (S.sort === "near" && nearPt) {
+    // ‘내 주변에서 찾기’ 히어로 CTA: 고른 기준 위치에서 가까운 순. 좌표 없는 곳은 뒤로.
+    list.sort((a, b) => { const da = a.lat != null ? km2(nearPt, a) : null, db = b.lat != null ? km2(nearPt, b) : null; if (da == null || db == null) return da == null ? (db == null ? 0 : 1) : -1; return da - db; });
+  } else if (S.sort === "name") list.sort((a, b) => nameOf(a).name.localeCompare(nameOf(b).name, "ko"));
   else list.sort((a, b) => dailyKey(b) - dailyKey(a));
   // 사진이 한 장도 없는 곳은 뒤로(이름으로 직접 찾은 곳은 제외)
   return list.sort((a, b) => photoLast(a) - photoLast(b));
@@ -5766,6 +5772,11 @@ function homeView() {
       </h1>
       <p class="hero-summary" data-hero-summary>전국 <b class="hero-n" data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(initialTheme.summary)}</p>
       <div class="finder"><div class="rail chips finder-regions" aria-label="지역">${AREAS.map(([k, l]) => `<button type="button" class="chip" data-area="${k}" aria-pressed="${regionSelected(k)}">${l}</button>`).join("")}</div>${commonFinderForm({ formAttr: "data-search", isList: false })}</div>
+      <p class="hero-guide">지역·조건을 골라 캠핑장을 찾으세요.</p>
+      <div class="hero-ctas">
+        <button type="button" class="btn primary hero-cta" data-hero-near>${ic("pin")}내 주변에서 찾기</button>
+        <a class="btn ghost hero-cta" href="${APP_BASE}theme/OPEN?weekend=1">${ic("clock")}이번 주말 접수 오픈</a>
+      </div>
     </div>
   </section>
 
@@ -5860,6 +5871,7 @@ function renderResults({ reset = true } = {}) {
     act.push(`<button class="chip on" data-clear="feeBand">${esc(fbLabel)} ${ic("close")}</button>`);
   }
   for (const k of S.quick) act.push(`<button class="chip on" data-clear="quick:${k}">${esc(QUICK[k].label)} ${ic("close")}</button>`);
+  if (S.sort === "near" && nearPt) act.push(`<button class="chip on" data-clear="near">${ic("pin")}가까운순 · ${esc(nearPt.label)} ${ic("close")}</button>`);
   $("[data-active]").innerHTML = act.join("");
   if (S.stype) act.push(`<button class="chip on" data-clear="stype">${esc(ST[S.stype].label)} ${ic("close")}</button>`);
   $("[data-active]").innerHTML = act.join("");
@@ -6455,17 +6467,27 @@ function nearSheet(onPick) {
   dlg.showModal();
 }
 
+// ── 이번 주말(토·일) — KST 기준. 오늘이 일요일이면 남은 오늘 하루만 본다.
+const kstDay = (ms) => { const d = new Date(ms + 9 * 3600e3); return { m: d.getUTCMonth() + 1, d: d.getUTCDate(), dow: d.getUTCDay(), str: `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}` }; };
+const weekendDays = () => { const t = kstDay(Date.now()); if (t.dow === 0) return [t]; const off = (6 - t.dow + 7) % 7; return [kstDay(Date.now() + off * 864e5), kstDay(Date.now() + (off + 1) * 864e5)]; };
+const weekendLabel = () => { const ds = weekendDays(); return ds.length === 1 ? `${ds[0].m}월 ${ds[0].d}일(일)` : `${ds[0].m}월 ${ds[0].d}일~${ds[1].d}일`; };
+const weekendOnly = () => new URLSearchParams(curHash().split("?")[1] ?? "").get("weekend") === "1";
+const openingIsWeekend = (c) => { const o = openingOf(c); if (!o) return false; return weekendDays().some((d) => d.str === kstDay(Date.parse(o.at)).str); };
+
 function themeView(themeKey) {
-  const tName = themeName(themeKey);
+  const wk = themeKey === "OPEN" && weekendOnly();
+  const tName = wk ? "이번 주말 접수 오픈" : themeName(themeKey);
   const tImg = themeImg(themeKey);
   const isParkTheme = themeKey === "PARK";
-  const tSub = isParkTheme
+  const tSub = wk
+    ? `이번 주말(${weekendLabel()})에 접수가 열리는 곳만 모았어요`
+    : isParkTheme
     ? "공공 원천으로 확인한 공원·생활 시설입니다. 야영·취사는 관리기관에 확인하세요."
     : themeKey === "MY_TASTE"
     ? "내 캠핑 장비와 취향에 딱 맞춘 추천 캠핑장"
     : (THEME_SUBS[themeKey] ?? "자연과 함께하는 특별한 테마 캠핑장");
   const headingNoun = isParkTheme ? "공원 정보" : /캠핑장$/.test(tName) ? "" : "캠핑장";
-  const testFn = themeKey === "ALL" ? () => true : themeKey === "OPEN" ? (c) => Boolean(openingOf(c)) : themeKey === "MY_TASTE" ? (c) => matchMyTaste(c, getMyTaste()) : themeKey === "REVIEWS" ? (c) => Boolean((c.rv?.p?.length ?? 0) >= 2 || (c.rv?.t ?? 0) >= 4) : THEMES.find((t) => t[0] === themeKey)?.[2] ?? (() => true);
+  const testFn = themeKey === "ALL" ? () => true : themeKey === "OPEN" ? (c) => (wk ? openingIsWeekend(c) : Boolean(openingOf(c))) : themeKey === "MY_TASTE" ? (c) => matchMyTaste(c, getMyTaste()) : themeKey === "REVIEWS" ? (c) => Boolean((c.rv?.p?.length ?? 0) >= 2 || (c.rv?.t ?? 0) >= 4) : THEMES.find((t) => t[0] === themeKey)?.[2] ?? (() => true);
   const totalInTheme = (isParkTheme ? S.camps : S.camps.filter((c) => !isPublicPark(c))).filter(testFn).length;
   const isWp = themeKey === "WATER_PLAY";
   if (themeKey !== "UNIQUE") uniqueSubs.clear();
@@ -6547,8 +6569,9 @@ function qualityOrder(items, { distance = false } = {}) {
 }
 
 function bindTheme(themeKey) {
+  const wk = themeKey === "OPEN" && weekendOnly();
   const isParkTheme = themeKey === "PARK";
-  const testFn = themeKey === "ALL" ? () => true : themeKey === "OPEN" ? (c) => Boolean(openingOf(c)) : themeKey === "MY_TASTE" ? (c) => matchMyTaste(c, getMyTaste()) : THEMES.find((t) => t[0] === themeKey)?.[2] ?? (() => true);
+  const testFn = themeKey === "ALL" ? () => true : themeKey === "OPEN" ? (c) => (wk ? openingIsWeekend(c) : Boolean(openingOf(c))) : themeKey === "MY_TASTE" ? (c) => matchMyTaste(c, getMyTaste()) : THEMES.find((t) => t[0] === themeKey)?.[2] ?? (() => true);
 
   let pageN = 24;
   const getThemeList = () => {
@@ -6599,7 +6622,9 @@ function bindTheme(themeKey) {
     $("[data-theme-count]").innerHTML = `총 <b>${fmt(list.length)}</b>곳`;
     grid.innerHTML = shown.length
       ? shown.map((c, i) => isPublicPark(c) ? publicParkCard(c) : themeCampCard(c, i, themeKey)).join("")
-      : `<div class="empty">${ic("search")}<b>이 지역에는 맞는 캠핑장이 없어요</b><button class="btn ghost" type="button" data-theme-clear-area>전국 보기</button></div>`;
+      : wk
+        ? `<div class="empty">${ic("search")}<b>이번 주말에 열리는 접수가 없어요</b><span>다음 주말 일정을 보거나 곧 오픈 전체를 확인해 보세요.</span><a class="btn ghost" href="${APP_BASE}theme/OPEN">곧 오픈 전체 보기</a></div>`
+        : `<div class="empty">${ic("search")}<b>이 지역에는 맞는 캠핑장이 없어요</b><button class="btn ghost" type="button" data-theme-clear-area>전국 보기</button></div>`;
     $("[data-theme-more]").hidden = pageN >= list.length;
     initCarousels(grid);
     initDraggableRails(grid);
@@ -6753,16 +6778,24 @@ function homeClicks(e) {
   }
   const q = e.target.closest("[data-quick]");
   if (q) { const k = q.dataset.quick; if (S.quick.has(k)) S.quick.delete(k); else S.quick.add(k); q.setAttribute("aria-pressed", String(S.quick.has(k))); renderResults(); return; }
+  const hn = e.target.closest("[data-hero-near]");
+  if (hn) {
+    // ‘내 주변에서 찾기’: 위치 고르기 시트(GPS 또는 장소 검색 — 이미 있는 nearSheet)를
+    // 열고, 고른 기준 위치에서 가까운 순으로 홈 결과를 다시 그린다.
+    nearSheet(() => { S.sort = "near"; renderResults(); $("#results")?.scrollIntoView({ block: "start" }); });
+    return;
+  }
   const cl = e.target.closest("[data-clear]");
   if (cl) {
     const k = cl.dataset.clear;
     if (k === "q") S.q = ""; else if (k === "area") setRegionKeys([]); else if (k === "theme") S.theme = null; else if (k === "stype") S.stype = "";
+    else if (k === "near") S.sort = "rec";
     else if (k === "feeBand") { S.feeBand = ""; store.set("mc-feeband", ""); $$("[data-fee-band]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.feeBand === ""))); }
     else if (k.startsWith("quick:")) S.quick.delete(k.slice(6));
     else {
       // ‘조건 지우기’(결과 0건 화면): 칩 조건뿐 아니라 조건 시트(S.cond)·확인된 곳만·출발지 이동 시간까지 모두 지운다(소유자 2026-11-01: 버튼이 안 먹음 — 시트 조건이 남아 계속 0건).
       S.q = ""; setRegionKeys([]); S.theme = null; S.stype = ""; S.quick.clear(); S.feeBand = ""; store.set("mc-feeband", "");
-      S.cond = emptyCond(); S.condStrict = false; S.drive = 0; store.set("mc-drive", 0);
+      S.cond = emptyCond(); S.condStrict = false; S.drive = 0; store.set("mc-drive", 0); S.sort = "rec";
       $$("[data-fee-band]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.feeBand === "")));
     }
     const keep = scrollY; render(); scrollTo(0, keep);
@@ -11254,7 +11287,12 @@ async function render() {
   const h = curHash();
   const v = $("#view");
   const name = h.startsWith("#/place/") ? "detail" : h.startsWith("#/map") ? "map" : h.startsWith("#/saves-log") ? "saves-log" : h.startsWith("#/compare") ? "compare" : h.startsWith("#/saved") ? "saved" : h.startsWith("#/taste") ? "taste" : h.startsWith("#/themes") ? "themes" : h.startsWith("#/region/") ? "region" : h.startsWith("#/theme/") ? "theme" : h.startsWith("#/list") ? "list" : "home";
-  $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === (name === "detail" || name === "list" ? "home" : name === "theme" ? "themes" : name)));
+  // 상단 내비·하단 탭바 활성 표시: 지역 페이지는 찾기(홈) 흐름이라 홈으로 묶고,
+  // 비교·취향은 모바일에서 ‘더보기’ 시트 안에 있어 더보기 버튼에도 표시한다
+  // (시트 안 링크에는 data-nav가 있어 데스크톱 내비는 이미 표시됨).
+  const navKey = name === "detail" || name === "list" || name === "region" ? "home" : name === "theme" ? "themes" : name;
+  $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === navKey));
+  $("#tabMore")?.toggleAttribute("aria-current", name === "compare" || name === "taste");
   document.body.dataset.view = name;
   if (name === "home") { v.innerHTML = homeView(); bindHome(); }
   else if (name === "themes") { v.innerHTML = themesView(); }
