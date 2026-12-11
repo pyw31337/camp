@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T10:39:06.253Z",
+ "generated_at": "2026-12-11T11:30:21.641Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 250,
+ "count": 254,
  "items": [
   {
    "cid": "2179",
@@ -97,55 +97,6 @@
       "url": "https://www.youtube.com/watch?v=JlZ4BOIJmO0",
       "at": "2026-12-07",
       "quote": "️ 도로가 근처라 차량 소음 살짝 있음! 📌애견동반 가능(대형견은 별도 문의 추천) -------------------------------------------------------------------"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "379",
-   "name": "무주구천동카라반",
-   "attr": "CHECKIN_TIME",
-   "label": "입실 시각",
-   "ui": true,
-   "top": {
-    "value": "15:00",
-    "confidence": 0.996,
-    "sources": 3,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://mj9000.com/reserinfo.php",
-      "at": "2026-12-04T22:41:24.780Z",
-      "quote": "입실시간 : 오후 3시"
-     },
-     {
-      "grade": "OPERATOR",
-      "src": "booking_engine",
-      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2026-12-11",
-      "quote": ""
-     }
-    ]
-   },
-   "rival": {
-    "value": "16:00",
-    "confidence": 0.945,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://mj9000.com/reserinfo.php",
-      "at": "2026-12-04T22:41:24.780Z",
-      "quote": "입실시간 : 오후 4시"
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://www.yeogi.com/domestic-accommodations/10714",
-      "at": null,
-      "quote": "입실 16:00·퇴실 12:00"
      }
     ]
    }
@@ -391,6 +342,55 @@
       "url": "https://accommodations.sailing-blog.click/532",
       "at": "2026-08-07",
       "quote": "- 입실시간 : 15:00~22:00"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "379",
+   "name": "무주구천동카라반",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "15:00",
+    "confidence": 0.996,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://mj9000.com/reserinfo.php",
+      "at": "2026-12-04T22:41:24.780Z",
+      "quote": "입실시간 : 오후 3시"
+     },
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
+      "at": "2026-12-11",
+      "quote": ""
+     }
+    ]
+   },
+   "rival": {
+    "value": "16:00",
+    "confidence": 0.94,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://mj9000.com/reserinfo.php",
+      "at": "2026-12-04T22:41:24.780Z",
+      "quote": "입실시간 : 오후 4시"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/mara000/223648962155",
+      "at": "2024-11-06",
+      "quote": "입실 16시"
      }
     ]
    }
@@ -1285,7 +1285,7 @@
    "ui": true,
    "top": {
     "value": "11:00",
-    "confidence": 0.938,
+    "confidence": 0.939,
     "sources": 2,
     "evidence": [
      {
@@ -1298,9 +1298,9 @@
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/kyuriiim23/223702374189",
-      "at": "2024-12-22",
-      "quote": "캠핑장 연천 옴니버스 캠핑장을 포스팅 해볼게요 체크인 15:00 체크아웃 11:00 매너타임 22:00 - 07:00 *기타사항* 캠핑카 옆 주차O 캠핑카 內 화장실/샤워실O 강아지 놀이터/캠핑의자O * 참고사항 * 강아지 울타리가..."
+      "url": "https://blog.naver.com/llemona_/223627961735",
+      "at": "2024-10-21",
+      "quote": "퇴실 11:00 옴니버스 캠핑장 경기도 연천군 장남면 장백로 391 연천에 레트로 컨셉의 이색적인 캠핑장이 있다고 해서 다녀와봤어요!"
      }
     ]
    },
@@ -2852,7 +2852,7 @@
    "label": "반려견 동반",
    "ui": true,
    "top": {
-    "value": "ZONE_ONLY",
+    "value": "ALLOWED",
     "confidence": 0.935,
     "sources": 2,
     "evidence": [
@@ -2861,14 +2861,14 @@
       "src": "operator_discovered",
       "url": "https://camping.isdc.co.kr/ydpc/userRule.do",
       "at": "2026-10-24T22:47:31.908Z",
-      "quote": "반려견은 반려견 전용 사이트와 반려견 놀이터에서만 동반 가능합니다"
+      "quote": "반려동물등록번호 등록된 경우에만 출입이 가능합니다."
      },
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://freegle60.tistory.com/4",
-      "at": "2026-12-04",
-      "quote": "F 반려견 사이트 12면 이 별도로 있으며, 반려견은 일반 사이트가 아닌 반려견 전용 사이트와 반려견 놀이터 에서만 동반 가능합니다."
+      "url": "https://blog.naver.com/lifeup114/224456908918",
+      "at": "2026-10-29",
+      "quote": "반려견과 데크 사이트 이용조건 반려견은 지정된 반려견 사이트와 놀이터에서만 함께 이용 가능한 안내가...얼마나 가까운지 궁금하다면 캠핑장 배치도를 참고할 수 있습니다."
      }
     ]
    },
@@ -3595,7 +3595,7 @@
    "ui": true,
    "top": {
     "value": "11:00",
-    "confidence": 0.928,
+    "confidence": 0.931,
     "sources": 2,
     "evidence": [
      {
@@ -3637,7 +3637,7 @@
    "ui": true,
    "top": {
     "value": "14:00",
-    "confidence": 0.945,
+    "confidence": 0.95,
     "sources": 2,
     "evidence": [
      {
@@ -3650,9 +3650,9 @@
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/speed1355/224301430516",
-      "at": "2026-05-31",
-      "quote": "39 입실/퇴실시간 : 14시/12시 전화문의 : 0507-1306-0604 네이버 플레이스 결론부터 말씀드리자면, 청주 노리터키즈캠핑장의 장점은 깨끗하다..."
+      "url": "https://blog.naver.com/doselsk/224446640597",
+      "at": "2026-10-19",
+      "quote": "🏕️✨ 평소에도 관리가 잘되고 아이들이 좋아한다는 후기를 보고 가고...상당구 낭성면 산성로 845 체크인 : 14:00"
      }
     ]
    },
@@ -4225,7 +4225,7 @@
    "ui": true,
    "top": {
     "value": "15:00",
-    "confidence": 0.945,
+    "confidence": 0.96,
     "sources": 2,
     "evidence": [
      {
@@ -5442,9 +5442,9 @@
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/loyya30/224036483221",
-      "at": "2025-10-10",
-      "quote": "반려동물 동반이 가능한 오토캠핑 사이트도 마련되어 있어 가족과..."
+      "url": "https://blog.naver.com/papagopapa/224301037206",
+      "at": "2026-06-11",
+      "quote": "몽리치는 오토 캠핑을 통해 반려동물 동반이 가능하지만, 글램핑 및 펜션은 반려동물 입장이...반드시 확인하고, 이용 수칙에 동의 후 진행해야 합니다."
      }
     ]
    },
@@ -5814,7 +5814,7 @@
    "ui": true,
    "top": {
     "value": "ALLOWED",
-    "confidence": 0.91,
+    "confidence": 0.918,
     "sources": 2,
     "evidence": [
      {
@@ -6815,6 +6815,48 @@
    }
   },
   {
+   "cid": "100645",
+   "name": "보리캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.806,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping_intro",
+      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100645",
+      "at": "2024-04-19T00:00:00+09:00",
+      "quote": "횡성 둔내에 있는 반려견 동반 가능한 카라반 캠핑장 강원도 횡성에 위치한 애견동반이 가능한 카라반 캠핑장이다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/yusola033/224117609378",
+      "at": "2025-12-21",
+      "quote": "🎀횡성 보리캠핑장 정보🎀 : 15시 입실 … 11시 퇴실 : 애견동반가능 : 이용요금:) 사용하는 동마다 다름 보리캠핑장 강원특별자치도 횡성군 둔내면…"
+     }
+    ]
+   }
+  },
+  {
    "cid": "101196",
    "name": "도솔 캠핑 & 그릴",
    "attr": "PET_POLICY",
@@ -6901,48 +6943,6 @@
       "url": "https://www.youtube.com/watch?v=ol7oW34qPY0",
       "at": "2026-12-08",
       "quote": "딧불캠핑장 #신혼부부일상 #용인반딧불캠핑장 #애견동반캠핑장 ep.09 캠핑으로 그리는 100일차 신혼부부 일상 브이로그 이번 목적지는 #용인반딧불캠핑장 🏕 저의 솔직한 후기는요.... 자리 배치가 선착순인"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "100645",
-   "name": "보리캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.781,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping_intro",
-      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100645",
-      "at": "2024-04-19T00:00:00+09:00",
-      "quote": "횡성 둔내에 있는 반려견 동반 가능한 카라반 캠핑장 강원도 횡성에 위치한 애견동반이 가능한 카라반 캠핑장이다."
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/yusola033/224117609378",
-      "at": "2025-12-21",
-      "quote": "🎀횡성 보리캠핑장 정보🎀 : 15시 입실 … 11시 퇴실 : 애견동반가능 : 이용요금:) 사용하는 동마다 다름 보리캠핑장 강원특별자치도 횡성군 둔내면…"
      }
     ]
    }
@@ -7284,6 +7284,90 @@
    }
   },
   {
+   "cid": "3459",
+   "name": "해솔길캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/goggulma/224319063140",
+      "at": "2026-06-17",
+      "quote": "😂 해솔길캠핑장 경기도 안산시 단원구 연목이길 11-1 해솔길캠핑장 입실 13:00 퇴실 11:00 매너타임 22:00 애견동반 가능 캠핑장 전자레인지, …"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=IzoXEkpGAzA",
+      "at": "2026-12-07T11:36:00+09:00",
+      "quote": "어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 혼자서 우중 캠핑 하고 왔어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 #캠핑 #우중캠핑 #campin"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "7057",
+   "name": "지리산 벚꽃 카라반 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/dbfladl1229/224376468036",
+      "at": "2026-08-12",
+      "quote": "넓어서 물놀이하기 좋은데, 애견동반도 가능해요 (숙소문의) 벚꽃시즌 아니더라도 힐링 가득하실 수 있을 거예요 ☺️ 지리산벚꽃카라반캠핑장 홈페이지 사진 지리산벚꽃카라반캠핑장 경상남도 하동군 화개면 화개로 946-8 다음날 날씨가 엄청 맑아서 계곡에서 …"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=uRmijNUeEe0",
+      "at": "2026-12-08T16:18:00+09:00",
+      "quote": "----------------------- #애견캠핑#감성캠핑#힐링영상#커플캠핑#부부캠핑#캠핑브이로그#오토캠핑#초보캠핑#가을캠핑#캠핑쿡#캠핑요리#캠핑먹방#커크햄#스프링바6#하동캠핑장#지리산캠핑장#경남캠핑장#"
+     }
+    ]
+   }
+  },
+  {
    "cid": "7216",
    "name": "유토피아 힐링 캠핑장",
    "attr": "PET_POLICY",
@@ -7412,6 +7496,48 @@
       "url": "https://www.youtube.com/watch?v=K7lCgDbg3bA",
       "at": "2026-12-10T18:37:00+09:00",
       "quote": "------------- #모닝차박 #솔캠 #애견동반캠핑 *메일: glthzk4190@naver,com *인스타그램: https://www.instagram.com/imaginati0n.ver.04/ 모닝차"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "7793",
+   "name": "캠핑in곡성",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/seonjeong224/224149295338",
+      "at": "2026-01-16",
+      "quote": "애견동반가능 🏠매점있음(종량제 별도구매) …"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=TMtPHEGPlcA",
+      "at": "2026-12-11T20:06:00+09:00",
+      "quote": "도 살찌고 나도 찌는 계절 | 솔로 캠핑 | 반려견 동반 캠핑 | 전남 캠핑in곡성(캠핑인곡성) 아무도 없는 숲 속 강아지와 단 둘이 전세 캠핑 | 말도 살찌고 나도 찌는 계절 | 솔로 캠핑 | 반려견 동반"
      }
     ]
    }
@@ -7627,48 +7753,6 @@
    }
   },
   {
-   "cid": "7057",
-   "name": "지리산 벚꽃 카라반 캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.708,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/dbfladl1229/224376468036",
-      "at": "2026-08-12",
-      "quote": "넓어서 물놀이하기 좋은데, 애견동반도 가능해요 (숙소문의) 벚꽃시즌 아니더라도 힐링 가득하실 수 있을 거예요 ☺️ 지리산벚꽃카라반캠핑장 홈페이지 사진 지리산벚꽃카라반캠핑장 경상남도 하동군 화개면 화개로 946-8 다음날 날씨가 엄청 맑아서 계곡에서 …"
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=uRmijNUeEe0",
-      "at": "2026-12-08T16:18:00+09:00",
-      "quote": "----------------------- #애견캠핑#감성캠핑#힐링영상#커플캠핑#부부캠핑#캠핑브이로그#오토캠핑#초보캠핑#가을캠핑#캠핑쿡#캠핑요리#캠핑먹방#커크햄#스프링바6#하동캠핑장#지리산캠핑장#경남캠핑장#"
-     }
-    ]
-   }
-  },
-  {
    "cid": "100555",
    "name": "스마일 캠핑장",
    "attr": "PET_POLICY",
@@ -7706,55 +7790,6 @@
       "url": "https://blog.naver.com/zooreads/224419010926",
       "at": "2026-09-21",
       "quote": "스마일캠핑장은 애견동반이 가능한 캠핑장이라 반려견과 함께 경주 쪽 캠핑장을 찾는 분들도 참고하시면 좋을 것 같습니다."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "543",
-   "name": "나무새 캠핑장",
-   "attr": "CHECKOUT_TIME",
-   "label": "퇴실 시각",
-   "ui": true,
-   "top": {
-    "value": "14:00",
-    "confidence": 0.725,
-    "sources": 3,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/shj9780/224481195976",
-      "at": "2026-11-17",
-      "quote": "입•퇴실 시간-14:00~13:00"
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://www.youtube.com/watch?v=nQX0lXyhdKc",
-      "at": "2026-12-02",
-      "quote": "이용 가능일 기본: 목요일 입실 ~ 월요일 퇴실(14시까지) 예외: 나무새, 다문 → 금요일 입실 가능 공휴일: 공휴일 전날 입실 ~ 당일 퇴실 예약: 3~4개월 우선 예약 + 추가 연장 가능 방문: 무제"
-     }
-    ]
-   },
-   "rival": {
-    "value": "13:00",
-    "confidence": 0.708,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/ro127/224441337380",
-      "at": "2026-10-14",
-      "quote": "나무새관광농원 경기도 포천시 신북면 간자동길 138-74 나무새캠핑장 -문의:050-7878-6365 -입실시간: 14:00~21:30 (공실일 경우 11시부터 조기입실 가능) -퇴실시간: 13:00…"
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=zS4Ttyrk348",
-      "at": "2026-12-02T11:59:00+09:00",
-      "quote": "요즘 이런 캠핑장 없습니다. 퇴실 오후 1시 경기북부 명품 캠핑장 / 나무그늘 많은 수영장캠핑장 / 듀랑고마을 / 듀랑고 에어300 / 듀랑고 에어4 / 포천 나무새캠핑장 요즘 이런 캠핑장"
      }
     ]
    }
@@ -7832,48 +7867,6 @@
       "url": "https://www.youtube.com/watch?v=Jf2BFUrr7UY",
       "at": "2026-12-02T11:59:00+09:00",
       "quote": "바다보며 힐링하기🌊 | 꼬치구이 BBQ | 애견동반 캠핑🐶 [캠핑] 고흥 나로힐링캠핑장 1편 | 바다보며 힐링하기🌊 | 꼬치구이 BBQ | 애견동반 캠핑🐶 이번엔 전남 고흥에 위치한 '나로힐링캠핑장'"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "3459",
-   "name": "해솔길캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.675,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/hzo_o-/224298682091",
-      "at": "2026-05-28",
-      "quote": "[캠핑기록] 경기도 안산시 대부도_해솔길캠핑장_애견동반가능."
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=IzoXEkpGAzA",
-      "at": "2026-12-07T11:36:00+09:00",
-      "quote": "어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 혼자서 우중 캠핑 하고 왔어요ㅣ 캠핑가서 수제버거 만들어 먹어보기 ㅣ 반려견동반 대부도해솔길 캠핑장 #캠핑 #우중캠핑 #campin"
      }
     ]
    }
@@ -8719,6 +8712,48 @@
    }
   },
   {
+   "cid": "7594",
+   "name": "명파 해변 오토캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.61,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/all_62/224384702597",
+      "at": "2026-08-21",
+      "quote": "반려견 동반 가능 추천: 가족 여름휴가"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=PizNgDmeiGc",
+      "at": "2026-12-11T18:54:00+09:00",
+      "quote": "장 사이트 21개와 돔 하우스 6동이 있다. 애견 동반 입장도 가능하다. 넓지는 않지만 부대시설은 잘 갖추어져 있어서 조용하고 여유롭게 멋진 해변 뷰를 즐길 수 있다 비수기 주중 [월 ~ 목] 30,000원"
+     }
+    ]
+   }
+  },
+  {
    "cid": "12",
    "name": "어반슬로우시티",
    "attr": "PET_POLICY",
@@ -9076,6 +9111,41 @@
    }
   },
   {
+   "cid": "100680",
+   "name": "오샤",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/dkdl8330/224400174451",
+      "at": "2026-09-03",
+      "quote": "이번 일곱번째 캠핑장은 가평에 있는 오샤캠핑장 반려동물 가능 오샤캠핑장 경기도 가평군 북면 화악산로207번길 15-140 이번 캠핑은 엄마랑 함께 하려고 TREE7,8 2사이트를 예약했는데 엄마의 갑작스런 취소로 7번사이트는 팔았음 이게 이번 캠핑 …"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100696",
    "name": "잭슨글램핑",
    "attr": "PET_POLICY",
@@ -9335,6 +9405,41 @@
    }
   },
   {
+   "cid": "57",
+   "name": "The Star 오토캠핑장",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "21:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "https://www.thestarcamp.com/%EC%9D%B4%EC%9A%A9%EC%9A%94%EA%B8%88%EC%95%88%EB%82%B4",
+      "at": "2026-10-16T06:52:01.551Z",
+      "quote": "6)입실은 당일 밤 9시 이전에 끝내주세요."
+     }
+    ]
+   },
+   "rival": {
+    "value": "14:00",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/madly_in_love/224187257864",
+      "at": "2026-02-18",
+      "quote": "전라남도 여수시 돌산읍 상하동길 268 ⏰ 체크인 2시 체크아웃 11시"
+     }
+    ]
+   }
+  },
+  {
    "cid": "797",
    "name": "스테리움 제천",
    "attr": "CHECKIN_TIME",
@@ -9512,6 +9617,41 @@
       "url": "https://blog.naver.com/hyrbin/224383984584",
       "at": "2026-08-20",
       "quote": "️ 2시 입실 - 1시 퇴실"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "7932",
+   "name": "별빛가득 야영장",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "14:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=15505&res_dt=20261212",
+      "at": "2026-12-11",
+      "quote": ""
+     }
+    ]
+   },
+   "rival": {
+    "value": "15:00",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/dsi3706/224012434755",
+      "at": "2025-09-18",
+      "quote": "경북 성주군 선남면 선노로 23-25 성주대교에서 2분거리 입실 : 15:00 퇴실 : 11:00 ***-****-**** 카라반 (객실형) (해.별.달) 3개동 복층 팬션 (A.B.C.D...대구 불멍 팬션 대구 불멍 카라반 ~ 붉게 타오르는 대구…"
      }
     ]
    }
@@ -9713,43 +9853,36 @@
    }
   },
   {
-   "cid": "101282",
-   "name": "잉글랜드 캠핑장",
+   "cid": "101266",
+   "name": "단양 패러캠핑장",
    "attr": "CHECKIN_TIME",
    "label": "입실 시각",
    "ui": true,
    "top": {
-    "value": "13:00",
-    "confidence": 0.935,
-    "sources": 2,
+    "value": "15:00",
+    "confidence": 0.9,
+    "sources": 1,
     "evidence": [
      {
       "grade": "OPERATOR",
       "src": "booking_engine",
-      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14423&res_dt=20261212",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=5331&res_dt=20261212",
       "at": "2026-12-11",
       "quote": ""
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/july2850/224037149192",
-      "at": "2025-10-10",
-      "quote": "가평 잉글랜드 캠핑장 입실 13시, 퇴실 12시"
      }
     ]
    },
    "rival": {
-    "value": "14:00",
+    "value": "13:00",
     "confidence": 0.6,
     "sources": 1,
     "evidence": [
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/loyya30/224039969670",
-      "at": "2025-10-14",
-      "quote": "입실은 14시, 퇴실은 12시이며, 매너타임은 22시 30분부터 07시까지에요."
+      "url": "https://blog.naver.com/c_wonny/224426287005",
+      "at": "2026-09-29",
+      "quote": "사이트 정보 입실 13:00"
      }
     ]
    }
