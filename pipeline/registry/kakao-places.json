@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T19:37:40.599Z",
+ "generated_at": "2026-12-11T14:58:59.332Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -197,6 +197,7 @@
   "jjmaeil.com",
   "jlmaeil.com",
   "jobsbee.kr",
+  "jumal24.com",
   "jumpoline.com",
   "junggu.ulsan.kr",
   "jungtoys.com",
@@ -4090,7 +4091,7 @@
    "homepage": null
   },
   "441": {
-   "checked_at": "2026-12-10T19:37:37.884Z",
+   "checked_at": "2026-12-11T14:58:55.555Z",
    "place": {
     "id": "24943507",
     "name": "글램비글램핑",
@@ -6109,7 +6110,7 @@
    "homepage": null
   },
   "640": {
-   "checked_at": "2026-12-10T19:37:37.885Z",
+   "checked_at": "2026-12-11T14:58:55.556Z",
    "place": {
     "id": "17591877",
     "name": "느티나무캠핑장",
@@ -9818,7 +9819,7 @@
    "homepage": null
   },
   "977": {
-   "checked_at": "2026-12-10T19:37:37.886Z",
+   "checked_at": "2026-12-11T14:58:55.557Z",
    "place": null,
    "candidates": [
     {
@@ -20441,7 +20442,7 @@
    "homepage": null
   },
   "2472": {
-   "checked_at": "2026-12-10T19:37:40.040Z",
+   "checked_at": "2026-12-11T14:58:58.648Z",
    "place": {
     "id": "898560745",
     "name": "원주두리캠핑장",
@@ -55026,7 +55027,7 @@
    "homepage": null
   },
   "100122": {
-   "checked_at": "2026-12-10T19:37:39.276Z",
+   "checked_at": "2026-12-11T14:58:57.684Z",
    "place": {
     "id": "1579667394",
     "name": "라플란드",
@@ -59419,7 +59420,7 @@
    "homepage": null
   },
   "100289": {
-   "checked_at": "2026-12-10T19:37:38.958Z",
+   "checked_at": "2026-12-11T14:58:57.311Z",
    "place": {
     "id": "828875441",
     "name": "가델캠핑장",
@@ -73046,7 +73047,7 @@
    "homepage": null
   },
   "100597": {
-   "checked_at": "2026-12-10T19:37:39.486Z",
+   "checked_at": "2026-12-11T14:58:57.962Z",
    "place": {
     "id": "1537097954",
     "name": "노리터키즈캠핑장",
@@ -73090,6 +73091,18 @@
      ]
     },
     {
+     "host": "jumal24.com",
+     "url": "https://jumal24.com/e/camp-100597/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "청주 노리터 키즈 캠핑장 (오토캠핑) · 주말24",
+       "url": "https://jumal24.com/e/camp-100597/"
+      }
+     ]
+    },
+    {
      "host": "koggili.net",
      "url": "https://koggili.net/products/64725530642706fed7b2c4ef",
      "score": 10,
@@ -73102,26 +73115,14 @@
      ]
     },
     {
-     "host": "voiceofyouth.co.kr",
-     "url": "https://voiceofyouth.co.kr/cheongju/jKRYFpxS57t",
-     "score": 10,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "노리터 키즈 캠핑장",
-       "url": "https://voiceofyouth.co.kr/cheongju/jKRYFpxS57t"
-      }
-     ]
-    },
-    {
-     "host": "starscore.kr",
-     "url": "https://www.starscore.kr/places/chungbuk/5230",
+     "host": "zzims.kr",
+     "url": "http://www.zzims.kr/home/camp_info.html?znum=166",
      "score": 4,
      "hits": 1,
      "evidence": [
       {
-       "title": "수암골전망대 별보기 좋은 곳",
-       "url": "https://www.starscore.kr/places/chungbuk/5230"
+       "title": "캠핑장   청주키즈캠핑장 충청북도 (137) 청주시 (5) 상당구 (3)",
+       "url": "http://www.zzims.kr/home/camp_info.html?znum=166"
       }
      ]
     }
@@ -77430,7 +77431,7 @@
    }
   },
   "100676": {
-   "checked_at": "2026-12-10T19:37:39.569Z",
+   "checked_at": "2026-12-11T14:58:58.037Z",
    "place": null,
    "candidates": [
     {
@@ -79518,7 +79519,7 @@
    "homepage": null
   },
   "100721": {
-   "checked_at": "2026-12-10T19:37:39.153Z",
+   "checked_at": "2026-12-11T14:58:57.518Z",
    "place": {
     "id": "1779251680",
     "name": "캠핑굄성",
@@ -94995,7 +94996,7 @@
    "homepage": null
   },
   "101093": {
-   "checked_at": "2026-12-10T19:37:40.115Z",
+   "checked_at": "2026-12-11T14:58:58.752Z",
    "place": null,
    "candidates": [
     {
@@ -95007,6 +95008,18 @@
       {
        "title": "[N숙소] 신림스테이캠프 ( 강원특별자치도 원주시 신림면 )",
        "url": "http://carmap.co.kr/web/mplus/nbiz/nview.php?nid=MA0101202307A0042087&NCODE=I10104&sigun=6420000&gugun=4190000"
+      }
+     ]
+    },
+    {
+     "host": "jumal24.com",
+     "url": "https://jumal24.com/e/camp-101093/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "원주 신림스테이캠프 (캠핑장) · 주말24",
+       "url": "https://jumal24.com/e/camp-101093/"
       }
      ]
     },
@@ -95043,18 +95056,6 @@
       {
        "title": "원주 오토캠핑장",
        "url": "https://campogam.com/camp-detail?id=9AfHfz4C"
-      }
-     ]
-    },
-    {
-     "host": "local.114-service.co.kr",
-     "url": "https://local.114-service.co.kr/map/detail/MA0101202307A0042087",
-     "score": 4,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "[신림스테이캠프] 강원특별자치도 원주시 신림면 캠핑/글램핑 위치 · 업종 · 주소 정보 - 타운커넥트",
-       "url": "https://local.114-service.co.kr/map/detail/MA0101202307A0042087"
       }
      ]
     }
@@ -100506,7 +100507,7 @@
    "homepage": null
   },
   "101214": {
-   "checked_at": "2026-12-10T19:37:38.530Z",
+   "checked_at": "2026-12-11T14:58:56.776Z",
    "place": {
     "id": "661902238",
     "name": "캠프다온",
@@ -103031,7 +103032,7 @@
    "homepage": null
   },
   "101269": {
-   "checked_at": "2026-12-10T19:37:39.057Z",
+   "checked_at": "2026-12-11T14:58:57.422Z",
    "place": {
     "id": "826081055",
     "name": "골든쌔들캠핑장",
@@ -103059,6 +103060,18 @@
       {
        "title": "골든쌔들 캠핑장",
        "url": "https://campogam.com/camp-detail?id=14kuxGu19"
+      }
+     ]
+    },
+    {
+     "host": "jumal24.com",
+     "url": "https://jumal24.com/e/camp-101269/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "양평 골든쌔들 캠핑장 · 주말24",
+       "url": "https://jumal24.com/e/camp-101269/"
       }
      ]
     },
@@ -103099,18 +103112,6 @@
       {
        "title": "양평드림캠핑장 – 양평군 일반야영장 예약·시설·날씨",
        "url": "https://enjoeat.com/camping/2097"
-      }
-     ]
-    },
-    {
-     "host": "ges-e.goeyj.kr",
-     "url": "https://ges-e.goeyj.kr/ges-e/na/ntt/selectNttInfo.do?mi=2833&nttSn=1560358&bbsId=1496",
-     "score": 4,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "[여주시] 학생승마 지원사업 학생 신청 안내",
-       "url": "https://ges-e.goeyj.kr/ges-e/na/ntt/selectNttInfo.do?mi=2833&nttSn=1560358&bbsId=1496"
       }
      ]
     }
@@ -109609,7 +109610,7 @@
    "homepage": null
   },
   "101416": {
-   "checked_at": "2026-12-10T19:37:38.714Z",
+   "checked_at": "2026-12-11T14:58:57.150Z",
    "place": {
     "id": "1931362185",
     "name": "내포캠핑스퀘어",
@@ -109665,14 +109666,14 @@
      ]
     },
     {
-     "host": "campingdogam.com",
-     "url": "https://campingdogam.com/camp/101709/",
+     "host": "jumal24.com",
+     "url": "https://jumal24.com/e/camp-101709/",
      "score": 10,
      "hits": 1,
      "evidence": [
       {
-       "title": "내포캠핑스퀘어2 — 충남 홍성군 캠핑장",
-       "url": "https://campingdogam.com/camp/101709/"
+       "title": "홍성 내포캠핑스퀘어2 (오토캠핑) · 주말24",
+       "url": "https://jumal24.com/e/camp-101709/"
       }
      ]
     },
@@ -117833,7 +117834,7 @@
    "homepage": null
   },
   "101608": {
-   "checked_at": "2026-12-10T19:37:39.368Z",
+   "checked_at": "2026-12-11T14:58:57.818Z",
    "place": {
     "id": "2026652673",
     "name": "원더 포레스트",
@@ -119178,7 +119179,7 @@
    "homepage": null
   },
   "101639": {
-   "checked_at": "2026-12-10T19:37:38.649Z",
+   "checked_at": "2026-12-11T14:58:56.904Z",
    "place": {
     "id": "604025620",
     "name": "물멍 캠프",
@@ -143123,7 +143124,7 @@
    "homepage": null
   },
   "102221": {
-   "checked_at": "2026-12-10T19:37:39.984Z",
+   "checked_at": "2026-12-11T14:58:58.551Z",
    "place": null,
    "candidates": [
     {
@@ -143353,7 +143354,7 @@
    "homepage": null
   },
   "102229": {
-   "checked_at": "2026-12-10T19:37:39.786Z",
+   "checked_at": "2026-12-11T14:58:58.346Z",
    "place": null,
    "candidates": [],
    "needs_homepage": false,
@@ -144480,7 +144481,7 @@
    "homepage": null
   },
   "102270": {
-   "checked_at": "2026-12-10T19:37:39.902Z",
+   "checked_at": "2026-12-11T14:58:58.499Z",
    "place": null,
    "candidates": [
     {
@@ -148862,7 +148863,7 @@
    "homepage": null
   },
   "102377": {
-   "checked_at": "2026-12-10T19:37:39.697Z",
+   "checked_at": "2026-12-11T14:58:58.214Z",
    "place": null,
    "candidates": [
     {
@@ -240200,7 +240201,7 @@
    "homepage": null
   },
   "loc-872363c1": {
-   "checked_at": "2026-12-10T19:37:37.852Z",
+   "checked_at": "2026-12-11T14:58:55.523Z",
    "place": {
     "id": "664000785",
     "name": "범바위포레스트",
