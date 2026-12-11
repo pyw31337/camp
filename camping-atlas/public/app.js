@@ -7616,7 +7616,7 @@ function siteTypesHtml(c, d) {
     // 줄바꿈 기회를 주므로 “오토캠핑”은 한 단어로, “숙박·특별휴양”은 읽기 좋게 나뉜다.
     const label = esc(t.code === "HOUSE" && t.sub ? `${meta.label} · ${t.sub}` : meta.label).replace(/·/g, "·<wbr>");
     const autoTip = t.code === "AUTO" ? tip(AUTOCAMP_INFO_HTML, "오토캠핑이란?") : "";
-    const moveBdg = t.code === "AUTO" && isMove ? ` <span class="bdg bdg-park-move" style="font-size:11px;padding:2px 7px;margin-left:5px;vertical-align:middle;">${ic("car")}이동주차</span>` : "";
+    const moveBdg = t.code === "AUTO" && isMove ? ` <span class="bdg bdg-park-move" style="font-size:12px;padding:2px 7px;margin-left:5px;vertical-align:middle;">${ic("car")}이동주차</span>` : "";
     return `<div class="stype"><span class="stype-ic">${ic(meta.icon)}</span><span class="stype-b"><b>${label}${autoTip}${moveBdg}</b><i>${t.count ? `${fmt(t.count)}${unit}` : t.grade === "OPERATOR" ? "운영자 안내" : t.grade === "MENTION" ? "후기 언급" : "있음"}${t.grade === "MENTION" ? asOf(t.at) : ""}</i></span><span class="tile-g">${dot(x.g)}${srcTip(x, meta.label)}</span></div>`;
   }).join("");
   const hasLayout = Boolean(c.layout_images?.length || d?.layout?.images?.length);
