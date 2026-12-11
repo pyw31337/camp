@@ -420,7 +420,7 @@
 .may-rv .con { color: var(--mc-ink-2); } .may-rv .con svg { color: var(--mc-flame); flex: none; }
 .may-rv em { font-style: normal; color: var(--mc-ink-3); font-weight: 300; }
 /* (i) 말풍선: 출처·기준 문구는 누를 때만 */
-.may-tip { position: relative; display: inline-flex; margin-top: 10px; }
+.may-tip { position: relative; display: inline-flex; margin-top: 10px; padding-bottom: 6px; }
 .may-tip > button { width: 26px; height: 26px; border-radius: 50%; border: 0; background: var(--mc-soft); color: var(--mc-ink-2); display: grid; place-items: center; cursor: pointer; }
 .may-tip-pop { position: absolute; left: 0; top: 32px; z-index: 20; width: min(320px, 80vw); padding: 10px 12px; border-radius: 14px; background: #fff; color: var(--mc-ink); font-size: .8125rem; line-height: 1.55; box-shadow: var(--mc-shadow-2); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

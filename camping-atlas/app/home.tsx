@@ -63,9 +63,18 @@ function kstDate() {
 
 // 공통 헤더·하단 탭: 한 번만 그린다(다시 그리면 스크립트가 채운 이름 뱃지·메뉴가 지워진다).
 // 출처·기준 문구는 화면에 늘어놓지 않고 (i)를 눌렀을 때만 말풍선으로 보인다(소유자 요청 2026-10-16).
+// (i) 말풍선: hover(마우스)·click·touch(탭) 세 가지로 모두 열린다.
+// hover는 실제 마우스 포인터에만 반응한다(터치 탭 뒤의 에뮬레이션
+// mouseenter가 click 토글과 겹쳐 바로 닫히는 것을 막는다). 닫힐 때는
+// 150ms 지연을 두어 버튼-말풍선 사이 틈에서 깜빡이지 않게 한다.
+// 열린 뒤에는 바깥 클릭·Esc로 닫힌다.
 function InfoTip({ label, children }: { label: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (closeTimer.current) clearTimeout(closeTimer.current); }, []);
+  const openNow = () => { if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; } setOpen(true); };
+  const closeSoon = () => { if (closeTimer.current) clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setOpen(false), 150); };
   useEffect(() => {
     if (!open) return;
     const onDown = (event: MouseEvent) => { if (ref.current && !ref.current.contains(event.target as Node)) setOpen(false); };
@@ -74,7 +83,8 @@ function InfoTip({ label, children }: { label: string; children: ReactNode }) {
     document.addEventListener('keydown', onKey);
     return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('keydown', onKey); };
   }, [open ]);
-  return <span className="may-tip" ref={ref}><button type="button" aria-label={label} aria-expanded={open} onClick={() => setOpen((v) => !v)}><Info size={14} /></button>{open && <span className="may-tip-pop" role="tooltip">{children}</span>}</span>;
+  const toggle = () => { if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; } setOpen((v) => !v); };
+  return <span className="may-tip" ref={ref} onPointerEnter={(event) => { if (event.pointerType === 'mouse') openNow(); }} onPointerLeave={(event) => { if (event.pointerType === 'mouse') closeSoon(); }}><button type="button" aria-label={label} aria-expanded={open} onClick={toggle}><Info size={14} /></button>{open && <span className="may-tip-pop" role="tooltip">{children}</span>}</span>;
 }
 const SiteChrome = memo(function SiteChrome({ html }: { html: string }) { return <div className="sh-host" dangerouslySetInnerHTML={{ __html: html }} suppressHydrationWarning />; });
 
@@ -277,7 +287,6 @@ export default function Home() {
         <div className="may-section-head">
           <div>
             <h2>AI 분석 추천 캠핑장</h2>
-            <p>방문자 후기 장단점 분석과 실시간 운영 이슈를 대조한 추천 캠핑장입니다.</p>
           </div>
           <a className="may-all-link" href="explore/">전국 캠핑장 전체 보기 <ArrowRight size={14} /></a>
         </div>
@@ -342,11 +351,11 @@ export default function Home() {
         )}
       </section>
 
-      {selectedCamp && <section className="may-detail" id="camp-detail" aria-label={`${selectedCamp.product} 상세 정보`}><button className="may-detail-close" type="button" onClick={() => setSelectedCamp(null)} aria-label="상세 닫기"><X size={18} /></button><div className="may-detail-image"><img src={selectedCamp.image} alt={selectedCamp.imageAlt} referrerPolicy="no-referrer" /><a href={selectedCamp.imagePageUrl} target="_blank" rel="noreferrer"><ImageIcon size={14} />사진 원문 <ExternalLink size={13} /></a></div><div className="may-detail-copy"><p><BadgeCheck size={15} />공식 원문과 매칭된 상품</p><h2>{selectedCamp.campground}<span>{selectedCamp.product}</span></h2><div className="may-detail-facts"><span><small>사이트 규격</small><b>{selectedCamp.size}</b></span><span><small>요금·정원</small><b>{selectedCamp.price}</b></span></div><ol><li><i>1</i><span><b>공식 예약처에서 날짜·인원을 입력</b><small>이 서비스는 재고를 추정해 예약 가능으로 표시하지 않습니다.</small></span></li><li><i>2</i><span><b>상품별 정원과 가격 확인</b><small>{selectedCamp.capacity}</small></span></li><li><i>3</i><span><b>최근 공지 확인</b><small>{selectedCamp.officialUpdate} · {selectedCamp.officialUpdateDate}</small></span></li></ol><div className="may-detail-actions"><a href={selectedCamp.noticeUrl} target="_blank" rel="noreferrer">최근 공지</a><a href={selectedCamp.reservationUrl} target="_blank" rel="noreferrer">공식 예약 안내 <ExternalLink size={15} /></a></div></div></section>}
+      {selectedCamp && <section className="may-detail" id="camp-detail" aria-label={`${selectedCamp.product} 상세 정보`}><button className="may-detail-close" type="button" onClick={() => setSelectedCamp(null)} aria-label="상세 닫기"><X size={18} /></button><div className="may-detail-image"><img src={selectedCamp.image} alt={selectedCamp.imageAlt} referrerPolicy="no-referrer" /><a href={selectedCamp.imagePageUrl} target="_blank" rel="noreferrer"><ImageIcon size={14} />사진 원문 <ExternalLink size={13} /></a></div><div className="may-detail-copy"><p><BadgeCheck size={15} />공식 원문과 매칭된 상품</p><h2>{selectedCamp.campground}<span>{selectedCamp.product}</span></h2><div className="may-detail-facts"><span><small>사이트 규격</small><b>{selectedCamp.size}</b></span><span><small>요금·정원</small><b>{selectedCamp.price}</b></span></div><ol><li><i>1</i><span><b>공식 예약처에서 날짜·인원을 입력</b></span></li><li><i>2</i><span><b>상품별 정원과 가격 확인</b><small>{selectedCamp.capacity}</small></span></li><li><i>3</i><span><b>최근 공지 확인</b><small>{selectedCamp.officialUpdate} · {selectedCamp.officialUpdateDate}</small></span></li></ol><div className="may-detail-actions"><a href={selectedCamp.noticeUrl} target="_blank" rel="noreferrer">최근 공지</a><a href={selectedCamp.reservationUrl} target="_blank" rel="noreferrer">공식 예약 안내 <ExternalLink size={15} /></a></div></div></section>}
 
-      <section className="may-data-section" id="saved-camps"><div className="may-data-intro"><p>DATA FOUNDATION</p><h2>캠핑장·상품·예약처를<br />각각 매칭합니다.</h2><span>하나의 캠핑장에 여러 구역·상품·예약 채널이 연결될 수 있습니다. 가격과 재고는 출처·관측 시각·유효시간이 있는 경우에만 표시합니다.</span></div><div className="may-data-cards"><article><span><Database size={21} /></span><small>전국 기준 모수</small><b>{dataState}</b><a href={catalog.sources.gocamping.source_url} target="_blank" rel="noreferrer">고캠핑 원천 <ExternalLink size={13} /></a></article><article><span><CalendarClock size={21} /></span><small>예약 규칙 레지스트리</small><b>공식 예약처 3곳 · 규칙 5개</b><a href="#providers">규칙 보기 <ChevronRight size={14} /></a></article><article><span><ImageIcon size={21} /></span><small>공식 상품 스펙</small><b>자라섬 4개 상품 검증</b><a href={FACILITY_URL} target="_blank" rel="noreferrer">시설 원문 <ExternalLink size={13} /></a></article></div></section>
+      <section className="may-data-section" id="saved-camps"><div className="may-data-intro"><p>DATA FOUNDATION</p><h2>캠핑장·상품·예약처를<br />각각 매칭합니다.</h2><InfoTip label="가격·재고 표시 기준 보기">가격과 재고는 출처·관측 시각·유효시간이 있는 경우에만 표시합니다.</InfoTip></div><div className="may-data-cards"><article><span><Database size={21} /></span><small>전국 기준 모수</small><b>{dataState}</b><a href={catalog.sources.gocamping.source_url} target="_blank" rel="noreferrer">고캠핑 원천 <ExternalLink size={13} /></a></article><article><span><CalendarClock size={21} /></span><small>예약 규칙 레지스트리</small><b>공식 예약처 3곳 · 규칙 5개</b><a href="#providers">규칙 보기 <ChevronRight size={14} /></a></article><article><span><ImageIcon size={21} /></span><small>공식 상품 스펙</small><b>자라섬 4개 상품 검증</b><a href={FACILITY_URL} target="_blank" rel="noreferrer">시설 원문 <ExternalLink size={13} /></a></article></div></section>
 
-      <section className="may-section may-provider-section" id="providers"><div className="may-section-head"><div><h2>예약처별 예약 방법</h2><p>같은 예약처는 공통 규칙을 묶고, 시설별 예외는 따로 보관합니다.</p></div></div><div className="may-provider-grid"><article><span><Trees size={21} /></span><h3>숲나들e</h3><p>국립·공립·사립 휴양림 통합예약</p><ul><li>주중: 6주 전 수요일 09:00</li><li>주말·공휴일: 월별 추첨</li><li>미결제분: 선착순 전환</li></ul><a href={FORESTTRIP_URL} target="_blank" rel="noreferrer">공식 일정 보기 <ExternalLink size={14} /></a></article><article><span><TentTree size={21} /></span><h3>국립공원공단</h3><p>국립공원 야영장 예약시스템</p><ul><li>이용 2개월 전 추첨 접수</li><li>발표·결제 일정은 회차별 확인</li><li>취소분은 예약처에서 확인</li></ul><a href={KNPS_URL} target="_blank" rel="noreferrer">공식 예약처 <ExternalLink size={14} /></a></article><article><span><CalendarDays size={21} /></span><h3>서울시 공공서비스예약</h3><p>서울시·자치구 공영 캠핑장</p><ul><li>시설별 접수 기간 공개</li><li>OpenAPI 읽기 연동 준비</li><li>감면 조건은 시설별 상이</li></ul><a href={SEOUL_YEYAK_URL} target="_blank" rel="noreferrer">공식 예약처 <ExternalLink size={14} /></a></article></div></section>
+      <section className="may-section may-provider-section" id="providers"><div className="may-section-head"><div><h2>예약처별 예약 방법</h2></div></div><div className="may-provider-grid"><article><span><Trees size={21} /></span><h3>숲나들e</h3><p>국립·공립·사립 휴양림 통합예약</p><ul><li>주중: 6주 전 수요일 09:00</li><li>주말·공휴일: 월별 추첨</li><li>미결제분: 선착순 전환</li></ul><a href={FORESTTRIP_URL} target="_blank" rel="noreferrer">공식 일정 보기 <ExternalLink size={14} /></a></article><article><span><TentTree size={21} /></span><h3>국립공원공단</h3><p>국립공원 야영장 예약시스템</p><ul><li>이용 2개월 전 추첨 접수</li><li>발표·결제 일정은 회차별 확인</li><li>취소분은 예약처에서 확인</li></ul><a href={KNPS_URL} target="_blank" rel="noreferrer">공식 예약처 <ExternalLink size={14} /></a></article><article><span><CalendarDays size={21} /></span><h3>서울시 공공서비스예약</h3><p>서울시·자치구 공영 캠핑장</p><ul><li>시설별 접수 기간 공개</li><li>OpenAPI 읽기 연동 준비</li><li>감면 조건은 시설별 상이</li></ul><a href={SEOUL_YEYAK_URL} target="_blank" rel="noreferrer">공식 예약처 <ExternalLink size={14} /></a></article></div></section>
     </div>
     <SiteChrome html={SITE_TABBAR_HTML} />
   </main>;
