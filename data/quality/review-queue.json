@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:01:34.645Z",
+ "generated_at": "2026-12-11T08:07:45.870Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 252,
  "items": [
@@ -4757,7 +4757,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.885,
+    "confidence": 0.884,
     "sources": 2,
     "evidence": [
      {
@@ -7522,7 +7522,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.728,
+    "confidence": 0.727,
     "sources": 1,
     "evidence": [
      {
@@ -7627,48 +7627,6 @@
    }
   },
   {
-   "cid": "100555",
-   "name": "스마일 캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.709,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping_intro",
-      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100555",
-      "at": "2024-04-19T00:00:00+09:00",
-      "quote": "반려견 동반 입장이 가능하다."
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/zooreads/224419010926",
-      "at": "2026-09-21",
-      "quote": "스마일캠핑장은 애견동반이 가능한 캠핑장이라 반려견과 함께 경주 쪽 캠핑장을 찾는 분들도 참고하시면 좋을 것 같습니다."
-     }
-    ]
-   }
-  },
-  {
    "cid": "1141",
    "name": "문장대오토캠핑장",
    "attr": "PET_POLICY",
@@ -7748,6 +7706,48 @@
       "url": "https://www.youtube.com/watch?v=rzyaazSNyug",
       "at": "2026-12-04T19:53:00+09:00",
       "quote": "에서 조금 바쁜(?) 차박 | 자작캠핑카 | 반려견동반캠핑 | 포천유식물원캠핑장 고요한 숲 속에서 조금 바쁜(?) 차박 | 자작캠핑카 | 반려견동반캠핑 | 포천유식물원캠핑장 안녕하세요 캠핑쥐입니다 :) 오늘"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100555",
+   "name": "스마일 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.708,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping_intro",
+      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100555",
+      "at": "2024-04-19T00:00:00+09:00",
+      "quote": "반려견 동반 입장이 가능하다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/zooreads/224419010926",
+      "at": "2026-09-21",
+      "quote": "스마일캠핑장은 애견동반이 가능한 캠핑장이라 반려견과 함께 경주 쪽 캠핑장을 찾는 분들도 참고하시면 좋을 것 같습니다."
      }
     ]
    }
