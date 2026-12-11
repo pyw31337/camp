@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T15:04:02.964Z",
+  "generated_at": "2026-12-11T23:11:46.796Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "10": {
       "status": "OK",
       "name": "(주)아웃오브파크",
       "url": "http://outofpark.com/main/",
-      "checked_at": "2026-12-05T00:28:11.788Z",
+      "checked_at": "2026-12-11T23:16:20.458Z",
       "pages": [
         "http://outofpark.com/main/"
       ],
@@ -28,7 +28,7 @@
       "status": "FETCH_FAILED",
       "name": "브루조아",
       "url": "http://gangchonfarm.com/",
-      "checked_at": "2026-12-05T00:28:10.687Z",
+      "checked_at": "2026-12-11T23:16:19.350Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1010,7 +1010,7 @@
       "status": "OK",
       "name": "금박산관광농원",
       "url": "http://xn--bj0b46pg2o8vgljd67d.com/default/",
-      "checked_at": "2026-12-05T00:27:12.816Z",
+      "checked_at": "2026-12-11T23:15:22.493Z",
       "pages": [
         "http://xn--bj0b46pg2o8vgljd67d.com/default/",
         "http://xn--bj0b46pg2o8vgljd67d.com/default/sub_page_01_01.php",
@@ -1175,7 +1175,7 @@
       "status": "FETCH_FAILED",
       "name": "금오산 야영장",
       "url": "http://camp.geumo.net/",
-      "checked_at": "2026-12-05T00:28:09.880Z",
+      "checked_at": "2026-12-11T23:16:19.043Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1193,7 +1193,7 @@
       "status": "OK",
       "name": "나봄야영장",
       "url": "http://www.nabomresort.com/",
-      "checked_at": "2026-12-05T00:31:25.146Z",
+      "checked_at": "2026-12-11T23:19:19.753Z",
       "pages": [
         "http://www.nabomresort.com/",
         "http://www.nabomresort.com/home_action/introchk/",
@@ -1207,17 +1207,19 @@
       "status": "FETCH_FAILED",
       "name": "봉산극기체험센터캠핑장",
       "url": "http://www.bongsan.kr/html/sub.php?menu=page&menu_id=16",
-      "checked_at": "2026-12-05T00:27:35.507Z",
+      "checked_at": "2026-12-11T23:15:43.528Z",
       "pages": [],
       "snippets": [],
       "images": []
     },
     "638": {
-      "status": "FETCH_FAILED",
+      "status": "OK",
       "name": "느랭이골 자연휴양림 일반야영장",
       "url": "http://www.neuraengigol.com/main/main.php",
-      "checked_at": "2026-12-05T00:25:20.193Z",
-      "pages": [],
+      "checked_at": "2026-12-11T23:13:32.324Z",
+      "pages": [
+        "http://www.neuraengigol.com/main/main.php"
+      ],
       "snippets": [],
       "images": []
     },
@@ -1829,7 +1831,7 @@
       "status": "OK",
       "name": "다인카라반",
       "url": "http://www.dyneresort.co.kr/index.php",
-      "checked_at": "2026-12-05T00:24:28.917Z",
+      "checked_at": "2026-12-11T23:12:52.151Z",
       "pages": [
         "http://www.dyneresort.co.kr/index.php"
       ],
@@ -1847,7 +1849,7 @@
       "status": "FETCH_FAILED",
       "name": "달빛고운 월성캠핑장",
       "url": "http://dalbitgoun.co.kr/index.html",
-      "checked_at": "2026-12-05T00:24:17.727Z",
+      "checked_at": "2026-12-11T23:12:40.088Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1856,7 +1858,7 @@
       "status": "OK",
       "name": "대궐오토캠핑장",
       "url": "http://daegwolcamp.imweb.me/",
-      "checked_at": "2026-12-05T00:30:08.947Z",
+      "checked_at": "2026-12-11T23:18:22.734Z",
       "pages": [
         "http://daegwolcamp.imweb.me/",
         "https://daegwolcamp.imweb.me/50480ued",
@@ -2323,7 +2325,7 @@
       "status": "FETCH_FAILED",
       "name": "덕유산 자연휴양림",
       "url": "http://www.huyang.go.kr/main.action",
-      "checked_at": "2026-12-05T00:24:26.044Z",
+      "checked_at": "2026-12-11T23:12:49.070Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -2332,7 +2334,7 @@
       "status": "OK",
       "name": "덕풍계곡마을야영장",
       "url": "http://valley.invil.org/index.html",
-      "checked_at": "2026-12-05T00:27:02.538Z",
+      "checked_at": "2026-12-11T23:15:11.563Z",
       "pages": [
         "http://valley.invil.org/index.html",
         "https://invil.org/best-museums",
@@ -2455,7 +2457,7 @@
       "status": "FETCH_FAILED",
       "name": "돌풀마루",
       "url": "http://xn--pq1by0hgta924f.com/",
-      "checked_at": "2026-12-05T00:25:20.377Z",
+      "checked_at": "2026-12-11T23:13:32.347Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -2464,7 +2466,7 @@
       "status": "OK",
       "name": "반려견호텔 랩도그빌",
       "url": "http://lapdogvill.xyz/",
-      "checked_at": "2026-12-05T00:25:34.605Z",
+      "checked_at": "2026-12-11T23:13:47.038Z",
       "pages": [
         "http://lapdogvill.xyz/",
         "https://lapdogvill.xyz/1069143745",
@@ -3115,7 +3117,7 @@
       "status": "OK",
       "name": "휴식관광농원캠핑장",
       "url": "http://www.mywayr.com/sub02_2.php",
-      "checked_at": "2026-12-05T00:32:57.185Z",
+      "checked_at": "2026-12-11T23:21:04.512Z",
       "pages": [
         "http://www.mywayr.com/sub02_2.php",
         "http://www.mywayr.com/sub01_5.php",
@@ -3454,7 +3456,7 @@
       "status": "FETCH_FAILED",
       "name": "몽산포 홀리데이파크",
       "url": "http://mscaravan.co.kr/",
-      "checked_at": "2026-12-05T00:28:09.540Z",
+      "checked_at": "2026-12-11T23:16:14.429Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3463,7 +3465,7 @@
       "status": "FETCH_FAILED",
       "name": "밤별2 캠핑장",
       "url": "http://www.bambyul.co.kr/",
-      "checked_at": "2026-12-05T00:27:03.289Z",
+      "checked_at": "2026-12-11T23:15:12.250Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3472,7 +3474,7 @@
       "status": "FETCH_FAILED",
       "name": "버디버디",
       "url": "http://www.buddycamping.com/index.php",
-      "checked_at": "2026-12-05T00:32:02.696Z",
+      "checked_at": "2026-12-11T23:19:59.056Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3481,7 +3483,7 @@
       "status": "FETCH_FAILED",
       "name": "보또피아힐링파크",
       "url": "http://botopia.co.kr/h/d6661/home.php",
-      "checked_at": "2026-12-05T00:24:52.186Z",
+      "checked_at": "2026-12-11T23:13:13.818Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3490,7 +3492,7 @@
       "status": "FETCH_FAILED",
       "name": "사선대캠핑장",
       "url": "http://www.iscd.kr/",
-      "checked_at": "2026-12-05T00:32:22.875Z",
+      "checked_at": "2026-12-11T23:20:24.906Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3509,7 +3511,7 @@
       "status": "FETCH_FAILED",
       "name": "서울 YMCA 다락원 캠프장",
       "url": "http://www.ydarakwon.or.kr/",
-      "checked_at": "2026-12-05T00:28:10.635Z",
+      "checked_at": "2026-12-11T23:16:19.101Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3518,7 +3520,7 @@
       "status": "OK",
       "name": "서울대공원야영장",
       "url": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
-      "checked_at": "2026-12-05T00:25:46.587Z",
+      "checked_at": "2026-12-11T23:13:57.506Z",
       "pages": [
         "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
         "http://grandpark.seoul.go.kr/board/list/ko/S001001003007/B030.do",
@@ -3924,7 +3926,13 @@
           "layout": false
         },
         {
-          "url": "http://grandpark.seoul.go.kr/upload/popup/6400455548b54129a473d2068076129d.jpg",
+          "url": "http://grandpark.seoul.go.kr/upload/popup/09d23f91a7474834bd600e7a54550460.jpg",
+          "page": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://grandpark.seoul.go.kr/upload/popup/22c3779910f24b23899b33c51029d1c6.jpg",
           "page": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
           "alt": "동물원 관람안내 입장마감시간 16:00 실내관 운영시간 10:00~17:00 관람제한동물사: 그라스랜드(제2아프리카관) 야외방사장 운영시간 09",
           "layout": true
@@ -4024,12 +4032,6 @@
           "page": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
           "alt": "",
           "layout": false
-        },
-        {
-          "url": "http://grandpark.seoul.go.kr/image.do?file=/edu/program/3f6831f0a7ce488bbaf836e29b556aa8.png&amp;size=1116x670",
-          "page": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
-          "alt": "",
-          "layout": false
         }
       ]
     },
@@ -4052,7 +4054,7 @@
       "status": "OK",
       "name": "에이원 글램핑장 리조트",
       "url": "http://www.xn--bj0b46p12lnmldme.kr/",
-      "checked_at": "2026-12-05T00:28:49.788Z",
+      "checked_at": "2026-12-11T23:17:01.899Z",
       "pages": [
         "http://www.xn--bj0b46p12lnmldme.kr/"
       ],
@@ -4322,7 +4324,7 @@
       "status": "OK",
       "name": "영월별마로펜션캠핑",
       "url": "http://www.xn--sk4b78fdsau01b.net/",
-      "checked_at": "2026-12-05T00:30:45.450Z",
+      "checked_at": "2026-12-11T23:18:57.073Z",
       "pages": [
         "http://www.xn--sk4b78fdsau01b.net/",
         "https://www.xn--sk4b78fdsau01b.net/bbs/board.php?bo_table=yb_introduction02",
@@ -4590,9 +4592,85 @@
       "status": "FETCH_FAILED",
       "name": "오투스토리 캠핑장",
       "url": "http://www.o2story.co.kr/",
-      "checked_at": "2026-12-05T00:25:46.661Z",
+      "checked_at": "2026-12-11T23:13:57.701Z",
       "pages": [],
       "snippets": [],
+      "images": []
+    },
+    "2327": {
+      "status": "OK",
+      "name": "옥성 자연휴양림",
+      "url": "http://www.gumihy.com/",
+      "checked_at": "2026-12-11T23:11:49.812Z",
+      "pages": [
+        "http://www.gumihy.com/"
+      ],
+      "snippets": [
+        {
+          "text": "특히 한국 이용자의 경우 일부 결제 방법이 국내 금융 규정으로 인해 제한될 수 있으므로, 암호화폐나 전자지갑과 같은 대안적인 방법을 미리 준비해 두는 것이 현명합니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "제한 없음",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "글로벌 사용 가능: 국경 제한 없음",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "24시간 이용: 은행 영업시간 제한 없음",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "보안성 우수: 블록체인 기술로 거래 내역 위변조 불가",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "또한 일부 카드의 경우 특정 지역이나 업종에 대한 결제가 제한될 수 있으므로, 카드 결제가 실패할 경우 암호화폐나 전자지갑과 같은 대안적인 방법을 사용하는 것을 권장합니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "해외에서 발급된 선불카드(프리페이드 카드)를 이용하면 국내 카드 제한을 우회할 수 있는 경우도 있습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "또한 주말이나 공휴일에는 처리 시간이 다소 지연될 수 있으니 중요한 자금 출금은 평일에 신청하는 것이 좋습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "일부 결제 방법은 특별 프로모션이나 추가 보너스 혜택을 제공하며, 특정 결제 방법으로는 보너스 수령이 제한될 수 있습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "일반적으로 보너스 금액의 35배를 베팅해야 하며, 이 조건을 충족하기 전에 출금을 시도할 경우 보너스가 취소될 수 있습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "KYC 인증은 단순히 규정 준수를 위한 절차일 뿐만 아니라, 이용자 본인의 계정을 무단 접근으로부터 보호하는 중요한 수단이기도 합니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "공용 Wi-Fi에서의 로그인 자제",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "모바일 데이터를 사용할 경우 데이터 요금이 발생할 수 있으므로, 가능하면 안전한 Wi-Fi 환경에서 결제하는 것을 권장합니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "이 플랫폼은 현재 다양한 통화를 지원하지만, 한국 원화(KRW)의 경우 일부 결제 방법에서 제한이 있을 수 있습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "원화 기반 결제가 제한될 경우 USDT(테더)를 이용하면 안정적인 가치로 거래할 수 있습니다.",
+          "url": "http://www.gumihy.com/"
+        },
+        {
+          "text": "주말이나 공휴일에는 처리 시간이 다소 길어질 수 있으며, 처음 출금하는 경우에는 추가적인 인증 절차로 인해 더 많은 시간이 소요될 수 있습니다.",
+          "url": "http://www.gumihy.com/"
+        }
+      ],
       "images": []
     },
     "2329": {
@@ -4608,7 +4686,7 @@
       "status": "FETCH_FAILED",
       "name": "왕산가족오토캠핑장",
       "url": "http://themacamping.com/goods_detail.php?goodsIdx=108",
-      "checked_at": "2026-12-05T00:25:46.914Z",
+      "checked_at": "2026-12-11T23:13:58.959Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4622,7 +4700,7 @@
       "status": "FETCH_FAILED",
       "name": "우니메이카홍천본점",
       "url": "http://www.woony.co.kr/",
-      "checked_at": "2026-12-05T00:26:52.992Z",
+      "checked_at": "2026-12-11T23:15:02.142Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4636,7 +4714,7 @@
       "status": "FETCH_FAILED",
       "name": "원삼오토캠핑장",
       "url": "https://farmhousecamp.com/",
-      "checked_at": "2026-12-05T00:34:36.094Z",
+      "checked_at": "2026-12-11T23:22:45.348Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4645,7 +4723,7 @@
       "status": "FETCH_FAILED",
       "name": "제주파인비치 카라반",
       "url": "http://jejupinebeach.com/",
-      "checked_at": "2026-12-05T00:30:57.243Z",
+      "checked_at": "2026-12-11T23:18:57.833Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4654,7 +4732,7 @@
       "status": "FETCH_FAILED",
       "name": "주막거리캠프",
       "url": "http://www.thebestcamp.co.kr/",
-      "checked_at": "2026-12-05T00:24:10.308Z",
+      "checked_at": "2026-12-11T23:12:31.899Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4819,7 +4897,7 @@
       "status": "OK",
       "name": "카라반 르 몽드",
       "url": "http://www.xn--zs5brxr7k1uh.com/",
-      "checked_at": "2026-12-05T00:28:32.955Z",
+      "checked_at": "2026-12-11T23:16:42.670Z",
       "pages": [
         "http://www.xn--zs5brxr7k1uh.com/",
         "https://www.xn--zs5brxr7k1uh.com/information",
@@ -5455,7 +5533,7 @@
       "status": "FETCH_FAILED",
       "name": "코레일낙산연수원 야영장",
       "url": "http://www.naksanresort.co.kr/",
-      "checked_at": "2026-12-05T00:28:10.609Z",
+      "checked_at": "2026-12-11T23:16:19.063Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5464,7 +5542,7 @@
       "status": "FETCH_FAILED",
       "name": "토함산자연휴양림",
       "url": "http://rest.gyeongju.go.kr/",
-      "checked_at": "2026-12-05T00:29:56.321Z",
+      "checked_at": "2026-12-11T23:18:09.570Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5473,7 +5551,7 @@
       "status": "FETCH_FAILED",
       "name": "파인벨리펜션앤글램핑",
       "url": "http://p-valley.kr/",
-      "checked_at": "2026-12-05T00:25:47.929Z",
+      "checked_at": "2026-12-11T23:13:58.978Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5487,7 +5565,7 @@
       "status": "OK",
       "name": "페리오캠핑장",
       "url": "http://xn--oy2b25smrl.com/",
-      "checked_at": "2026-12-05T00:25:01.077Z",
+      "checked_at": "2026-12-11T23:13:21.284Z",
       "pages": [
         "http://xn--oy2b25smrl.com/"
       ],
@@ -5578,7 +5656,7 @@
       "status": "OK",
       "name": "포레스트카라반(천안무지개캠핑장)",
       "url": "http://www.forestcamping.net/",
-      "checked_at": "2026-12-05T00:24:15.803Z",
+      "checked_at": "2026-12-11T23:12:39.213Z",
       "pages": [
         "http://www.forestcamping.net/",
         "https://www.forestcamping.net/reservation",
@@ -6006,7 +6084,7 @@
       "status": "OK",
       "name": "수피야글램핑",
       "url": "http://xn--bj0b94tskpvgck0ivna.com/",
-      "checked_at": "2026-12-05T00:25:49.688Z",
+      "checked_at": "2026-12-11T23:14:00.725Z",
       "pages": [
         "http://xn--bj0b94tskpvgck0ivna.com/",
         "http://xn--bj0b94tskpvgck0ivna.com/reserve"
@@ -6329,7 +6407,7 @@
       "status": "FETCH_FAILED",
       "name": "한탄강관광지오토캠핑장",
       "url": "http://www.hantan.co.kr/",
-      "checked_at": "2026-12-05T00:24:42.895Z",
+      "checked_at": "2026-12-11T23:13:06.165Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -6343,7 +6421,7 @@
       "status": "OK",
       "name": "휴파크(홍길동테마파크 자동차야영장)",
       "url": "http://www.hupark.com/",
-      "checked_at": "2026-12-05T00:25:50.547Z",
+      "checked_at": "2026-12-11T23:14:02.583Z",
       "pages": [
         "http://www.hupark.com/"
       ],
@@ -6367,7 +6445,7 @@
       "status": "FETCH_FAILED",
       "name": "힐포인트",
       "url": "http://www.healpoint.co.kr/main/index.html",
-      "checked_at": "2026-12-05T00:29:13.986Z",
+      "checked_at": "2026-12-11T23:17:27.566Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -6381,7 +6459,7 @@
       "status": "OK",
       "name": "바람흔적 글램핑 앤 카라반",
       "url": "http://baramcamp.com/",
-      "checked_at": "2026-12-05T00:33:02.620Z",
+      "checked_at": "2026-12-11T23:21:11.547Z",
       "pages": [
         "http://baramcamp.com/",
         "https://www.baramcamp.com/%EC%8B%9C%EC%84%A4-%EC%9C%84%EC%B9%98",
@@ -6407,7 +6485,7 @@
           "url": "http://baramcamp.com/"
         },
         {
-          "text": "바람흔적 글램핑&카라반에 오신 것을 환영\u0000합니다",
+          "text": "바람흔적 글램핑&카라반에 오신 것을 환영합니다",
           "url": "http://baramcamp.com/"
         },
         {
@@ -6507,7 +6585,7 @@
           "url": "https://www.baramcamp.com/%EC%9A%94%EA%B8%88%EC%95%88%EB%82%B4"
         },
         {
-          "text": "추가인원당 요금 확인 부탁 드립\u0000니다.",
+          "text": "추가인원당 요금 확인 부탁 드립니다.",
           "url": "https://www.baramcamp.com/%EC%9A%94%EA%B8%88%EC%95%88%EB%82%B4"
         },
         {
@@ -6556,10 +6634,6 @@
         },
         {
           "text": "기타요금",
-          "url": "https://www.baramcamp.com/%EC%9A%94%EA%B8%88%EC%95%88%EB%82%B4"
-        },
-        {
-          "text": "Copyright &copy; 경남 합천 바람흔적 글램핑&카라\u0000\u0000반 All Rights Reserved.",
           "url": "https://www.baramcamp.com/%EC%9A%94%EA%B8%88%EC%95%88%EB%82%B4"
         },
         {
@@ -6672,7 +6746,7 @@
       "status": "OK",
       "name": "대천해수욕장 야영장",
       "url": "http://daecheonbeach.kr/",
-      "checked_at": "2026-12-05T00:30:56.256Z",
+      "checked_at": "2026-12-11T23:23:23.718Z",
       "pages": [
         "http://daecheonbeach.kr/",
         "http://daecheonbeach.kr/notice?bo_table=notice",
@@ -6808,99 +6882,9 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour4/thumb-143e4215c3460a2bfb251a65c68ece0a_JYs3aUfh_1a6c1f4bab4fc34f2761e4a79cefa587531e4791_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_9ZHU0A3q_0c3675e862de1e9693cfc89f57134a385702ef68_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "성주산휴양림",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_X3DgJt1e_a636e1628b9f4acdf1f3a4c263628a9cefff7bde_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "고대도",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_GhXnyaio_7c9ef656b43bb7a8e6044574cc9861cee9fc1efd_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "독산(홀뫼)해수욕장",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_DSBxCe4h_4eb25fe9eb52f27e132abf0bf6cd3e4ec9e2f625_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "5경 무창포해수욕장",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_a2wonpXb_448965746a23541a110731fb7414c9f240de91e0_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "웅천돌문화공원",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour8/thumb-dfa6ed9aa0f53ac27be90fe73ddd945a_q2N0Bfri_27069f23f519bd3036a6f66dbe70029dbe656656_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "대천서바이벌게임",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_snjCoTHc_539e0f88c3daf321149f45242c561f9a310edb3b_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "녹도",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour7/thumb-143e4215c3460a2bfb251a65c68ece0a_yw4JpTjP_2d4e2056be07ec15474a22914b3fa58644ad9d7f_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "보령머드테마파크",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour4/thumb-143e4215c3460a2bfb251a65c68ece0a_KMNBRI3w_31996d2c6d7c696d04ea59f022ee3ba36eb1fa10_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "성주산",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour8/thumb-143e4215c3460a2bfb251a65c68ece0a_TMamkhEq_0045f5eddd9414ad778f2151cd21da006e28568c_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "짚트랙",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_lU6udakQ_9f0889d36e690d5740cd964f2e5ac5f79c1d3705_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "무창포타워",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour9/thumb-143e4215c3460a2bfb251a65c68ece0a_viJZDSeo_ceb0a27f65a8b8d69403d610d0676d1fa47dc552_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "무창포주꾸미.도다리축제",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_d8f6eVpg_7e5aafde879fe36bdaf6b7b79e4715830ce45969_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "웅천석재",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_oafRdC2h_7bc0c45314f98cabfae2f5dbb0e62fe0665439b8_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "4경 개화예술공원",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_MAxwyzVH_98e72919df421a113f3aa9796fa11031338f10b2_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "9경플러스 오서산",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_6Od3hgJF_e3f0ef465c2694d39d776c1ac5f6e2800f6af842_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "다보도",
+          "alt": "보령 갈매못 천주교 순교지(保寧 갈매못 天主敎 殉敎地)",
           "layout": false
         },
         {
@@ -6910,9 +6894,69 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_FSUr35ZK_9e65bce4b5dd8d8d161c7b6a6b8c98f0f452e076_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_6Od3hgJF_e3f0ef465c2694d39d776c1ac5f6e2800f6af842_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "머드화장품",
+          "alt": "다보도",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_CoBJLh9z_2b65efc03177008113b069a8cd3ff044ff529762_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "남포벼루",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_s50kQpuE_01e23f5a43a478489f1eba70a8a4dda31838a026_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "남포관아문<진서루.내삼문.외동헌>",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_snjCoTHc_539e0f88c3daf321149f45242c561f9a310edb3b_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "녹도",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_lU6udakQ_9f0889d36e690d5740cd964f2e5ac5f79c1d3705_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "무창포타워",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_Rmlyt1rn_7f1f1a837fac2b268a025cc27e94f19bd507d19f_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "원산도",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_Ij04FkQ2_3488f7a99d26a065a277348c2c9ebff7ea71986b_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "6경 외연도",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour8/thumb-143e4215c3460a2bfb251a65c68ece0a_TMamkhEq_0045f5eddd9414ad778f2151cd21da006e28568c_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "짚트랙",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour2/thumb-143e4215c3460a2bfb251a65c68ece0a_lW6Ugi1r_40c4b20335e537a795eb281e0146e9f2bdf6bd4b_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "대천항",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_SntV1cEi_01cf823fb98a5399b192e3ee2a197cce65986c62_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "8경 냉풍욕장",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour2/thumb-143e4215c3460a2bfb251a65c68ece0a_Swuakngz_de6a7ebe84a8b26ef4edbc6c7d772c2946cab400_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "오천항",
           "layout": false
         },
         {
@@ -6922,9 +6966,39 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour7/thumb-143e4215c3460a2bfb251a65c68ece0a_D7Ld1TAk_4e855a824657b29eb1e239bd97fc249bbd1e9375_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_JMvQRkKZ_19e1927eea695255393409faec94427d402d226c_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "해저터널홍보관",
+          "alt": "성주산꽃무릇공원",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour5/thumb-143e4215c3460a2bfb251a65c68ece0a_DNFkpavC_9e93281ef9266ed165b1aee431151188a942c6c2_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "보령호",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_GhXnyaio_7c9ef656b43bb7a8e6044574cc9861cee9fc1efd_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "독산(홀뫼)해수욕장",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour9/thumb-143e4215c3460a2bfb251a65c68ece0a_P2xvj0Th_89e13ed2a62d8a5da42b3a070e7f38b7768cc5bd_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "무창포신비의바닷길 축제",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_1U563H8z_2f4d3b9f8130a794b3481173cb6154aae5d0f1ec_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "용두해수욕장",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_DSBxCe4h_4eb25fe9eb52f27e132abf0bf6cd3e4ec9e2f625_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "무창포해수욕장",
           "layout": false
         }
       ]
@@ -6938,7 +7012,7 @@
       "status": "OK",
       "name": "진틀펜션캠핑장",
       "url": "http://www.baekuncamp.co.kr/",
-      "checked_at": "2026-12-05T00:26:04.383Z",
+      "checked_at": "2026-12-11T23:14:16.417Z",
       "pages": [
         "http://www.baekuncamp.co.kr/",
         "http://www.baekuncamp.co.kr/page/sub1_6",
@@ -7430,7 +7504,7 @@
       "status": "FETCH_FAILED",
       "name": "파인 관광농원",
       "url": "http://www.pinenongwon.com/intro/intro.html",
-      "checked_at": "2026-12-05T00:33:09.151Z",
+      "checked_at": "2026-12-11T23:21:18.668Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7439,7 +7513,7 @@
       "status": "FETCH_FAILED",
       "name": "해금강호텔 야영장",
       "url": "http://haegeumgang.co.kr/sub02_04.php",
-      "checked_at": "2026-12-05T00:29:12.945Z",
+      "checked_at": "2026-12-11T23:17:27.541Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7448,7 +7522,7 @@
       "status": "OK",
       "name": "라루체글램핑 모험을 시작하다",
       "url": "http://xn--bj0bw3p2d5oy1ojml4yeh0v16igwgsvf.com/",
-      "checked_at": "2026-12-05T00:26:52.968Z",
+      "checked_at": "2026-12-11T23:15:02.120Z",
       "pages": [
         "http://xn--bj0bw3p2d5oy1ojml4yeh0v16igwgsvf.com/"
       ],
@@ -7601,7 +7675,7 @@
       "status": "FETCH_FAILED",
       "name": "가족소풍",
       "url": "http://familypicnic.blog.me/",
-      "checked_at": "2026-12-05T00:24:10.175Z",
+      "checked_at": "2026-12-11T23:12:31.883Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7615,7 +7689,7 @@
       "status": "OK",
       "name": "아름다운글램핑장",
       "url": "http://www.bcamping.co.kr/",
-      "checked_at": "2026-12-05T00:26:07.364Z",
+      "checked_at": "2026-12-11T23:14:19.332Z",
       "pages": [
         "http://www.bcamping.co.kr/",
         "https://www.bglamping.co.kr/login?back_url=L3Nob3BfbXlwYWdl&type=mypage"
@@ -7746,7 +7820,7 @@
       "status": "FETCH_FAILED",
       "name": "파인포레스트 글램핑",
       "url": "http://www.pine4rest.co.kr/",
-      "checked_at": "2026-12-05T00:33:09.190Z",
+      "checked_at": "2026-12-11T23:21:19.079Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7755,7 +7829,7 @@
       "status": "OK",
       "name": "함평자연생태글램핑앤오토캠핑장지점",
       "url": "http://www.bbcamp.kr/",
-      "checked_at": "2026-12-05T00:26:18.926Z",
+      "checked_at": "2026-12-11T23:14:29.640Z",
       "pages": [
         "http://www.bbcamp.kr/",
         "http://www.bbcamp.kr/?sid=11",
@@ -8159,7 +8233,7 @@
       "status": "OK",
       "name": "관리도캠핑장",
       "url": "https://islandcamping.imweb.me/",
-      "checked_at": "2026-12-05T00:25:10.361Z",
+      "checked_at": "2026-12-11T23:13:31.321Z",
       "pages": [
         "https://islandcamping.imweb.me/"
       ],
@@ -8177,7 +8251,7 @@
       "status": "OK",
       "name": "송림오토캠핑장",
       "url": "http://songrimauto.co.kr/",
-      "checked_at": "2026-12-05T00:35:11.236Z",
+      "checked_at": "2026-12-11T23:23:25.478Z",
       "pages": [
         "http://songrimauto.co.kr/",
         "http://songrimauto.co.kr/theme/basic/intro.php"
@@ -8411,11 +8485,200 @@
         }
       ]
     },
+    "7535": {
+      "status": "OK",
+      "name": "아이뜰관광농원",
+      "url": "https://iddeul.kr/",
+      "checked_at": "2026-12-11T23:11:48.143Z",
+      "pages": [
+        "https://iddeul.kr/"
+      ],
+      "snippets": [
+        {
+          "text": "압화로 꾸민 초롱을 만들고, 밤에 불을 밝혀 봐요.",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "해가 지면 장작불을 피워요.",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "미끄럼틀이 있는 야외 수영장에서 시원하게 물놀이해요.",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "애완존 (반려동물 동반)",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "요금과 빈 날짜는 예약 사이트에서 확인할 수 있어요.",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "여름 물놀이하기 좋은 계곡",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "요금은 얼마인가요?",
+          "url": "https://iddeul.kr/"
+        },
+        {
+          "text": "프로그램 구성, 계절, 인원에 따라 달라서 정해진 요금표는 따로 없어요.",
+          "url": "https://iddeul.kr/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://iddeul.kr/assets/images/hero-video-poster.webp?v=2",
+          "page": "https://iddeul.kr/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/story-farm-view-winter-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "밤새 눈이 내려 하얗게 덮인 아이뜰관광농원 캠핑장과 눈 덮인 산",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/keypoint-lawn-real-v3.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "타프 그늘막 사이트 앞 잔디마당과 벤치",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/keypoint-rest-real-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "햇살 드는 잔디밭에 둘러놓은 캠핑 의자와 유리 온실",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/keypoint-garden-real-v3.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "수국이 핀 온실 치유정원의 나무 화단과 잔디길",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-pizza-ig-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "체험에서 오븐에 구워 낸 콤비네이션 피자",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-baking-ig-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "갓 구워 낸 네모난 식빵",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-brewery-ig-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "산을 배경으로 들어 올린 농원 수제맥주 한 잔",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-dyeing-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "메리골드로 노랗게 물들인 손수건을 산이 보이는 정원 줄에 널어 말리는 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-ecotearing-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "잔디밭 매트 위 흰 천에 나뭇잎·돌·꽃을 늘어놓고 옆에 밧줄을 둔 에코티어링 활동",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-lantern-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "압화로 꾸민 초롱에 불을 밝힌 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-pressedflower-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "흰 종이 위에 눌러 말린 분홍·보라 꽃잎과 수국·들꽃",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-stone-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "농장주가 돌로 만든 서로 기대앉은 두 사람 작품",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-harvest-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "농원 텃밭에서 갓 딴 빨간 딸기를 손에 올린 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-seasonal-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "풀밭을 자유롭게 거니는 농원의 닭 네 마리",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-forest-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "소나무 숲 사이 흙길을 걷는 두 사람 (연출 이미지)",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-gardening-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "농원 텃밭 상자에서 꽃송이를 손에 받쳐 든 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-meditation-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "통창 너머 숲이 보이는 온실에서 싱잉볼을 연주하는 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-fire-ig-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "화로 안에서 활활 타오르는 장작불",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-cat-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "흔들의자 위 털담요에 앉아 있는 농원의 아기 고양이",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/prog-pool-ig-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "미끄럼틀과 그늘막이 있는 농원 야외 수영장",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/stay-camping-real-v3.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "새 타프 지붕을 올린 데크 캠핑 사이트와 뒷산",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/stay-greenhouse-real-v4.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "산과 숲을 배경으로 넓은 잔디밭 뒤에 선 유리 온실, 앞에는 캠핑 의자가 놓여 있는 모습",
+          "layout": false
+        },
+        {
+          "url": "https://iddeul.kr/assets/images/stay-farmroom-real-v1.webp",
+          "page": "https://iddeul.kr/",
+          "alt": "팜핑룸: 통창 밖으로 데크와 산이 보이는 온돌 객실",
+          "layout": false
+        }
+      ]
+    },
     "7606": {
       "status": "FETCH_FAILED",
       "name": "소풍 스테이",
       "url": "http://sjrcamp.co.kr/",
-      "checked_at": "2026-12-05T00:24:26.019Z",
+      "checked_at": "2026-12-11T23:12:48.020Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -8424,7 +8687,7 @@
       "status": "FETCH_FAILED",
       "name": "동해글램핑장",
       "url": "http://www.junoglamping.co.kr/juno/room_list.php?juno_id=8",
-      "checked_at": "2026-12-05T00:27:03.531Z",
+      "checked_at": "2026-12-11T23:15:12.671Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -8433,7 +8696,7 @@
       "status": "OK",
       "name": "호랑이 캠핑(가평점)",
       "url": "http://tiger-camping2.com/?intro=ok",
-      "checked_at": "2026-12-05T00:30:01.610Z",
+      "checked_at": "2026-12-11T23:18:15.029Z",
       "pages": [
         "http://tiger-camping2.com/?intro=ok",
         "https://tiger-camping2.com/notice.php",
@@ -9245,7 +9508,7 @@
       "status": "FETCH_FAILED",
       "name": "(주)화원684",
       "url": "http://hw684.kr/",
-      "checked_at": "2026-12-05T00:26:18.971Z",
+      "checked_at": "2026-12-11T23:14:30.520Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -9254,7 +9517,7 @@
       "status": "OK",
       "name": "아지트글램핑",
       "url": "http://agitcamp.co.kr/",
-      "checked_at": "2026-12-05T00:31:20.779Z",
+      "checked_at": "2026-12-11T23:19:16.435Z",
       "pages": [
         "http://agitcamp.co.kr/",
         "https://agitcamp.co.kr/winter-camping-electricity-use/",
@@ -9815,7 +10078,7 @@
       "status": "FETCH_FAILED",
       "name": "(유)금강 두승산 글램핑",
       "url": "http://www.xn--939ak0bwa745dloek2qgoddr5c.com/",
-      "checked_at": "2026-12-05T00:27:03.515Z",
+      "checked_at": "2026-12-11T23:15:12.278Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -9824,7 +10087,7 @@
       "status": "OK",
       "name": "블루밍",
       "url": "http://blooming1974.com/",
-      "checked_at": "2026-12-05T00:33:51.819Z",
+      "checked_at": "2026-12-11T23:22:00.985Z",
       "pages": [
         "http://blooming1974.com/",
         "http://blooming1974.com/about/sub01.php",
@@ -10148,7 +10411,7 @@
       "status": "FETCH_FAILED",
       "name": "(주)드윌레저캠프 양촌지점",
       "url": "https://www.theharucamp.co.kr/",
-      "checked_at": "2026-12-05T00:24:52.202Z",
+      "checked_at": "2026-12-11T23:13:13.834Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10157,7 +10420,7 @@
       "status": "OK",
       "name": "안림딸기마을 캠핑장",
       "url": "http://ddalgi.invil.org/index.html",
-      "checked_at": "2026-12-05T00:25:08.809Z",
+      "checked_at": "2026-12-11T23:13:29.087Z",
       "pages": [
         "http://ddalgi.invil.org/index.html",
         "https://invil.org/best-museums",
@@ -10280,7 +10543,7 @@
       "status": "OK",
       "name": "경주시종합자원화단지 별빛카라반",
       "url": "http://www.xn--oi2bv4eitat0ab45dqwcn8f.kr/intro/intro.php",
-      "checked_at": "2026-12-05T00:24:20.261Z",
+      "checked_at": "2026-12-11T23:12:41.670Z",
       "pages": [
         "http://www.xn--oi2bv4eitat0ab45dqwcn8f.kr/intro/intro.php"
       ],
@@ -10305,7 +10568,7 @@
       "status": "OK",
       "name": "뷰델카라반펜션",
       "url": "http://viewdel.co.kr/",
-      "checked_at": "2026-12-05T00:24:51.246Z",
+      "checked_at": "2026-12-11T23:13:13.758Z",
       "pages": [
         "http://viewdel.co.kr/",
         "http://viewdel.co.kr/about.html?id=2",
@@ -10381,7 +10644,7 @@
       "status": "OK",
       "name": "(주)크리스월드더레지던스",
       "url": "http://chrisworld.co.kr/",
-      "checked_at": "2026-12-05T00:24:17.705Z",
+      "checked_at": "2026-12-11T23:12:40.054Z",
       "pages": [
         "http://chrisworld.co.kr/"
       ],
@@ -10392,7 +10655,7 @@
       "status": "FETCH_FAILED",
       "name": "아빌라 더 오아시스",
       "url": "http://amountainangler.com/",
-      "checked_at": "2026-12-05T00:33:02.916Z",
+      "checked_at": "2026-12-11T23:21:12.374Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10401,7 +10664,7 @@
       "status": "FETCH_FAILED",
       "name": "토리글램핑",
       "url": "http://toricamping.com/",
-      "checked_at": "2026-12-05T00:33:42.064Z",
+      "checked_at": "2026-12-11T23:21:52.572Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10410,7 +10673,7 @@
       "status": "OK",
       "name": "웨이브파크 카라반",
       "url": "https://wavepark.co.kr/wave/caravanInfo",
-      "checked_at": "2026-12-05T00:34:37.364Z",
+      "checked_at": "2026-12-11T23:23:12.933Z",
       "pages": [
         "https://wavepark.co.kr/wave/caravanInfo"
       ],
@@ -10426,7 +10689,7 @@
       "status": "FETCH_FAILED",
       "name": "아메리카 RV CAMP PARK",
       "url": "http://www.rvcamppark.co.kr/",
-      "checked_at": "2026-12-05T00:33:42.083Z",
+      "checked_at": "2026-12-11T23:21:52.592Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10435,7 +10698,7 @@
       "status": "OK",
       "name": "몽리치",
       "url": "http://montriche.net/",
-      "checked_at": "2026-12-05T00:24:42.679Z",
+      "checked_at": "2026-12-11T23:13:05.938Z",
       "pages": [
         "http://montriche.net/",
         "http://montriche.net/contents/main.html",
@@ -10606,7 +10869,7 @@
       "status": "OK",
       "name": "선재해림 카라반",
       "url": "https://www.sj-haelim.com/",
-      "checked_at": "2026-12-05T00:33:08.973Z",
+      "checked_at": "2026-12-11T23:21:18.595Z",
       "pages": [
         "https://www.sj-haelim.com/",
         "https://www.sj-haelim.com/about",
@@ -10934,7 +11197,7 @@
       "status": "OK",
       "name": "더빌리지캠핑장",
       "url": "http://www.the-village.kr/html/index.html",
-      "checked_at": "2026-12-05T00:30:24.539Z",
+      "checked_at": "2026-12-11T23:18:39.867Z",
       "pages": [
         "http://www.the-village.kr/html/index.html",
         "https://www.the-village.kr/html/sub5_map.html?menu=5&sub=1",
@@ -11331,7 +11594,7 @@
       "status": "OK",
       "name": "K-글램핑 애월점",
       "url": "https://kglamping.com/",
-      "checked_at": "2026-12-05T00:33:13.526Z",
+      "checked_at": "2026-12-11T23:21:23.283Z",
       "pages": [
         "https://kglamping.com/",
         "https://www.kglamping.com/location",
@@ -11733,7 +11996,7 @@
       "status": "FETCH_FAILED",
       "name": "포유카라반파크",
       "url": "http://xn--2r5b17u.kr/?intro=OK",
-      "checked_at": "2026-12-05T00:33:13.547Z",
+      "checked_at": "2026-12-11T23:21:23.301Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -11742,7 +12005,7 @@
       "status": "OK",
       "name": "골드바베큐 당일캠핑장",
       "url": "https://www.goldbbqcamp.net/",
-      "checked_at": "2026-12-05T00:24:25.996Z",
+      "checked_at": "2026-12-11T23:12:47.997Z",
       "pages": [
         "https://www.goldbbqcamp.net/"
       ],
@@ -11756,11 +12019,23 @@
           "url": "https://www.goldbbqcamp.net/"
         },
         {
+          "text": "저녁에는 불멍",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
+          "text": "✨ 음악&middot;조명&middot;불멍",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
           "text": "요금·빈자리 확인",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "놀이시설 (수영장 운영 종료)",
+          "text": "낮에는 놀이, 저녁에는 불멍",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
+          "text": "저녁 불멍",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
@@ -11768,47 +12043,59 @@
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "이용시간",
+          "text": "음악&middot;조명&middot;불멍의 진행 시간과 이용 조건은 예약 전 문의해 주세요.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "예약&middot;요금",
+          "text": "개인 숯&middot;장작&middot;전기그릴은 금지하며 현장 그릴&middot;가스버너만 이용합니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "날짜&middot;회차&middot;텐트 정원별 최종 요금은 네이버 예약에서 확인해 주세요.",
+          "text": "놀이시설은 보호자 동반이 필수입니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "개인 숯&middot;장작&middot;전기그릴은 사용할 수 없으며, 현장 그릴&middot;가스버너만 이용해 주세요.",
+          "text": "수영장은 운영하지 않습니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "반려동물",
+          "text": "반려동물도 함께 갈 수 있나요?",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "반려동물 동반이 가능합니다.",
+          "text": "일부 견종 제한과 목줄 착용 규정이 있습니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "일부 견종 제한과 목줄 착용 규정이 있으니 예약 전 동반 조건을 확인해 주세요.",
+          "text": "가족&middot;단체 예약과 요금은 어디서 확인하나요?",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "만차 시 제2주차장을 이용해 주세요.",
+          "text": "4&middot;6&middot;8&middot;15인 텐트의 날짜별 요금과 빈자리는 네이버 예약에서 확인해 주세요.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "놀이시설 이용 시 보호자가 반드시 동반해 주세요.",
+          "text": "시즌에 따라 요금이 달라질 수 있습니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "텐트 실내외는 금연입니다.",
+          "text": "주차와 흡연은 어떻게 하나요?",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
-          "text": "지정 흡연구역을 이용해 주세요.",
+          "text": "텐트당 2대, 15인 텐트는 4대까지 주차 가능합니다.",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
+          "text": "만차 시 제2주차장을 이용합니다.",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
+          "text": "텐트 실내외는 금연이며 지정 흡연구역을 이용해 주세요.",
+          "url": "https://www.goldbbqcamp.net/"
+        },
+        {
+          "text": "경기도 안성시 양성면 덕봉서원로 334-9, 안성IC에서 차량 약 5분입니다.",
           "url": "https://www.goldbbqcamp.net/"
         },
         {
@@ -11892,15 +12179,15 @@
           "layout": false
         },
         {
-          "url": "https://static.wixstatic.com/media/39ffa6_e6d3de30dcd4471d8a6433d260357481~mv2.jpg/v1/fill/w_83,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/39ffa6_e6d3de30dcd4471d8a6433d260357481~mv2.jpg",
+          "url": "https://static.wixstatic.com/media/39ffa6_e6d3de30dcd4471d8a6433d260357481~mv2.jpg/v1/fill/w_90,h_90,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/39ffa6_e6d3de30dcd4471d8a6433d260357481~mv2.jpg",
           "page": "https://www.goldbbqcamp.net/",
           "alt": "다운로드 (8).jpg",
           "layout": false
         },
         {
-          "url": "https://static.wixstatic.com/media/39ffa6_b7742d6df0724d309cd74ed7b5815cd5~mv2.png/v1/fit/w_960,h_960,q_90/39ffa6_b7742d6df0724d309cd74ed7b5815cd5~mv2.png",
+          "url": "https://static.wixstatic.com/media/39ffa6_0630cfabe5674902bfe2ff8e2083f1b8~mv2.jpg/v1/fit/w_960,h_960,q_90/39ffa6_0630cfabe5674902bfe2ff8e2083f1b8~mv2.jpg",
           "page": "https://www.goldbbqcamp.net/",
-          "alt": "",
+          "alt": "골드바베큐 야외 화로에서 타오르는 모닥불",
           "layout": false
         },
         {
@@ -11928,9 +12215,15 @@
           "layout": false
         },
         {
-          "url": "https://static.wixstatic.com/media/39ffa6_0630cfabe5674902bfe2ff8e2083f1b8~mv2.jpg/v1/fit/w_960,h_960,q_90/39ffa6_0630cfabe5674902bfe2ff8e2083f1b8~mv2.jpg",
+          "url": "https://static.wixstatic.com/media/39ffa6_9c01e840cc514c8ea2292540b1b11a38~mv2.jpg/v1/fit/w_960,h_960,q_90/39ffa6_9c01e840cc514c8ea2292540b1b11a38~mv2.jpg",
           "page": "https://www.goldbbqcamp.net/",
-          "alt": "",
+          "alt": "줄조명이 켜진 골드바베큐 당일캠핑장 야경",
+          "layout": false
+        },
+        {
+          "url": "https://static.wixstatic.com/media/39ffa6_ff0ffa19fc8e4de6bc67d7f87ce37dbd~mv2.jpg/v1/fit/w_960,h_960,q_90/39ffa6_ff0ffa19fc8e4de6bc67d7f87ce37dbd~mv2.jpg",
+          "page": "https://www.goldbbqcamp.net/",
+          "alt": "골드바베큐 텐트 앞 야외 테이블과 바베큐 공간",
           "layout": false
         },
         {
@@ -12022,12 +12315,6 @@
           "page": "https://www.goldbbqcamp.net/",
           "alt": "",
           "layout": false
-        },
-        {
-          "url": "https://static.wixstatic.com/media/39ffa6_05f3e627b8634c3995caf651672b1b35~mv2.jpg/v1/fit/w_480,h_477,q_90,enc_avif,quality_auto/39ffa6_05f3e627b8634c3995caf651672b1b35~mv2.jpg",
-          "page": "https://www.goldbbqcamp.net/",
-          "alt": "",
-          "layout": false
         }
       ]
     },
@@ -12040,7 +12327,7 @@
       "status": "OK",
       "name": "벅스글램핑",
       "url": "https://bugsglamping.qrsvc.kr/",
-      "checked_at": "2026-12-05T00:26:20.170Z",
+      "checked_at": "2026-12-11T23:14:31.612Z",
       "pages": [
         "https://bugsglamping.qrsvc.kr/"
       ],
@@ -12051,7 +12338,7 @@
       "status": "FETCH_FAILED",
       "name": "인디언숲 캠프닉",
       "url": "http://www.xn--2z1bu2wkvcf5b.com/",
-      "checked_at": "2026-12-05T00:34:33.890Z",
+      "checked_at": "2026-12-11T23:22:43.054Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12060,7 +12347,7 @@
       "status": "OK",
       "name": "새솔캠핑장&펜션",
       "url": "http://www.saesolcamping.co.kr/",
-      "checked_at": "2026-12-05T00:26:54.825Z",
+      "checked_at": "2026-12-11T23:15:03.061Z",
       "pages": [
         "http://www.saesolcamping.co.kr/"
       ],
@@ -12071,7 +12358,7 @@
       "status": "OK",
       "name": "산중계곡캠핑장",
       "url": "http://sj-camping.com/",
-      "checked_at": "2026-12-05T00:33:37.872Z",
+      "checked_at": "2026-12-11T23:21:47.580Z",
       "pages": [
         "http://sj-camping.com/",
         "http://sj-camping.com/bbs/board.php?bo_table=yb_map01",
@@ -12435,7 +12722,7 @@
       "status": "OK",
       "name": "소백산자연누리야영장",
       "url": "http://www.sbstown.com/#/",
-      "checked_at": "2026-12-05T00:33:38.711Z",
+      "checked_at": "2026-12-11T23:21:48.683Z",
       "pages": [
         "http://www.sbstown.com/#/"
       ],
@@ -12451,7 +12738,7 @@
       "status": "FETCH_FAILED",
       "name": "노블레스 글렘핑 카라반",
       "url": "https://noblessecamping.com/",
-      "checked_at": "2026-12-05T00:33:38.757Z",
+      "checked_at": "2026-12-11T23:21:49.778Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12460,7 +12747,7 @@
       "status": "FETCH_FAILED",
       "name": "파라반",
       "url": "http://www.paravan.kr/",
-      "checked_at": "2026-12-05T00:33:38.779Z",
+      "checked_at": "2026-12-11T23:21:49.800Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12469,7 +12756,7 @@
       "status": "OK",
       "name": "더 플래츠 글램핑",
       "url": "https://gpartsalon.imweb.me/",
-      "checked_at": "2026-12-05T00:24:28.074Z",
+      "checked_at": "2026-12-11T23:12:51.288Z",
       "pages": [
         "https://gpartsalon.imweb.me/",
         "https://gpartsalon.imweb.me/admin/?type=page"
@@ -12486,7 +12773,7 @@
       "status": "OK",
       "name": "하이락카라반",
       "url": "http://highlark.co.kr/index.html",
-      "checked_at": "2026-12-05T00:26:28.385Z",
+      "checked_at": "2026-12-11T23:14:38.212Z",
       "pages": [
         "http://highlark.co.kr/index.html",
         "http://highlark.co.kr/community.html?table=notice",
@@ -12582,7 +12869,7 @@
       "status": "OK",
       "name": "별그리다 캠핑장",
       "url": "http://drawstar.co.kr/",
-      "checked_at": "2026-12-05T00:33:42.044Z",
+      "checked_at": "2026-12-11T23:21:52.365Z",
       "pages": [
         "http://drawstar.co.kr/",
         "http://drawstar.co.kr/archive/1020",
@@ -12790,7 +13077,7 @@
       "status": "FETCH_FAILED",
       "name": "올캠프(ALL camp)",
       "url": "http://solbat42.com/",
-      "checked_at": "2026-12-05T00:26:50.835Z",
+      "checked_at": "2026-12-11T23:15:00.442Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12804,7 +13091,7 @@
       "status": "OK",
       "name": "하늘아래 캠핑",
       "url": "http://www.skyocean.kr/",
-      "checked_at": "2026-12-05T00:34:35.411Z",
+      "checked_at": "2026-12-11T23:22:44.021Z",
       "pages": [
         "http://www.skyocean.kr/"
       ],
@@ -12820,7 +13107,7 @@
       "status": "OK",
       "name": "두랭이해변 오토 캠핑장",
       "url": "http://doorangicamping.com/",
-      "checked_at": "2026-12-05T00:26:30.604Z",
+      "checked_at": "2026-12-11T23:14:40.091Z",
       "pages": [
         "http://doorangicamping.com/"
       ],
@@ -12836,7 +13123,7 @@
       "status": "FETCH_FAILED",
       "name": "클럽아일랜드 글램핑카라반",
       "url": "http://lespia.co.kr/intro.html",
-      "checked_at": "2026-12-05T00:28:48.869Z",
+      "checked_at": "2026-12-11T23:16:57.892Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12845,7 +13132,7 @@
       "status": "OK",
       "name": "해브솔캠핑",
       "url": "http://www.havesol.kr/html/index.html",
-      "checked_at": "2026-12-05T00:31:54.635Z",
+      "checked_at": "2026-12-11T23:19:49.719Z",
       "pages": [
         "http://www.havesol.kr/html/index.html",
         "https://www.havesol.kr/html/sub6_reser.html",
@@ -13320,7 +13607,7 @@
       "status": "FETCH_FAILED",
       "name": "달토 풀 글램핑",
       "url": "http://daltoglamping.com/",
-      "checked_at": "2026-12-05T00:28:48.888Z",
+      "checked_at": "2026-12-11T23:16:57.915Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13329,7 +13616,7 @@
       "status": "FETCH_FAILED",
       "name": "정원워케이션",
       "url": "https://www.suncheon.go.kr/tour/worcation/0004/",
-      "checked_at": "2026-12-05T00:26:31.194Z",
+      "checked_at": "2026-12-11T23:14:40.266Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13338,7 +13625,7 @@
       "status": "OK",
       "name": "보니타 카라반",
       "url": "http://bonita-caravan.com/",
-      "checked_at": "2026-12-05T00:28:09.411Z",
+      "checked_at": "2026-12-11T23:16:14.405Z",
       "pages": [
         "http://bonita-caravan.com/",
         "http://bonita-caravan.com/about.html",
@@ -13518,7 +13805,7 @@
       "status": "FETCH_FAILED",
       "name": "별이랑 달이랑 글램핑",
       "url": "http://xn--bk1b21gba534c4ppca.com/",
-      "checked_at": "2026-12-05T00:31:54.666Z",
+      "checked_at": "2026-12-11T23:19:50.223Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13527,7 +13814,7 @@
       "status": "FETCH_FAILED",
       "name": "에스이(SE)클럽관광농원야영장",
       "url": "http://www.seclub.kr/24",
-      "checked_at": "2026-12-05T00:28:09.857Z",
+      "checked_at": "2026-12-11T23:16:18.662Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13536,7 +13823,7 @@
       "status": "FETCH_FAILED",
       "name": "에코이글루",
       "url": "http://ecoigloo.co.kr/",
-      "checked_at": "2026-12-05T00:31:55.008Z",
+      "checked_at": "2026-12-11T23:19:50.593Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13545,7 +13832,7 @@
       "status": "OK",
       "name": "돌머리 해변 글램핑 야영장",
       "url": "https://www.5454.kr/?channel=page9&rquid=2",
-      "checked_at": "2026-12-05T00:26:33.170Z",
+      "checked_at": "2026-12-11T23:14:41.654Z",
       "pages": [
         "https://www.5454.kr/?channel=page9&rquid=2"
       ],
@@ -14280,7 +14567,7 @@
       "status": "OK",
       "name": "청솔글램핑장",
       "url": "http://xn--im4bz6r2pb8vl.com/",
-      "checked_at": "2026-12-05T00:32:18.707Z",
+      "checked_at": "2026-12-11T23:20:16.794Z",
       "pages": [
         "http://xn--im4bz6r2pb8vl.com/",
         "http://xn--im4bz6r2pb8vl.com/?page_id=6445",
@@ -14842,7 +15129,7 @@
       "status": "OK",
       "name": "뚜띠아모 캠핑장",
       "url": "https://ttuttiamo.co.kr/",
-      "checked_at": "2026-12-05T00:26:49.761Z",
+      "checked_at": "2026-12-11T23:15:00.397Z",
       "pages": [
         "https://ttuttiamo.co.kr/",
         "https://ttuttiamo.co.kr/about",
@@ -14984,22 +15271,6 @@
         },
         {
           "text": "장작판매",
-          "url": "https://ttuttiamo.co.kr/notice"
-        },
-        {
-          "text": "수영장 OPEN",
-          "url": "https://ttuttiamo.co.kr/notice"
-        },
-        {
-          "text": "반려견 가능 동",
-          "url": "https://ttuttiamo.co.kr/notice"
-        },
-        {
-          "text": "단체동(501동502동)---애견가능",
-          "url": "https://ttuttiamo.co.kr/notice"
-        },
-        {
-          "text": "단체동(102동103동) ---애견가능",
           "url": "https://ttuttiamo.co.kr/notice"
         },
         {
@@ -15508,18 +15779,18 @@
       "status": "OK",
       "name": "이 밤",
       "url": "https://ibamcaravan.kr/",
-      "checked_at": "2026-12-05T00:32:22.830Z",
+      "checked_at": "2026-12-11T23:20:23.796Z",
       "pages": [
         "https://ibamcaravan.kr/",
         "https://www.ibamcaravan.kr/reservation/guide"
       ],
       "snippets": [
         {
-          "text": "개요 매출 수입 지출 방문 현황 대시보드 숙소 관리 펜션 업체 사업자 대표자 지역 주소 연락처 메모 지역 분석 지역별 예약 현황 객실 가동률 예약률 가격 정산 분석 월별 매출 수입 비용 이익 채널별 추이 야놀자 정산 야놀자 수수료 매출 예약 건수 업…",
+          "text": "포항 이밤카라반 | 객실·시설·예약 안내 ROAVA HOSPITALITY & DIGITAL",
           "url": "https://ibamcaravan.kr/"
         },
         {
-          "text": "포항 이밤카라반 | 객실·시설·예약 안내",
+          "text": "개요 매출 수입 지출 방문 현황 대시보드 숙소 관리 펜션 업체 사업자 대표자 지역 주소 연락처 메모 지역 분석 지역별 예약 현황 객실 가동률 예약률 가격 정산 분석 월별 매출 수입 비용 이익 채널별 추이 야놀자 정산 야놀자 수수료 매출 예약 건수 업…",
           "url": "https://ibamcaravan.kr/"
         },
         {
@@ -15675,6 +15946,12 @@
           "layout": false
         },
         {
+          "url": "https://media.roava.co.kr/sites/d28a957a-6ffe-4893-9166-a8e4f0d03382/media/0837c05e908c4dd6af7df9b6052f09eceb64ec7fef0ebbc2f3429cf46dc6d22b/w1280.webp",
+          "page": "https://www.ibamcaravan.kr/",
+          "alt": "포항 이밤카라반",
+          "layout": false
+        },
+        {
           "url": "https://media.roava.co.kr/sites/d28a957a-6ffe-4893-9166-a8e4f0d03382/media/6137bbac0358b8b3fd0055eb82f434260b303d5a58c7ebdaac9d1359f4a59229/w360.webp",
           "page": "https://www.ibamcaravan.kr/",
           "alt": "",
@@ -15787,6 +16064,12 @@
           "page": "https://www.ibamcaravan.kr/reservation/guide",
           "alt": "",
           "layout": false
+        },
+        {
+          "url": "https://media.roava.co.kr/sites/d28a957a-6ffe-4893-9166-a8e4f0d03382/media/45f05bea0b8d3532c2410240c3dff403d926fd24ccf102f24993fcd518d2da13/w1280.webp",
+          "page": "https://www.ibamcaravan.kr/reservation/guide",
+          "alt": "Reservation cover",
+          "layout": false
         }
       ]
     },
@@ -15794,7 +16077,7 @@
       "status": "FETCH_FAILED",
       "name": "팜 스프링캠프",
       "url": "http://www.farmspringcamp.com/",
-      "checked_at": "2026-12-05T00:32:22.855Z",
+      "checked_at": "2026-12-11T23:20:23.821Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -15803,7 +16086,7 @@
       "status": "OK",
       "name": "가평캠핑장숨캠핑장",
       "url": "https://sumcamping.imweb.me/",
-      "checked_at": "2026-12-05T00:32:02.253Z",
+      "checked_at": "2026-12-11T23:19:58.017Z",
       "pages": [
         "https://sumcamping.imweb.me/",
         "https://sumcamping.imweb.me/admin/?type=page"
@@ -15815,7 +16098,7 @@
       "status": "OK",
       "name": "양주 캠프랩 당일치기바베큐장",
       "url": "http://camplab-bbq.com/",
-      "checked_at": "2026-12-05T00:32:00.201Z",
+      "checked_at": "2026-12-11T23:19:55.796Z",
       "pages": [
         "http://camplab-bbq.com/",
         "http://camplab-bbq.com/document/intro?location=Y",
@@ -15996,85 +16279,13 @@
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/77ee0a6bc3b607f98dbddd3867b49f78.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a799a49b5522b89317fbcd49a4312b97.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/507936bfc98141628cd0f0e1440aa190.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a07ad8fc99d065b18374b47a4b9c8d28.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f27fd7fc67cc2da875ada821e9afdd46.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/4d20ee25abe2b63acdb826b46e6f2919.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ceb218a037ef85cae68ed84f17348428.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/8569191d1dd8a97dfadd9e03af34e664.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/839ee0f0ad91b401a95d6ddd89fff482.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/62414bb860a798d41b3899436fb5bbdb.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f2870c96132143ddc1ed828acd64c67c.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f296fcae9dd9d71e6b0e98e6199a7f57.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1c937089d5bcaac9ace0c68bef35400a.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/d22b39bdaf53f504a48c8c43ac2b1290.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a846df8a47bedbca5cae9fa08fc9bb35.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/db5036a149e72b74341f92e11640a5bf.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16086,31 +16297,13 @@
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a799a49b5522b89317fbcd49a4312b97.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
           "url": "http://camplab-bbq.com/uploads/banner/2024/01/378ac32b5c91c14c4cc5d87eba5785d4.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/01a7ce67e17ad149682ce2da8488d020.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/277fba3bdfe3414b77a55dad1a46c49a.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1dc253f2b7db15217cf31269e2b3e724.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/21bf398c9e43198ea0c0dd52c98a49ac.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16122,7 +16315,97 @@
           "layout": false
         },
         {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f27fd7fc67cc2da875ada821e9afdd46.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1dc253f2b7db15217cf31269e2b3e724.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/277fba3bdfe3414b77a55dad1a46c49a.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a846df8a47bedbca5cae9fa08fc9bb35.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/507936bfc98141628cd0f0e1440aa190.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/77ee0a6bc3b607f98dbddd3867b49f78.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ceb218a037ef85cae68ed84f17348428.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ed532f1e9e328d678fd4fb89450a0ce8.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/2b8d0b10acb34742bc8d42ac06b71647.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a07ad8fc99d065b18374b47a4b9c8d28.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
           "url": "http://camplab-bbq.com/uploads/banner/2024/01/1eb0483033e0235ae5afdda0d4d21956.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/8569191d1dd8a97dfadd9e03af34e664.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/01a7ce67e17ad149682ce2da8488d020.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f2870c96132143ddc1ed828acd64c67c.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/62414bb860a798d41b3899436fb5bbdb.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f296fcae9dd9d71e6b0e98e6199a7f57.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16138,7 +16421,7 @@
       "status": "OK",
       "name": "바다풍경관광농원",
       "url": "http://eoeundol.net/",
-      "checked_at": "2026-12-05T00:31:38.852Z",
+      "checked_at": "2026-12-11T23:19:33.070Z",
       "pages": [
         "http://eoeundol.net/",
         "http://eoeundol.net/bbs/board.php?bo_table=notice",
@@ -16627,7 +16910,7 @@
       "status": "FETCH_FAILED",
       "name": "별빛갯벌캠핑장",
       "url": "https://star-campnic.kr/",
-      "checked_at": "2026-12-05T00:24:10.750Z",
+      "checked_at": "2026-12-11T23:12:32.574Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -16646,7 +16929,7 @@
       "status": "OK",
       "name": "봉포레이크 글램핑 오토캠핑장",
       "url": "http://www.lakehanok.com/",
-      "checked_at": "2026-12-05T00:32:43.637Z",
+      "checked_at": "2026-12-11T23:20:45.782Z",
       "pages": [
         "http://www.lakehanok.com/",
         "http://www.lakehanok.com/sub1.html",
@@ -17168,7 +17451,7 @@
       "status": "FETCH_FAILED",
       "name": "페리도트 풀빌리지",
       "url": "http://www.peridotvillage.co.kr/",
-      "checked_at": "2026-12-05T00:33:09.171Z",
+      "checked_at": "2026-12-11T23:21:18.690Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17177,7 +17460,7 @@
       "status": "OK",
       "name": "가평운악카라반파크",
       "url": "http://ulaanpak.staynt.co.kr/",
-      "checked_at": "2026-12-05T00:27:39.440Z",
+      "checked_at": "2026-12-11T23:15:45.224Z",
       "pages": [
         "http://ulaanpak.staynt.co.kr/",
         "http://ulaanpak.staynt.co.kr/about/pension"
@@ -17238,7 +17521,7 @@
       "status": "FETCH_FAILED",
       "name": "람보 캠핑장",
       "url": "http://www.rambocamp.com/",
-      "checked_at": "2026-12-05T00:32:43.823Z",
+      "checked_at": "2026-12-11T23:20:45.838Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17252,7 +17535,7 @@
       "status": "OK",
       "name": "안성용설호 관광농원 야영장",
       "url": "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/",
-      "checked_at": "2026-12-05T00:28:48.608Z",
+      "checked_at": "2026-12-11T23:16:57.778Z",
       "pages": [
         "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/",
         "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/bbs/board.php?bo_table=yb_introduction01",
@@ -17457,7 +17740,7 @@
       "status": "FETCH_FAILED",
       "name": "수푸로 카라반",
       "url": "http://soopurocaravan.com/",
-      "checked_at": "2026-12-05T00:32:35.517Z",
+      "checked_at": "2026-12-11T23:20:37.573Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17466,7 +17749,7 @@
       "status": "OK",
       "name": "네츄럴밸리 풀램핑 4계절온수풀",
       "url": "https://naturalvalley1.com/",
-      "checked_at": "2026-12-05T00:27:55.535Z",
+      "checked_at": "2026-12-11T23:16:00.749Z",
       "pages": [
         "https://naturalvalley1.com/",
         "https://naturalvalley1.com/_dbook/page/location.html",
@@ -17706,7 +17989,7 @@
         },
         {
           "url": "https://img.cafe24.com/images/common/cafe24.svg",
-          "page": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_jNRS-TGNCYyG1D4GALo6Z4UnV2acsy56Oj_kYI83_qrcGM3OHsZEVsRacYsRZFwu8NvniYew0QUFjI2LU9PWLYmLObpsnFNOhIe19iowSVM6UB9Mdfinc6Pm5FfRUb7IuDWlKrR8EHTpXzmwq5Mj_GrZ7q2ggp8tRE5aRP6eORuWF8FBCoS-Mituaq2w&url=aHR0cHM6Ly9uYXR1cmFsdmFsbGV5MS5jb20vYm9hcmQvZnJlZS93cml0ZS5odG1sP2JvYXJkX25vPTE",
+          "page": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_jV3k-PPQXP58LwM7xlRMCfhaNzxGi1X8KEBf8fm28DBUiHsHD9OgqDTNsm1MCHtaLJMhlnTNOPl8VNjaT4xHooMmjCEWaxcBcHdhJyF-9Jn6WgqwppQ9nxWD4gNUvoixC3g9qgllH34x4azPo9kT6GEZoplXB8bU2m7nnUH3o8-OSRSNpHz8uJFlSgPw&url=aHR0cHM6Ly9uYXR1cmFsdmFsbGV5MS5jb20vYm9hcmQvZnJlZS93cml0ZS5odG1sP2JvYXJkX25vPTE",
           "alt": "cafe24",
           "layout": false
         }
@@ -17721,7 +18004,7 @@
       "status": "OK",
       "name": "별빛담은캠핑",
       "url": "http://starlightcamping.net/contents/main.html",
-      "checked_at": "2026-12-05T00:32:35.499Z",
+      "checked_at": "2026-12-11T23:20:37.553Z",
       "pages": [
         "http://starlightcamping.net/contents/main.html",
         "http://starlightcamping.net/nf_brd/board.php?bo_table=notc",
@@ -17779,7 +18062,7 @@
       "status": "OK",
       "name": "동화힐링캠프",
       "url": "https://www.dwhealing.com/",
-      "checked_at": "2026-12-05T00:29:12.882Z",
+      "checked_at": "2026-12-11T23:17:27.482Z",
       "pages": [
         "https://www.dwhealing.com/",
         "https://www.dwhealing.com/notice",
@@ -17808,19 +18091,15 @@
           "url": "https://www.dwhealing.com/"
         },
         {
-          "text": "글램핑은 반복되는 일상과 업무로 인해",
+          "text": "대자연에서의 글램핑",
           "url": "https://www.dwhealing.com/"
         },
         {
-          "text": "111,401m2 (약 3만 9천평)의 대자연에서의 글램핑은",
+          "text": "감성 불멍 체험",
           "url": "https://www.dwhealing.com/"
         },
         {
-          "text": "보고 듣고 체험하는 글램핑",
-          "url": "https://www.dwhealing.com/"
-        },
-        {
-          "text": "다양한 체험 활동과 하계 수영장 등 시즌별 진행하는 이벤트로 더욱 풍성한 경험을 선사하는 글램핑장",
+          "text": "자연 속 숲놀이터(숲체험)",
           "url": "https://www.dwhealing.com/"
         },
         {
@@ -18126,6 +18405,18 @@
       ],
       "images": [
         {
+          "url": "https://cdn.imweb.me/upload/S20240430cc87a5aa48a18/4dd2642df87cb.png",
+          "page": "https://www.dwhealing.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://cdn.imweb.me/upload/S20240430cc87a5aa48a18/948ddbd80887f.png",
+          "page": "https://www.dwhealing.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
           "url": "https://www.dwhealing.com/common/img/default_profile.png",
           "page": "https://www.dwhealing.com/",
           "alt": "프로필 정보수정",
@@ -18150,33 +18441,33 @@
           "layout": false
         },
         {
-          "url": "https://cdn.imweb.me/thumbnail/20260513/a2ae58a464c50.jpg",
+          "url": "https://cdn.imweb.me/thumbnail/20261207/3ce41d5f707d3.png",
           "page": "https://www.dwhealing.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "https://cdn.imweb.me/thumbnail/20260513/d73f5b5294616.png",
+          "url": "https://cdn.imweb.me/thumbnail/20261207/e408d6f0efce8.jpg",
           "page": "https://www.dwhealing.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "https://cdn.imweb.me/thumbnail/20260513/bc0443c3d36f7.jpg",
+          "url": "https://cdn.imweb.me/thumbnail/20261208/a8a75fee704cc.png",
           "page": "https://www.dwhealing.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "https://cdn.imweb.me/thumbnail/20260513/f7bd6910e3bc2.jpg",
+          "url": "https://cdn.imweb.me/thumbnail/20261208/95c2b704f006a.png",
           "page": "https://www.dwhealing.com/",
-          "alt": "",
+          "alt": "동화힐링캠프 파주 불멍체험, 숙박없이 이용가능, 35,000원 장장10kg 제공",
           "layout": false
         },
         {
-          "url": "https://cdn.imweb.me/thumbnail/20260513/292de5ba96ae0.png",
+          "url": "https://cdn.imweb.me/thumbnail/20261208/d66a805f4137c.png",
           "page": "https://www.dwhealing.com/",
-          "alt": "",
+          "alt": "동화힐링캠프 쌀로 만든 약과 선물세트 19,800원",
           "layout": false
         },
         {
@@ -18256,18 +18547,6 @@
           "page": "https://www.dwhealing.com/room",
           "alt": "",
           "layout": false
-        },
-        {
-          "url": "https://cdn.imweb.me/thumbnail/20240530/acb85f52dbc16.jpeg",
-          "page": "https://www.dwhealing.com/room",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "https://cdn.imweb.me/thumbnail/20240530/0faa8b920cde3.jpg",
-          "page": "https://www.dwhealing.com/room",
-          "alt": "",
-          "layout": false
         }
       ]
     },
@@ -18299,7 +18578,7 @@
       "status": "OK",
       "name": "ROCKON글램핑",
       "url": "https://www.rockonglamping.co.kr/",
-      "checked_at": "2026-12-05T00:24:55.634Z",
+      "checked_at": "2026-12-11T23:13:17.237Z",
       "pages": [
         "https://www.rockonglamping.co.kr/",
         "https://www.rockonglamping.co.kr/%EC%88%99%EC%86%8C%EC%86%8C%EA%B0%9C",
@@ -18688,7 +18967,7 @@
       "status": "OK",
       "name": "홍천제이(J)글램핑",
       "url": "https://xn--bj0b46pu8mgtar8oi6oiub.kr/",
-      "checked_at": "2026-12-05T00:24:24.991Z",
+      "checked_at": "2026-12-11T23:12:47.104Z",
       "pages": [
         "https://xn--bj0b46pu8mgtar8oi6oiub.kr/",
         "https://xn--bj0b46pu8mgtar8oi6oiub.kr/Introduction",
@@ -19976,7 +20255,7 @@
       "status": "OK",
       "name": "어메이징빌리지 김포점",
       "url": "https://kpv.amazingticket.site",
-      "checked_at": "2026-12-05T00:34:39.390Z",
+      "checked_at": "2026-12-11T23:22:47.343Z",
       "pages": [
         "https://kpv.amazingticket.site"
       ],
@@ -19987,7 +20266,7 @@
       "status": "OK",
       "name": "반딧불 자연휴양림",
       "url": "https://tour.muju.go.kr/bandiland/contents.do?key=399",
-      "checked_at": "2026-12-05T00:34:55.383Z",
+      "checked_at": "2026-12-11T23:23:03.077Z",
       "pages": [
         "https://tour.muju.go.kr/bandiland/contents.do?key=399",
         "https://tour.muju.go.kr/bandiland/contents.do?key=375",
@@ -20636,13 +20915,555 @@
       ]
     },
     "rf-1i3ht74": {
-      "status": "FETCH_FAILED",
+      "status": "OK",
       "name": "장흥 자연휴양림",
       "url": "http://www.fes-artvalley.com/",
-      "checked_at": "2026-12-05T00:34:55.405Z",
-      "pages": [],
-      "snippets": [],
-      "images": []
+      "checked_at": "2026-12-11T23:23:12.085Z",
+      "pages": [
+        "http://www.fes-artvalley.com/",
+        "https://fes-artvalley.com/forest",
+        "https://fes-artvalley.com/summer",
+        "https://fes-artvalley.com/winter",
+        "https://fes-artvalley.com/notice",
+        "https://fes-artvalley.com/notice/4",
+        "https://fes-artvalley.com/notice/3",
+        "https://fes-artvalley.com/notice/2",
+        "https://fes-artvalley.com/notice/1",
+        "https://fes-artvalley.com/spring",
+        "https://fes-artvalley.com/autumn"
+      ],
+      "snippets": [
+        {
+          "text": "키즈뮤지엄",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "안전수칙",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "공지사항",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "유수풀 물놀이장",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "이용방법 & 요금",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "휴장 중",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "개장일은 공지사항으로 안내",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "운영 시간 중 전화 문의",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "숲속을 흐르는 유수풀과 성인풀, 유아풀, 물썰매장이 있는 여름 물놀이장.",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "여름, 숲속 물놀이",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "겨울 눈꽃축제와 여름 물놀이장의 현장을 영상으로 먼저 만나보세요.",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "여름 2017 크라운해태 아트밸리 양주 장흥자연휴양림 유수풀 물놀이장",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "전체 공지 보기 →",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기4",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기4 자세히 보기 →",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기3",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기3 자세히 보기 →",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기2",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기2 자세히 보기 →",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "테스트로 공지사항에 글쓰기를 합니다.",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "방문 전 공지사항을 확인하시고, 궁금한 점은 전화로 문의해 주세요.",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "운영 시간 오전 10시 ~ 오후 5시 (시설 운영 기간 중)",
+          "url": "http://www.fes-artvalley.com/"
+        },
+        {
+          "text": "경기도 양주 장흥의 숲속에서 겨울엔 눈꽃축제, 여름엔 유수풀 물놀이장, 봄과 가을엔 조형물 숲길과 유아숲체험을 운영합니다.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "휴양림 소개 시설 안내 안전수칙 공지사항 오시는 길",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "숲길 곳곳에 놓인 조형 작품과 함께 걷고, 여름에는 물놀이, 겨울에는 눈썰매를 즐길 수 있습니다.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "02 어린이는 보호자와 함께 보호자는 아이가 보이는 곳에서 함께 이용해 주세요.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "03 음주 후에는 이용을 삼가 주세요 눈썰매장과 물놀이장 모두 음주 후 이용은 위험합니다.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "무료 주차",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "A·B·C·D 주차장 (넓은 주차 공간)",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "겨울 축제 기간 주말에는 방문객이 많아 붐빌 수 있습니다.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "주차 안내 요원의 안내에 따라 주차해 주세요.",
+          "url": "https://fes-artvalley.com/forest"
+        },
+        {
+          "text": "유수풀 물놀이장 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "유수풀 물놀이장 포스터 전체 지도 이용방법 & 요금 시설 안내 영상",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "물놀이장",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "성인풀, 유아풀, 물썰매장까지 입장권 하나로 이용할 수 있는 아트밸리의 여름 물놀이장입니다.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "운영 시간",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "운영 기간",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "휴무일 없음 (우천 시 임시 휴장)",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "올여름 유수풀 물놀이장 포스터입니다.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "함께 즐기기 워터방방이",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "물놀이장 전체 안내도",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "요금은 기존 홈페이지 기준이며 시즌에 따라 바뀔 수 있습니다.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "방문 전 공지사항이나 전화로 확인해 주세요.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "주차 휴양림 무료 주차장(A·B·C·D)을 이용해 주세요.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "3 물놀이 입장권 하나로 유수풀·성인풀·유아풀·물썰매장을 모두 이용할 수 있어요.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "4 자리 잡기 테이블(의자형 또는 평상)은 별도 요금으로 대여합니다.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "자리 선점은 테이블 대여로만 가능해요.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "5 쉬어 가기 매점에서 간식을, 샤워장은 오후 5시까지 이용할 수 있어요.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "유수풀물놀이장",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "구분 평일 주말·공휴일",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "소인·대인 15,000원 18,000원",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "양주시민 12,000원 15,000원",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "유공자·장애인 12,000원 15,000원",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "단체 (20인 이상) 12,000원 18,000원",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "만65세 이상 5,000원 5,000원",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "양주시민, 유공자, 장애인 할인은 증빙서류 제시 필수 (유공자, 장애인은 동반 1인까지)",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "단체 20인 이상은 평일만 단체 할인 가능 (전화 예약 필수)",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "테이블 대여 30,000원 (의자형 테이블 또는 평상 중 택1)",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "별도 요금 — 테이블 대여 30,000원 (의자형 테이블 또는 평상 중 택1)",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "물놀이장 이용 수칙",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "입장권은 운영 기간 중 1일 사용권입니다",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "개인 텐트·그늘막 설치 불가",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "샤워실은 오후 5시까지 이용",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "반려동물 출입 불가",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "물놀이장에서 즐길 수 있는 수영장과 시설을 모았습니다.",
+          "url": "https://fes-artvalley.com/summer"
+        },
+        {
+          "text": "양주눈꽃축제 눈썰매장 포스터 전체 지도 이용방법 & 요금 시설 안내 영상",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "매주 화요일 휴무",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "요금은 올해 이용요금표 기준입니다.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "시즌 중 바뀔 수 있으니 방문 전 공지사항을 확인해 주세요.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "주차 A·B·C·D 주차장과 잔디광장 임시주차장을 이용해 주세요.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "놀이 빙어잡기 체험장(별도 요금)과 눈놀이장도 들러 보세요.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "구분 주중 주말·공휴일",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "소인·대인 16,000원 19,000원",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "양주시민 13,000원 16,000원",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "유공자·장애인 13,000원 16,000원",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "단체 (20인 이상) 13,000원 19,000원",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "24개월 미만, 만65세 이상, 임산부 무료입장 (시설 이용료는 유료)",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "빙어잡기 체험은 입장권과 별도 (1인 1회 6,000원)",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "별도 요금 — 빙어잡기 체험장 (1인 1회 6,000원)",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "보호자가 가까이에서 함께해 주세요.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "별도 요금 빙어잡기 체험장",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "1인 1회 6,000원.",
+          "url": "https://fes-artvalley.com/winter"
+        },
+        {
+          "text": "공지사항 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/notice"
+        },
+        {
+          "text": "홈 › 장흥자연휴양림 › 공지사항",
+          "url": "https://fes-artvalley.com/notice"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기4 | 공지사항 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/notice/4"
+        },
+        {
+          "text": "← 이전 글 테스트 공지사항 글쓰기3",
+          "url": "https://fes-artvalley.com/notice/4"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기3 | 공지사항 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/notice/3"
+        },
+        {
+          "text": "← 이전 글 테스트 공지사항 글쓰기2 다음 글 → 테스트 공지사항 글쓰기4",
+          "url": "https://fes-artvalley.com/notice/3"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기2 | 공지사항 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/notice/2"
+        },
+        {
+          "text": "← 이전 글 테스트 공지사항 글쓰기 다음 글 → 테스트 공지사항 글쓰기3",
+          "url": "https://fes-artvalley.com/notice/2"
+        },
+        {
+          "text": "테스트 공지사항 글쓰기 | 공지사항 | 아트밸리 장흥자연휴양림",
+          "url": "https://fes-artvalley.com/notice/1"
+        },
+        {
+          "text": "다음 글 → 테스트 공지사항 글쓰기2",
+          "url": "https://fes-artvalley.com/notice/1"
+        },
+        {
+          "text": "[운영 시간",
+          "url": "https://fes-artvalley.com/spring"
+        },
+        {
+          "text": "요금 입력]",
+          "url": "https://fes-artvalley.com/spring"
+        },
+        {
+          "text": "03 숲속 놀이터",
+          "url": "https://fes-artvalley.com/spring"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://fes-artvalley.com/assets/images/hero-winter.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/hero-spring-20261125111346.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/hero-summer.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/hero-autumn.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/snow-slope.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "눈썰매장 슬로프를 내려오는 사람들",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/pool-tubes.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "튜브가 떠 있는 유수풀 물놀이장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/forest-kids.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "아이들이 낙엽을 모아 숲 체험을 하는 모습",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/spring.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/pool.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/forest-playground.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/sled-line.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "숲 사이로 길게 이어진 줄줄이 눈썰매 코스",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/snow-frost.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "눈꽃이 핀 산 아래 눈썰매장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/snow-slope-morning.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "개장 전 정돈된 눈꽃썰매장 슬로프",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/winter-video-poster.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://i.ytimg.com/vi/P3M9606ZdzQ/hqdefault.jpg",
+          "page": "https://fes-artvalley.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/sub-forest.jpg",
+          "page": "https://fes-artvalley.com/forest",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/four-seasons.jpg",
+          "page": "https://fes-artvalley.com/forest",
+          "alt": "아트밸리의 사계절 — 봄 벚꽃 숲길, 여름 물놀이장, 가을 단풍 숲 체험장, 겨울 눈썰매장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/sub-summer.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/assets/images/s-main.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "숲으로 둘러싸인 아트밸리 유수풀 물놀이장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/s-poster-20261125140543.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "유수풀 물놀이장 포스터",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/s-map-20261125140543.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "유수풀 물놀이장 전체 안내도",
+          "layout": true
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/s-adult-20261125144730.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "성인풀장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/s-kids-20261125144731.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "유아풀장",
+          "layout": false
+        },
+        {
+          "url": "https://fes-artvalley.com/gnuboard5/data/artvalley/s-slide-20261125144731.jpg",
+          "page": "https://fes-artvalley.com/summer",
+          "alt": "물썰매장",
+          "layout": false
+        }
+      ]
     }
   }
 }
