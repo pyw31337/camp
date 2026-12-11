@@ -33,4 +33,28 @@ const url = process.argv[2];
 if (url) {
   const { chromium } = await import(process.env.PW_MODULE || "playwright");
   const b = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-  const p = await b.newPage({ viewport: { width: 1366, heig
+  const p = await b.newPage({ viewport: { width: 1366, height: 900 } });
+  const orig = [];
+  // 원격 사진은 받지 않고(주소만 기록) 회색 PNG로 대신한다 — CI가 외부 호스트에 기대지 않게.
+  const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
+  await p.route(/gocamping\.or\.kr\/upload\//, (r) => { if (!/\/thumb\//.test(r.request().url())) orig.push(r.request().url()); return r.fulfill({ status: 200, contentType: "image/png", body: png }); });
+  await p.route(/\/media\//, async (r) => { const x = await r.fetch().catch(() => null); return x && x.ok() ? r.fulfill({ response: x }) : r.fulfill({ status: 200, contentType: "image/png", body: png }); });
+  const t0 = Date.now();
+  await p.goto(url, { waitUntil: "domcontentloaded" });
+  await p.waitForSelector(".rail .card", { timeout: 30000 });
+  const cardsMs = Date.now() - t0;
+  await p.waitForLoadState("networkidle").catch(() => {});
+  const nodes = await p.evaluate(() => document.getElementsByTagName("*").length);
+  console.log(`홈 카드 ${cardsMs}ms · DOM ${nodes} · 고캠핑 원본 사진 ${orig.length}장`);
+  if (nodes > BUDGET.nodes) fails.push(`홈 DOM ${nodes} > ${BUDGET.nodes}`);
+  if (cardsMs > BUDGET.cardsMs) fails.push(`홈 카드 표시 ${cardsMs}ms > ${BUDGET.cardsMs}ms`);
+  if (orig.length > BUDGET.origImgs) fails.push(`첫 화면에서 고캠핑 원본 사진 ${orig.length}장(썸네일 대신): ${orig.slice(0, 2).join(", ")}`);
+  // 메인은 테마 줄 6개만 먼저 보이고 나머지는 ‘테마 더 보기’로 펼친다(2026-10-31). 펼친 뒤 모든 줄이 채워지는지 본다.
+  await p.click("[data-rows-more]", { timeout: 5000 }).catch(() => {});
+  for (let y = 0; y < 40; y++) { await p.mouse.wheel(0, 1600); await p.waitForTimeout(120); }
+  const empty = await p.$$eval(".trow", (s) => s.filter((x) => !x.querySelector(".card")).map((x) => x.getAttribute("aria-label")));
+  if (empty.length) fails.push(`내려도 비어 있는 테마 줄: ${empty.join(", ")}`);
+  await b.close();
+}
+if (fails.length) { console.error("FAIL\n" + fails.join("\n")); process.exit(1); }
+console.log("OK perf budget");
