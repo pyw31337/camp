@@ -6470,7 +6470,7 @@ function themeView(themeKey) {
       </div>
     </div>
     <div class="theme-body">
-      ${isWp ? `<div class="theme-closed-alert">${ic("info")}<div><strong>여름 시즌 물놀이터 운영 종료 안내</strong></div></div>` : ""}
+      ${isWp ? `<div class="theme-closed-alert">${ic("info")}<div><strong>여름 시즌 물놀이터 운영 종료 안내</strong><p>전국 물놀이터·야영장 수영장 정보입니다. 현재는 하절기 운영이 종료된 상태입니다. 렛츠 캠핑에서 미리 시설 정보를 확인하시고 다음 시즌 피서 계획에 참고해 보세요!</p></div></div>` : ""}
       ${themeKey === "MY_TASTE" ? myTasteBoxHtml() : ""}
       <div class="theme-uq-bar${themeKey === "UNIQUE" ? "" : " sort-only"}">
         ${themeKey === "UNIQUE" ? `<div class="rail chips theme-uq" aria-label="이색 분류 (여러 개 선택)">
@@ -10515,40 +10515,25 @@ function bindDetail() {
   if (mapEl && currentCamp?.lat && currentCamp?.lng) {
     try {
       const pinHtml = `<div class="detail-map-pin"><span class="pin-icon">${ic("pin")}</span><span class="pin-name">${esc(nameOf(currentCamp).name)}</span></div>`;
-      // 카카오 지도 우선, 실패하면 OSM(아래 osmDetail). detailMap은 높이 조절 핸들이 부르는 invalidateSize()만 맞춘다.
+      // 카카오 지도만 사용한다(국내 지도). detailMap은 높이 조절 핸들이 부르는 invalidateSize()만 맞춘다.
       let detailMap = { invalidateSize() {} }, alive = true;
       cleanup.push(() => { alive = false; });
-      const osmDetail = () => {
-        if (!alive || !window.L) return;
-        mapEl.innerHTML = ""; mapEl.dataset.engine = "osm";
-        const lm = L.map("detail-map", {
-        zoomControl: true,
-        scrollWheelZoom: false,
-        attributionControl: true,
-        }).setView([currentCamp.lat, currentCamp.lng], 15);
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          maxZoom: 19,
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-        }).addTo(lm);
-        L.marker([currentCamp.lat, currentCamp.lng], {
-          icon: L.divIcon({ className: "detail-map-marker-wrap", html: pinHtml, iconSize: [0, 0], iconAnchor: [0, 0] }),
-        }).addTo(lm);
-        setTimeout(() => { lm.invalidateSize(); }, 200);
-        detailMap = lm;
-        cleanup.push(() => { try { lm.remove(); } catch {} });
+      const mapError = () => {
+        if (!alive) return;
+        mapEl.innerHTML = `<div class="empty">${ic("map")}<b>지도를 불러오지 못했어요</b><span>네트워크를 확인한 뒤 다시 시도해 주세요</span></div>`;
+        mapEl.dataset.engine = "error";
       };
-      loadKakao().then(async (kakao) => {
+      loadKakao().then((kakao) => {
         if (!alive) return;
         const pos = new kakao.maps.LatLng(currentCamp.lat, currentCamp.lng);
         const km = new kakao.maps.Map(mapEl, { center: pos, level: 4 });
         mapEl.dataset.engine = "kakao";
-        km.setZoomable(false); // 페이지 스크롤 중 휠로 확대되지 않게(OSM 때와 같음). 확대는 버튼으로.
+        km.setZoomable(false); // 페이지 스크롤 중 휠로 확대되지 않게. 확대는 버튼으로.
         km.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.TOPRIGHT);
         kOverlay(kakao, km, currentCamp.lat, currentCamp.lng, pinHtml);
         detailMap = { invalidateSize() { km.relayout(); km.setCenter(pos); } };
         setTimeout(() => detailMap.invalidateSize(), 200);
-        await kakaoTilesOk(kakao, km, mapEl);
-      }).catch(osmDetail);
+      }).catch(mapError);
 
       const handle = $("#detail-map-handle");
       if (handle) {
@@ -11133,18 +11118,17 @@ function bindMap() {
     MAP.onClick(() => { selected = null; $("[data-peek]").hidden = true; drawMap(); });
     drawMap();
   };
-  const osm = () => {
+  const mapError = () => {
     if (!alive) return;
-    MAP?.remove?.(); MAP = null; el.innerHTML = "";
-    if (!window.L) { el.innerHTML = `<div class="empty">${ic("map")}<b>지도를 불러오지 못했어요</b></div>`; return; }
-    start(leafletAdapter(el, opts));
+    MAP?.remove?.(); MAP = null;
+    el.innerHTML = `<div class="empty">${ic("map")}<b>지도를 불러오지 못했어요</b><span>네트워크를 확인한 뒤 다시 시도해 주세요</span></div>`;
+    el.dataset.engine = "error";
   };
-  loadKakao().then(async (kakao) => {
+  loadKakao().then((kakao) => {
     if (!alive) return;
     const a = kakaoAdapter(kakao, el, opts);
     start(a);
-    await kakaoTilesOk(kakao, a.map, el);
-  }).catch(osm);
+  }).catch(mapError);
   const v = $("#view");
   const onSubmit = (e) => {
     const f = e.target.closest("[data-msearch]"); if (!f) return; e.preventDefault(); S.q = f.q.value.trim();
@@ -11157,7 +11141,7 @@ function bindMap() {
     if (q) { const k = q.dataset.mquick; if (S.quick.has(k)) S.quick.delete(k); else { S.quick.add(k); if (MAP_LABEL_KEYS.includes(k)) S.mapLabel = k; } q.setAttribute("aria-pressed", String(S.quick.has(k))); mapListKey = ""; drawMap(); return; }
     if (e.target.closest("[data-peek-x]")) { selected = null; $("[data-peek]").hidden = true; drawMap(); return; }
     const it = e.target.closest(".map-list .mi, .map-peek .mi");
-    if (it && !e.target.closest("[data-save], a, .car-nav, button")) { const c = S.byId.get(it.dataset.mid); if (c) { MAP?.setView(c.lat, c.lng, Math.max(MAP.zoom(), 14)); selectPin(c); } }
+    if (it && !e.target.closest("[data-save], a, .car-nav, button")) { const c = S.byId.get(it.dataset.mid); if (c && MAP) { MAP.setView(c.lat, c.lng, Math.max(MAP.zoom(), 14)); selectPin(c); } }
   };
   const onKey = (e) => { if (e.key === "Enter" && e.target.matches?.(".mi")) onClick(e); };
   v.addEventListener("submit", onSubmit); v.addEventListener("click", onClick); v.addEventListener("keydown", onKey);
@@ -11360,16 +11344,13 @@ addEventListener("click", (e) => {
 }, true);
 // 주변시설 ‘로드뷰’: 카카오 지도 JS SDK(도메인 제한 키, 무료 한도)의 로드뷰를 팝업으로. 키·SDK가 없으면 카카오맵 로드뷰 링크를 연다.
 let kakaoSdk = null;
-// 지도 공통(소유자 2026-10-20): 카카오 지도 JS를 먼저 쓰고, 키 거부·한도 초과(429)·SDK 로드 실패·시간 초과면 Leaflet+OSM으로 자동 전환.
-// 시험용 주소 플래그: ?map=osm(카카오 끄기) · ?map=badkey(잘못된 키로 실패 경로 확인).
-const MAP_FLAG = new URLSearchParams(location.search).get("map") ?? "";
-let kakaoDead = MAP_FLAG === "osm";
+// 지도 공통: 카카오 지도 JS만 사용한다(국내 한정 콘텐츠는 국내 지도). SDK 로드 실패·시간 초과·키 없음이면
+// 호출한 곳에서 지도 영역에 안내를 보여 주고, 다른 지도 엔진으로 바꾸지 않는다.
 function loadKakao() {
-  let key = document.querySelector('meta[name="kakao-js-key"]')?.content;
-  if (MAP_FLAG === "badkey") key = "0000000000000000badkey0000000000";
-  if (!key || kakaoDead) return Promise.reject(new Error("no key"));
+  const key = document.querySelector('meta[name="kakao-js-key"]')?.content;
+  if (!key) return Promise.reject(new Error("no key"));
   return (kakaoSdk ??= new Promise((ok, no) => {
-    const fail = (why) => { clearTimeout(t); kakaoDead = true; console.warn("[map] 카카오 지도 실패 → OSM:", why); no(new Error(why)); };
+    const fail = (why) => { clearTimeout(t); console.warn("[map] 카카오 지도 실패:", why); no(new Error(why)); };
     const t = setTimeout(() => fail("timeout"), 8000);
     const sc = document.createElement("script");
     sc.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${encodeURIComponent(key)}&autoload=false&libraries=services`;
@@ -11377,22 +11358,6 @@ function loadKakao() {
     sc.onerror = () => fail("sdk load error");
     document.head.append(sc);
   }));
-}
-// 지도를 만든 뒤 바탕 타일이 막혔는지 확인한다(키 거부·429면 SDK는 떠도 타일 요청이 오류로 끝난다).
-// 2026-10-21 수정: 예전에는 10초 안에 ‘그려진 타일’을 못 보면(느린 망, 화면 밖·접힌 상세 지도, 타일을 img가 아닌 방식으로 그릴 때)
-// 실패로 보고 OSM으로 바꾼 뒤 kakaoDead를 켜 그 뒤 모든 지도가 OSM이 됐다. 이제는 타일 이미지가 실제로 오류로 끝나고
-// 하나도 그려지지 않았을 때만 OSM으로 바꾼다. 느리거나 아직 안 보이는 타일은 카카오를 그대로 둔다.
-function kakaoTilesOk(kakao, map, el, ms = 20000) {
-  return new Promise((ok, no) => {
-    let done = false;
-    const tiles = () => [...el.querySelectorAll("img")].filter((i) => /kakaocdn|daumcdn/.test(i.src) && /\/tile\/|map_/.test(i.src));
-    const state = () => { const im = tiles(); return { loaded: im.some((i) => i.complete && i.naturalWidth > 1), errored: im.filter((i) => i.complete && i.naturalWidth === 0).length, n: im.length }; };
-    const fin = (good, why) => { if (done) return; done = true; clearInterval(iv); clearTimeout(t); good ? ok() : (kakaoDead = true, console.warn("[map] 카카오 타일 실패 → OSM:", why), no(new Error(why))); };
-    const check = (final = false) => { const s = state(); if (s.loaded) return fin(true); if (s.n && s.errored >= Math.min(4, s.n) && s.errored === s.n) return fin(false, "tiles blocked"); if (final) fin(true); };
-    const iv = setInterval(check, 500);
-    const t = setTimeout(() => check(true), ms);
-    kakao.maps.event.addListener(map, "tilesloaded", () => setTimeout(check, 300));
-  });
 }
 // 마커 html(위치 기준점이 왼쪽 위)을 카카오 CustomOverlay로. center=true면 가운데 기준(묶음 원).
 function kOverlay(kakao, map, lat, lng, html, { center = false, z = 0, onClick } = {}) {
@@ -11405,29 +11370,9 @@ function kOverlay(kakao, map, lat, lng, html, { center = false, z = 0, onClick }
   ov.setMap(map);
   return ov;
 }
-// 카카오 레벨(1 가까움~14 멀리) ↔ Leaflet 줌(대략 19-레벨)
+// 카카오 레벨(1 가까움~14 멀리) ↔ 지도 줌(대략 19-레벨)
 const k2z = (lv) => 19 - lv, z2k = (z) => Math.max(1, Math.min(14, 19 - z));
 /** 지도 탭 어댑터: drawMap 등은 이 공통 함수만 쓴다. */
-function leafletAdapter(el, opts) {
-  const m = L.map(el, { zoomControl: false, attributionControl: true, minZoom: 6, maxZoom: 17 }).setView(opts.center, opts.zoom);
-  // 확대·축소 버튼은 아래 카드와 겹쳐 뺀다(소유자 2026-10-23). 모바일·태블릿은 두 손가락, PC는 마우스 휠로.
-  // 지도 바탕: OpenStreetMap 표준 타일(무료·출처 표시). 화면에서는 CSS로 채도를 낮춘다.
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(m);
-  const layer = L.layerGroup().addTo(m);
-  return {
-    kind: "osm",
-    bounds(pad = 0) { const b = pad ? m.getBounds().pad(pad) : m.getBounds(); return (lat, lng) => b.contains([lat, lng]); },
-    zoom: () => m.getZoom(),
-    point: (lat, lng) => m.latLngToLayerPoint([lat, lng]),
-    clear: () => layer.clearLayers(),
-    add(lat, lng, html, { center, size, z, onClick } = {}) { const mk = L.marker([lat, lng], { icon: L.divIcon({ className: "", html, iconSize: center ? [size, size] : null }), zIndexOffset: z ?? 0 }); if (onClick) mk.on("click", onClick); layer.addLayer(mk); },
-    setView: (lat, lng, z) => m.setView([lat, lng], z),
-    fit: (pts, { padding = 30, maxZoom } = {}) => m.fitBounds(pts, { padding: [padding, padding], ...(maxZoom ? { maxZoom } : {}) }),
-    onMove: (f) => m.on("moveend", f),
-    onClick: (f) => m.on("click", f),
-    remove: () => m.remove(),
-  };
-}
 function kakaoAdapter(kakao, el, opts) {
   const m = new kakao.maps.Map(el, { center: new kakao.maps.LatLng(...opts.center), level: z2k(opts.zoom) });
   m.setMinLevel?.(z2k(17)); m.setMaxLevel?.(z2k(6));
