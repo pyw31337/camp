@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:58:56.712Z",
+ "generated_at": "2026-12-11T15:44:00.940Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 338,
  "recoded": 220,
@@ -95,10 +95,10 @@
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
-   "url": "https://blog.naver.com/bradleyguy/224501139990",
-   "quote": "안내: 매너타임 22:00~07:00, 전 구역 금연, 반려동물 동반 불가 오시는 길: 내비게이션에서 대성리968을 검색하면 편리하며, 네이버 내비게이션 외에 T맵과 카카오내비도 이용할 수 있습니다.",
+   "url": "https://blog.naver.com/giovannistark/224512478211",
+   "quote": "매너타임은 밤 10시부터 다음 날 오전 7시까지이며, 캠핑장 전 구역은 금연이고 반려동물 동반은 불가하다고 안내되어...",
    "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   },
   {
    "cid": "8122",
