@@ -1603,11 +1603,6 @@ body.map-mode { overflow: hidden; height: 100dvh; }
 .pin.on { background: var(--ink); color: #fff; height: 36px; font-size: .9rem; padding: 0 14px; z-index: 2; box-shadow: 0 0 0 3px #fff, 0 6px 16px rgba(0, 0, 0, .3); }
 .pdot { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: var(--ink); border: 2px solid #fff; transform: translate(-50%, -50%); box-shadow: 0 1px 4px rgba(0, 0, 0, .3); }
 .cl { display: grid; place-items: center; width: var(--s); height: var(--s); border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: .82rem; box-shadow: 0 0 0 4px rgba(16, 20, 20, .16), 0 3px 10px rgba(0, 0, 0, .2); font-family: var(--font); }
-.leaflet-container { font-family: var(--font); background: #e9ece6; }
-.leaflet-tile-pane { filter: grayscale(.75) brightness(1.06) contrast(.92); }
-.leaflet-control-zoom a { border-radius: 999px !important; margin-bottom: 6px; border: 0 !important; box-shadow: var(--shadow-2); }
-.leaflet-touch .leaflet-bar { border: 0; }
-.leaflet-control-attribution { font-size: 10px; background: rgba(255, 255, 255, .7) !important; }
 /* ── 시트·말풍선·토스트·라이트박스 ───────────────── */
 .sheet { border: 0; padding: 0; border-radius: 22px; width: min(480px, calc(100vw - 32px)); background: var(--paper); color: var(--ink); box-shadow: var(--shadow-2); }
 .sheet::backdrop { background: rgba(16, 20, 20, .4); }
@@ -3802,9 +3797,8 @@ html, body, #view { min-height: 100%; }
   .cand-src::after, .mh-link::after, .heart::after, .car-nav::after, .icon-btn.ch-x::after, .chip::after, button.bdg::after, .brand::after {
 content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, var(--tap)); height: max(100%, var(--tap)); transform: translate(-50%, -50%);
 }
-.sort select, select.sort-select, .d-sec select, .btn, .icon-btn, [id^="mh-t-"], .leaflet-control-zoom a { min-height: var(--tap); }
-.icon-btn, .leaflet-control-zoom a { min-width: var(--tap); }
-.leaflet-control-zoom a { line-height: var(--tap) !important; }
+.sort select, select.sort-select, .d-sec select, .btn, .icon-btn, [id^="mh-t-"] { min-height: var(--tap); }
+.icon-btn { min-width: var(--tap); }
 span.sec-note.tip-host { position: relative; }
 span.sec-note.tip-host::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; height: max(100%, var(--tap)); transform: translate(-50%, -50%); }
 }
