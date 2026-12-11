@@ -1,7 +1,7 @@
-// 지도 엔진 회귀 테스트(소유자 2026-10-21: 지도 메뉴가 카카오 대신 OpenStreetMap으로 보임).
+// 지도 엔진 회귀 테스트: 카카오 지도만 사용한다(국내 한정 콘텐츠는 국내 지도, OSM 폴백 없음).
 // 카카오 SDK를 가짜로 바꿔(네트워크·키 없이) 지도 화면이 카카오를 고르는지 본다.
-//  ① SDK가 뜨고 타일이 그려지면 카카오  ② 타일이 늦게(12초) 와도 카카오 유지(예전엔 10초 뒤 OSM으로 바뀜)
-//  ③ 상세 지도 다음 지도 탭도 카카오  ④ SDK 로드 실패면 OSM  ⑤ 타일이 전부 오류면 OSM
+//  ① SDK가 뜨고 타일이 그려지면 카카오  ② 타일이 늦게(12초) 와도 카카오 유지
+//  ③ 상세 지도 다음 지도 탭도 카카오  ④ SDK 로드 실패면 지도 영역에 안내 표시  ⑤ 타일이 전부 오류여도 카카오 유지(폴백 없음)
 // 실행: node camping-atlas/scripts/map-engine-test.mjs [URL]
 const { chromium } = await import(process.env.PW_MODULE || "playwright");
 const base = (process.argv[2] || "http://127.0.0.1:8765/").replace(/#.*$/, "").replace(/\/?$/, "/");
@@ -25,7 +25,6 @@ async function run(name, { sdk = "ok", tileDelay = 0, tileFail = false, path = "
   await page.route((u) => u.origin + "/" === new URL(base).origin + "/" && /\/(index\.html)?$/.test(u.pathname), async (r) => { const res = await r.fetch(); const body = (await res.text()).replace(/<meta name="kakao-js-key" content="[^"]*">/, "").replace("</head>", '<meta name="kakao-js-key" content="test0000test0000test0000test0000"></head>'); return r.fulfill({ response: res, body }); });
   await page.route(/dapi\.kakao\.com\/v2\/maps\/sdk\.js/, (r) => (sdk === "ok" ? r.fulfill({ status: 200, contentType: "application/javascript", body: FAKE_SDK }) : r.abort()));
   await page.route(/mts\.kakaocdn\.net/, async (r) => { if (tileDelay) await new Promise((z) => setTimeout(z, tileDelay)); return tileFail ? r.fulfill({ status: 400, contentType: "image/png", body: "" }) : r.fulfill({ status: 200, contentType: "image/png", body: png }); });
-  await page.route(/tile\.openstreetmap\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: png }));
   if (via) { await page.goto(base + via); await page.waitForSelector("#detail-map", { timeout: 30000 }); await page.waitForTimeout(wait); }
   await page.goto(base + path); await page.waitForSelector("#map", { timeout: 30000 }); await page.waitForTimeout(wait);
   const engine = await page.evaluate(() => document.querySelector("#map")?.dataset.engine);
@@ -38,10 +37,10 @@ const cases = [
   ["SDK·타일 정상 → 카카오", { }, "kakao"],
   ["타일 12초 늦음 → 카카오 유지", { tileDelay: 12000, wait: 14000 }, "kakao"],
   ["상세 지도 다음 지도 탭 → 카카오", { via: `#/c/${anyId}` }, "kakao"],
-  ["SDK 로드 실패 → OSM", { sdk: "fail", wait: 3000 }, "osm"],
-  ["타일 전부 오류 → OSM", { tileFail: true, wait: 4000 }, "osm"],
+  ["SDK 로드 실패 → 안내 표시", { sdk: "fail", wait: 3000 }, "error"],
+  ["타일 전부 오류 → 카카오 유지", { tileFail: true, wait: 4000 }, "kakao"],
 ];
 for (const [name, o, want] of cases) { const got = await run(name, o); if (got !== want) fails.push(`${name}: ${got}`); else console.log(`  ✓ ${name}`); }
 await browser.close();
 if (fails.length) { console.error(`FAIL 지도 엔진 ${fails.length}건\n${fails.join("\n")}`); process.exit(1); }
-console.log("OK 지도 엔진 — 카카오 기본, 실제 오류에서만 OSM");
+console.log("OK 지도 엔진 — 카카오만 사용, SDK 실패 시 안내 표시");
