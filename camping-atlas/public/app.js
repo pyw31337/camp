@@ -5832,6 +5832,11 @@ function themeRow([k, label, test], list, first, used, idx = 0) {
   </section>`.replace('<section class="trow"', idx >= LAZY_FROM ? `<section class="trow" data-lazy-row="${(LAZY_ROWS.set(`r${idx}`, { items, k }), `r${idx}`)}"` : '<section class="trow"');
 }
 const themeName = (k) => (k === "ALL" ? "전체 테마" : k === "OPEN" ? "곧 오픈" : k === "MY_TASTE" ? "내 취향 추천" : k === "REVIEWS" ? "긍정 후기 추천" : THEMES.find((t) => t[0] === k)?.[1] ?? k);
+// 홈 ‘검색된 결과 N건’의 기준: 둘러보기 모드에서는 조건에 맞는 캠핑장+당일 나들이(공원 제외,
+// 사진 없는 곳 포함)를 세고, 검색·테마 모드에서는 사진이 있는 곳만 센다(공원 테마는 예외).
+const HOME_COUNT_INFO_HTML = `<b>이 숫자의 기준</b><span>검색 조건에 맞는 캠핑장과 당일 나들이를 함께 센 수예요. 공원은 빼고, 사진이 없는 곳도 포함해요.</span>`;
+const HOME_COUNT_PHOTO_INFO_HTML = `<b>이 숫자의 기준</b><span>검색 조건에 맞고 사진이 있는 곳만 센 수예요.</span>`;
+const HOME_COUNT_PARK_INFO_HTML = `<b>이 숫자의 기준</b><span>공원 테마라 사진이 없어도 공공 원장 카드를 함께 세요.</span>`;
 function renderResults({ reset = true } = {}) {
   const grid = $("[data-grid]");
   if (!grid) return;
@@ -5861,7 +5866,7 @@ function renderResults({ reset = true } = {}) {
   const rows = $("[data-rows]"), noph = $("[data-nophoto]");
   // 둘러보기(검색어·테마·사이트 타입 없음): 테마·사이트 타입마다 한 줄씩 가로로 넘기는 줄(소유자 요청). 고르면 격자.
   if (!S.q && !S.theme && !S.stype) {
-    const rc = $("[data-res-count]"); if (rc) rc.textContent = `검색된 결과 ${fmt(list.length)}건`;
+    const rc = $("[data-res-count]"); if (rc) rc.innerHTML = `검색된 결과 ${fmt(list.length)}건 ${tip(HOME_COUNT_INFO_HTML, "이 숫자의 기준")}`;
     const themeList = THEMES.filter(([k]) => k !== "POPULAR");
     const defs = [
       ...themeList.slice(0, 3),
@@ -5896,7 +5901,7 @@ function renderResults({ reset = true } = {}) {
   // 공원 테마는 사진이 없어도 공공 원장 카드로 읽힌다. 일반 목록은 사진 없는
   // 업장을 포스터처럼 진열하지 않는 기존 원칙을 유지한다.
   const renderable = parkTheme ? list : shown;
-  const rc = $("[data-res-count]"); if (rc) rc.textContent = `검색된 결과 ${fmt(renderable.length)}건`;
+  const rc = $("[data-res-count]"); if (rc) rc.innerHTML = `검색된 결과 ${fmt(renderable.length)}건 ${tip(parkTheme ? HOME_COUNT_PARK_INFO_HTML : HOME_COUNT_PHOTO_INFO_HTML, "이 숫자의 기준")}`;
   grid.innerHTML = renderable.length ? renderable.slice(0, S.shown).map((c, i) => isPublicPark(c) ? publicParkCard(c) : card(c, i)).join("") : bare.length ? "" : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><span>${emptyHint()}</span><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
   $("[data-more]").hidden = renderable.length <= S.shown;
   noph.innerHTML = !parkTheme && S.q && bare.length ? `<h4>사진 없는 곳 ${fmt(bare.length)}</h4><ul>${bare.slice(0, 30).map((c) => `<li><a href="${APP_BASE}place/${encodeURIComponent(c.id)}"><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></a>${heartBtn(c)}</li>`).join("")}</ul>` : "";
@@ -6111,7 +6116,9 @@ function paintCondSheet() {
     return Boolean(mn && (mn >= 70000 || (mx && mx >= 70000)));
   };
   const strict = S.strictDraft;
-  const pool = (skip) => base.filter((c) => condTest(c, k, skip, strict) && (skip === "fee" || feeOk(c, S.feeDraft)));
+  // ‘N곳 보기’와 칩 옆 숫자도 지도·홈에서 켠 빠른 칩(전기·장작·반려견 등)을 함께 반영한다.
+  // 예전에는 조건 시트 값만 세어 빠른 칩을 켜고 시트를 열면 전체 개수처럼 보였다(2026-12-11 사용성 검수).
+  const pool = (skip) => base.filter((c) => condTest(c, k, skip, strict) && [...S.quick].every((qk) => QUICK[qk].test(c)) && (skip === "fee" || feeOk(c, S.feeDraft)));
   const count = (skip, test) => pool(skip).reduce((n, c) => n + (test(c) ? 1 : 0), 0);
   // 선택지 숫자: 근거로 맞는 곳(법령 기준 포함) + 정보 없어 함께 보일 곳(+n, ‘확인된 곳만’이면 0)
   const tally = (key, val) => {
@@ -6278,6 +6285,9 @@ function emptyHint() {
   if (S.q) return `“${esc(S.q)}” 검색 결과가 없어요. 이름의 일부만 입력하거나 시·군 이름으로 찾아보세요.`;
   return "조건에 맞는 곳이 없어요. 추가한 조건을 하나씩 빼거나 지역을 넓혀 보세요.";
 }
+// 목록 ‘검색된 결과 N건’의 기준: 숙박 캠핑장만 센다. 당일 나들이는 이름으로 찾거나
+// ‘당일 캠크닉’ 조건을 고르면 함께 보인다.
+const LIST_COUNT_INFO_HTML = `<b>이 숫자의 기준</b><span>숙박 캠핑장만 센 수예요. 당일 나들이는 이름으로 찾거나 ‘당일 캠크닉’ 조건을 고르면 함께 보여요.</span>`;
 function renderList({ reset = true } = {}) {
   const box = $("[data-lrows]");
   if (!box) return;
@@ -6285,7 +6295,7 @@ function renderList({ reset = true } = {}) {
   if (reset) { S.listN = LIST_PAGE; box.innerHTML = ""; }
   const from = box.children.length, to = Math.min(S.listN, shown.length);
   box.insertAdjacentHTML("beforeend", shown.slice(from, to).map((x, i) => listRow(x, from + i)).join("") || (reset ? `<p class="empty">${emptyHint()}</p>` : ""));
-  const rc = $("[data-list-count]"); if (rc) rc.textContent = `검색된 결과 ${fmt(shown.length)}건`;
+  const rc = $("[data-list-count]"); if (rc) rc.innerHTML = `검색된 결과 ${fmt(shown.length)}건 ${tip(LIST_COUNT_INFO_HTML, "이 숫자의 기준")}`;
   if (S.q) logEvent(shown.length ? "search" : "search_zero", { q: S.q, once: `s:${S.q}:${shown.length ? 1 : 0}` });
   const cp = $("[data-cond-pills]"); if (cp) cp.innerHTML = condBadgeRow() + (curHash().startsWith("#/list") ? listMobilePills() : "");
   $$("[data-cond-label]").forEach((x) => (x.textContent = condSummary()));
@@ -11019,6 +11029,9 @@ function mapLabelValue(c, k) {
   return null;
 }
 const mapLabelKey = () => (MAP_LABEL_KEYS.includes(S.mapLabel) && S.quick.has(S.mapLabel) ? S.mapLabel : [...S.quick].reverse().find((k) => MAP_LABEL_KEYS.includes(k)) ?? null);
+// 지도 위쪽 개수(‘N곳 지도 안’)의 기준: 지금 지도 화면 안에 보이는 캠핑장 수.
+// 당일 나들이·공원은 빼고 좌표가 있는 곳만 세며, 빠른 칩을 켜면 가능한 곳만 남는다.
+const MAP_COUNT_INFO_HTML = `<b>이 숫자의 기준</b><span>지금 지도 화면 안에 보이는 캠핑장 수예요. 당일 나들이·공원은 빼고, 좌표가 있는 곳만 셉니다. 빠른 칩(전기·장작·반려견·주차)을 켜면 가능한 곳만 남습니다.</span>`;
 function pinLabel(c) {
   const k = mapLabelKey();
   if (k) return mapLabelValue(c, k) ?? [null, ""];
@@ -11033,9 +11046,12 @@ function mapPool() {
   const key = [S.q, S.quick, S.mapLabel, S.feeBand, S.find, S.has, S.stype, S.theme, S.cond].map(ser).concat([S.camps.length, DEAD.size]);
   const k = MAP_POOL;
   if (k && k.photos === S.photos && k.cards === S.cards && k.key.every((v, i) => v === key[i])) return k.rows;
-  // 지도에서 전기·장작·반려견·주차 칩은 ‘그 정보가 알려진 곳’만 남기고 마커에 값을 보인다(불가 포함). 나머지 칩은 목록과 같은 거르기.
+  // 지도 빠른 칩은 홈·목록과 같은 기준으로 거른다: 전기·장작·반려견·주차 칩은
+  // ‘가능한 곳만’ 남긴다(QUICK 판정). 예전에는 값이 알려진 곳(‘불가’ 포함)만 남겨
+  // 개수만 줄고 목록·마커에는 불가 카드가 그대로 보였다(2026-12-11 사용성 검수).
+  // 숙박 종류 칩(글램핑·카라반·방갈로·숙박동)은 마커에 값을 보이는 기준 그대로 둔다.
   const labelKeys = [...S.quick].filter((k) => MAP_LABEL_KEYS.includes(k)), quick = new Set([...S.quick].filter((k) => !MAP_LABEL_KEYS.includes(k)));
-  const rows = S.camps.filter((c) => c.lat && c.lng && matches(c, { useArea: false, quick }) && labelKeys.every((k) => mapLabelValue(c, k)) && condEval(c) && mapBrowseEligible(c))
+  const rows = S.camps.filter((c) => c.lat && c.lng && matches(c, { useArea: false, quick }) && labelKeys.every((k) => (MAP_STAY_KEYS[k] ? mapLabelValue(c, k) : QUICK[k].test(c))) && condEval(c) && mapBrowseEligible(c))
     .map((c) => ({ c, ph: hasPhoto(c), pl: photoLast(c), r: rich(c) }));
   MAP_POOL = { key, photos: S.photos, cards: S.cards, rows };
   return rows;
@@ -11050,7 +11066,7 @@ function drawMap() {
   const visRows = rowsIn.filter((x) => strict(x.c.lat, x.c.lng)).sort((a, b2) => a.pl - b2.pl || b2.r - a.r);
   const visible = visRows.map((x) => x.c);
   const headerCount = $("[data-map-header-count]");
-  if (headerCount) { headerCount.textContent = `${fmt(visible.length)}곳 지도 안`; headerCount.hidden = false; }
+  if (headerCount) { headerCount.innerHTML = `${fmt(visible.length)}곳 지도 안 ${tip(MAP_COUNT_INFO_HTML, "이 숫자의 기준")}`; headerCount.hidden = false; }
   MAP.clear();
   const cell = z >= 12 ? 0 : z >= 10 ? 60 : 90, buckets = new Map();
   for (const c of inView) {
