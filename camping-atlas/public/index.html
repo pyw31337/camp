@@ -205,23 +205,7 @@
     <div class="pop" id="pop" role="tooltip" hidden></div>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script>
-    /* 더보기 시트 토글 */
-    (function () {
-      var btn = document.getElementById('tabMore');
-      var sheet = document.getElementById('tabSheet');
-      if (!btn || !sheet) return;
-      function close() { sheet.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
-      btn.addEventListener('click', function () {
-        var open = sheet.hidden;
-        sheet.hidden = !open;
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      sheet.querySelectorAll('[data-sheet-close]').forEach(function (el) { el.addEventListener('click', close); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-    })();
-    </script>
-    <script type="module" src="./app.js?v=a4655ec997c1"></script>
+        <script type="module" src="./app.js?v=a4655ec997c1"></script>
     <script src="./taste.js" defer></script>
   </body>
 </html>
