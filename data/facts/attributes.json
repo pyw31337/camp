@@ -178,10 +178,10 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 4959,
+    "campgrounds": 4960,
     "by_grade": {
      "CONFIRMED": 6401,
-     "MENTION": 9044,
+     "MENTION": 9048,
      "OPERATOR": 1546
     }
    }
@@ -194,9 +194,9 @@
    "pref": "전기가 꼭 필요하나요?",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3863,
+    "campgrounds": 3864,
     "by_grade": {
-     "CONFIRMED": 3839,
+     "CONFIRMED": 3840,
      "VERIFIED": 24
     }
    }
@@ -276,9 +276,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 4249,
+    "campgrounds": 4250,
     "by_grade": {
-     "CONFIRMED": 4225,
+     "CONFIRMED": 4226,
      "VERIFIED": 24
     }
    }
@@ -290,9 +290,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 4249,
+    "campgrounds": 4250,
     "by_grade": {
-     "CONFIRMED": 4225,
+     "CONFIRMED": 4226,
      "VERIFIED": 24
     }
    }
@@ -573,7 +573,7 @@
     "campgrounds": 4130,
     "by_grade": {
      "OPERATOR": 901,
-     "MENTION": 5897,
+     "MENTION": 5899,
      "REFERENCE": 500,
      "CONFIRMED": 6
     }
@@ -1795,9 +1795,9 @@
    "review_label": "사장님 친절",
    "pref": "‘사장님 친절’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 351,
+    "campgrounds": 352,
     "by_grade": {
-     "MENTION": 351
+     "MENTION": 352
     }
    }
   },
@@ -2211,9 +2211,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1989,
+    "campgrounds": 1990,
     "by_grade": {
-     "MENTION": 1989
+     "MENTION": 1990
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-11T09:03:17.495Z"
+ "generated_at": "2026-12-11T10:12:32.787Z"
 }
