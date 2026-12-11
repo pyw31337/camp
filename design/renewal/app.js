@@ -1831,7 +1831,88 @@ const SAVE_LOG_QUEUE_KEY = "mc-save-log-pending";
 // 찜·비교는 이 기기 안에서만 바뀌고 찜 기록·공용 찜·한마디는 보내지 않는다(2026-10-21 테스트가 운영 기록에 67건을 남긴 사고 재발 방지).
 const NO_REMOTE_WRITE = navigator.webdriver === true || /[?&]nowrite=1\b/.test(location.search);
 const SAVE_LOG_QUEUE_MAX = 24;
-const saveSyncQueue = new Map();
+// ── 찜: 이 기기 + 로그인하면 렛츠 계정 좋아요 ────
+// 하트는 이 기기(mc-saved)에 바로 반영하고, 로그인 상태면 계정 좋아요(/me/likes)에도 같은 내용을 보낸다.
+// 공용 찜 테이블은 더 이상 읽지도 쓰지도 않는다 — 찜은 개인 데이터다.
+// 계정 좋아요는 하트 하나뿐이라 취향 학습(reactions)과 섞이지 않는다. 취향은 그대로 유지한다.
+let letsSdkPromise = null;
+function ensureLetsSdk() {
+  if (window.LetsAuth) return Promise.resolve(window.LetsAuth);
+  if (letsSdkPromise) return letsSdkPromise;
+  letsSdkPromise = new Promise((res) => {
+    const s = document.createElement("script");
+    s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3";
+    s.defer = true;
+    s.onload = () => res(window.LetsAuth || null);
+    s.onerror = () => res(null);
+    document.head.appendChild(s);
+    setTimeout(() => res(window.LetsAuth || null), 6000);
+  });
+  return letsSdkPromise;
+}
+function likeMeta(id) {
+  const c = S.byId.get(String(id));
+  return {
+    title: c ? c.name : "캠핑장",
+    subtitle: c ? `${c.sido || ""} ${c.sigungu || ""}`.trim() : "",
+    target_url: `${location.origin}${APP_BASE}#/place/${id}`,
+    image_url: (c && c.img) || "",
+  };
+}
+// 하트 토글 → 계정 좋아요 동기화. 로그인 안 했으면 이 기기만 쓴다.
+// setLike/setReaction은 로그인 안 했을 때 로그인 창을 띄우므로, 토큰이 있을 때만 부른다.
+// setReaction은 토글 방식이라 이미 같은 값이면 건드리지 않는다(taste.js syncServerLike와 같은 가드).
+function syncAccountLike(id) {
+  const A = window.LetsAuth;
+  if (!A || !A.token) return;
+  const on = isSaved(id);
+  A.setLike(id, on, likeMeta(id)).catch(() => {});
+  if (on ? A.value(id) !== 1 : A.value(id) === 1) A.setReaction(id, on ? 1 : 0, likeMeta(id)).catch(() => {});
+}
+// 계정 좋아요가 도착할 때까지 기다린다(SDK init은 likes/prefs 로딩을 기다리지 않는다).
+function waitAccountLikes(A, ms) {
+  if (A.likesLoaded()) return Promise.resolve(true);
+  return new Promise((res) => {
+    const t = setTimeout(() => { document.removeEventListener("lets:likes", done); res(false); }, ms);
+    const done = () => { clearTimeout(t); document.removeEventListener("lets:likes", done); res(true); };
+    document.addEventListener("lets:likes", done);
+  });
+}
+const LIKES_MIGRATED_KEY = "mc-likes-migrated-v1";
+let mergingLikes = false;
+async function mergeAccountLikes() {
+  if (mergingLikes) return false;
+  mergingLikes = true;
+  try {
+    const A = await ensureLetsSdk();
+    if (!A || !A.token) return false;
+    await A.init();
+    if (!await waitAccountLikes(A, 1500)) return false;
+    // ① 계정 좋아요 → 이 기기 찜 합치기(다른 기기에서 찜한 곳도 보인다)
+    const before = S.saved.join(",");
+    const liked = Object.keys(A.likes || {}).filter((k) => k.startsWith("camp:")).map((k) => k.slice(5)).filter((id) => S.byId.has(id));
+    S.saved = [...new Set([...S.saved, ...liked])];
+    // ② 한 번만: 예전에 취향(reactions)으로만 쌓인 찜을 좋아요로 옮긴다.
+    // prefs가 아직 안 왔으면 플래그를 세우지 않고 다음 부팅 때 다시 시도한다.
+    if (!store.get(LIKES_MIGRATED_KEY, 0) && A.prefsLoaded()) {
+      const prefLiked = Object.keys(A.prefs || {}).filter((k) => k.startsWith("camp:") && A.prefs[k]?.value === 1).map((k) => k.slice(5));
+      for (const id of prefLiked) await A.setLike(id, true, likeMeta(id)).catch(() => {});
+      store.set(LIKES_MIGRATED_KEY, 1);
+    }
+    store.set("mc-saved", S.saved);
+    syncCompareBadge();
+    paintSaveButtons();
+    return before !== S.saved.join(",") ? "changed" : true;
+  } catch { return false; }
+  finally { mergingLikes = false; }
+}
+// 로그인 직후 계정 좋아요가 도착하면 이 기기 찜에 합친다(새로고침 없이 하트가 보인다).
+document.addEventListener("lets:likes", () => { mergeAccountLikes().then((ok) => { if (ok === "changed" && curHash().startsWith("#/compare")) route(); }); });
+// 한마디(comment)는 기록만 남긴다 — 찜 상태와 무관하다. 실패하면 대기열에 남겨 다음 연결 때 보낸다.
+function logComment(id) {
+  const row = { action: "comment", campground_id: String(id), ...clientMeta() };
+  postSaveLog(row).catch(() => queueSaveLog(row));
+}
 function pendingSaveLogs() {
   const rows = store.get(SAVE_LOG_QUEUE_KEY, []);
   return Array.isArray(rows) ? rows.filter((x) => x && x.action && x.campground_id).slice(-SAVE_LOG_QUEUE_MAX) : [];
@@ -1864,11 +1945,8 @@ async function readSaveLog(limit = 200) {
 // 중간에 화면이 닫히면(아이폰 사파리) 다음 방문 때 이미 보낸 기록을 또 보냄 ③ 서버에는 닿았는데 응답만 못 받은 기록도 다시 보냄.
 // 해결: 한 번에 하나만 돌리고, 한 건 보낼 때마다 대기열에서 지우고, 보내기 전 공용 찜 상태와 이미 같으면 버린다.
 let flushingSaveLogs = null;
-async function savedOnServer(id) {
-  const r = await fetch(`${SB.url}/rest/v1/shared_save?select=campground_id&campground_id=eq.${encodeURIComponent(id)}`, { headers: { apikey: SB.key, Authorization: `Bearer ${SB.key}` } });
-  if (!r.ok) return null;
-  return (await r.json()).length > 0;
-}
+// 대기 중인 한마디 기록 다시 보내기. 한 건 보낼 때마다 대기열에서 지운다(예전 중복 전송 사고 방지).
+// 공용 찜 대조는 없어졌다 — 찜은 더 이상 Supabase에 쓰지 않는다.
 function flushPendingSaveLogs() {
   if (NO_REMOTE_WRITE) return Promise.resolve();
   return (flushingSaveLogs ??= (async () => {
@@ -1876,54 +1954,13 @@ function flushPendingSaveLogs() {
       if (!navigator.onLine || !await ensureSupabaseConfig()) return;
       for (const row of pendingSaveLogs()) {
         const drop = () => store.set(SAVE_LOG_QUEUE_KEY, pendingSaveLogs().filter((x) => !(x.campground_id === row.campground_id && x.action === row.action)));
-        try {
-          // 공용 찜 상태가 이미 이 기록의 결과와 같으면(찜 기록인데 이미 찜, 해제 기록인데 이미 해제) 한 번 더 보내지 않는다
-          const on = await savedOnServer(row.campground_id).catch(() => null);
-          if (on !== null && on === (row.action === "add") && row.action !== "comment") { drop(); continue; }
-          await postSaveLog(row);
-          drop();
-        } catch { /* 남겨 두고 다음 연결 때 */ }
+        try { await postSaveLog(row); drop(); } catch { /* 남겨 두고 다음 연결 때 */ }
       }
     } finally { flushingSaveLogs = null; }
   })());
 }
-// ── 찜: 낙관적 UI + 이 기기 보관(소유자 2026-10-23) ────
-// 누르면 하트·찜 목록이 바로 바뀌고(이 기기 mc-saved), 서버(공용 찜 — 모든 사용자가 같은 목록)에는 뒤에서 보낸다.
-// 서버에 아직 닿지 않은 동작은 mc-save-ops에 남겨 두었다가 다시 보낸다(첫 화면·연결 복구·탭 복귀).
-// 서버 목록을 읽을 때 이 대기 동작을 덧입혀, 서버 저장이 늦거나 실패해도 방금 한 찜이 사라져 보이지 않게 한다
-// (예전엔 서버 목록이 이 기기 찜을 덮어써 하트가 꺼져 보였고, 사용자가 다시 ‘찜하기’를 눌렀다). 비교(mc-pick)는 기기마다 따로.
-const SAVE_OPS_KEY = "mc-save-ops";
-const SAVE_OP_TTL = 14 * 864e5; // 2주 넘게 못 보낸 동작은 버린다(서버가 계속 거절하는 경우)
-function pendingSaveOps() {
-  const rows = store.get(SAVE_OPS_KEY, []);
-  return Array.isArray(rows) ? rows.filter((x) => x && x.id && (x.action === "add" || x.action === "remove") && Date.now() - (x.at || 0) < SAVE_OP_TTL) : [];
-}
-// 캠핑장마다 마지막 의도 하나만 남긴다(찜→해제를 빨리 누르면 ‘해제’만)
-function setSaveOp(id, action) { store.set(SAVE_OPS_KEY, [...pendingSaveOps().filter((x) => x.id !== id), { id, action, at: Date.now() }]); }
-function clearSaveOp(id, action) { store.set(SAVE_OPS_KEY, pendingSaveOps().filter((x) => !(x.id === id && x.action === action))); }
-function withPendingOps(list) {
-  let out = [...list];
-  for (const o of pendingSaveOps()) { out = out.filter((x) => x !== o.id); if (o.action === "add") out.unshift(o.id); }
-  return out;
-}
-function retryPendingSaveOps() { for (const o of pendingSaveOps()) if (!saveSyncQueue.has(o.id)) pushSave(o.action, o.id); }
 function paintSaveButtons() {
   $$(`[data-save]`).forEach((x) => { const on = isSaved(x.dataset.save); x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); x.setAttribute("aria-label", on ? "찜 해제" : "찜하기"); x.querySelector("use")?.setAttribute("href", `#i-${on ? "heart" : "heart-o"}`); });
-}
-async function loadSharedSaves() {
-  if (NO_REMOTE_WRITE) return false; // 테스트는 이 기기 찜만 쓴다(운영 공용 찜과 섞이지 않게)
-  if (!await ensureSupabaseConfig()) return false;
-  try {
-    const r = await fetch(`${SB.url}/rest/v1/shared_save?select=campground_id,created_at&order=created_at.desc`, { headers: { apikey: SB.key, Authorization: `Bearer ${SB.key}` } });
-    if (!r.ok) return false;
-    const list = await r.json();
-    const before = S.saved.join(",");
-    S.saved = withPendingOps(list.map((x) => String(x.campground_id))).filter((id) => S.byId.has(id));
-    store.set("mc-saved", S.saved);
-    syncCompare();
-    paintSaveButtons();
-    return before !== S.saved.join(",") ? "changed" : true;
-  } catch { return false; }
 }
 function clientMeta() {
   return {
@@ -1932,38 +1969,6 @@ function clientMeta() {
     screen: `${screen.width}x${screen.height}`,
     platform: navigator.platform || "",
   };
-}
-async function syncSave(action, id) {
-  if (NO_REMOTE_WRITE) return;
-  if (!await ensureSupabaseConfig()) return;
-  const headers = { apikey: SB.key, Authorization: `Bearer ${SB.key}`, "Content-Type": "application/json", Prefer: "return=minimal" };
-  const sharedUrl = action === "add"
-    ? `${SB.url}/rest/v1/shared_save`
-    : `${SB.url}/rest/v1/shared_save?campground_id=eq.${encodeURIComponent(id)}`;
-  const sharedInit = action === "add"
-    ? { method: "POST", headers, body: JSON.stringify({ campground_id: id }) }
-    : { method: "DELETE", headers };
-  const row = { action, campground_id: id, ...clientMeta() };
-  // 공용 찜을 먼저 바꾸고, 실제로 상태가 바뀐 때만 기록한다(이미 찜인데 또 ‘찜’, 이미 해제인데 또 ‘해제’는 기록하지 않음).
-  // 다른 기기에서 먼저 바꿨거나 화면이 오래 열려 있던 경우다. 공용 찜 요청이 실패하면(연결 끊김) 기록은 그대로 남긴다.
-  // 한마디(comment)는 기록만 남긴다 — 예전엔 같은 길을 타서 그 캠핑장의 공용 찜을 지워 버렸다.
-  if (action === "comment") { await postSaveLog(row).catch(() => queueSaveLog(row)); return; }
-  let unchanged = false;
-  const shared = await fetch(sharedUrl, action === "remove" ? { ...sharedInit, headers: { ...headers, Prefer: "return=representation" } } : sharedInit)
-    .then(async (r) => {
-      if (action === "add" && r.status === 409) { unchanged = true; return; }
-      if (!r.ok) throw new Error(`shared_save ${r.status}`);
-      if (action === "remove") unchanged = !(await r.json().catch(() => [1])).length;
-    }).then(() => ({ status: "fulfilled" }), (reason) => ({ status: "rejected", reason }));
-  // 공용 찜이 실패하면 기록도 미룬다 — 대기 동작(mc-save-ops)을 다시 보낼 때 찜과 기록을 함께 보낸다(따로 보내면 기록이 두 번 감).
-  if (shared.status === "rejected") { console.warn("공용 찜 동기화 실패 — 다음 연결 때 다시 보냅니다.", shared.reason); return; }
-  clearSaveOp(id, action); // 서버에 반영됨(이미 같은 상태였어도) → 대기 동작 지움
-  if (unchanged) return;
-  const [logged] = await Promise.allSettled([postSaveLog(row)]);
-  if (logged.status === "rejected") {
-    queueSaveLog(row);
-    console.warn("찜 운영 기록을 다음 연결 때 다시 보냅니다.", logged.reason);
-  }
 }
 const VIEW_LOG_SEEN = new Map();
 let pendingListDetailEntry = null;
@@ -2012,25 +2017,9 @@ async function postViewLog(id, source = "") {
     if (!r.ok) throw new Error(`view_log ${r.status}`);
   } catch (error) { console.warn("조회 기록 동기화에 실패했습니다.", error); }
 }
-function pushSave(action, id) {
-  if (action === "add" || action === "remove") setSaveOp(id, action); // 서버에 닿기 전까지 이 기기에 의도를 남긴다
-  // 같은 캠핑장을 빠르게 연속 탭해도 add/remove 순서가 뒤집히지 않게 직렬화한다.
-  const previous = saveSyncQueue.get(id) ?? Promise.resolve();
-  const job = previous.catch(() => {}).then(() => syncSave(action, id)).catch((error) => console.warn("찜 동기화 실패", error));
-  saveSyncQueue.set(id, job);
-  job.finally(() => { if (saveSyncQueue.get(id) === job) saveSyncQueue.delete(id); });
-  return job;
-}
-addEventListener("online", () => { retryPendingSaveOps(); flushPendingSaveLogs(); });
-// 오래 열어 둔 탭으로 돌아오면 공용 찜을 다시 읽어 하트를 서버 상태와 맞춘다(다른 기기에서 바꾼 찜을 모른 채 다시 누르는 일 방지). 1분에 한 번까지.
-let sharedSavesAt = Date.now();
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden || Date.now() - sharedSavesAt < 60e3) return;
-  sharedSavesAt = Date.now();
-  retryPendingSaveOps();
-  loadSharedSaves().then((ok) => { if (ok === "changed" && (curHash().startsWith("#/saved") || curHash().startsWith("#/compare"))) route(); });
-});
-// 찜 토글
+addEventListener("online", () => { flushPendingSaveLogs(); });
+// 찜 토글 — 이 기기(mc-saved)에 바로 반영하고, 로그인 상태면 계정 좋아요에도 보낸다.
+// 비교 후보(pick)는 찜과 독립이라 해제해도 그대로 둔다.
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-save]");
   if (!b) return;
@@ -2038,28 +2027,24 @@ document.addEventListener("click", (e) => {
   const id = String(b.dataset.save);
   const action = isSaved(id) ? "remove" : "add";
   if (action === "remove") {
-    const prevSaved = [...S.saved], prevPick = [...S.pick];
-    S.saved = S.saved.filter((x) => x !== id); S.pick = S.pick.filter((x) => x !== id);
-    toastUndo(`찜에서 뺐어요 · 찜 ${S.saved.length}곳`, () => { S.saved = prevSaved; S.pick = prevPick; saveCommit(id); pushSave("add", id); });
+    const prevSaved = [...S.saved];
+    S.saved = S.saved.filter((x) => x !== id);
+    toastUndo(`찜에서 뺐어요 · 찜 ${S.saved.length}곳`, () => { S.saved = prevSaved; saveCommit(id); syncAccountLike(id); });
   } else { S.saved.unshift(id); toast(`찜 ${S.saved.length}곳`); }
   saveCommit(id);
-  pushSave(action, id);
+  syncAccountLike(id);
 });
-// 찜 저장소(mc-saved·mc-pick) 반영 → 내비 숫자·같은 곳 하트 전부·비교 화면 다시 그림
+// 찜 저장소(mc-saved·mc-pick) 반영 → 비교 뱃지·같은 곳 하트 전부·비교 화면 다시 그림
 function saveCommit(id) {
   if (S.saved.includes(id)) logEvent("save", { id });
   store.set("mc-saved", S.saved); store.set("mc-pick", S.pick);
-  syncCompare();
+  syncCompareBadge();
   $$(`[data-save="${CSS.escape(id)}"]`).forEach((x) => { const on = isSaved(id); x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); x.setAttribute("aria-label", on ? "찜 해제" : "찜하기"); x.querySelector("use").setAttribute("href", `#i-${on ? "heart" : "heart-o"}`); });
-  if (curHash().startsWith("#/saved")) {
-    const hasOpen = Boolean(document.querySelector("[data-saved-card-spec].is-open, [data-saved-card-spec-panel]:not([hidden])"));
-    if (hasOpen) S.savedSpecOpen = true;
-  }
-  if (curHash().startsWith("#/compare") || curHash().startsWith("#/saved") || curHash().startsWith("#/saves-log")) route();
+  if (curHash().startsWith("#/compare")) route();
 }
-function syncCompare() {
-  // 역할 분리: ‘비교’ 숫자 = 지금 비교에 고른 곳 수(없으면 숨김), ‘찜’ 숫자 = 찜한 곳 수
-  $$("[data-saved-count]").forEach((x) => { x.textContent = S.saved.length; x.hidden = !S.saved.length; });
+// 비교 뱃지: 지금 비교에 고른 곳 수(없으면 숨김). 찜 숫자는 더 이상 표시하지 않는다(찜은 마이페이지에 있다).
+function syncCompareBadge() {
+  $$("[data-pick-count]").forEach((x) => { x.textContent = S.pick.length; x.hidden = !S.pick.length; });
 }
 
 function presetOn(i) { const v = PRESETS[i][1]; return Object.entries(v).every(([k, x]) => (Array.isArray(x) ? x.every((y) => S.cond[k].includes(y)) : S.cond[k] === x)); }
@@ -9155,7 +9140,7 @@ function bindCardCommentEvents() {
         const localRow = { id: `local-${Date.now()}`, campground_id: id, nickname, content, tag: "general", created_at: new Date().toISOString() };
         store.set("mc-my-comments", [...store.get("mc-my-comments", []), String(localRow.id)]);
         store.set("mc-cmt-nick", nickname);
-        pushSave("comment", id);
+        logComment(id);
         const cur = CMT_CACHE.get(id) || [];
         CMT_CACHE.set(id, [localRow, ...cur.filter((x) => x.id !== localRow.id)]);
         CMT_CLOSED_SET.delete(id);
@@ -9169,7 +9154,7 @@ function bindCardCommentEvents() {
       if (row?.id) {
         store.set("mc-my-comments", [...store.get("mc-my-comments", []), String(row.id)]);
         store.set("mc-cmt-nick", nickname);
-        pushSave("comment", id);
+        logComment(id);
         const cur = CMT_CACHE.get(id) || [];
         CMT_CACHE.set(id, [row, ...cur.filter((x) => x.id !== row.id)]);
         CMT_CLOSED_SET.delete(id);
@@ -9608,67 +9593,6 @@ function syncSavedCommentProfile(root, nickname) {
   store.set(SAVED_COMMENT_COLOR_KEY, color);
   $$('[data-saved-comment-form] input[name="nickname"], [data-cmt] input[name="nickname"]').forEach((input) => { if (input !== root) input.value = name; });
   $$('[data-saved-comment-avatar]').forEach((avatar) => { avatar.textContent = savedCommentInitial(name); avatar.style.setProperty("--comment-color", color); });
-}
-function initSavedComments() {
-  $$('[data-saved-comments]').forEach((root) => {
-    const toggle = $("[data-saved-comments-toggle]", root), panel = $("[data-saved-comments-panel]", root), form = $("[data-saved-comment-form]", root), input = form?.elements?.nickname;
-    if (!toggle || !panel || !form || root.dataset.bound) return;
-    root.dataset.bound = "1";
-    bindCommentVideo($('[data-saved-comments-list]', root));
-    toggle.addEventListener("click", () => {
-      const open = panel.hidden;
-      panel.hidden = !open;
-      toggle.setAttribute("aria-expanded", String(open));
-      root.classList.toggle("is-open", open);
-    });
-    $("[data-saved-comments-more]", root)?.addEventListener("click", () => {
-      root.dataset.savedCommentsExpanded = root.dataset.savedCommentsExpanded === "true" ? "false" : "true";
-      renderSavedCommentList(root, root._savedComments || []);
-    });
-    input?.addEventListener("input", () => syncSavedCommentProfile(input, input.value));
-    $("[data-saved-comment-cancel]", form)?.addEventListener("click", () => { panel.hidden = true; toggle.setAttribute("aria-expanded", "false"); root.classList.remove("is-open"); });
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const nickname = String(input?.value || "").trim(), content = String(form.elements.content?.value || "").trim(), btn = $("button[type=submit]", form);
-      if (!nickname || !content) return;
-      const media = commentImageState(form);
-      if (media.busy) { toast("사진을 준비하고 있어요"); return; }
-      syncSavedCommentProfile(input, nickname);
-      btn.disabled = true;
-      const local = { id: `local-${Date.now()}`, nickname, content, created_at: new Date().toISOString() };
-      let saved = false;
-      let mediaError = false;
-      try {
-        if (!NO_REMOTE_WRITE && await ensureSupabaseConfig()) {
-          const imageUrl = media.file ? await uploadCommentImage(media.file, root.dataset.savedCommentId) : "";
-          const payload = { campground_id: root.dataset.savedCommentId, nickname, content, tag: "saved", password_hash: crypto.randomUUID() };
-          if (imageUrl) { payload.image_url = imageUrl; payload.image_alt = "댓글 첨부 사진"; }
-          const r = await fetch(`${SB.url}/rest/v1/campground_comment`, { method: "POST", headers: { apikey: SB.key, Authorization: `Bearer ${SB.key}`, "Content-Type": "application/json", Prefer: "return=representation" }, body: JSON.stringify(payload) });
-          if (!r.ok && media.file) { mediaError = true; }
-          if (r.ok) {
-            const row = (await r.json())[0];
-            if (row?.id) { store.set("mc-my-comments", [...new Set([...store.get("mc-my-comments", []), String(row.id)])]); pushSave("comment", String(root.dataset.savedCommentId)); saved = true; fetch("https://ntfy.sh/camp-alert-pyw31337",{method:"POST"}); }
-          }
-        }
-      } catch { mediaError = Boolean(media.file); /* 이미지가 있으면 첨부를 잃지 않도록 로컬 텍스트 보관도 하지 않는다. */ }
-      if (mediaError) {
-        toast("사진을 업로드하지 못했어요. 잠시 후 다시 시도해 주세요");
-        btn.disabled = false;
-        return;
-      }
-      if (!saved) {
-        const current = store.get(savedCommentLocalKey(root.dataset.savedCommentId), []);
-        store.set(savedCommentLocalKey(root.dataset.savedCommentId), [local, ...current]);
-      }
-      form.elements.content.value = "";
-      if (saved) clearCommentImage(form);
-      await fetchSavedComments(root);
-      if (!saved) renderSavedCommentList(root, store.get(savedCommentLocalKey(root.dataset.savedCommentId), []));
-      toast(saved ? "댓글을 남겼어요" : "이 기기에 댓글을 저장했어요");
-      btn.disabled = false;
-    });
-  });
-  fetchSavedCardComments();
 }
 async function loadComments(id) {
   const box = $("[data-cmts]");
@@ -10364,6 +10288,8 @@ function bindDetail() {
   const back = $("[data-back]");
   back?.addEventListener("click", (e) => { if (history.length > 1 && S.cameFromApp) { e.preventDefault(); history.back(); } });
   const detailCamp = S.byId.get($(".detail").dataset.id);
+  // [선택] 상세 진입을 계정 '최근 본'에 남긴다 — 마이페이지 최근 본 탭이 채워진다. 로그인 안 했으면 아무 일도 안 한다.
+  if (detailCamp) ensureLetsSdk().then((A) => A?.recordView?.({ item: String(detailCamp.id), title: detailCamp.name, target_url: `${location.origin}${APP_BASE}#/place/${id}`, image_url: detailCamp.img || "" })).catch(() => {});
   $$(".gal-cell").forEach((b) => b.addEventListener("click", () => openLightbox(detailCamp, Number(b.dataset.gal))));
   // 모바일: 밀기는 사진 전환, 탭은 같은 순서에서 전체 화면 보기다.
   $$(".car-track").forEach((track) => {
@@ -10683,7 +10609,7 @@ function bindDetail() {
         const localRow = { id: `local-${Date.now()}`, campground_id: f.dataset.cmt, nickname: f.nickname.value.trim(), content: f.content.value.trim(), tag: "general", created_at: new Date().toISOString() };
         store.set("mc-my-comments", [...store.get("mc-my-comments", []), String(localRow.id)]);
         store.set("mc-cmt-nick", f.nickname.value.trim());
-        pushSave("comment", String(f.dataset.cmt));
+        logComment(String(f.dataset.cmt));
         f.content.value = "";
         clearCommentImage(f);
         toast("댓글을 남겼어요");
@@ -10699,7 +10625,7 @@ function bindDetail() {
         store.set("mc-cmt-nick", f.nickname.value.trim());
         fetch("https://ntfy.sh/camp-alert-pyw31337",{method:"POST"});
       }
-      pushSave("comment", String(f.dataset.cmt));
+      logComment(String(f.dataset.cmt));
       f.content.value = "";
       delete f.content.dataset.resized;
       f.content.style.height = "";
@@ -10859,7 +10785,7 @@ async function compareView() {
 }
 
 function bindCompare() {
-  syncCompare();
+  syncCompareBadge();
   $$("[data-cmp-mode]").forEach((btn) => btn.addEventListener("click", () => {
     cmpMode = btn.dataset.cmpMode;
     $$("[data-cmp-mode]").forEach((b) => {
@@ -10879,7 +10805,7 @@ function bindCompare() {
   $("[data-sample]")?.addEventListener("click", () => {
     S.saved = S.camps.filter((c) => facts(c).power && facts(c).fire && facts(c).park && photosOf(c).length).sort((a, b) => rich(b) - rich(a)).slice(0, 4).map((c) => String(c.id));
     S.pick = S.saved.slice(0, 3);
-    store.set("mc-saved", S.saved); store.set("mc-pick", S.pick); syncCompare(); route();
+    store.set("mc-saved", S.saved); store.set("mc-pick", S.pick); syncCompareBadge(); route();
   });
   $$("[data-pick]").forEach((b) => b.addEventListener("click", () => {
     const id = String(b.dataset.pick);
@@ -10896,21 +10822,6 @@ function bindCompare() {
 // t39 #42 최근 본 캠핑장(이 기기에만, 12곳) + 오프라인 보관(sw.js: 네트워크 먼저, 끊기면 마지막 사본).
 const RECENT_KEY = "mc-recent", RECENT_MAX = 12;
 function pushRecent(id) { const r = store.get(RECENT_KEY, []).filter((x) => x !== String(id)); r.unshift(String(id)); store.set(RECENT_KEY, r.slice(0, RECENT_MAX)); }
-function recentHtml() {
-  const list = store.get(RECENT_KEY, []).map((id) => S.byId.get(String(id))).filter(Boolean).slice(0, 8);
-  if (!list.length) return "";
-  return `<section class="recent-sec" data-recent><div class="sec-head"><div><span class="recent-kicker">기록</span><h2>최근 본 캠핑장</h2><p class="sec-sub">최근에 열어 본 곳을 간단히 모아봤어요.</p></div></div>
-    <div class="recent-grid">${list.map((c) => recentCard(c)).join("")}</div></section>`;
-}
-function recentCard(c) {
-  const photo = photosOf(c)[0];
-  const fee = feeLabel(c) || "요금 확인 중";
-  return `<article class="recent-card" data-id="${esc(c.id)}">
-    <a class="recent-card-hit" href="${APP_BASE}place/${encodeURIComponent(c.id)}" aria-label="${esc(nameOf(c).name)} 자세히"></a>
-    <div class="recent-card-photo">${photo ? imageTag(photo, "", { loading: "lazy", sizes: "96px" }) : `<span class="recent-card-empty">${ic("tent")}</span>`}</div>
-    <div class="recent-card-body"><h3>${esc(nameOf(c).name)}</h3><p>${ic("pin")}${esc(region(c))}</p><strong>${esc(fee)}</strong></div>
-  </article>`;
-}
 // 찜·최근 본 곳 상세를 미리 받아 둔다(서비스 워커가 사본을 남김). 한 번에 20곳까지, 데이터 절약 모드면 건너뜀.
 function warmOffline() {
   if (!navigator.serviceWorker?.controller || navigator.connection?.saveData) return;
@@ -10960,60 +10871,23 @@ function savedOpenNudge() {
     const soon = savedOpenings(S.saved.map((id) => S.byId.get(id)).filter(Boolean)).filter(([, o]) => Date.parse(o.at) - Date.now() < 3 * 864e5);
     if (!soon.length) return;
     store.set(key, 1);
-    toast(`찜한 ${nameOf(soon[0][0]).name}${soon.length > 1 ? ` 외 ${soon.length - 1}곳` : ""} 예약이 곧 열려요 — 찜 화면에서 캘린더에 넣으세요`);
+    toast(`찜한 ${nameOf(soon[0][0]).name}${soon.length > 1 ? ` 외 ${soon.length - 1}곳` : ""} 예약이 곧 열려요 — 예약 오픈 알림 화면에서 캘린더에 넣으세요`);
   } catch {}
 }
-async function savedView() {
-  await ensureFull([...S.saved, ...store.get(RECENT_KEY, [])]);
+// ── 화면: 예약 오픈 알림 ────
+// 옛 찜 페이지의 알림 부분만 따로 뺐다. 찜한 곳(계정 좋아요와 합친 S.saved)의 예약 오픈 일시를 보여주고,
+// 캘린더(.ics)로 넣어 두면 사이트를 열지 않아도 알림이 온다. [data-ics] 다운로드는 문서 단위 핸들러가 처리한다.
+async function alertsView() {
+  await ensureFull(S.saved);
   const saved = S.saved.map((id) => S.byId.get(id)).filter(Boolean);
-  if (!saved.length) {
-    return `<section class="saved-page">
-      <div class="sec-head big">
-        <div>
-          <h1>찜한 <em>캠핑장</em></h1>
-          <p class="sec-sub">관심 업체들이에요.</p>
-        </div>
-      </div>
-      <div class="empty" data-saved-empty>
-        ${ic("heart-o")}
-        <b>아직 찜한 캠핑장이 없어요</b>
-        <p>캠핑장 카드의 하트(${ic("heart-o", "inline")})를 눌러 찜해보세요.<br>찜한 캠핑장은 갯수 제한 없이 모아서 보고, 원하는 곳들을 골라 한눈에 스펙을 비교할 수 있어요.</p>
-        <a class="btn primary" href="${APP_BASE}list">캠핑장 찾기</a>
-      </div>
-      ${recentHtml()}
-    </section>`;
+  const list = openAlertsHtml(saved);
+  if (list) {
+    return `<section class="cmp-page"><div class="sec-head big"><div><h1>예약 오픈 <em>알림</em></h1><p class="sec-sub">찜한 캠핑장의 예약 오픈 일시를 캘린더에 넣어 알려드려요.</p></div></div>${list}</section>`;
   }
-
-  // 역할(DESIGN_SYSTEM.md ‘찜·비교 역할’): 찜 = 찜한 곳 모아보기·관리(하트로 빼기, 눌러서 상세).
-  // 비교할 곳 고르기·나란히 보기는 비교 화면만 한다 → 여기선 위쪽 ‘비교하기’ 하나만 둔다.
-  S.pick = S.pick.filter((id) => S.saved.includes(id));
-  return `<section class="saved-page">
-    <div class="sec-head big">
-      <div>
-        <h1>찜한 <em>캠핑장</em></h1>
-        <p class="sec-sub">관심 업체들이에요.</p>
-      </div>
-      <div class="saved-head-tools">
-        <a class="btn primary btn-sm saved-cmp-link" href="${APP_BASE}compare" data-saved-compare${saved.length < 2 ? ' data-disabled="true"' : ""}>
-          ${ic("compare")} <span class="lbl-full">비교하기</span><span class="lbl-short">비교</span>
-        </a>
-      </div>
-    </div>
-    ${openAlertsHtml(saved)}
-    <div class="cards-grid saved-grid">
-      ${saved.map((c, i) => card(c, i, { savedMemo: true, collapseSpec: true })).join("")}
-    </div>
-    ${recentHtml()}
-  </section>`;
+  return `<section class="cmp-page"><div class="sec-head big"><div><h1>예약 오픈 <em>알림</em></h1><p class="sec-sub">찜한 캠핑장의 예약 오픈 일시를 캘린더에 넣어 알려드려요.</p></div></div>
+    <div class="empty">${ic("calendar")}<b>예정된 예약 오픈이 없어요</b><p>찜한 캠핑장에 예약 오픈 일정이 생기면 여기에 보여드려요.</p><a class="btn primary" href="${APP_BASE}me.html">찜한 캠핑장 보기</a></div></section>`;
 }
-
-function bindSaved() {
-  initCarousels($("#view"));
-  initSavedComments();
-  $("[data-saved-compare]")?.addEventListener("click", (e) => {
-    if (S.saved.length < 2) { e.preventDefault(); toast("2곳 이상 찜하면 비교할 수 있어요"); }
-  });
-}
+function bindAlerts() { /* [data-ics]는 문서 단위 핸들러가 처리한다 */ }
 
 // ── 화면: 지도 ────
 let MAP = null, selected = null;
@@ -11203,7 +11077,7 @@ async function savesLogView() {
     const add = x.action === "add";
     return `<li><span class="slog-act ${add ? "add" : "rm"}">${add ? "찜" : "해제"}</span>${c ? `<a class="slog-name" href="${APP_BASE}place/${esc(c.id)}">${esc(name)}</a>` : `<span class="slog-name">${esc(name)}</span>`}<time class="slog-time" datetime="${esc(x.created_at)}">${esc(formatKoreanDate(x.created_at) || x.created_at)} ${esc(new Date(x.created_at).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Seoul" }))}</time><span class="slog-env">${esc(x.platform || "기기 정보 없음")} ${esc(x.screen || "")}</span></li>`;
   }).join("")}</ul>` : `<p class="muted">아직 기록이 없습니다.</p>`;
-  return `<section class="cmp-page"><div class="sec-head big"><h1>찜 <em>기록</em></h1></div><nav class="slog-links" aria-label="관련 화면"><a href="${APP_BASE}saved">찜 목록 보기</a><a href="${APP_BASE}admin/">운영 대시보드(/admin)</a></nav>${body}</section>`;
+  return `<section class="cmp-page"><div class="sec-head big"><h1>찜 <em>기록</em></h1></div><nav class="slog-links" aria-label="관련 화면"><a href="${APP_BASE}me.html">찜 목록 보기</a><a href="${APP_BASE}admin/">운영 대시보드(/admin)</a></nav>${body}</section>`;
 }
 
 // 모든 가로 스크롤 영역: 마우스로 끌어서 넘기기(터치는 원래 스와이프). .rail은 initDraggableRails가 따로 처리(영우 님 2026-10-21).
@@ -11277,14 +11151,14 @@ async function render() {
   while (cleanup.length) cleanup.pop()();
   TIPS.clear(); $("#pop").hidden = true;
   const h = curHash();
+  // 찜 목록은 마이페이지로 이사했다 — 옛 #/saved 딥링크·북마크는 마이페이지로 보낸다.
+  if (h.startsWith("#/saved")) { location.replace(`${APP_BASE}me.html`); return "saved"; }
   const v = $("#view");
-  const name = h.startsWith("#/place/") ? "detail" : h.startsWith("#/map") ? "map" : h.startsWith("#/saves-log") ? "saves-log" : h.startsWith("#/compare") ? "compare" : h.startsWith("#/saved") ? "saved" : h.startsWith("#/taste") ? "taste" : h.startsWith("#/themes") ? "themes" : h.startsWith("#/region/") ? "region" : h.startsWith("#/theme/") ? "theme" : h.startsWith("#/list") ? "list" : "home";
-  // 상단 내비·하단 탭바 활성 표시: 지역 페이지는 찾기(홈) 흐름이라 홈으로 묶고,
-  // 비교·취향은 모바일에서 ‘더보기’ 시트 안에 있어 더보기 버튼에도 표시한다
-  // (시트 안 링크에는 data-nav가 있어 데스크톱 내비는 이미 표시됨).
+  const name = h.startsWith("#/place/") ? "detail" : h.startsWith("#/map") ? "map" : h.startsWith("#/saves-log") ? "saves-log" : h.startsWith("#/compare") ? "compare" : h.startsWith("#/alerts") ? "alerts" : h.startsWith("#/taste") ? "taste" : h.startsWith("#/themes") ? "themes" : h.startsWith("#/region/") ? "region" : h.startsWith("#/theme/") ? "theme" : h.startsWith("#/list") ? "list" : "home";
+  // 상단 내비·하단 탭바 활성 표시: 지역 페이지는 찾기(홈) 흐름이라 홈으로 묶는다.
+  // 비교는 하단 탭바에 있고, 마이페이지는 별도 페이지(me.html)라 data-nav="me"가 없다.
   const navKey = name === "detail" || name === "list" || name === "region" ? "home" : name === "theme" ? "themes" : name;
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === navKey));
-  $("#tabMore")?.toggleAttribute("aria-current", name === "compare" || name === "taste");
   document.body.dataset.view = name;
   if (name === "home") { v.innerHTML = homeView(); bindHome(); }
   else if (name === "themes") { v.innerHTML = themesView(); }
@@ -11298,8 +11172,7 @@ async function render() {
   else if (name === "theme") { const tk = decodeURIComponent(h.slice(8).split("?")[0]); v.innerHTML = themeView(tk); bindTheme(tk); }
   else if (name === "detail") { v.innerHTML = `<div class="loading"></div>`; v.innerHTML = await detailView(decodeURIComponent(h.slice(8).split("?")[0])); bindDetail(); }
   else if (name === "saves-log") { v.innerHTML = `<div class="loading"></div>`; v.innerHTML = await savesLogView(); }
-  // 찜 목록은 이 기기 찜으로 바로 그리고, 서버(공용 찜)를 읽어 달라졌을 때만 다시 그린다(서버가 느려도 기다리지 않음).
-  else if (name === "saved") { v.innerHTML = await savedView(); bindSaved(); loadSharedSaves().then((ok) => { if (ok === "changed" && curHash().startsWith("#/saved")) route(); }); }
+  else if (name === "alerts") { v.innerHTML = await alertsView(); bindAlerts(); }
   else if (name === "compare") { v.innerHTML = await compareView(); bindCompare(); }
   // 내 취향 — 찜한 캠핑장으로 취향을 읽고 맞춤 추천 (taste.js 가 그림)
   else if (name === "taste") { v.innerHTML = window.CampTaste ? window.CampTaste.view() : `<div class="loading"></div>`; window.CampTaste?.bind(v); }
@@ -11309,7 +11182,7 @@ async function render() {
   return name;
 }
 async function route() {
-  syncCompare();
+  syncCompareBadge();
   const prev = lastRoute;
   if (prev === "home") S.homeScroll = scrollY;
   const name = await render();
@@ -11328,7 +11201,7 @@ async function route() {
 }
 addEventListener("popstate", route);
 // 앱 안 링크(같은 APP_BASE의 화면 경로)는 새로고침 없이 pushState로 연다. 새 탭·수정 키·다른 페이지(/log/ 등)는 브라우저에 맡긴다.
-const APP_ROUTE = /^(?:$|\?|list(?:[/?]|$)|map\/?$|themes\/?$|theme\/|region\/|compare\/?$|saved\/?$|saves-log\/?$|taste\/?$|place\/)/;
+const APP_ROUTE = /^(?:$|\?|list(?:[/?]|$)|map\/?$|themes\/?$|theme\/|region\/|compare\/?$|alerts\/?$|saves-log\/?$|taste\/?$|place\/)/;
 document.addEventListener("click", (e) => {
   if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest?.("a[href]");
@@ -11566,15 +11439,14 @@ function renderBootError() {
   initCommentsCache();
   bindCardCommentEvents();
   bindCommentImageEvents();
-  // /saved가 로컬 찜으로 먼저 그려졌다가 서버 찜으로 뒤늦게 바뀌는 경합을 막는다.
-  // 서버 목록을 먼저 확정하되 1.5초까지만 기다린다. 늦으면 이 기기 찜(+대기 동작)으로 먼저 그리고, 서버 목록이 오면 하트·찜 목록을 맞춘다.
-  S.saved = withPendingOps(S.saved);
-  const sharedLoad = loadSharedSaves();
-  await Promise.race([sharedLoad, new Promise((r) => setTimeout(r, 1500))]);
-  sharedLoad.then((ok) => { retryPendingSaveOps(); if (ok === "changed" && (curHash().startsWith("#/saved") || curHash().startsWith("#/compare"))) route(); });
+  // 이 기기 찜으로 먼저 그리고, 계정 좋아요는 1.5초까지만 기다려 합친다. 늦으면 이 기기 찜으로 먼저 그리고,
+  // 계정 좋아요가 오면 하트·비교 화면을 맞춘다.
+  const likesLoad = mergeAccountLikes();
+  await Promise.race([likesLoad, new Promise((r) => setTimeout(r, 1500))]);
+  likesLoad.then((ok) => { if (ok === "changed" && curHash().startsWith("#/compare")) route(); });
   flushPendingSaveLogs();
   // 이전 주소(#c=1554)도 새 상세 주소로 보정해 공유 링크를 깨지 않는다.
-  syncCompare(); updateHeaderGlass();
+  syncCompareBadge(); updateHeaderGlass();
   route();
   // 카드가 새로 렌더링될 때 댓글을 감지해 동기화한다.
   new MutationObserver((mutations) => {
