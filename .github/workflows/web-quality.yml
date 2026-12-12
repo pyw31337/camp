@@ -136,9 +136,9 @@ jobs:
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/qa-detail-test.mjs http://127.0.0.1:8765/
       - name: UX2 regression (hero input, 3-line cards, list 조건 sheet, detail jump bar, retired pages)
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/ux2-test.mjs http://127.0.0.1:8765/
-      - name: Saved vs compare roles (one compare entry on 찜)
+      - name: 마이페이지·비교 역할 (탭바·옛 찜 주소 이동·검색으로 넣기)
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/saved-roles-test.mjs http://127.0.0.1:8765/
-      - name: UI3 regression (no rank badges, muted counts, condition chips, no helper text, no sort, capsules, 6 card rows, theme icons)
+      - name: UI3 regression (no rank badges, muted counts, condition chips, no helper text, sort on home/list only, capsules, 6 card rows, theme icons)
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/ui3-test.mjs http://127.0.0.1:8765/
       - name: Path URLs, legacy redirects, share button and OG pages
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs node camping-atlas/scripts/routes-share-test.mjs http://127.0.0.1:8765/
@@ -150,7 +150,7 @@ jobs:
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/detail-fixes-test.mjs http://127.0.0.1:8765/
       - name: Tests never write to production Supabase
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/no-prod-write-test.mjs http://127.0.0.1:8765/
-      - name: Save optimistic UI (local-first, mocked server)
+      - name: 찜 개인 저장 (공용 찜 요청 없음, mocked server)
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/save-optimistic-test.mjs http://127.0.0.1:8765/
       # workflow_dispatch(데이터 봇 PR) 결과는 PR 검사 목록에 안 잡혀서, 같은 이름의 커밋 상태로도 남긴다(main 룰셋 필수 검사).
       - name: Report commit status for bot PRs
