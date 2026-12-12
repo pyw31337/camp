@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T08:24:22.798Z",
+ "generated_at": "2026-12-12T09:05:19.902Z",
  "campgrounds": 7827,
  "facts": 312365,
  "row": "{cid, attr, value, grade, src, url?, at?, quote?, text?, n?, period?, label?, num?, count?} — src=gocamping에서 url·at이 없으면 campgrounds.ndjson의 gc_url·gc_at",
@@ -29,8 +29,8 @@
   "safety.ndjson": 6033
  },
  "by_source": {
-  "gocamping": 118473,
-  "kakao_local": 3961,
+  "gocamping": 118474,
+  "kakao_local": 3960,
   "gocamping_intro": 795,
   "gocamping_detail": 7285,
   "blog_mention": 8781,
