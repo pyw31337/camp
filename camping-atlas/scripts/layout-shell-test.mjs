@@ -7,8 +7,8 @@ const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath
 const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
 const camps = await (await fetch(`${base}explore/data/campgrounds.json`)).json().catch(() => []);
 const id = String((Array.isArray(camps) ? camps : camps.camps ?? [])[0]?.id ?? "483");
-const ROUTES = ["", "list", "map", "themes", "theme/FOREST", "compare", "saved", "saves-log", `place/${id}`, "admin/"];
-const NO_HEAD = ["map", "themes", "compare", "saved"];
+const ROUTES = ["", "list", "map", "themes", "theme/FOREST", "compare", "alerts", "saves-log", `place/${id}`, "admin/"];
+const NO_HEAD = ["map", "themes", "compare", "alerts"];
 const fails = [];
 for (const w of [320, 390, 1366]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: 800 } });
@@ -47,10 +47,10 @@ for (const w of [320, 390, 1366]) {
     if (m.footers !== 1) fails.push(`${tag}: 푸터 ${m.footers}개`);
     if (m.sw > m.vw) fails.push(`${tag}: 가로 넘침 ${m.sw}>${m.vw}`);
     // 모바일 상세는 로고 머리 줄을 숨긴다(영우 님 2026-10-21, t39 #12) — 숨겨졌는지만 본다.
-    // 모바일 지도·테마·비교·찜도 머리 줄을 숨긴다(소유자 2026-10-23: 머리 줄은 ‘찾기’에서만, 메뉴는 하단 탭).
+    // 모바일 지도·테마·비교·알림도 머리 줄을 숨긴다(소유자 2026-10-23: 머리 줄은 ‘찾기’에서만, 메뉴는 하단 탭).
     const mDetail = w < 760 && (r.startsWith("place/") || NO_HEAD.includes(r));
     if (mDetail && m.head?.height) fails.push(`${tag}: 모바일 ${r}에 로고 머리 줄이 보임`);
-    // 모바일 지도·테마·비교·찜은 푸터도 숨긴다(소유자 2026-10-23)
+    // 모바일 지도·테마·비교·알림은 푸터도 숨긴다(소유자 2026-10-23)
     if (w < 760 && NO_HEAD.includes(r) && m.ftW) fails.push(`${tag}: 모바일 ${r}에 푸터가 보임`);
     if (!m.aligned && r !== "map" && !mDetail) fails.push(`${tag}: 본문 왼쪽 여백이 로고(${m.brand?.left}px)와 맞는 상자가 없음`);
     if (w < 760 && !r.startsWith("place/") && !m.tab) fails.push(`${tag}: 하단 탭 없음`);
