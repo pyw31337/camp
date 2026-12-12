@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T15:44:25.398Z",
+ "generated_at": "2026-12-12T04:21:44.808Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 254,
+ "count": 255,
  "items": [
   {
    "cid": "2179",
@@ -25,7 +25,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=354&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -123,7 +123,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -165,7 +165,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=2918&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -221,7 +221,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=545&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -270,7 +270,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=545&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -368,7 +368,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -676,7 +676,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=2878&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -725,7 +725,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=2918&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -823,7 +823,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=18431&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -907,7 +907,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14682&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -998,7 +998,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1841&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -1068,7 +1068,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1841&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -1264,7 +1264,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7373&res_dt=20261031",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -1313,7 +1313,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14347&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -3182,7 +3182,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=354&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -3203,7 +3203,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=10019&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -3245,7 +3245,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=17897&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -3301,7 +3301,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=20246&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -3861,7 +3861,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14347&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -4127,7 +4127,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=19348&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -4414,7 +4414,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=3328&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -4470,7 +4470,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1568&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -4512,7 +4512,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=20782&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -4575,7 +4575,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14863&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -4673,7 +4673,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7445&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -6794,7 +6794,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.816,
+    "confidence": 0.815,
     "sources": 2,
     "evidence": [
      {
@@ -6836,7 +6836,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.806,
+    "confidence": 0.805,
     "sources": 2,
     "evidence": [
      {
@@ -7011,7 +7011,7 @@
    },
    "rival": {
     "value": "SMALL_ONLY",
-    "confidence": 0.745,
+    "confidence": 0.744,
     "sources": 1,
     "evidence": [
      {
@@ -7634,7 +7634,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1609&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -7790,6 +7790,55 @@
       "url": "https://blog.naver.com/zooreads/224419010926",
       "at": "2026-09-21",
       "quote": "스마일캠핑장은 애견동반이 가능한 캠핑장이라 반려견과 함께 경주 쪽 캠핑장을 찾는 분들도 참고하시면 좋을 것 같습니다."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "8012",
+   "name": "화순 고인돌 오토캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.903,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/jisik-link1/224476432749",
+      "at": "2026-11-14",
+      "quote": "화로대 개별 사용, 반려동물 불가예요."
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.688,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://full-passion.tistory.com/108",
+      "at": "2025-04-23",
+      "quote": "_ 애견 동반 가능 (보호자 케어)"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=90c0ybSR88s",
+      "at": "2026-12-12T12:39:00+09:00",
+      "quote": "박 #겨울캠핑난방 #혼캠 #솔캠 #전남캠핑 #애견동반캠 #전남애견동반캠 #캠핑먹방 #화순캠핑장 #화순고인돌오토캠핑장 #camping #camp #캠핑 #캠핑asmr #캠핑브이로그 #캠핑화목난로추천 #캠핑요리"
      }
     ]
    }
@@ -9454,7 +9503,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=3820&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9489,7 +9538,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14862&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -9531,7 +9580,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=6449&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9566,7 +9615,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=6449&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9601,7 +9650,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=4084&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9636,7 +9685,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=15505&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9706,7 +9755,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=17846&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -9748,7 +9797,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=9320&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9783,7 +9832,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=19589&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
@@ -9867,7 +9916,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=5331&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -9986,7 +10035,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=17290&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10021,7 +10070,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=9176&res_dt=20261114",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10126,7 +10175,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=3856&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10161,7 +10210,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=5007&res_dt=20261128",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10196,7 +10245,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=3556&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10231,7 +10280,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=4920&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      }
     ]
@@ -10266,7 +10315,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=4920&res_dt=20261212",
-      "at": "2026-12-11",
+      "at": "2026-12-12",
       "quote": ""
      },
      {
