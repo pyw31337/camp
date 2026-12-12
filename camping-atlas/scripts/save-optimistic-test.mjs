@@ -31,12 +31,12 @@ await page.click(`.card[data-id="${id}"] [data-save]`);
 await page.waitForTimeout(800);
 if (!(await heartOf(id))) fails.push("1: 누른 직후 하트가 켜지지 않음");
 if (!((await ls("mc-saved")) || []).includes(id)) fails.push("1: 이 기기 찜(mc-saved)에 들어가지 않음");
+await page.evaluate((id) => localStorage.setItem("mc-pick", JSON.stringify([id])), id);
 await page.reload({ waitUntil: "domcontentloaded" });
 await page.waitForSelector(`.card[data-id="${id}"] [data-save]`, { timeout: 30000 });
 await page.waitForTimeout(2000);
 if (!(await heartOf(id))) fails.push("1: 새로고침 뒤 하트가 꺼짐");
 // 2) 비교 후보에 넣은 뒤 찜 해제해도 후보는 그대로, 되돌리면 찜 복구
-await page.evaluate((id) => localStorage.setItem("mc-pick", JSON.stringify([id])), id);
 await page.click(`.card[data-id="${id}"] [data-save]`);
 await page.waitForTimeout(600);
 if (await heartOf(id)) fails.push("2: 찜 해제 뒤에도 하트가 켜져 있음");
