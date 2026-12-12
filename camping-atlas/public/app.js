@@ -10733,19 +10733,40 @@ function openLightboxUrls(urls, start = 0, caption = "사진") {
 // 소유자 2026-10-31: 5곳 제한 → 20곳. 상세 자료(ensureFull)는 고른 곳만 받아 오므로 20곳이어도 부하가 크지 않다.
 const CMP_MAX = 20;
 let cmpMode = "table"; // "table" | "cards"
+// ── 비교 검색: 이름·지역·조건으로 아무 캠핑장이나 찾아 비교에 넣는다 ────
+// querySets/wordHit(홈·목록 검색과 같은 토큰화)를 재사용한다. 이미 고른 곳은 결과에서 뺀다.
+let cmpQuery = "";
+let cmpSearchTimer = null;
+function cmpSearchResults(q) {
+  const sets = querySets(q);
+  if (!sets.length) return [];
+  return S.camps.filter((c) => !S.pick.includes(String(c.id)) && sets.some((set) => set.every((w) => wordHit(c, w)))).slice(0, 8);
+}
+function cmpSearchHtml() {
+  const q = cmpQuery;
+  const hits = q.trim() ? cmpSearchResults(q) : [];
+  const list = q.trim() ? (hits.length ? `<ul class="cmp-search-list">${hits.map((c) => `<li><button type="button" class="cmp-search-hit" data-pick="${esc(c.id)}">${campThumb(c, { sizes: "36px" })}<span><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></span>${ic("plus")}<em>비교에 넣기</em></button></li>`).join("")}</ul>` : `<p class="cmp-search-empty">“${esc(q.trim())}”에 맞는 캠핑장이 없어요. 이름·지역을 다르게 입력해 보세요.</p>`) : "";
+  return `<div class="cmp-search"><label class="cmp-search-box">${ic("search")}<input type="search" data-cmp-search value="${esc(q)}" placeholder="캠핑장 이름·지역으로 검색" aria-label="비교할 캠핑장 검색" autocomplete="off">${q ? `<button type="button" class="cmp-search-clear" data-cmp-search-clear aria-label="검색어 지우기">${ic("close")}</button>` : ""}</label>${list}</div>`;
+}
+// 다시 그린 뒤 검색 입력값·결과·포커스를 되돌린다(route()가 화면 전체를 다시 그리기 때문이다).
+function restoreCmpSearch(focusBack) {
+  const input = $("[data-cmp-search]");
+  if (!input) return;
+  if (input.value !== cmpQuery) input.value = cmpQuery;
+  if (focusBack) { input.focus(); try { input.setSelectionRange(input.value.length, input.value.length); } catch {} }
+}
+
 
 async function compareView() {
-  const selected = S.pick.filter((id) => S.saved.includes(id));
-  await ensureFull(selected.length ? selected.slice(0, CMP_MAX) : S.saved.slice(0, 5));
-  const saved = S.saved.map((id) => S.byId.get(id)).filter(Boolean);
-  const demo = !saved.length;
+  const picked = S.pick.filter((id) => S.byId.has(id));
+  await ensureFull(picked.slice(0, CMP_MAX));
+  const demo = !picked.length;
   const demoCamps = demo
     ? S.camps.filter((c) => photosOf(c).length && facts(c).power && facts(c).fire).sort((a, b) => rich(b) - rich(a)).slice(0, 2)
     : [];
   if (demo) await ensureFull(demoCamps.map((c) => String(c.id)));
-  if (!demo) S.pick = selected.length ? selected.slice(0, CMP_MAX) : saved.slice(0, Math.min(saved.length, 5)).map((c) => String(c.id));
-  const camps = demo ? demoCamps : S.pick.map((id) => S.byId.get(id)).filter(Boolean);
-  const picker = demo ? `<div class="cmp-demo-note" data-cmp-empty>찜한 캠핑장이 없어 대표 정보가 있는 2곳을 예시로 보여드려요.<button type="button" class="btn ghost btn-sm" data-sample>대표 캠핑장으로 시작하기</button></div>` : `<div class="rail picks">${saved.map((c) => {
+  const camps = demo ? demoCamps : picked.map((id) => S.byId.get(id)).filter(Boolean);
+  const picker = demo ? `<div class="cmp-demo-note" data-cmp-empty>아직 고른 캠핑장이 없어 대표 정보가 있는 2곳을 예시로 보여드려요.<button type="button" class="btn ghost btn-sm" data-sample>대표 캠핑장으로 시작하기</button></div>` : `<div class="rail picks">${saved.map((c) => {
     const on = S.pick.includes(String(c.id));
     return `<span class="pick-wrap${on ? " on" : ""}"><button type="button" class="pick${on ? " on" : ""}" data-pick="${esc(c.id)}" aria-pressed="${on}" aria-label="${esc(nameOf(c).name)} ${on ? "비교에서 빼기" : "비교에 넣기"}">${campThumb(c, { sizes: "36px" })}<span>${esc(nameOf(c).name)}</span>${ic(on ? "check" : "plus")}</button>${heartBtn(c)}</span>`;
   }).join("")}</div>`;
@@ -10779,9 +10800,9 @@ async function compareView() {
 
   // 모바일 가로 테이블 점프 칩
   const jumpChips = camps.length > 2 ? `<div class="cmp-jump-rail rail" aria-label="캠핑장 열로 바로가기"><span class="cmp-jump-label">열 바로가기:</span>${camps.map((c, i) => `<button type="button" class="cmp-jump-chip" data-jump-col="${i}"><b>${i + 1}</b> ${esc(nameOf(c).name)}</button>`).join("")}</div>` : "";
-  const noticeLess2 = camps.length < 2 ? `<div class="cmp-guide-banner">${ic("compare")}<span>비교하려면 2곳 이상 선택해 주세요 (현재 <b>${camps.length}</b>곳 선택됨). 위 칩에서 추가할 캠핑장을 눌러주세요.</span></div>` : "";
+  const noticeLess2 = camps.length < 2 ? `<div class="cmp-guide-banner">${ic("compare")}<span>비교하려면 2곳 이상 선택해 주세요 (현재 <b>${camps.length}</b>곳 선택됨). 위 검색에서 추가할 캠핑장을 골라 주세요.</span></div>` : "";
 
-  return `<section class="cmp-page"><div class="sec-head big"><div><h1>찜한 캠핑장 <em>비교</em></h1><p class="sec-sub">찜 업체 최대 20곳을 비교할 수 있어요.</p></div></div><p class="cmp-count"${demo ? "" : " hidden"} data-cmp-count>${demo ? "예시 비교 2곳" : `찜 ${saved.length}곳 중 ${camps.length}곳 비교 중`}</p>${picker}${demo ? "" : noticeLess2}<div class="cmp-view-switcher" role="tablist" aria-label="비교 보기 방식"><button type="button" class="cmp-tab${cmpMode === "table" ? " active" : ""}" data-cmp-mode="table" role="tab" aria-selected="${cmpMode === "table"}">표로 비교</button><button type="button" class="cmp-tab${cmpMode === "cards" ? " active" : ""}" data-cmp-mode="cards" role="tab" aria-selected="${cmpMode === "cards"}">스펙 비교</button></div>${jumpChips}<div class="cmp-scroll${cmpMode === "table" ? " is-active" : ""}"><table class="cmp-table diff-on"><thead><tr><th class="corner" scope="col"></th>${head}</tr></thead><tbody><tr class="hotrow"><th scope="row">예약</th>${opens}</tr>${body}<tr class="acts"><th></th>${acts}</tr></tbody></table></div>${cardsViewHtml}</section>`;
+  return `<section class="cmp-page"><div class="sec-head big"><div><h1>캠핑장 <em>비교</em></h1><p class="sec-sub">원하는 캠핑장을 골라 최대 20곳까지 나란히 비교해요.</p></div></div><p class="cmp-count"${demo ? "" : " hidden"} data-cmp-count>${demo ? "예시 비교 2곳" : `${camps.length}곳 비교 중`}</p>${picker}${demo ? "" : noticeLess2}<div class="cmp-view-switcher" role="tablist" aria-label="비교 보기 방식"><button type="button" class="cmp-tab${cmpMode === "table" ? " active" : ""}" data-cmp-mode="table" role="tab" aria-selected="${cmpMode === "table"}">표로 비교</button><button type="button" class="cmp-tab${cmpMode === "cards" ? " active" : ""}" data-cmp-mode="cards" role="tab" aria-selected="${cmpMode === "cards"}">스펙 비교</button></div>${jumpChips}<div class="cmp-scroll${cmpMode === "table" ? " is-active" : ""}"><table class="cmp-table diff-on"><thead><tr><th class="corner" scope="col"></th>${head}</tr></thead><tbody><tr class="hotrow"><th scope="row">예약</th>${opens}</tr>${body}<tr class="acts"><th></th>${acts}</tr></tbody></table></div>${cardsViewHtml}</section>`;
 }
 
 function bindCompare() {
@@ -10802,10 +10823,10 @@ function bindCompare() {
     const th = $(`.cmp-table th[data-col-idx="${idx}"]`);
     th?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
   }));
+  // 예시로 시작하기: 비교 후보만 채운다 — 찜에는 넣지 않는다.
   $("[data-sample]")?.addEventListener("click", () => {
-    S.saved = S.camps.filter((c) => facts(c).power && facts(c).fire && facts(c).park && photosOf(c).length).sort((a, b) => rich(b) - rich(a)).slice(0, 4).map((c) => String(c.id));
-    S.pick = S.saved.slice(0, 3);
-    store.set("mc-saved", S.saved); store.set("mc-pick", S.pick); syncCompareBadge(); route();
+    S.pick = S.camps.filter((c) => facts(c).power && facts(c).fire && facts(c).park && photosOf(c).length).sort((a, b) => rich(b) - rich(a)).slice(0, 4).map((c) => String(c.id));
+    store.set("mc-pick", S.pick); syncCompareBadge(); route();
   });
   $$("[data-pick]").forEach((b) => b.addEventListener("click", () => {
     const id = String(b.dataset.pick);
@@ -10816,6 +10837,24 @@ function bindCompare() {
     }
     store.set("mc-pick", S.pick); route();
   }));
+  // 비교 검색: 입력하면 150ms 뒤 다시 그리고, 입력값·결과·포커스를 되돌린다. Enter는 첫 번째 결과를 바로 넣는다.
+  const cmpInput = $("[data-cmp-search]");
+  cmpInput?.addEventListener("input", () => {
+    cmpQuery = cmpInput.value;
+    clearTimeout(cmpSearchTimer);
+    cmpSearchTimer = setTimeout(() => route().then(() => restoreCmpSearch(true)), 150);
+  });
+  cmpInput?.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    e.preventDefault();
+    const first = cmpSearchResults(cmpQuery)[0];
+    if (!first) return;
+    if (S.pick.length >= CMP_MAX) { toast(`최대 ${CMP_MAX}곳까지 나란히 볼 수 있어요`); return; }
+    S.pick.push(String(first.id));
+    store.set("mc-pick", S.pick);
+    route().then(() => restoreCmpSearch(true));
+  });
+  $("[data-cmp-search-clear]")?.addEventListener("click", () => { cmpQuery = ""; route().then(() => restoreCmpSearch(true)); });
 }
 
 // ── 화면: 찜한 캠핑장 목록 (갯수 제한 없음) ────
