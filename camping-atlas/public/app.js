@@ -10760,6 +10760,7 @@ function restoreCmpSearch(focusBack) {
 async function compareView() {
   const picked = S.pick.filter((id) => S.byId.has(id));
   await ensureFull(picked.slice(0, CMP_MAX));
+  const saved = S.saved.map((id) => S.byId.get(id)).filter(Boolean);
   const demo = !picked.length;
   const demoCamps = demo
     ? S.camps.filter((c) => photosOf(c).length && facts(c).power && facts(c).fire).sort((a, b) => rich(b) - rich(a)).slice(0, 2)
@@ -10802,7 +10803,7 @@ async function compareView() {
   const jumpChips = camps.length > 2 ? `<div class="cmp-jump-rail rail" aria-label="캠핑장 열로 바로가기"><span class="cmp-jump-label">열 바로가기:</span>${camps.map((c, i) => `<button type="button" class="cmp-jump-chip" data-jump-col="${i}"><b>${i + 1}</b> ${esc(nameOf(c).name)}</button>`).join("")}</div>` : "";
   const noticeLess2 = camps.length < 2 ? `<div class="cmp-guide-banner">${ic("compare")}<span>비교하려면 2곳 이상 선택해 주세요 (현재 <b>${camps.length}</b>곳 선택됨). 위 검색에서 추가할 캠핑장을 골라 주세요.</span></div>` : "";
 
-  return `<section class="cmp-page"><div class="sec-head big"><div><h1>캠핑장 <em>비교</em></h1><p class="sec-sub">원하는 캠핑장을 골라 최대 20곳까지 나란히 비교해요.</p></div></div><p class="cmp-count"${demo ? "" : " hidden"} data-cmp-count>${demo ? "예시 비교 2곳" : `${camps.length}곳 비교 중`}</p>${picker}${demo ? "" : noticeLess2}<div class="cmp-view-switcher" role="tablist" aria-label="비교 보기 방식"><button type="button" class="cmp-tab${cmpMode === "table" ? " active" : ""}" data-cmp-mode="table" role="tab" aria-selected="${cmpMode === "table"}">표로 비교</button><button type="button" class="cmp-tab${cmpMode === "cards" ? " active" : ""}" data-cmp-mode="cards" role="tab" aria-selected="${cmpMode === "cards"}">스펙 비교</button></div>${jumpChips}<div class="cmp-scroll${cmpMode === "table" ? " is-active" : ""}"><table class="cmp-table diff-on"><thead><tr><th class="corner" scope="col"></th>${head}</tr></thead><tbody><tr class="hotrow"><th scope="row">예약</th>${opens}</tr>${body}<tr class="acts"><th></th>${acts}</tr></tbody></table></div>${cardsViewHtml}</section>`;
+  return `<section class="cmp-page"><div class="sec-head big"><div><h1>캠핑장 <em>비교</em></h1><p class="sec-sub">원하는 캠핑장을 골라 최대 20곳까지 나란히 비교해요.</p></div></div><p class="cmp-count"${demo ? "" : " hidden"} data-cmp-count>${demo ? "예시 비교 2곳" : `${camps.length}곳 비교 중`}</p>${cmpSearchHtml()}${picker}${demo ? "" : noticeLess2}<div class="cmp-view-switcher" role="tablist" aria-label="비교 보기 방식"><button type="button" class="cmp-tab${cmpMode === "table" ? " active" : ""}" data-cmp-mode="table" role="tab" aria-selected="${cmpMode === "table"}">표로 비교</button><button type="button" class="cmp-tab${cmpMode === "cards" ? " active" : ""}" data-cmp-mode="cards" role="tab" aria-selected="${cmpMode === "cards"}">스펙 비교</button></div>${jumpChips}<div class="cmp-scroll${cmpMode === "table" ? " is-active" : ""}"><table class="cmp-table diff-on"><thead><tr><th class="corner" scope="col"></th>${head}</tr></thead><tbody><tr class="hotrow"><th scope="row">예약</th>${opens}</tr>${body}<tr class="acts"><th></th>${acts}</tr></tbody></table></div>${cardsViewHtml}</section>`;
 }
 
 function bindCompare() {
