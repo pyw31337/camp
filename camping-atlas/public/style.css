@@ -3951,11 +3951,11 @@ span.sec-note.tip-host::after { content: ""; position: absolute; left: 50%; top:
 @media (max-width: 759px) {
 body[data-view="detail"] .top { display: none; }
 /* 상단 머리 줄(로고·‘N곳 지도 안’)은 ‘찾기’에서만(소유자 2026-10-23). 지도·테마·비교·찜은 하단 탭이 메뉴를 맡는다. */
-  body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="saved"]) { --head-h: 0px; }
-body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="saved"]) .top { display: none; }
-body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="saved"]) #view { padding-top: env(safe-area-inset-top); }
+  body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="alerts"]) { --head-h: 0px; }
+body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="alerts"]) .top { display: none; }
+body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="alerts"]) #view { padding-top: env(safe-area-inset-top); }
 /* 푸터도 ‘찾기’에서만(소유자 2026-10-23) */
-  body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="saved"]) .site-footer { display: none; }
+  body:is([data-view="map"], [data-view="themes"], [data-view="compare"], [data-view="alerts"]) .site-footer { display: none; }
 body[data-view="detail"] .d-bar { padding-top: calc(10px + env(safe-area-inset-top)); }
 }
 /* ‘캠핑장 운영자이신가요? 정보 바로잡기’ 아래 여백 확대(영우 님 2026-10-21, t39 #19) */
