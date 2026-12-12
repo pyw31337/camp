@@ -27,7 +27,7 @@ const noHash = async (where) => {
 const camps = await (await fetch(`${base}explore/data/campgrounds.json`)).json().catch(() => []);
 const id = String((Array.isArray(camps) ? camps : camps.camps ?? [])[0]?.id ?? "483");
 
-for (const r of ["", "map", "themes", "compare", "saved", "list?sido=강원", `place/${id}`]) {
+for (const r of ["", "map", "themes", "compare", "alerts", "list?sido=강원", `place/${id}`]) {
   await page.goto(base + r, { waitUntil: "domcontentloaded" }); await settle();
   if (pathOf().replace(/\/$/, "") !== r.replace(/\/$/, "")) fails.push(`/${r} 새로고침 → ${pathOf()}`);
   await noHash(`/${r}`);
@@ -39,6 +39,9 @@ for (const [from, to] of legacy) {
   await page.waitForTimeout(300);
   if (pathOf() !== to || new URL(page.url()).hash) fails.push(`옛 주소 ${from} → ${pathOf()}${new URL(page.url()).hash} (기대 ${to})`);
 }
+await page.goto(base + "saved", { waitUntil: "domcontentloaded" });
+await page.waitForURL(/me\.html/, { timeout: 15000 }).catch(() => {});
+if (!page.url().includes("me.html")) fails.push("옛 주소 saved → " + page.url());
 // 화면 안 이동은 pushState(새로 불러오지 않음), 뒤로 가기 동작
 await page.goto(base, { waitUntil: "domcontentloaded" }); await settle();
 await page.evaluate(() => { window.__stay = 1; });
