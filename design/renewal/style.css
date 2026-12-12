@@ -427,7 +427,7 @@ color: #fff;
 }
 .mode-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--lds-sp-3, 12px); max-width: 760px; min-width: 0; }
 .finder-form { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(180px, 1fr) auto; gap: var(--lds-sp-3, 12px); min-width: 0; }
-.finder-field select { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: var(--lds-fs-sm, 13px); font-weight: 800; appearance: none; cursor: pointer; }
+.finder-field select, .finder-field input { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: var(--lds-fs-sm, 13px); font-weight: 800; appearance: none; cursor: pointer; }
 .finder-field {
 min-width: 0;
 height: 60px;
@@ -458,7 +458,7 @@ line-height: 1.2;
 /* 사진이 없거나 깨지면 대체 글자가 카드 위에 겹쳐 보이지 않게 */
 img { color: transparent; }
 .finder-field b { overflow: hidden; font-size: var(--lds-fs-body, 15px); font-weight: 800; text-overflow: ellipsis; white-space: nowrap; color: #0f172a; }
- { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: #0f172a; font: inherit; font-size: var(--lds-input-fs, 16px); font-weight: 800; }
+.finder-field input { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: #0f172a; font: inherit; font-size: var(--lds-input-fs, 16px); font-weight: 800; }
 .finder-field input::placeholder { color: #1e293b; opacity: 0.85; font-weight: 700; }
 .finder-go {
 min-width: 96px;
@@ -486,7 +486,7 @@ transition: transform 0.15s, background 0.15s;
 [data-v="b"] .search { border-radius: var(--lds-r-sm, 6px); box-shadow: none; border: 1.5px solid var(--ink); }
 [data-v="c"] .search { box-shadow: none; border: 1.5px solid var(--ink); }
 .search-ic { position: absolute; left: 20px; width: 22px; height: 22px; color: var(--ink-3); }
- { flex: 1; min-width: 0; height: 100%; border: 0; background: none; font-size: var(--lds-input-fs, 16px); font-weight: 600; outline: none; }
+.search input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; font-size: var(--lds-input-fs, 16px); font-weight: 600; outline: none; }
 .search input::placeholder { color: var(--ink-3); font-weight: 500; }
 .search .btn { height: 48px; }
 .search.sm { height: 48px; padding-left: var(--lds-sp-12, 48px); box-shadow: var(--shadow); }
@@ -821,7 +821,7 @@ margin-top: var(--lds-sp-3, 12px); padding-top: var(--lds-sp-3, 12px); border-to
 display: flex; flex-direction: column; gap: var(--lds-sp-2, 8px);
 }
 .c-cmt-nick-row { display: flex; align-items: center; gap: var(--lds-sp-2, 8px); }
- {
+ .c-cmt-nick-input {
 flex: 1; height: 32px; padding: 0 var(--lds-sp-3, 12px); border: 1px solid var(--line);
 border-radius: var(--lds-r-full, 999px); background: var(--paper); font-size: var(--lds-input-fs, 16px);
 color: var(--ink); outline: none; box-sizing: border-box;
@@ -2611,7 +2611,7 @@ padding: 2px 1px var(--lds-sp-2, 8px);
 .cond-chips .chip i, .cond-near .chip i { font-style: normal; color: var(--ink-3); font-weight: 600; font-size: var(--lds-fs-caption, 12px); }
 .cond-chips .chip[aria-pressed="true"] i { color: inherit; opacity: .75; }
 .cond-chips .chip:disabled { opacity: .4; cursor: default; }
- { flex: 0 0 min(180px, 62vw); min-width: 0; height: 34px; padding: 0 var(--lds-sp-3, 12px); border: 1px solid var(--line); border-radius: var(--lds-r-full, 999px); background: var(--soft); color: var(--ink); font: inherit; font-size: var(--lds-input-fs, 16px); }
+.cond-near input { flex: 0 0 min(180px, 62vw); min-width: 0; height: 34px; padding: 0 var(--lds-sp-3, 12px); border: 1px solid var(--line); border-radius: var(--lds-r-full, 999px); background: var(--soft); color: var(--ink); font: inherit; font-size: var(--lds-input-fs, 16px); }
 .cond-hint { margin: 0; color: var(--ink-2); font-size: var(--lds-fs-sm, 13px); }
 .cond-foot { display: flex; gap: var(--lds-sp-2, 8px); padding-top: var(--lds-sp-1, 4px); border-top: 1px solid var(--line); padding-block: var(--lds-sp-3, 12px) 2px; }
 .cond-active { gap: var(--lds-sp-2, 8px); }
