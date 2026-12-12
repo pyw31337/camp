@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T09:15:01.283Z",
+  "generated_at": "2026-12-12T09:34:57.254Z",
   "registry_version": 1,
   "range": {
-    "from": "2026-12-11T00:00:00+09:00",
-    "to": "2027-04-09T23:59:00+09:00"
+    "from": "2026-12-12T00:00:00+09:00",
+    "to": "2027-04-10T23:59:00+09:00"
   },
   "events": [
     {
@@ -971,6 +971,28 @@
       "at": "2027-04-09T18:00:00+09:00",
       "date": "2027-04-09",
       "time_known": true,
+      "label": "국립자연휴양림 주말·공휴일 추첨 신청",
+      "stay": {
+        "month": "2027-05"
+      },
+      "note": null,
+      "source": {
+        "url": "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&ctgryCd=&hmpgId=FRIP&nowPage=1&srwrd=%EC%A3%BC%EC%A4%91&twbbsId=",
+        "title": "숲나들e 자주 묻는 질문 — 주말 추첨·미결제분 전환 절차(일자는 공지 재확인 필요)",
+        "checked_at": "2026-10-12",
+        "tier": "C"
+      },
+      "needs_verification": true
+    },
+    {
+      "id": "foresttrip-national-weekend-lottery:LOTTERY_RESULT:2027-04-10T00:00:00+09:00",
+      "rule_id": "foresttrip-national-weekend-lottery",
+      "provider_id": "foresttrip",
+      "campground_ids": [],
+      "type": "LOTTERY_RESULT",
+      "at": "2027-04-10T00:00:00+09:00",
+      "date": "2027-04-10",
+      "time_known": false,
       "label": "국립자연휴양림 주말·공휴일 추첨 신청",
       "stay": {
         "month": "2027-05"

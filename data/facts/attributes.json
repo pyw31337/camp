@@ -178,11 +178,11 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 4972,
+    "campgrounds": 4971,
     "by_grade": {
-     "CONFIRMED": 6290,
-     "MENTION": 8670,
-     "OPERATOR": 2526
+     "CONFIRMED": 6340,
+     "MENTION": 8863,
+     "OPERATOR": 2308
     }
    }
   },
@@ -194,9 +194,9 @@
    "pref": "전기가 꼭 필요하나요?",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3872,
+    "campgrounds": 3879,
     "by_grade": {
-     "CONFIRMED": 3848,
+     "CONFIRMED": 3855,
      "VERIFIED": 24
     }
    }
@@ -262,9 +262,9 @@
    "pref": "장작 불멍을 하고 싶나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 68,
+    "campgrounds": 66,
     "by_grade": {
-     "OPERATOR": 58,
+     "OPERATOR": 56,
      "CONFIRMED": 10
     }
    }
@@ -276,9 +276,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 4254,
+    "campgrounds": 4258,
     "by_grade": {
-     "CONFIRMED": 4230,
+     "CONFIRMED": 4234,
      "VERIFIED": 24
     }
    }
@@ -290,9 +290,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 4254,
+    "campgrounds": 4258,
     "by_grade": {
-     "CONFIRMED": 4230,
+     "CONFIRMED": 4234,
      "VERIFIED": 24
     }
    }
@@ -322,9 +322,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 1848,
+    "campgrounds": 1849,
     "by_grade": {
-     "CONFIRMED": 1848
+     "CONFIRMED": 1849
     }
    }
   },
@@ -434,11 +434,11 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4265,
+    "campgrounds": 4204,
     "by_grade": {
-     "CONFIRMED": 4062,
-     "MENTION": 2709,
-     "OPERATOR": 907,
+     "CONFIRMED": 4069,
+     "MENTION": 2646,
+     "OPERATOR": 862,
      "VERIFIED": 64
     }
    }
@@ -496,9 +496,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 592,
+    "campgrounds": 579,
     "by_grade": {
-     "MENTION": 447,
+     "MENTION": 434,
      "OPERATOR": 257,
      "CONFIRMED": 2
     }
@@ -511,10 +511,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 186,
+    "campgrounds": 191,
     "by_grade": {
      "OPERATOR": 71,
-     "MENTION": 127,
+     "MENTION": 132,
      "CONFIRMED": 2
     }
    }
@@ -526,9 +526,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 98,
+    "campgrounds": 97,
     "by_grade": {
-     "MENTION": 56,
+     "MENTION": 55,
      "OPERATOR": 43,
      "CONFIRMED": 1
     }
@@ -541,9 +541,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 125,
+    "campgrounds": 116,
     "by_grade": {
-     "MENTION": 133,
+     "MENTION": 121,
      "OPERATOR": 16,
      "CONFIRMED": 1
     }
@@ -570,11 +570,11 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4135,
+    "campgrounds": 3950,
     "by_grade": {
-     "MENTION": 5907,
-     "OPERATOR": 920,
-     "REFERENCE": 500,
+     "MENTION": 5595,
+     "OPERATOR": 921,
+     "REFERENCE": 499,
      "CONFIRMED": 5
     }
    }
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4088,
+    "campgrounds": 3896,
     "by_grade": {
-     "MENTION": 6000,
+     "MENTION": 5709,
      "OPERATOR": 875,
      "REFERENCE": 495,
      "CONFIRMED": 2
@@ -603,9 +603,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 326,
+    "campgrounds": 316,
     "by_grade": {
-     "MENTION": 315,
+     "MENTION": 304,
      "OPERATOR": 53,
      "CONFIRMED": 1
     }
@@ -618,9 +618,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 214,
+    "campgrounds": 204,
     "by_grade": {
-     "MENTION": 212,
+     "MENTION": 202,
      "OPERATOR": 37
     }
    }
@@ -632,9 +632,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3123,
+    "campgrounds": 3006,
     "by_grade": {
-     "MENTION": 4313,
+     "MENTION": 4151,
      "REFERENCE": 513,
      "OPERATOR": 171,
      "CONFIRMED": 7
@@ -648,10 +648,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 177,
+    "campgrounds": 173,
     "by_grade": {
      "OPERATOR": 33,
-     "MENTION": 148,
+     "MENTION": 144,
      "CONFIRMED": 1
     }
    }
@@ -663,11 +663,11 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1042,
+    "campgrounds": 1035,
     "by_grade": {
-     "OPERATOR": 926,
+     "OPERATOR": 922,
      "REFERENCE": 517,
-     "MENTION": 119
+     "MENTION": 110
     }
    }
   },
@@ -709,10 +709,10 @@
    "pref": "온수 샤워가 필요하나요?",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 2663,
+    "campgrounds": 2669,
     "by_grade": {
-     "CONFIRMED": 2639,
-     "OPERATOR": 171,
+     "CONFIRMED": 2645,
+     "OPERATOR": 162,
      "MENTION": 4,
      "VERIFIED": 24
     }
@@ -726,9 +726,9 @@
    "pref": "개별 화장실이 있는 곳을 원하나요?",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 665,
+    "campgrounds": 659,
     "by_grade": {
-     "CONFIRMED": 658,
+     "CONFIRMED": 652,
      "OPERATOR": 64,
      "VERIFIED": 2
     }
@@ -768,9 +768,9 @@
    "coverage": {
     "campgrounds": 1705,
     "by_grade": {
-     "CONFIRMED": 1981,
-     "MENTION": 813,
-     "OPERATOR": 898,
+     "CONFIRMED": 1991,
+     "MENTION": 805,
+     "OPERATOR": 894,
      "VERIFIED": 45
     }
    }
@@ -816,10 +816,10 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2785,
+    "campgrounds": 2791,
     "by_grade": {
-     "CONFIRMED": 4143,
-     "OPERATOR": 328,
+     "CONFIRMED": 4149,
+     "OPERATOR": 319,
      "VERIFIED": 4
     }
    }
@@ -833,10 +833,10 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2328,
+    "campgrounds": 2330,
     "by_grade": {
-     "CONFIRMED": 3529,
-     "OPERATOR": 100,
+     "CONFIRMED": 3531,
+     "OPERATOR": 99,
      "VERIFIED": 7
     }
    }
@@ -850,10 +850,10 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 915,
+    "campgrounds": 916,
     "by_grade": {
-     "CONFIRMED": 1394,
-     "OPERATOR": 60,
+     "CONFIRMED": 1395,
+     "OPERATOR": 57,
      "VERIFIED": 7
     }
    }
@@ -882,9 +882,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2070,
+    "campgrounds": 2081,
     "by_grade": {
-     "CONFIRMED": 2854,
+     "CONFIRMED": 2865,
      "VERIFIED": 19
     }
    }
@@ -1698,9 +1698,9 @@
    "review_label": "화장실·샤워장 깨끗",
    "pref": "‘화장실·샤워장 깨끗’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 442,
+    "campgrounds": 440,
     "by_grade": {
-     "MENTION": 442
+     "MENTION": 440
     }
    }
   },
@@ -1714,9 +1714,9 @@
    "review_label": "사이트 넓음",
    "pref": "‘사이트 넓음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2122,
+    "campgrounds": 2115,
     "by_grade": {
-     "MENTION": 2122
+     "MENTION": 2115
     }
    }
   },
@@ -1730,9 +1730,9 @@
    "review_label": "뷰·경치 좋음",
    "pref": "‘뷰·경치 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 942,
+    "campgrounds": 939,
     "by_grade": {
-     "MENTION": 942
+     "MENTION": 939
     }
    }
   },
@@ -1746,9 +1746,9 @@
    "review_label": "산책·둘레길 좋음",
    "pref": "‘산책·둘레길 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 544,
+    "campgrounds": 543,
     "by_grade": {
-     "MENTION": 544
+     "MENTION": 543
     }
    }
   },
@@ -1778,9 +1778,9 @@
    "review_label": "별 보기 좋음",
    "pref": "‘별 보기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 129,
+    "campgrounds": 128,
     "by_grade": {
-     "MENTION": 129
+     "MENTION": 128
     }
    }
   },
@@ -1794,9 +1794,9 @@
    "review_label": "사장님 친절",
    "pref": "‘사장님 친절’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 353,
+    "campgrounds": 352,
     "by_grade": {
-     "MENTION": 353
+     "MENTION": 352
     }
    }
   },
@@ -1810,9 +1810,9 @@
    "review_label": "아이들 놀기 좋음",
    "pref": "‘아이들 놀기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 849,
+    "campgrounds": 847,
     "by_grade": {
-     "MENTION": 849
+     "MENTION": 847
     }
    }
   },
@@ -1826,9 +1826,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2700,
+    "campgrounds": 2696,
     "by_grade": {
-     "MENTION": 2700
+     "MENTION": 2696
     }
    }
   },
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1310,
+    "campgrounds": 1306,
     "by_grade": {
-     "MENTION": 1310
+     "MENTION": 1306
     }
    }
   },
@@ -1874,9 +1874,9 @@
    "review_label": "관리 잘됨",
    "pref": "‘관리 잘됨’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 272,
+    "campgrounds": 271,
     "by_grade": {
-     "MENTION": 272
+     "MENTION": 271
     }
    }
   },
@@ -1890,9 +1890,9 @@
    "review_label": "주차 편함·옆 주차",
    "pref": "‘주차 편함·옆 주차’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 909,
+    "campgrounds": 908,
     "by_grade": {
-     "MENTION": 909
+     "MENTION": 908
     }
    }
   },
@@ -1922,9 +1922,9 @@
    "review_label": "매점·편의 완비",
    "pref": "‘매점·편의 완비’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 97,
+    "campgrounds": 96,
     "by_grade": {
-     "MENTION": 97
+     "MENTION": 96
     }
    }
   },
@@ -1970,9 +1970,9 @@
    "review_label": "소음·매너",
    "pref": "‘소음·매너’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 525,
+    "campgrounds": 520,
     "by_grade": {
-     "MENTION": 525
+     "MENTION": 520
     }
    }
   },
@@ -2130,9 +2130,9 @@
    "review_label": "가성비 좋음",
    "pref": "‘가성비 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 270,
+    "campgrounds": 267,
     "by_grade": {
-     "MENTION": 270
+     "MENTION": 267
     }
    }
   },
@@ -2146,9 +2146,9 @@
    "review_label": "시설 깔끔·쾌적",
    "pref": "‘시설 깔끔·쾌적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2558,
+    "campgrounds": 2551,
     "by_grade": {
-     "MENTION": 2558
+     "MENTION": 2551
     }
    }
   },
@@ -2210,9 +2210,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1990,
+    "campgrounds": 1987,
     "by_grade": {
-     "MENTION": 1990
+     "MENTION": 1987
     }
    }
   },
@@ -2242,9 +2242,9 @@
    "review_label": "예약 치열",
    "pref": "‘예약 치열’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 203,
+    "campgrounds": 201,
     "by_grade": {
-     "MENTION": 203
+     "MENTION": 201
     }
    }
   },
@@ -2256,9 +2256,9 @@
    "unit": "건",
    "filter": "min",
    "coverage": {
-    "campgrounds": 5298,
+    "campgrounds": 5299,
     "by_grade": {
-     "MENTION": 5298
+     "MENTION": 5299
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-12T10:30:38.553Z"
+ "generated_at": "2026-12-12T10:58:58.975Z"
 }
