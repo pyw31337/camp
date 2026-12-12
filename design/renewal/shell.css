@@ -3,12 +3,12 @@
    (예외: 첫 화면·테마 화면의 사진 위 투명 헤더 — style.css의 body[data-view="home"|"theme"] .top).
    회귀 테스트: camping-atlas/scripts/layout-shell-test.mjs (320·390·1366에서 헤더 높이·로고 위치·푸터 폭·본문 여백 비교). */
 :root {
-  --content: 1320px;                    /* 본문 최대 폭 */
-  --gut: clamp(16px, 3.2vw, 56px);      /* 본문 좌우 여백(헤더·푸터·본문 공통) */
+  --content: var(--lds-page-max, 1320px);                    /* 본문 최대 폭 */
+  --gut: var(--lds-gutter, clamp(16px, 4vw, 32px));      /* 본문 좌우 여백(헤더·푸터·본문 공통) */
   --head-h: 64px;                       /* 헤더 높이(모바일 56px) */
   --tabbar-h: 64px;                     /* 모바일 하단 탭 높이 */
-  --page-pad-bottom: clamp(48px, 5.5vw, 72px);
-  --sec-gap-inner: clamp(28px, 3.2vw, 40px);
+  --page-pad-bottom: var(--lds-sec-gap, clamp(40px, 6vw, 72px));
+  --sec-gap-inner: clamp(24px, 3.2vw, 40px);
 }
 [hidden] { display: none !important; }
 /* 쪽 뼈대: 헤더 → 본문(늘어남) → 푸터 */
@@ -26,16 +26,16 @@ body > main { flex: 1 0 auto; }
   display: flex; align-items: center; justify-content: space-between; gap: clamp(12px, 3vw, 40px); padding: env(safe-area-inset-top) var(--gut) 0;
   box-sizing: border-box;
 }
-.brand { display: inline-flex; align-items: center; gap: 8px; width: 109px; flex: 0 0 109px; font-weight: 900; font-size: 1.08rem; letter-spacing: -0.03em; white-space: nowrap; }
-.brand-mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--ink); color: var(--volt); }
+.brand { display: inline-flex; align-items: center; gap: var(--lds-sp-2, 8px); width: 109px; flex: 0 0 109px; font-weight: 800; font-size: var(--lds-fs-lg, 17px); letter-spacing: -0.03em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: var(--lds-r-md, 10px); background: var(--ink); color: var(--volt); }
 .brand-mark svg { width: 18px; height: 18px; fill: currentColor; }
-.map-header-count { display: none; color: var(--ink-2); font-size: max(12px, .78rem); font-weight: 800; white-space: nowrap; margin-left: auto; }
+.map-header-count { display: none; color: var(--ink-2); font-size: var(--lds-fs-caption, 12px); font-weight: 800; white-space: nowrap; margin-left: auto; }
 /* 지도 안 개수는 머리글 한 곳에만(소유자 2026-10-23: 지도 패널의 같은 표시는 지움) — 데스크톱에서도 보인다 */
 body.map-mode .map-header-count:not([hidden]) { display: inline-flex; align-items: center; }
-.top-nav { display: flex; gap: 4px; }
-.top-nav a { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.top-nav { display: flex; gap: var(--lds-sp-1, 4px); }
+.top-nav a { position: relative; display: inline-flex; align-items: center; gap: var(--lds-sp-2, 8px); height: 40px; padding: 0 var(--lds-sp-4, 16px); border-radius: var(--lds-r-full, 999px); font-weight: 700; color: var(--ink-2); white-space: nowrap; }
 .top-nav a[aria-current] { color: var(--accent, #00875a); background: var(--accent-tint, #e4f4ea); font-weight: 800; }
-.nav-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--flame); color: #fff; font-size: max(12px, .72rem); font-weight: 800; }
+.nav-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 var(--lds-sp-2, 8px); border-radius: var(--lds-r-full, 999px); background: var(--flame); color: #fff; font-size: var(--lds-fs-caption, 12px); font-weight: 800; }
 .tabbar { display: none; }
 
 /* ── 푸터: 모든 화면 같은 모양·같은 여백 ── */
@@ -45,16 +45,15 @@ body.map-mode .map-header-count:not([hidden]) { display: inline-flex; align-item
 }
 .site-footer-inner {
   width: 100%; max-width: var(--content); margin-left: auto; margin-right: auto; padding-left: var(--gut); padding-right: var(--gut);
-  display: flex; flex-direction: column; gap: 12px; box-sizing: border-box;
+  display: flex; flex-direction: column; gap: var(--lds-sp-3, 12px); box-sizing: border-box;
 }
-.site-footer-brand { display: flex; align-items: center; gap: 8px; font-size: 1.1rem; font-weight: 700; color: var(--ink); }
-.site-footer-brand .brand-mark { width: 24px; height: 24px; display: inline-grid; place-items: center; background: var(--volt); color: #101414; border-radius: 6px; }
+.site-footer-brand { display: flex; align-items: center; gap: var(--lds-sp-2, 8px); font-size: var(--lds-fs-lg, 17px); font-weight: 700; color: var(--ink); }
+.site-footer-brand .brand-mark { width: 24px; height: 24px; display: inline-grid; place-items: center; background: var(--volt); color: #101414; border-radius: var(--lds-r-sm, 6px); }
 .site-footer-brand .brand-mark svg { width: 15px; height: 15px; }
 .site-footer p { margin: 0; }
-.site-footer-desc { font-size: .9rem; color: var(--ink-2); }
-.site-footer-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; /* 줄바꿈 때 두 문장 사이를 좁게(t39 #20) */ font-size: .82rem; color: var(--ink-3); }
-.site-footer-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: .92rem; font-weight: 800; color: var(--accent, #00875a); }
-.site-footer-copy { font-size: .8rem; color: var(--ink-3); margin-top: 8px; }
+.site-footer-desc { font-size: var(--lds-fs-body, 15px); color: var(--ink-2); }
+.site-footer-meta { display: flex; flex-wrap: wrap; gap: var(--lds-sp-1, 4px) var(--lds-sp-4, 16px); /* 줄바꿈 때 두 문장 사이를 좁게(t39 #20) */ font-size: var(--lds-fs-sm, 13px); color: var(--ink-3); }
+.site-footer-copy { font-size: var(--lds-fs-sm, 13px); color: var(--ink-3); margin-top: var(--lds-sp-2, 8px); }
 /* 상세의 아래 고정 도크(예약·찜·공유)에 푸터 끝이 가리지 않게 */
 body[data-view="detail"] .site-footer { padding-bottom: calc(clamp(28px, 3.5vw, 40px) + 68px + env(safe-area-inset-bottom)); }
 
@@ -67,10 +66,10 @@ body[data-view="detail"] .site-footer { padding-bottom: calc(clamp(28px, 3.5vw, 
   .tabbar a, .tabbar button { position: relative; display: grid; justify-items: center; align-content: center; gap: 2px; font-size: var(--fs-min, .75rem); font-weight: 700; color: var(--ink-3); }
   .tabbar svg { width: 24px; height: 24px; fill: currentColor; }
   /* 현재 화면을 한눈에(소유자 2026-10-31): 위쪽 초록 막대 + 아이콘 뒤 연두 알약 + 굵은 초록 글자 */
-  .tabbar [aria-current] { color: var(--accent, #00875a); font-weight: 900; }
-  .tabbar [aria-current]::before { content: ""; position: absolute; top: 0; left: 50%; width: 32px; height: 3px; margin-left: -16px; border-radius: 0 0 3px 3px; background: var(--accent, #00875a); }
-  .tabbar [aria-current] svg { box-sizing: content-box; padding: 3px 14px; border-radius: 999px; background: var(--accent-tint, #e4f4ea); }
-  .tabbar .nav-count { position: absolute; top: 6px; left: calc(50% + 6px); min-width: 18px; height: 18px; font-size: max(12px, .66rem); }
+  .tabbar [aria-current] { color: var(--accent, #00875a); font-weight: 800; }
+  .tabbar [aria-current]::before { content: ""; position: absolute; top: 0; left: 50%; width: 32px; height: 3px; margin-left: -16px; border-radius: 0 0 var(--lds-r-sm, 6px) var(--lds-r-sm, 6px); background: var(--accent, #00875a); }
+  .tabbar [aria-current] svg { box-sizing: content-box; padding: 3px var(--lds-sp-4, 16px); border-radius: var(--lds-r-full, 999px); background: var(--accent-tint, #e4f4ea); }
+  .tabbar .nav-count { position: absolute; top: 6px; left: calc(50% + 6px); min-width: 18px; height: 18px; font-size: var(--lds-fs-caption, 12px); }
 }
 
 .tabbar button { appearance: none; border: 0; background: none; }
