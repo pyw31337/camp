@@ -5772,6 +5772,10 @@ function homeView() {
     <div class="list-tools res-tools">
       <span class="list-result" data-res-count>검색된 결과</span>
       <div class="list-tools-right">
+        <label class="list-sort" aria-label="정렬"><select data-sort>
+          <option value="rec">${S.sort === "rec" ? " selected" : ""}>추천순</option>
+          <option value="name">${S.sort === "name" ? " selected" : ""}>이름순</option>
+        </select></label>
         <div class="rail active-chips" data-active></div>
         <span class="cond-pills" data-cond-pills>${condBadgeRow()}</span>
         <button type="button" class="chip cond-open" data-open-cond>${ic("list")}조건${condActive() ? ` <i>${condActive()}</i>` : ""}</button>
@@ -6267,6 +6271,11 @@ function listView() {
       <div class="list-tools">
         <span class="list-result" data-list-count>검색된 결과</span>
         <div class="list-tools-right">
+          <label class="list-sort" aria-label="정렬"><select data-list-sort>
+            <option value="">${!S.listSort ? " selected" : ""}>추천순</option>
+            <option value="fee">${S.listSort === "fee" ? " selected" : ""}>저렴한순</option>
+            <option value="name">${S.listSort === "name" ? " selected" : ""}>이름순</option>
+          </select></label>
           <span class="cond-pills" data-cond-pills>${condBadgeRow()}${listMobilePills()}</span>
           <button type="button" class="chip cond-open" data-open-cond>${ic("list")}조건${condActive() ? ` <i>${condActive()}</i>` : ""}</button>
         </div>
@@ -11088,7 +11097,7 @@ function bindMap() {
   const onSubmit = (e) => {
     const f = e.target.closest("[data-msearch]"); if (!f) return; e.preventDefault(); S.q = f.q.value.trim();
     const hit = S.camps.filter((c) => c.lat && matches(c, { useArea: false }) && condEval(c) && mapBrowseEligible(c));
-    if (!MAP) return;
+    if (!MAP) { toast("지도를 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요"); return; }
     if (S.q && hit.length) MAP.fit(hit.map((c) => [c.lat, c.lng]), { padding: 40, maxZoom: 13 }); else drawMap();
   };
   const onClick = (e) => {
