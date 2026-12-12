@@ -1,7 +1,7 @@
 // UI 3차 회귀 테스트(소유자 2026-10-21). 실행: node camping-atlas/scripts/ui3-test.mjs [URL]
 // 1 실시간 인기 썸네일에 순위·순위 변동 배지 없음  2 칩·배지 오른쪽 숫자는 왼쪽 글자보다 작고 흐림
 // 3 조건 시트로 고른 조건은 ‘조건’ 버튼 왼쪽에 × 달린 칩(PC·모바일)  4 조건 시트 도움말 문구 없음
-// 5 정렬(추천순·요금 낮은 순·이름순) 없음  6 캡슐 버튼: 기본 투명+회색 테두리, 선택 검정+흰 글자
+// 5 정렬은 홈(추천순·이름순)·목록(추천순·저렴한순·이름순)만, 테마 없음(2026-12-12 C-2)  6 캡슐 버튼: 기본 투명+회색 테두리, 선택 검정+흰 글자
 // 7 카드 정보 6줄(규격·전기·화로·주차·주변·요금) 같은 높이, 320px ‘…’ 없음, 사진 배지와 중복 없음  8 테마 아이콘(소유자 제공 SVG)
 const { chromium } = await import(process.env.PW_MODULE || "playwright");
 const base = (process.argv[2] || "http://127.0.0.1:8765/").replace(/#.*$/, "").replace(/\/?$/, "/");
@@ -44,7 +44,7 @@ for (const [w, h] of [[320, 740], [390, 844], [1366, 900]]) {
   const tr = await page.evaluate(() => ({ n: document.querySelectorAll(".trending-rail .tr-card:not(.tr-skel)").length, rank: document.querySelectorAll(".trending-rail .tr-rank, .trending-rail .tr-tr").length }));
   if (tr.rank) fails.push(`${tag} 실시간 인기: 순위·변동 배지 ${tr.rank}개 남음`);
   if (!tr.n) console.warn(`${tag} 실시간 인기 카드 없음(데이터 없음) — 배지 검사만`);
-  if (await page.$("[data-sort], [data-list-sort], [data-theme-sort]")) fails.push(`${tag} 홈: 정렬 선택 남음`);
+  { const so = await page.$$eval("[data-sort] option", (os) => os.map((o) => o.value)).catch(() => []); if (so.join(",") !== "rec,name") fails.push(`${tag} 홈: 정렬 선택 ${so.join(",")} (rec,name이어야 함)`); if (await page.$("[data-list-sort], [data-theme-sort]")) fails.push(`${tag} 홈: 목록·테마 정렬이 섞임`); }
   await countCheck(page, ".c-rv-pill > i", "후기 알약", tag);
   // 카드 6줄
   const cards = await page.$$eval(".card[data-id]", (cs) => {
@@ -71,7 +71,7 @@ for (const [w, h] of [[320, 740], [390, 844], [1366, 900]]) {
   if (!cards.some((x) => x.vis)) fails.push(`${tag} 홈: 보이는 카드 없음`);
   // 목록 + 조건 칩
   await page.goto(`${base}list?sido=${encodeURIComponent("인천")}&w=600`); await page.waitForSelector(".lrow", { timeout: 30000 }); await page.waitForTimeout(800);
-  if (await page.$("[data-sort], [data-list-sort], [data-theme-sort]")) fails.push(`${tag} 목록: 정렬 선택 남음`);
+  { const so = await page.$$eval("[data-list-sort] option", (os) => os.map((o) => o.value)).catch(() => []); if (so.join(",") !== ",fee,name") fails.push(`${tag} 목록: 정렬 선택 ${so.join(",")} (,fee,name이어야 함)`); if (await page.$("[data-sort], [data-theme-sort]")) fails.push(`${tag} 목록: 홈·테마 정렬이 섞임`); }
   const pills = await page.evaluate(() => {
     const cond = [...document.querySelectorAll(".list-tools [data-open-cond]")].find((b) => b.getBoundingClientRect().width > 0);
     const cr = cond?.getBoundingClientRect();
@@ -110,4 +110,4 @@ for (const [w, h] of [[320, 740], [390, 844], [1366, 900]]) {
 }
 await browser.close();
 if (fails.length) { console.error(`FAIL UI3 ${fails.length}건\n${fails.join("\n")}`); process.exit(1); }
-console.log("OK UI3 — 인기 배지 없음·숫자 글자·조건 칩·도움말 없음·정렬 없음·캡슐·카드 6줄·테마 아이콘");
+console.log("OK UI3 — 인기 배지 없음·숫자 글자·조건 칩·도움말 없음·정렬(홈·목록만)·캡슐·카드 6줄·테마 아이콘");
