@@ -437,7 +437,7 @@
     "campgrounds": 4265,
     "by_grade": {
      "CONFIRMED": 4062,
-     "MENTION": 2708,
+     "MENTION": 2709,
      "OPERATOR": 907,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4201,
+    "campgrounds": 4202,
     "by_grade": {
-     "MENTION": 22727
+     "MENTION": 22732
     }
    }
   },
@@ -882,9 +882,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2069,
+    "campgrounds": 2070,
     "by_grade": {
-     "CONFIRMED": 2853,
+     "CONFIRMED": 2854,
      "VERIFIED": 19
     }
    }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-12T09:57:44.282Z"
+ "generated_at": "2026-12-12T10:30:38.553Z"
 }

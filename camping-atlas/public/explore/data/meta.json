@@ -680,7 +680,7 @@
   "stats": {
     "with_booking_url": 1423,
     "online_realtime": 1703,
-    "with_fee_text": 3964,
+    "with_fee_text": 3965,
     "with_nearby_toilet": 1292,
     "with_image": 2332,
     "with_intro": 1641,
@@ -714,9 +714,9 @@
     "with_no_tags": 2364,
     "with_notices": 225
   },
-  "updated_at": "2026-12-12T09:54:51.355Z",
+  "updated_at": "2026-12-12T10:28:14.312Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-12T09:54:52.276Z",
+    "generated_at": "2026-12-12T10:28:15.088Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 74,
@@ -729,9 +729,9 @@
     "sites_read": 1578
   },
   "spec_sheet": {
-    "generated_at": "2026-12-12T09:54:52.767Z",
+    "generated_at": "2026-12-12T10:28:15.490Z",
     "campgrounds_with_spec": 4700,
-    "roundup_reviews_skipped": 16666,
+    "roundup_reviews_skipped": 16671,
     "fields": {
       "CHECKIN_TIME": {
         "official": 913,
@@ -771,7 +771,7 @@
       },
       "PET_POLICY": {
         "official": 854,
-        "mention": 2221
+        "mention": 2222
       },
       "PARKING": {
         "official": 401,
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-12T09:55:28.665Z",
-    "campgrounds": 5722,
-    "with_pros": 5111,
+    "generated_at": "2026-12-12T10:28:44.516Z",
+    "campgrounds": 5723,
+    "with_pros": 5112,
     "with_cons": 1720,
-    "reviews": 127044,
+    "reviews": 127057,
     "sanity_dropped": 1754
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-12T09:55:35.188Z",
+    "generated_at": "2026-12-12T10:28:50.530Z",
     "campgrounds": 7819,
     "details": 7819
   },
   "profiles": {
-    "generated_at": "2026-12-12T09:55:44.093Z",
+    "generated_at": "2026-12-12T10:28:58.095Z",
     "total": 7827,
     "fields": {
       "TYPE": {
@@ -861,7 +861,7 @@
         "facts": 441
       },
       "PRICE": {
-        "any": 4168,
+        "any": 4169,
         "facts": 733
       },
       "EXTRA_FEE": {
@@ -913,7 +913,7 @@
         "facts": 5631
       },
       "REVIEW": {
-        "any": 5722,
+        "any": 5723,
         "facts": 0
       }
     },
@@ -949,18 +949,18 @@
       "14-18": 131
     },
     "price": {
-      "published": 4102,
+      "published": 4103,
       "operator": 733,
-      "mention": 3369
+      "mention": 3370
     }
   },
   "coverage": {
-    "measured_at": "2026-12-12T09:57:43.335Z",
+    "measured_at": "2026-12-12T10:30:37.768Z",
     "total": 7827,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4332,
+        "any": 4333,
         "confirmed": 795
       },
       "checkin": {
@@ -996,7 +996,7 @@
         "confirmed": 3469
       },
       "reviews": {
-        "any": 5916,
+        "any": 5917,
         "confirmed": 0
       },
       "rich5": {
