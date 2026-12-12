@@ -181,7 +181,7 @@
     "campgrounds": 4961,
     "by_grade": {
      "CONFIRMED": 6406,
-     "MENTION": 9046,
+     "MENTION": 9047,
      "OPERATOR": 1546
     }
    }
@@ -1642,9 +1642,9 @@
    "label": "전화",
    "type": "text",
    "coverage": {
-    "campgrounds": 5479,
+    "campgrounds": 5481,
     "by_grade": {
-     "CONFIRMED": 5489
+     "CONFIRMED": 5491
     }
    }
   },
@@ -1668,9 +1668,9 @@
    "type": "url",
    "note": "value=place_url, value_text=분류",
    "coverage": {
-    "campgrounds": 3177,
+    "campgrounds": 3183,
     "by_grade": {
-     "CONFIRMED": 3177
+     "CONFIRMED": 3183
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-12T04:21:20.330Z"
+ "generated_at": "2026-12-12T08:24:22.798Z"
 }
