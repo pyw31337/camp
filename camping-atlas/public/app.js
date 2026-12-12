@@ -10742,6 +10742,7 @@ function openLightboxUrls(urls, start = 0, caption = "사진") {
 // 소유자 2026-10-31: 5곳 제한 → 20곳. 상세 자료(ensureFull)는 고른 곳만 받아 오므로 20곳이어도 부하가 크지 않다.
 const CMP_MAX = 20;
 let cmpMode = "table"; // "table" | "cards"
+
 // ── 비교 검색: 이름·지역·조건으로 아무 캠핑장이나 찾아 비교에 넣는다 ────
 // querySets/wordHit(홈·목록 검색과 같은 토큰화)를 재사용한다. 이미 고른 곳은 결과에서 뺀다.
 let cmpQuery = "";
@@ -10764,7 +10765,6 @@ function restoreCmpSearch(focusBack) {
   if (input.value !== cmpQuery) input.value = cmpQuery;
   if (focusBack) { input.focus(); try { input.setSelectionRange(input.value.length, input.value.length); } catch {} }
 }
-
 
 async function compareView() {
   const picked = S.pick.filter((id) => S.byId.has(id));
