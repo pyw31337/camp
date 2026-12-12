@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T09:05:19.902Z",
+ "generated_at": "2026-12-12T09:57:44.282Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 338,
- "recoded": 220,
- "scoped": 975,
+ "dropped": 356,
+ "recoded": 221,
+ "scoped": 977,
  "items": [
   {
    "cid": "101335",
@@ -89,6 +89,56 @@
    "quote": "공주 마곡사 카라반(애견 동반 가능).",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "102242",
+   "attr": "PRICE_NIGHT",
+   "value": 30000,
+   "src": "operator_discovered",
+   "url": "http://amazingresort.co.kr/page/business.php?id=01",
+   "quote": "30,000원",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "102242",
+   "attr": "PRICE_NIGHT",
+   "value": 140000,
+   "src": "operator_discovered",
+   "url": "http://amazingresort.co.kr/page/business.php?id=03",
+   "quote": "이용요금 140,000원",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "102242",
+   "attr": "PRICE_NIGHT",
+   "value": 110000,
+   "src": "operator_discovered",
+   "url": "http://amazingresort.co.kr/page/business.php?id=03",
+   "quote": "이용요금 110,000원",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "102242",
+   "attr": "AMENITY_POOL",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://amazingresort.co.kr/page/intro.php?id=01",
+   "quote": "시원하게 물놀이를 즐길 수 있는 수영장과 아이들이 마음껏",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "102242",
+   "attr": "AMENITY_WIFI",
+   "value": true,
+   "src": "operator_discovered",
+   "url": "http://amazingresort.co.kr/page/business.php?id=01",
+   "quote": "와이파이",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "102392",
@@ -479,6 +529,16 @@
   {
    "cid": "7929",
    "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3002833&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "7929",
+   "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://blog.naver.com/self_blossom/224362453222",
@@ -491,8 +551,8 @@
    "attr": "PET_POLICY",
    "value": "ALLOWED",
    "to": "ZONE_ONLY",
-   "src": "gocamping_intro",
-   "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102243",
+   "src": "operator_homepage",
+   "url": "https://campingfriend.co.kr/listing-camp-detail/9341",
    "quote": "C D 사이트는 애견 동반가능 사이트로서 애견캠퍼도 이용할수 있는 캠핑장 입니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
@@ -1845,17 +1905,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "101340",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/n0raj0/224160800259",
-   "quote": "카라반 가능 (애견동반 가능) 매너타임: 22:00 ~…",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "101375",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1987,16 +2036,6 @@
    "quote": "석교리 야영장은 강원 양양군 강현면에 위치하고 있으며 데크 사이트가 총 33개로 구성되어 있고,",
    "action": "drop",
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "8003",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/lamiel07/223948946469",
-   "quote": "사이트 12개의 텐트 사이트와 15개의 프리 캠핑존 ▪︎ 애견동반 불가 ❌️ ▪︎ 매너타임 pm 11시 ~ 오전 7시 까지 ▪︎ A4사이트 - 1박 5만원",
-   "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   },
   {
    "cid": "101910",
@@ -3022,6 +3061,17 @@
    "attr": "PET_POLICY",
    "value": "ALLOWED",
    "to": "ZONE_ONLY",
+   "src": "operator_homepage",
+   "url": "https://ban-life.com/accommodation/13614",
+   "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100991",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
    "src": "review_search",
    "url": "https://triple.guide/hotels/b0004559-8264-469b-bacb-54b2fc6757f2?checkIn=2025-11-08&checkOut=2025-11-09&numberOfAdults=2&agesOfChildren&skipInitialCache=true&_triple_no_navbar=true",
    "quote": "무료취소 8 17평 독채(애견동반가능) 56.2 m² 최대 8인 금연 무료취소...",
@@ -3250,6 +3300,17 @@
    "src": "review_search",
    "url": "https://mom-mom.net/travel/properties/678fc564130b90bf861e79b1?checkin=2026-07-15&checkout=2026-07-16",
    "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101577",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_homepage",
+   "url": "https://campingfriend.co.kr/listing-camp-detail/1858",
+   "quote": "“ 애견동 일반동 공간분리해두어서 반려동물 입장 가능합니다 애견동8동 일반동8동 ”",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -3969,6 +4030,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "100438",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://ojigo.kr/camping/100438",
+   "quote": "알프스펜션 캠핑&글램핑은(는) 반려동물 동반이 불가능합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "100441",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4251,6 +4322,76 @@
    "quote": "존별 상이) 반려견 동반 가능 (10kg 미만 1마리) 주요 시설 샤워실, 매점, 트램폴린, 계곡 물놀이 체크인/아웃 캠핏에서 확인해 주세요 매너타임 23시~07시 (조용히) ✨ 칠봉송정캠핑장의 핵심 매력 3가지 반려견 동반 캠핑 원주를 찾다 보면 …",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "SITE_TYPE",
+   "value": "AUTO",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/rivernlake/detail_info_1.php?qtype=TT&detail_id=5000104&ptype=web",
+   "quote": "백마강오토캠핑장, 3.5km &times; 백마강오토캠핑장, 3.5km",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "SITE_TYPE",
+   "value": "DECK",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3000420",
+   "quote": "데크 사이트가 총 11개로 구성되어 있고, 전기, 온수 등의 편의시설을 이용할 수",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "SITE_TYPE",
+   "value": "GLAMPING",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/rivernlake/detail_info_1.php?qtype=TT&detail_id=5000104&ptype=web",
+   "quote": "굿뜨래웰빙마을 글램핑(일반), 1.5km &times; 굿뜨래웰빙마을 글램핑(일반), 1.5",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "SITE_TYPE",
+   "value": "CARAVAN",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3000420",
+   "quote": "카라반 팬션 방갈로 글램핑",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "SITE_TYPE",
+   "value": "HOUSE",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3000420",
+   "quote": "카라반 팬션 방갈로 글램핑",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3000420",
+   "quote": "반려동물 출입 불가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-44760-00018-p7vi0",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100124",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "park-41820-00003-1aik1",
@@ -5543,6 +5684,16 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "loc-06ec3de2",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://www.5gcamp.com/?c=camping&uid=3971&page=view",
+   "quote": "반려견/반려묘 동반 입장은 불가합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "loc-ba72ff17",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -5594,6 +5745,36 @@
    "quote": "10KG 이하 반려견 동반 가능 (강아지요금1만원)",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "loc-1755c344",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?qtype=TT&detail_id=3007635&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "loc-3c000c38",
+   "attr": "SITE_TYPE",
+   "value": "DECK",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?qtype=TT&detail_id=3001825&ptype=web",
+   "quote": "금동계곡 펜션 오토캠핑장은 경기 포천시 신북면 금동리에 위치하고 있으며 데크 사이트가 총 20개로 구성되어 있고, 전기, 화장실, 샤워실, 취사장 등의 편",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "loc-3c000c38",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100372&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "loc-25f0ac9b",
@@ -5700,6 +5881,16 @@
    "quote": "- 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-8e4018b2",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_discovered",
+   "url": "https://www.janghocamping.kr/html/sub/03_01.asp",
+   "quote": "반려동물은 샤워장 출입 및 이용을 금지합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "loc-ac984dbd",

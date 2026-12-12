@@ -1947,6 +1947,7 @@
 {"cid":"7588","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7588","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7590","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7590","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_homepage","url":"https://www.hopecamping.co.kr/app/app_info.php","at":"2026-12-02T08:19:49.771Z","quote":"데크에는 나사팩만 사용 가능하며, 데크 옆 주차공간은 주차 용도로만 사용해 주세요."}
 {"cid":"7590","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7591","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7591","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
@@ -3424,7 +3425,6 @@
 {"cid":"100703","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100703","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100704","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100704","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--369a96jx3r.kr/","at":"2026-10-20T01:17:12.720Z","quote":"사이트옆 주차"}
 {"cid":"100704","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100705","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100705","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -6455,6 +6455,10 @@
 {"cid":"loc-0a96a807","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/bbs/rwdboard","at":"2026-12-05T00:03:30.382Z","quote":"C동 에 관하여 카라반 ㆍ 캠핑카 차박 불가"}
 {"cid":"loc-0b128b73","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.badaplay.kr/bbs/board.php?bo_table=gallery","at":"2026-12-02T07:51:32.418Z","quote":"2.3.4번 사이트 차박불가안내"}
 {"cid":"loc-2ccdeca0","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/","at":"2026-12-04T23:55:10.149Z","quote":"카라반,차박,폴딩트레일러는 불가합니다."}
+{"cid":"loc-8e4018b2","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"https://www.janghocamping.kr/html/sub/02_01.asp","at":"2026-12-12T08:38:32.513Z","quote":"D구역은 모래사장이므로 차량진입이 불가합니다.(D구역 바로옆에 주차장이 있습니다.)"}
+{"cid":"loc-17f237a9","attr":"CAR_CAMPING","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://lovingnature.co.kr/bbs/content.php?co_id=intro02","at":"2026-12-12T08:35:34.807Z","quote":"카라반,차박 사이트 예약 안내"}
+{"cid":"loc-17f237a9","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"http://lovingnature.co.kr/bbs/content.php?co_id=intro02","at":"2026-12-12T08:35:34.807Z","quote":"- 1층 러빙죤 주차는 예약한 사이트에 짐을 하차 후 바로 2층 주차장으로 이동하여야 합니다 (퇴실 시 동일)"}
+{"cid":"loc-44ccd530","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_discovered","url":"http://xn--vv5bni8w88ozkj.xn--3e0b707e/bbs/board.php?bo_table=service&wr_id=3","at":"2026-12-12T08:39:09.721Z","quote":"02 차량을 개별 사이트 내에 주차하는 편리하고 독립된 주차공간을 제공합니다."}
 {"cid":"loc-47fffac8","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_discovered","url":"https://camping.dpto.or.kr/sub2/2_3.php","at":"2026-12-05T00:02:36.198Z","quote":"차박 및 도킹텐트 이용불가"}
 {"cid":"loc-89a34fd2","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"http://www.mannacamp.co.kr/bbs/board.php?bo_table=0401&wr_id=2","at":"2026-12-02T07:51:27.119Z","quote":"(장비 하차 후 캠핑장 내, 외부 주차장으로 이동하여 주시기 바랍니다.)"}
 {"cid":"loc-0893a17d","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"http://www.mgatv.kr/page/atv-guide.html?PHPSESSID=129e2e8a82b64ce994a5d9ea766ab5eb","at":"2026-12-05T00:00:58.685Z","quote":"(폭우, 낙뢰, 폭설 등 기상악화로 인해 안전운행에 지장이 있다고 예상될 경우, 고객센터, 코스에 차량진입이 불가능 할 경우)"}
