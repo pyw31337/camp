@@ -120,8 +120,8 @@ jobs:
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/stay-badges-test.mjs http://127.0.0.1:8765/
       - name: 겨울 기능(겨울 줄·겨울 운영·난방·눈/영하 예보) 회귀 테스트
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/winter-test.mjs http://127.0.0.1:8765/
-      - name: 찜 비교 화면(찜 해제 하트·되돌리기) 회귀 테스트
-        run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/compare-fav-test.mjs http://127.0.0.1:8765/
+      - name: 비교 화면(검색으로 넣기·빼기·찜 해제 되돌리기) 회귀 테스트
+        run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/compare-search-test.mjs http://127.0.0.1:8765/
       - name: 좌우 화살표(배경 없는 꺾쇠) 회귀 테스트
         run: PW_MODULE=/tmp/pw/node_modules/playwright/index.mjs bash .github/scripts/pw-retry.sh camping-atlas/scripts/arrows-test.mjs http://127.0.0.1:8765/
       - name: 성능 예산(크기·DOM·원본 사진·카드 표시 시간) 검사
