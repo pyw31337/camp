@@ -427,7 +427,7 @@ color: #fff;
 }
 .mode-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--lds-sp-3, 12px); max-width: 760px; min-width: 0; }
 .finder-form { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(180px, 1fr) auto; gap: var(--lds-sp-3, 12px); min-width: 0; }
-.finder-field select.finder-field input { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: var(--lds-fs-sm, 13px); font-weight: 800; appearance: none; cursor: pointer; }
+.finder-field select, .finder-field input { min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: var(--lds-fs-sm, 13px); font-weight: 800; appearance: none; cursor: pointer; }
 .finder-field {
 min-width: 0;
 height: 60px;
@@ -821,7 +821,7 @@ margin-top: var(--lds-sp-3, 12px); padding-top: var(--lds-sp-3, 12px); border-to
 display: flex; flex-direction: column; gap: var(--lds-sp-2, 8px);
 }
 .c-cmt-nick-row { display: flex; align-items: center; gap: var(--lds-sp-2, 8px); }
- .c-cmt-nick-input{
+ .c-cmt-nick-input {
 flex: 1; height: 32px; padding: 0 var(--lds-sp-3, 12px); border: 1px solid var(--line);
 border-radius: var(--lds-r-full, 999px); background: var(--paper); font-size: var(--lds-input-fs, 16px);
 color: var(--ink); outline: none; box-sizing: border-box;
