@@ -44,7 +44,7 @@ for (const [w, h] of [[320, 740], [390, 844], [1366, 900]]) {
   const tr = await page.evaluate(() => ({ n: document.querySelectorAll(".trending-rail .tr-card:not(.tr-skel)").length, rank: document.querySelectorAll(".trending-rail .tr-rank, .trending-rail .tr-tr").length }));
   if (tr.rank) fails.push(`${tag} 실시간 인기: 순위·변동 배지 ${tr.rank}개 남음`);
   if (!tr.n) console.warn(`${tag} 실시간 인기 카드 없음(데이터 없음) — 배지 검사만`);
-  { const so = await page.$$eval("[data-sort] option", (os) => os.map((o) => o.value)).catch(() => []); if (so.join(",") !== "rec,name") fails.push(`${tag} 홈: 정렬 선택 ${so.join(",")} (rec,name이어야 함)`); if (await page.$("[data-list-sort], [data-theme-sort]")) fails.push(`${tag} 홈: 목록·테마 정렬이 섞임`); }
+  { const so = await page.$$eval("[data-sort] option", (os) => os.map((o) => o.value + ":" + o.textContent.trim())).catch(() => []); if (so.join(",") !== "rec:추천순,name:이름순") fails.push(`${tag} 홈: 정렬 선택 ${so.join(",")} (rec:추천순,name:이름순이어야 함)`); if (await page.$("[data-list-sort], [data-theme-sort]")) fails.push(`${tag} 홈: 목록·테마 정렬이 섞임`); }
   await countCheck(page, ".c-rv-pill > i", "후기 알약", tag);
   // 카드 6줄
   const cards = await page.$$eval(".card[data-id]", (cs) => {
@@ -71,7 +71,7 @@ for (const [w, h] of [[320, 740], [390, 844], [1366, 900]]) {
   if (!cards.some((x) => x.vis)) fails.push(`${tag} 홈: 보이는 카드 없음`);
   // 목록 + 조건 칩
   await page.goto(`${base}list?sido=${encodeURIComponent("인천")}&w=600`); await page.waitForSelector(".lrow", { timeout: 30000 }); await page.waitForTimeout(800);
-  { const so = await page.$$eval("[data-list-sort] option", (os) => os.map((o) => o.value)).catch(() => []); if (so.join(",") !== ",fee,name") fails.push(`${tag} 목록: 정렬 선택 ${so.join(",")} (,fee,name이어야 함)`); if (await page.$("[data-sort], [data-theme-sort]")) fails.push(`${tag} 목록: 홈·테마 정렬이 섞임`); }
+  { const so = await page.$$eval("[data-list-sort] option", (os) => os.map((o) => o.value + ":" + o.textContent.trim())).catch(() => []); if (so.join(",") !== ":추천순,fee:저렴한순,name:이름순") fails.push(`${tag} 목록: 정렬 선택 ${so.join(",")} (:추천순,fee:저렴한순,name:이름순이어야 함)`); if (await page.$("[data-sort], [data-theme-sort]")) fails.push(`${tag} 목록: 홈·테마 정렬이 섞임`); }
   const pills = await page.evaluate(() => {
     const cond = [...document.querySelectorAll(".list-tools [data-open-cond]")].find((b) => b.getBoundingClientRect().width > 0);
     const cr = cond?.getBoundingClientRect();
