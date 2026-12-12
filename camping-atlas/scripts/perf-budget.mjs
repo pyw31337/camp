@@ -20,7 +20,8 @@ const KB = (n) => Math.round(n / 1024);
 // 2026-11-27: 지속 수집(그래가·캠핑톡·공공포털·후기 썸네일 2,916건·LOCALDATA) 반영으로 dataGz 예산 +100KB (2750KB).
 // 2026-12-11: 320px P2 터치 영역 44px·결과 제목 줄바꿈 블록(약 5KB) 추가로 style.css 292,108바이트 → 약 297KB, css 예산 285KB → 291KB로 올렸다.
 // 2026-12-12: 마이페이지·비교 개편(비교 검색 스타일 추가)으로 style.css 예산 291KB → 295KB로 올렸다.
-const BUDGET = { appJs: 725, css: 295, dataGz: 2750, nodes: 12000, cardsMs: 8000, origImgs: 0 };
+// 2026-12-12: 디자인시스템 토큰 var() 표기로 style.css 약 329,500바이트, css 예산 295KB에서 335KB로 올렸다.
+const BUDGET = { appJs: 725, css: 335, dataGz: 2750, nodes: 12000, cardsMs: 8000, origImgs: 0 };
 const app = statSync(`${root}design/renewal/app.js`).size, css = statSync(`${root}design/renewal/style.css`).size;
 import { existsSync } from "node:fs";
 const liteP = existsSync(`${root}camping-atlas/public/explore/data/campgrounds.lite.json`) ? "camping-atlas/public/explore/data/campgrounds.lite.json" : null;
