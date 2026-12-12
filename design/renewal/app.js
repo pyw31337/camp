@@ -10760,6 +10760,7 @@ function restoreCmpSearch(focusBack) {
 async function compareView() {
   const picked = S.pick.filter((id) => S.byId.has(id));
   await ensureFull(picked.slice(0, CMP_MAX));
+  const saved = S.saved.map((id) => S.byId.get(id)).filter(Boolean);
   const demo = !picked.length;
   const demoCamps = demo
     ? S.camps.filter((c) => photosOf(c).length && facts(c).power && facts(c).fire).sort((a, b) => rich(b) - rich(a)).slice(0, 2)
