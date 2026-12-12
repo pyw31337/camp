@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T14:58:59.332Z",
+ "generated_at": "2026-12-12T07:07:00.394Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -9247,6 +9247,82 @@
    },
    "candidates": [],
    "needs_homepage": false,
+   "homepage": null
+  },
+  "928": {
+   "checked_at": "2026-12-12T07:06:59.279Z",
+   "place": {
+    "id": "23489482",
+    "name": "들살이오토캠핑장",
+    "category": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+    "phone": "010-4841-9822",
+    "road_address": "울산 울주군 상북면 배내로 1064-4",
+    "address": "울산 울주군 상북면 이천리 619",
+    "url": "http://place.map.kakao.com/23489482",
+    "x": 129.01103021721516,
+    "y": 35.53443470038037,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 24
+    }
+   },
+   "candidates": [
+    {
+     "host": "carmap.co.kr",
+     "url": "http://carmap.co.kr/web/mplus/nbiz/nview.php?nid=MA010120220811540333&NCODE=I10104&sigun=6310000&gugun=3730000",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "[N숙소] 들살이오토캠핑장 ( 울산광역시 울주군 상북면 )",
+       "url": "http://carmap.co.kr/web/mplus/nbiz/nview.php?nid=MA010120220811540333&NCODE=I10104&sigun=6310000&gugun=3730000"
+      }
+     ]
+    },
+    {
+     "host": "weseb.com",
+     "url": "https://weseb.com/SJB/m.php?board=onsus&command=body&no=973",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "들살이오토캠핑장 (온라인) 쇼핑 통신판매 정보 위세브",
+       "url": "https://weseb.com/SJB/m.php?board=onsus&command=body&no=973"
+      }
+     ]
+    },
+    {
+     "host": "enjoeat.com",
+     "url": "https://enjoeat.com/camping/928",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "들살이오토캠핑장 – 울주군 일반야영장 예약·시설·날씨",
+       "url": "https://enjoeat.com/camping/928"
+      }
+     ]
+    },
+    {
+     "host": "dokdokplace.kr",
+     "url": "https://dokdokplace.kr/campingground/ulsan/ulju-gun/",
+     "score": 8,
+     "hits": 2,
+     "evidence": [
+      {
+       "title": "울주군 캠핑장 목록",
+       "url": "https://dokdokplace.kr/campingground/ulsan/ulju-gun/"
+      },
+      {
+       "title": "울산광역시 울주군 캠핑 글램핑 상가 목록",
+       "url": "https://dokdokplace.kr/stores/i1/i101/i10104/ulsan/ulju-gun/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
    "homepage": null
   },
   "929": {
@@ -19912,6 +19988,29 @@
    "needs_homepage": false,
    "homepage": null
   },
+  "2327": {
+   "checked_at": "2026-12-12T07:06:59.529Z",
+   "place": {
+    "id": "8018094",
+    "name": "옥성자연휴양림",
+    "category": "여행 > 관광,명소 > 자연휴양림",
+    "phone": "054-480-2080",
+    "road_address": "경북 구미시 옥성면 휴양림길 150",
+    "address": "경북 구미시 옥성면 주아리 산 127-4",
+    "url": "http://place.map.kakao.com/8018094",
+    "x": 128.282434614094,
+    "y": 36.280964166572,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 90
+    }
+   },
+   "candidates": [],
+   "needs_homepage": false,
+   "homepage": null
+  },
   "2329": {
    "checked_at": "2026-12-02T06:32:55.088Z",
    "place": null,
@@ -21914,6 +22013,90 @@
    },
    "candidates": [],
    "needs_homepage": false,
+   "homepage": null
+  },
+  "2688": {
+   "checked_at": "2026-12-12T07:06:57.802Z",
+   "place": {
+    "id": "178599053",
+    "name": "용인미르힐",
+    "category": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+    "phone": "031-333-1222",
+    "road_address": "경기 용인시 처인구 모현읍 초부로 215-7",
+    "address": "경기 용인시 처인구 모현읍 초부리 310",
+    "url": "http://place.map.kakao.com/178599053",
+    "x": 127.26516155452866,
+    "y": 37.31556121123209,
+    "match": {
+     "score": 85,
+     "name": 0,
+     "phone": true,
+     "distance_m": 17
+    }
+   },
+   "candidates": [
+    {
+     "host": "academic.kr",
+     "url": "https://www.academic.kr/camping/1431",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "경기도 용인시 정광산 관광농원",
+       "url": "https://www.academic.kr/camping/1431"
+      }
+     ]
+    },
+    {
+     "host": "enjoeat.com",
+     "url": "https://enjoeat.com/camping/2688",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "정광산 관광농원 – 용인시 카라반 예약·시설·날씨",
+       "url": "https://enjoeat.com/camping/2688"
+      }
+     ]
+    },
+    {
+     "host": "voiceofyouth.co.kr",
+     "url": "https://voiceofyouth.co.kr/yongin/JsjF8DBTE5",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "정광산 관광농원",
+       "url": "https://voiceofyouth.co.kr/yongin/JsjF8DBTE5"
+      }
+     ]
+    },
+    {
+     "host": "mobistation.co.kr",
+     "url": "https://mobistation.co.kr/camping/detail/063098181b0294906bacba0f8c4c439d85e0a8a9dccb688ca070cb809756efb3",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "[캠핑장] 정광산 관광농원 - 경기도 용인시 처인구 위치 및 시설 정보 | 모비스테이션",
+       "url": "https://mobistation.co.kr/camping/detail/063098181b0294906bacba0f8c4c439d85e0a8a9dccb688ca070cb809756efb3"
+      }
+     ]
+    },
+    {
+     "host": "dokdokplace.kr",
+     "url": "https://dokdokplace.kr/campingground/gyeonggi-do/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "지역별 현황 (2026)",
+       "url": "https://dokdokplace.kr/campingground/gyeonggi-do/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
    "homepage": null
   },
   "2695": {
@@ -41245,6 +41428,29 @@
      "score": 95,
      "name": 1,
      "phone": false,
+     "distance_m": 0
+    }
+   },
+   "candidates": [],
+   "needs_homepage": false,
+   "homepage": null
+  },
+  "7535": {
+   "checked_at": "2026-12-12T07:06:59.528Z",
+   "place": {
+    "id": "1589887753",
+    "name": "농업회사법인 아이뜰농원",
+    "category": "여행 > 관광,명소 > 관광농원",
+    "phone": "043-832-8854",
+    "road_address": "충북 괴산군 장연면 충민로 1183",
+    "address": "충북 괴산군 장연면 방곡리 607-4",
+    "url": "http://place.map.kakao.com/1589887753",
+    "x": 127.90253849128328,
+    "y": 36.84497961841773,
+    "match": {
+     "score": 106,
+     "name": 0.6,
+     "phone": true,
      "distance_m": 0
     }
    },
@@ -149880,6 +150086,134 @@
       {
        "title": "해안길 - 속초 조개구이, 해물삼합 맛집 - 다이닝코드",
        "url": "https://www.diningcode.com/profile.php?rid=eMWewtdW74gd"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102405": {
+   "checked_at": "2026-12-12T07:06:57.760Z",
+   "place": {
+    "id": "100820912",
+    "name": "윤주랜드 멍때리개 카라반캠핑장 월성",
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "phone": "0503-7154-9193",
+    "road_address": "경남 거창군 북상면 덕유월성로 1383-7",
+    "address": "경남 거창군 북상면 월성리 955-5",
+    "url": "http://place.map.kakao.com/100820912",
+    "x": 127.736333676276,
+    "y": 35.764946995693,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 0
+    }
+   },
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102405/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "멍때리개 — 경남 거창군 캠핑장",
+       "url": "https://campingdogam.com/camp/102405/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102406": {
+   "checked_at": "2026-12-12T07:06:57.800Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102406/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "바다수용소 — 경남 고성군 캠핑장",
+       "url": "https://campingdogam.com/camp/102406/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102407": {
+   "checked_at": "2026-12-12T07:06:57.801Z",
+   "place": {
+    "id": "1809337452",
+    "name": "캠프쥬니어178",
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "phone": "010-7219-0505",
+    "road_address": "강원특별자치도 횡성군 공근면 영서로상창5길 210",
+    "address": "강원특별자치도 횡성군 공근면 상창봉리 178",
+    "url": "http://place.map.kakao.com/1809337452",
+    "x": 127.886110798714,
+    "y": 37.5685154491894,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 6
+    }
+   },
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102407/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠프쥬니어 178 — 강원 횡성군 캠핑장",
+       "url": "https://campingdogam.com/camp/102407/"
+      }
+     ]
+    },
+    {
+     "host": "dokdokplace.kr",
+     "url": "https://dokdokplace.kr/stores/g2/g204/g20404/gangwonstate/hoengseong-gun/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "강원특별자치도 횡성군 슈퍼마켓 상가 목록",
+       "url": "https://dokdokplace.kr/stores/g2/g204/g20404/gangwonstate/hoengseong-gun/"
+      }
+     ]
+    },
+    {
+     "host": "gaeup.com",
+     "url": "https://gaeup.com/report/gangwon/camping/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "강원 캠핑장 개업·폐업 현황 (11월 30일~12월 6일)",
+       "url": "https://gaeup.com/report/gangwon/camping/"
+      }
+     ]
+    },
+    {
+     "host": "boim.io",
+     "url": "https://boim.io/vendors/k/G20404/51730/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "강원 횡성군 슈퍼마켓 업체 98곳",
+       "url": "https://boim.io/vendors/k/G20404/51730/"
       }
      ]
     }
@@ -323486,6 +323820,26 @@
    "checked_at": "2026-12-04T22:02:45.153Z",
    "place": null,
    "candidates": [],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "osm-w1590010241": {
+   "checked_at": "2026-12-12T07:06:59.817Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "ezday.co.kr",
+     "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=8976748",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "200만 광역도시 정조준… 정명근 화성시장, ‘4개 구청·AI·복지’ 4대 전환 발표",
+       "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=8976748"
+      }
+     ]
+    }
+   ],
    "needs_homepage": true,
    "homepage": null
   }
