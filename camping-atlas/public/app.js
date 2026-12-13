@@ -5820,7 +5820,7 @@ function themeRow([k, label, test], list, first, used, idx = 0) {
   // results()의 거리 순서를 뒤집어 버린다. distance 모드는 입력 순서(거리순)를
   // 그대로 두고 동계 휴장만 뒤로 보낸다 — 테마 격자의 가까운순과 같은 방식.
   // 꺼져 있으면 기존 품질순 그대로다. (2026-12-11 3차 후속)
-  const all = qualityOrder(list.filter(test), { distance: S.sort === "near" && Boolean(nearPt) });
+  const all = qualityOrder(list.filter(test), { distance: S.sort === "near" && Boolean(nearPt), explicit: S.sort === "name" });
   // 같은 캠핑장이 여러 줄 맨 앞에 반복되지 않게, 앞줄에 나온 곳은 뺀다 (테마별 8개로 경량화).
   const items = all.filter((c) => hasPhoto(c) && !used.has(c.id)).slice(0, 8);
   if (items.length < 3) return "";
@@ -6196,7 +6196,7 @@ function listResults(p) {
   }
   // 거리순을 제외한 모든 목록은 공통 품질 순서를 적용한다.
   const byCamp = new Map(shown.map((x) => [x.c, x]));
-  return { shown: qualityOrder(shown.map((x) => x.c), { distance: S.listSort === "near" }).map((c) => byCamp.get(c)) };
+  return { shown: qualityOrder(shown.map((x) => x.c), { distance: S.listSort === "near", explicit: S.listSort === "fee" || S.listSort === "name" }).map((c) => byCamp.get(c)) };
 }
 // 켜진 조건이 이 캠핑장에서 어떻게 맞는지: ✓ 근거 · 법정 기준 · 확인 필요
 function condLine(c, ce) {
@@ -6547,7 +6547,7 @@ function qualityShuffleKey(c) {
   for (const ch of `${QUALITY_SEED}:${c.id}`) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
   return h >>> 0;
 }
-function qualityOrder(items, { distance = false } = {}) {
+function qualityOrder(items, { distance = false, explicit = false } = {}) {
   if (distance) {
     return items.slice().sort((a, b) => {
       const wa = isWinterClosedCamp(a) ? 1 : 0, wb = isWinterClosedCamp(b) ? 1 : 0;
@@ -6556,7 +6556,10 @@ function qualityOrder(items, { distance = false } = {}) {
   }
   return items.map((c, i) => [c, i, qualityBucket(c)]).sort((a, b) => {
     if (a[2] !== b[2]) return a[2] - b[2];
-    if (a[2] === 0) return qualityShuffleKey(a[0]) - qualityShuffleKey(b[0]);
+    // explicit(사용자가 고른 저렴한순/이름순 등)에서는 버킷 안 입력 순서를
+    // 그대로 둔다. 셔플하면 선택한 정렬이 화면에서 무효가 된다(C-2 잔여).
+    // 버킷 순서 자체(동계 휴장·정보 부족 후순위)는 explicit에서도 유지한다.
+    if (a[2] === 0 && !explicit) return qualityShuffleKey(a[0]) - qualityShuffleKey(b[0]);
     return a[1] - b[1];
   }).map(([c]) => c);
 }
