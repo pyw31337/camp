@@ -181,7 +181,7 @@
     "campgrounds": 4973,
     "by_grade": {
      "CONFIRMED": 6290,
-     "MENTION": 8678,
+     "MENTION": 8680,
      "OPERATOR": 2526
     }
    }
@@ -210,9 +210,9 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 119,
+    "campgrounds": 120,
     "by_grade": {
-     "MENTION": 37,
+     "MENTION": 39,
      "OPERATOR": 63,
      "VERIFIED": 24
     }
@@ -437,7 +437,7 @@
     "campgrounds": 4265,
     "by_grade": {
      "CONFIRMED": 4062,
-     "MENTION": 2838,
+     "MENTION": 2853,
      "OPERATOR": 907,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4205,
+    "campgrounds": 4206,
     "by_grade": {
-     "MENTION": 22747
+     "MENTION": 22767
     }
    }
   },
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4135,
+    "campgrounds": 4137,
     "by_grade": {
-     "MENTION": 5921,
+     "MENTION": 5928,
      "OPERATOR": 920,
      "REFERENCE": 500,
      "CONFIRMED": 5
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4088,
+    "campgrounds": 4090,
     "by_grade": {
-     "MENTION": 6016,
+     "MENTION": 6025,
      "OPERATOR": 875,
      "REFERENCE": 495,
      "CONFIRMED": 2
@@ -634,7 +634,7 @@
    "coverage": {
     "campgrounds": 3123,
     "by_grade": {
-     "MENTION": 4316,
+     "MENTION": 4323,
      "REFERENCE": 513,
      "OPERATOR": 171,
      "CONFIRMED": 7
@@ -713,7 +713,7 @@
     "by_grade": {
      "CONFIRMED": 2639,
      "OPERATOR": 171,
-     "MENTION": 4,
+     "MENTION": 5,
      "VERIFIED": 24
     }
    }
@@ -754,7 +754,7 @@
     "by_grade": {
      "CONFIRMED": 1083,
      "OPERATOR": 195,
-     "MENTION": 189,
+     "MENTION": 197,
      "VERIFIED": 34
     }
    }
@@ -766,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1708,
+    "campgrounds": 1709,
     "by_grade": {
      "CONFIRMED": 1981,
-     "MENTION": 827,
+     "MENTION": 829,
      "OPERATOR": 898,
      "VERIFIED": 45
     }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-13T14:03:08.397Z"
+ "generated_at": "2026-12-13T22:40:30.550Z"
 }
