@@ -188,7 +188,7 @@ if (existsSync(heroAuditAdmin)) {
 // 넘김 뒤 앱이 옛 주소를 새 화면으로 보정한다(openings → theme/OPEN 등). 404.html도 같은 페이지라 모르는 경로·옛 공유 링크(/explore/c/1)도 살아난다.
 const themesBlock = renewalApp.slice(renewalApp.indexOf("const THEMES = ["), renewalApp.indexOf("];", renewalApp.indexOf("const THEMES = [")));
 const THEME_KEYS = [...themesBlock.matchAll(/^  \["([A-Z_]+)", /gm)].map((m) => m[1]);
-const ROUTE_STUBS = ["list", "map", "themes", "compare", "saved", "saves-log", ...["ALL", "OPEN", "REVIEWS", ...THEME_KEYS].map((k) => `theme/${k}`),
+const ROUTE_STUBS = ["list", "map", "themes", "compare", "saved", "saves-log", "taste", "alerts", ...["ALL", "OPEN", "REVIEWS", ...THEME_KEYS].map((k) => `theme/${k}`),
   "guide", "openings", "vision", "passport", "collections", "renewal"];
 const writeUtilityPages = async (baseDir) => {
   for (const r of ROUTE_STUBS) {
