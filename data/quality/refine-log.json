@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T08:21:29.938Z",
+ "generated_at": "2026-12-13T09:31:35.129Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 356,
- "recoded": 221,
+ "dropped": 357,
+ "recoded": 220,
  "scoped": 979,
  "items": [
   {
@@ -945,17 +945,6 @@
    "src": "operator_discovered",
    "url": "http://xn--bj0b46pttbu9pcqx.kr/html/reserve.php?cate=01",
    "quote": "※ 애견입실이 가능한 객실이 정해져있습니다 애견동반입실을 원하시는 고객님들께서는 애견동반객실 체크를 꼼꼼히 해주시길 바랍니다.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "100196",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/sso0013/224267912299",
-   "quote": "캠핑장' 을왕리 솔트 캠핑장 인천광역시 중구 용유서로423번길 38 솔트캠핑장 겨울에 다 못 쓴 등유난로랑 장작 태우러 급 예약했던 캠핑장 ㅋㅋ 급하게 찾느라 가까운 곳으로 검색했고 애견 동반 가능한 곳으로 찾음 애견 동반 가능한 사이트가 정해져 있…",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -3977,6 +3966,16 @@
    "quote": "또 10kg이하의 애견 동반이 가능한 캠핑장이여서 애견과 가족들이 함께 와도 너무 좋을것 같네요.",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "100261",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=fKSpxkpXEVw",
+   "quote": ",벌레걱정No! 사이트별 뷰,명당!ㅣ키즈캠핑ㅣ애견동반ㅣ엘돔300 [포천 트멍캠핑장] Pocheon campsite best place 韓国キャンプ 신생캠핑장추천 날씨,벌레걱정No! 사이트별 뷰,명당!ㅣ키즈캠",
+   "action": "drop",
+   "why": "홍보·목록 제목(규칙 아님)"
   },
   {
    "cid": "100297",
