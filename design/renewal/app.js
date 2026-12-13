@@ -2453,7 +2453,7 @@ class HeroCanvasController {
     this.time = 0;
 
     this.steamPuffImg = new Image();
-    this.steamPuffImg.src = `${APP_BASE}images/hero/steam-puff.png`;
+    this.steamPuffImg.src = `${APP_BASE}images/hero/steam-puff.webp`;
     this.steamPuffLoaded = false;
     this.steamPuffImg.onload = () => { this.steamPuffLoaded = true; };
 
@@ -2463,7 +2463,7 @@ class HeroCanvasController {
     this.sunRayImg.onload = () => { this.sunRayLoaded = true; };
 
     this.rainbowImg = new Image();
-    this.rainbowImg.src = `${APP_BASE}images/hero/rainbow-beam.png`;
+    this.rainbowImg.src = `${APP_BASE}images/hero/rainbow-beam.webp`;
     this.rainbowLoaded = false;
     this.rainbowImg.onload = () => { this.rainbowLoaded = true; };
 
