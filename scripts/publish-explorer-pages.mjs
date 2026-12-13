@@ -70,8 +70,10 @@ const versionedShell = (html) => html
   .replace('src="./app.js"', `src="./app.js?v=${shellVersion}"`);
 
 // 1. 루트 메인 화면(https://pyw31337.github.io/camp/): 어떤 리다이렉트도 없이 즉시 열리는 메인 앱 셸
-// 성능(2026-10-21): 첫 화면 데이터는 app.js를 받기 전부터 미리 받는다(app.js의 fetch와 같은 주소·같은 자격 → 캐시 재사용). 고캠핑 사진 호스트는 미리 연결.
-const rootPreload = `<link rel="preload" href="./explore/data/campgrounds.lite.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="./explore/data/photos.json" as="fetch" crossorigin="anonymous"><link rel="preconnect" href="https://gocamping.or.kr">`;
+// 성능(2026-12-13): 첫 화면은 요약(explore/data/home.json, scripts/split-catalog.mjs 생성)만 app.js가 받는다.
+// 16MB 목록(campgrounds.lite.json)·사진(photos.json)은 첫 페인트 뒤 필요할 때 받으므로 미리 받지 않는다(첫 진입 병목 제거).
+// 고캠핑 사진 호스트만 미리 연결해 둔다.
+const rootPreload = `<link rel="preconnect" href="https://gocamping.or.kr">`;
 const rootIndex = versionedShell(renewalIndex).replace(
   "</head>",
   `${rootPreload}<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="kakao-js-key" content="${kakaoKey}"><meta name="supabase-url" content="${supabaseUrl}"><meta name="supabase-anon-key" content="${supabaseAnonKey}"></head>`

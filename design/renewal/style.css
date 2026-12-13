@@ -185,6 +185,11 @@ body[data-view="theme"] .top .gear-chip { background: rgba(8,18,30,.42); color: 
 .gear-chip { display: inline-flex; align-items: center; gap: var(--lds-sp-2, 8px); height: 40px; padding: 0 var(--lds-sp-4, 16px); border-radius: var(--lds-r-full, 999px); background: var(--paper); box-shadow: var(--shadow); font-weight: 700; font-size: var(--lds-fs-body, 15px); white-space: nowrap; }
 .gear-chip svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 [data-v="b"] .gear-chip, [data-v="c"] .gear-chip { box-shadow: none; border: 1px solid var(--line); }
+/* 마이페이지는 하단 탭바에 있다 — 머리말의 계정(로그인·‘박’) 버튼과 알림은 띄우지 않고 검색 버튼만 남긴다(소유자 2026-12-13).
+   공용 로그인 SDK(lets-auth.js)가 머리말 슬롯에 그리는 버튼만 숨기며, 검색·찜·댓글 등 SDK 기능은 그대로 쓴다. */
+.top [data-lauth="login"],
+.top [data-lauth="panel"],
+.top .lauth-bell { display: none !important; }
 /* ── 버튼·칩 ──────────────────────────────────────── */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--lds-sp-2, 8px); height: 48px; padding: 0 var(--lds-sp-6, 24px); border-radius: var(--lds-r-full, 999px); font-weight: 800; white-space: nowrap; }
 .btn.primary { background: var(--accent); color: var(--on-accent); }

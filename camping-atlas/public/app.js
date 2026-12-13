@@ -191,6 +191,7 @@ const store = {
 
 const S = {
   stype: "", camps: [], byId: new Map(), photos: {}, cards: {}, openings: new Map(),
+  partial: false,
   q: "", area: "all", areas: [], quick: new Set(), theme: null, feeBand: store.get("mc-feeband", ""), sort: "rec", shown: 24, mode: "keyword",
   saved: store.get("mc-saved", store.get("mc-compare", [])), pick: store.get("mc-pick", []), compare: store.get("mc-compare", []),
   detailCache: new Map(), homeScroll: 0,
@@ -5730,20 +5731,10 @@ document.addEventListener("click", (e) => {
   }
 });
 
-function homeView() {
-  const themeItems = THEMES.map(([key, label, test]) => {
-    const imgSrc = themeImg(key);
-    const isWp = key === "WATER_PLAY";
-    return `<a class="theme-card${isWp ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${imgSrc}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${isWp ? `<span class="theme-closed-badge">운영종료</span>` : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
-  }).join("");
-  const themeSection = themeItems ? `<section class="themes-catalog" aria-labelledby="theme-t">
-    <div class="sec-head"><h2 id="theme-t">테마로 <em>고르기</em></h2><div class="sec-side"><a class="link more-link" href="${APP_BASE}theme/ALL">더보기 ${ic("right")}</a></div></div>
-    <div class="rail theme-catalog-rail">${themeItems}</div>
-  </section>` : "";
-
+// 홈 머리(히어로) — 첫 화면 요약(home.json)만으로도 바로 그린다.
+function heroSection() {
   const initialIdx = getInitialHeroIndex();
   const initialTheme = HERO_THEMES[initialIdx];
-
   return `
   <section class="hero" aria-labelledby="hero-t" data-hero-section data-hero-current-theme="${initialTheme.id}">
     <div class="hero-bg-layer hero-bg-a active" style="background-image: url('${APP_BASE}images/hero/${initialTheme.image}');" aria-hidden="true"></div>
@@ -5760,12 +5751,21 @@ function homeView() {
       <p class="hero-guide">지역·조건을 골라 캠핑장을 찾으세요.</p>
     </div>
   </section>
-
-  ${todaySection()}
-  ${trendingShell()}
-  ${myTasteSection()}
-  ${themeSection}
-  <section class="results" id="results">
+`;
+}
+function themeCatalogSection() {
+  const themeItems = THEMES.map(([key, label, test]) => {
+    const imgSrc = themeImg(key);
+    const isWp = key === "WATER_PLAY";
+    return `<a class="theme-card${isWp ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${imgSrc}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${isWp ? `<span class="theme-closed-badge">운영종료</span>` : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
+  }).join("");
+  return themeItems ? `<section class="themes-catalog" aria-labelledby="theme-t">
+    <div class="sec-head"><h2 id="theme-t">테마로 <em>고르기</em></h2><div class="sec-side"><a class="link more-link" href="${APP_BASE}theme/ALL">더보기 ${ic("right")}</a></div></div>
+    <div class="rail theme-catalog-rail">${themeItems}</div>
+  </section>` : "";
+}
+function resultsSection() {
+  return `<section class="results" id="results">
     <div class="filter-zone" aria-label="캠핑장 조건 필터">
       ${filterModules()}
     </div>
@@ -5787,6 +5787,22 @@ function homeView() {
     <div class="more-wrap"><button class="btn ghost" type="button" data-more>더 보기</button></div>
   </section>
 `;
+}
+function homeView() {
+  return `${heroSection()}
+  ${todaySection()}
+  ${trendingShell()}
+  ${myTasteSection()}
+  ${themeCatalogSection()}
+  ${resultsSection()}`;
+}
+// 첫 화면 미리보기: 16MB 목록(campgrounds.lite.json)을 기다리지 않고 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다.
+// 아래 테마·조건·결과 줄은 목록이 도착하면 homeView()로 채운다.
+function homePreview() {
+  return `${heroSection()}
+  ${todaySection()}
+  ${trendingShell()}
+  <section class="home-feed-wait" aria-live="polite" style="display:grid;place-items:center;min-height:180px"><div class="loading" role="status" aria-label="캠핑장 목록을 불러오는 중"></div></section>`;
 }
 // 사진이 없는 곳은 카드로 보이지 않는다(소유자: 사진 없는 썸네일 금지). 이름 검색일 때만 아래 글 목록으로 남긴다.
 const hasPhoto = (c) => photosOf(c).length > 0;
@@ -6704,23 +6720,24 @@ function bindTheme(themeKey) {
   });
 }
 
-function bindHome() {
-  renderResults();
+function bindHome({ preview = false } = {}) {
+  if (!preview) renderResults();
   const v = $("#view");
   v.addEventListener("click", homeClicks);
   // 히어로 ‘찾기’: 지역·검색어·날짜를 담아 목록 화면(#/list)으로 옮겨 간다(소유자 2026-10-19).
   v.addEventListener("submit", (e) => { const f = e.target.closest("[data-search]"); if (!f) return; e.preventDefault(); S.q = f.q.value.trim(); nav(listHash()); });
   v.addEventListener("change", (e) => { if (e.target.matches("[data-sort]")) { S.sort = e.target.value; renderResults(); } });
-  const sentinel = $(".more-wrap");
-  const io = new IntersectionObserver((es) => { if (es[0].isIntersecting && !$("[data-more]").hidden) moreResults(); }, { rootMargin: "800px" });
-  io.observe(sentinel);
+  // 첫 화면 미리보기에는 목록 줄(.more-wrap)이 아직 없다 → 있을 때만 지켜본다.
+  const sentinel = $(".more-wrap"), moreBtn = $("[data-more]");
+  const io = sentinel && moreBtn ? new IntersectionObserver((es) => { if (es[0].isIntersecting && !$("[data-more]").hidden) moreResults(); }, { rootMargin: "800px" }) : null;
+  io?.observe(sentinel);
   initCarousels(v);
   initDraggableRails(v);
   mountTrending();
   initTodayDeck($(".td-deck", v));
   setTimeout(savedOpenNudge, 2500);
   initHeroDynamicEngine(v);
-  cleanup.push(() => { io.disconnect(); v.removeEventListener("click", homeClicks); });
+  cleanup.push(() => { io?.disconnect(); v.removeEventListener("click", homeClicks); });
 }
 // 출발지·이동 시간 칩(홈·목록 공통): 고르면 같은 화면을 다시 그린다.
 document.addEventListener("change", async (e) => {
@@ -9199,7 +9216,10 @@ function bindCardCommentEvents() {
 
 // 홈 히어로 개수 — 매 동기화 뒤 배포되는 목록 카탈로그(campgrounds.lite.json)에서 바로 센다. 숙박(캠핑장)=du 없음, 당일 나들이=du.
 // CI(hero-count-test)가 화면 숫자 == 카탈로그 개수를 검사한다.
+// 첫 화면 요약(home.json)으로 먼저 그릴 때는 그 요약의 개수(같은 카탈로그에서 센 값)를 그대로 쓴다.
+let HOME_COUNTS = null;
 function heroCounts() {
+  if (HOME_COUNTS) return HOME_COUNTS;
   const day = S.camps.reduce((n, c) => n + (c.du ? 1 : 0), 0);
   return { total: S.camps.length, stay: S.camps.length - day, day };
 }
@@ -11234,6 +11254,8 @@ async function render() {
   return name;
 }
 async function route() {
+  // 첫 화면 요약(home.json)만 받은 상태에서 다른 화면(상세·목록·지도)으로 가면 목록을 기다린다(빈 화면 방지).
+  if (S.partial) { $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 목록을 불러오는 중"></div>`; await CATALOG_READY; }
   syncCompareBadge();
   const prev = lastRoute;
   if (prev === "home") S.homeScroll = scrollY;
@@ -11452,10 +11474,28 @@ function renderBootError() {
   </section>`;
   $("#view").querySelector("[data-boot-retry]")?.addEventListener("click", () => location.reload());
 }
-(async function boot() {
-  $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 정보를 불러오는 중"></div>`;
-  const configReady = ensureSupabaseConfig();
-  const [camps, photos, openings, cards, fcast, entityQuality] = await Promise.all([
+// ── 첫 화면 요약 → 전체 목록(지연) ────
+// 홈 첫 진입에서 16MB 목록(campgrounds.lite.json)을 기다리지 않도록, 히어로 개수·오늘의 캠핑장·실시간 인기에
+// 필요한 만큼만 담은 home.json(scripts/split-catalog.mjs가 배포 때 만든다)을 먼저 그린다. 목록은 첫 페인트 뒤에 받는다.
+let CATALOG_PROMISE = null;
+let markCatalogReady = null;
+const CATALOG_READY = new Promise((r) => (markCatalogReady = r));
+const isHomeHash = (h) => !/^#\/(place|map|saves-log|compare|alerts|taste|themes|region|theme|list)/.test(h) && !/[?&]p=/.test(h);
+const nextPaint = () => new Promise((res) => { let done = false; const fin = () => { if (!done) { done = true; res(); } }; setTimeout(fin, 120); try { requestAnimationFrame(() => requestAnimationFrame(fin)); } catch { setTimeout(fin, 0); } });
+function applyHomeFeed(feed) {
+  const pool = Array.isArray(feed?.pool) ? feed.pool : [];
+  if (!pool.length) return false;
+  HOME_COUNTS = feed.counts ?? null;
+  if (Number.isFinite(feed.floor)) showcaseFloor = feed.floor;
+  S.camps = pool;
+  S.photos = feed.photos ?? {};
+  S.cards = {};
+  S.byId = new Map(pool.map((c) => [String(c.id), c]));
+  S.partial = true;
+  return true;
+}
+function loadCatalog() {
+  return Promise.all([
     // 가벼운 판(campgrounds.lite.json, scripts/split-catalog.mjs)이 있으면 그것을, 없으면 원본을 받는다.
     fetchJsonWithin(`${DATA}campgrounds.lite.json`).catch(() => null).then((j) => (j?.camps ? (CATX.v = j.v, CATX.n = j.n, j.camps) : fetchJsonWithin(`${DATA}campgrounds.json`, 20000))).catch(() => null),
     fetch(`${DATA}photos.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
@@ -11463,11 +11503,45 @@ function renderBootError() {
     fetch(`${MEDIA}cards/index.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
     fetch(new URL(`${MOD_ROOT}conditions/forecast.json`, import.meta.url).href, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     fetch(`${DATA}entity-quality.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-  ]);
+  ]).then(([camps, photos, openings, cards, fcast, entityQuality]) => ({ camps, photos, openings, cards, fcast, entityQuality }));
+}
+(async function boot() {
+  $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 정보를 불러오는 중"></div>`;
+  const configReady = ensureSupabaseConfig();
+  // 홈으로 들어왔으면 요약(home.json)으로 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다. 다른 화면은 목록을 받은 뒤 한 번에 그린다.
+  let previewed = false;
+  if (isHomeHash(curHash())) {
+    const feed = await fetchJsonWithin(`${DATA}home.json`, 8000).catch(() => null);
+    previewed = applyHomeFeed(feed);
+    if (previewed) {
+      $("#view").innerHTML = homePreview();
+      document.body.dataset.view = "home";
+      $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === "home"));
+      bindHome({ preview: true });
+      updateHeaderGlass();
+      // 첫 화면을 실제로 그린 뒤에 목록을 받는다 — 다운로드·파싱이 첫 페인트를 막지 않는다.
+      await nextPaint();
+    }
+  }
+  CATALOG_PROMISE = loadCatalog().catch(() => null);
+  const { camps, photos, openings, cards, fcast, entityQuality } = (await CATALOG_PROMISE) ?? {};
   // 권리자 요청으로 내린 사진·글(takedowns.json)과 운영자 확인 캠핑장(operator-verified.json) — export-operator-submissions.mjs. 늦게 와도 된다.
   fetch(`${DATA}takedowns.json`).then((r) => (r.ok ? r.json() : null)).then((j) => { for (const it of j?.items ?? []) { TAKEN.add(it.url); DEAD.add(photoUrl(it.url)); } }).catch(() => {});
   fetch(`${DATA}operator-verified.json`).then((r) => (r.ok ? r.json() : null)).then((j) => { for (const id of j?.cids ?? []) OP_VERIFIED.add(String(id)); }).catch(() => {});
-  if (!Array.isArray(camps) || !camps.length) { renderBootError(); return; }
+  if (!Array.isArray(camps) || !camps.length) {
+    markCatalogReady();
+    // 요약을 먼저 그렸으면 그 화면은 남기고 아래에만 다시 시도 안내를 보인다.
+    const wait = previewed ? $(".home-feed-wait") : null;
+    if (wait) {
+      wait.innerHTML = `<div style="padding:28px 20px;text-align:center;line-height:1.6"><b style="display:block;margin-bottom:6px">캠핑장 목록을 불러오지 못했습니다</b><span style="opacity:.75;font-size:.92em">잠시 후 다시 시도해 주세요.</span><div style="margin-top:14px"><button type="button" data-boot-retry style="min-height:44px;padding:0 22px;border-radius:12px;border:0;background:#0f8a5f;color:#fff;font:inherit;font-weight:700;cursor:pointer">다시 시도</button></div></div>`;
+      wait.querySelector("[data-boot-retry]")?.addEventListener("click", () => location.reload());
+      return;
+    }
+    renderBootError(); return;
+  }
+  // 목록이 왔으니 개수는 카탈로그에서 직접 센다(요약과 같은 값).
+  HOME_COUNTS = null;
+  S.partial = false;
   S.camps = camps.filter((c) => c.status !== "폐업");
   for (const c of S.camps) if (entityQuality?.[String(c.id)]) c.quality = { ...(c.quality ?? {}), ...entityQuality[String(c.id)] };
   for (const c of S.camps) { cleanCampTel(c); cleanCampFee(c); } // 표시층 정리(원본 파일은 그대로)
@@ -11497,8 +11571,12 @@ function renderBootError() {
   await Promise.race([likesLoad, new Promise((r) => setTimeout(r, 1500))]);
   likesLoad.then((ok) => { if (ok === "changed" && curHash().startsWith("#/compare")) route(); });
   flushPendingSaveLogs();
+  // 목록·댓글·찜 준비가 끝났다 — 요약 화면에서 다른 화면으로 먼저 들어온 요청을 이제 풀어 준다.
+  markCatalogReady();
   // 이전 주소(#c=1554)도 새 상세 주소로 보정해 공유 링크를 깨지 않는다.
   syncCompareBadge(); updateHeaderGlass();
+  // 요약 화면을 먼저 띄웠으면 보던 스크롤을 그대로 두고 목록 화면으로 다시 그린다.
+  if (previewed) { S.homeScroll = scrollY; lastRoute = "home"; }
   route();
   // 카드가 새로 렌더링될 때 댓글을 감지해 동기화한다.
   new MutationObserver((mutations) => {

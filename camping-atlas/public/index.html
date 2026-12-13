@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="ko" data-v="a">
+<html lang="ko" data-v="a" data-lets-app="camp">
   <head>
     <meta charset="UTF-8" />
+    <script defer src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=20261211d"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
     <title>렛츠 캠핑 · 취향대로 찾아 떠나는 전국 캠핑장</title>
@@ -25,16 +26,16 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0" />
     <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0" />
-    <link rel="stylesheet" href="./shell.css?v=a4655ec997c1" />
-    <link rel="stylesheet" href="./style.css?v=a4655ec997c1" />
-    <link rel="stylesheet" href="./taste.css" />
-  <link rel="preload" href="./explore/data/campgrounds.lite.json" as="fetch" crossorigin="anonymous"><link rel="preload" href="./explore/data/photos.json" as="fetch" crossorigin="anonymous"><link rel="preconnect" href="https://gocamping.or.kr"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="kakao-js-key" content=""><meta name="supabase-url" content="https://zgnetdxqzsnmzdvoxzbw.supabase.co"><meta name="supabase-anon-key" content=""><!-- brand:brand-2026-12-07 -->
-<link rel="icon" href="./favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
-<link rel="icon" type="image/png" sizes="48x48" href="./favicon-48.png">
-<link rel="icon" type="image/svg+xml" href="./favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180.png">
+    <link rel="stylesheet" href="./shell.css?v=955937c38b5b" />
+    <link rel="stylesheet" href="./style.css?v=955937c38b5b" />
+    <link rel="stylesheet" href="./taste.css?v=955937c38b5b" />
+<!-- brand:brand-2026-12-07 -->
+<link rel="icon" href="/camp/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/camp/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/camp/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/camp/favicon-48.png">
+<link rel="icon" type="image/svg+xml" href="/camp/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/camp/apple-touch-icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="렛츠캠핑">
 <meta property="og:locale" content="ko_KR">
@@ -50,9 +51,9 @@
 <meta name="twitter:title" content="렛츠캠핑 · 취향대로 찾아 떠나는 전국 캠핑장">
 <meta name="twitter:description" content="전국 캠핑장의 공식 접수 상태, 데크 규격·전기 용량·위생시설과 방문자 후기 신호를 한눈에.">
 <meta name="twitter:image" content="https://pyw31337.github.io/camp/og-1200x630.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="/camp/manifest.webmanifest">
 <!-- /brand:brand-2026-12-07 -->
-</head>
+  <link rel="preconnect" href="https://gocamping.or.kr"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="kakao-js-key" content=""><meta name="supabase-url" content="https://zgnetdxqzsnmzdvoxzbw.supabase.co"><meta name="supabase-anon-key" content=""></head>
   <body>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <defs>
@@ -192,7 +193,7 @@
     <!-- /shell:footer -->
 
     <!-- shell:tabbar -->
-    <nav class="tabbar" aria-label="모바일 메뉴">
+<nav class="tabbar" aria-label="모바일 메뉴">
       <a href="./" data-nav="home"><svg><use href="#i-search"/></svg><span>찾기</span></a>
       <a href="./map" data-nav="map"><svg><use href="#i-map"/></svg><span>지도</span></a>
       <a href="./themes" data-nav="themes"><svg><use href="#i-themes"/></svg><span>테마</span></a>
@@ -201,12 +202,13 @@
     </nav>
 
     </div>
+    
     <!-- /shell:tabbar -->
 
     <div class="pop" id="pop" role="tooltip" hidden></div>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-        <script type="module" src="./app.js?v=a4655ec997c1"></script>
-    <script src="./taste.js" defer></script>
+    <script type="module" src="./app.js?v=955937c38b5b"></script>
+    <script src="./taste.js?v=955937c38b5b" defer></script>
   </body>
 </html>
