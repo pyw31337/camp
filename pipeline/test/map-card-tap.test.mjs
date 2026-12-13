@@ -12,5 +12,5 @@ test("지도 카드를 누르면 모든 화면 폭에서 지도 확대·초점(s
   const b = body("bindMap");
   assert.match(b, /closest\("\.map-list \.mi, \.map-peek \.mi"\)/);
   assert.doesNotMatch(b, /innerWidth >= 900/);
-  assert.match(b, /MAP\?\.setView\(c\.lat, c\.lng, Math\.max\(MAP\.zoom\(\), 14\)\); selectPin\(c\);/);
+  assert.match(b, /MAP\??\.setView\(c\.lat, c\.lng, Math\.max\(MAP\.zoom\(\), 14\)\); selectPin\(c\);/);
 });
