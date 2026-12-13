@@ -15243,6 +15243,55 @@
    }
   },
   {
+   "cid": "543",
+   "name": "나무새 캠핑장",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "14:00",
+    "confidence": 0.725,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/shj9780/224481195976",
+      "at": "2026-11-17",
+      "quote": "입•퇴실 시간-14:00~13:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=nQX0lXyhdKc",
+      "at": "2026-12-02",
+      "quote": "이용 가능일 기본: 목요일 입실 ~ 월요일 퇴실(14시까지) 예외: 나무새, 다문 → 금요일 입실 가능 공휴일: 공휴일 전날 입실 ~ 당일 퇴실 예약: 3~4개월 우선 예약 + 추가 연장 가능 방문: 무제"
+     }
+    ]
+   },
+   "rival": {
+    "value": "13:00",
+    "confidence": 0.708,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ro127/224441337380",
+      "at": "2026-10-14",
+      "quote": "나무새관광농원 경기도 포천시 신북면 간자동길 138-74 나무새캠핑장 -문의:050-7878-6365 -입실시간: 14:00~21:30 (공실일 경우 11시부터 조기입실 가능) -퇴실시간: 13:00…"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=zS4Ttyrk348",
+      "at": "2026-12-02T11:59:00+09:00",
+      "quote": "요즘 이런 캠핑장 없습니다. 퇴실 오후 1시 경기북부 명품 캠핑장 / 나무그늘 많은 수영장캠핑장 / 듀랑고마을 / 듀랑고 에어300 / 듀랑고 에어4 / 포천 나무새캠핑장 요즘 이런 캠핑장"
+     }
+    ]
+   }
+  },
+  {
    "cid": "8012",
    "name": "화순 고인돌 오토캠핑장",
    "attr": "PET_POLICY",

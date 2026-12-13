@@ -8758,6 +8758,52 @@
       }
     },
     {
+      "id": "102341",
+      "name": "숲앤캠프",
+      "sido": "충남",
+      "sigungu": "천안시",
+      "kind": "campground",
+      "priority": 157,
+      "gaps": [
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 1,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-13T07:29:00+09:00",
+        "last_web_at": "2026-12-12T22:44:57.972Z",
+        "next_social_due": "2026-12-26T22:29:00.000Z",
+        "next_web_due": "2026-12-26T22:44:57.972Z",
+        "priority_score": 60
+      }
+    },
+    {
       "id": "102113",
       "name": "쉐이드하우스",
       "sido": "강원",
