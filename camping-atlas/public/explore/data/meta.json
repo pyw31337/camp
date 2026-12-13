@@ -680,7 +680,7 @@
   "stats": {
     "with_booking_url": 1423,
     "online_realtime": 1703,
-    "with_fee_text": 3965,
+    "with_fee_text": 3967,
     "with_nearby_toilet": 1527,
     "with_image": 2331,
     "with_intro": 1640,
@@ -714,9 +714,9 @@
     "with_no_tags": 2364,
     "with_notices": 225
   },
-  "updated_at": "2026-12-13T10:58:40.171Z",
+  "updated_at": "2026-12-13T14:00:41.784Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-13T10:58:41.085Z",
+    "generated_at": "2026-12-13T14:00:42.626Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 74,
@@ -729,7 +729,7 @@
     "sites_read": 1578
   },
   "spec_sheet": {
-    "generated_at": "2026-12-13T10:58:41.563Z",
+    "generated_at": "2026-12-13T14:00:43.032Z",
     "campgrounds_with_spec": 4700,
     "roundup_reviews_skipped": 16673,
     "fields": {
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-13T10:59:17.475Z",
+    "generated_at": "2026-12-13T14:01:12.776Z",
     "campgrounds": 5723,
     "with_pros": 5112,
     "with_cons": 1719,
-    "reviews": 127108,
+    "reviews": 127124,
     "sanity_dropped": 1753
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-13T10:59:23.950Z",
+    "generated_at": "2026-12-13T14:01:18.626Z",
     "campgrounds": 7819,
     "details": 7819
   },
   "profiles": {
-    "generated_at": "2026-12-13T10:59:32.799Z",
+    "generated_at": "2026-12-13T14:01:26.226Z",
     "total": 7827,
     "fields": {
       "TYPE": {
@@ -861,7 +861,7 @@
         "facts": 441
       },
       "PRICE": {
-        "any": 4169,
+        "any": 4171,
         "facts": 733
       },
       "EXTRA_FEE": {
@@ -949,18 +949,18 @@
       "14-18": 131
     },
     "price": {
-      "published": 4103,
+      "published": 4104,
       "operator": 733,
-      "mention": 3370
+      "mention": 3371
     }
   },
   "coverage": {
-    "measured_at": "2026-12-13T11:01:32.145Z",
+    "measured_at": "2026-12-13T14:03:07.611Z",
     "total": 7827,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4333,
+        "any": 4335,
         "confirmed": 795
       },
       "checkin": {
@@ -1000,7 +1000,7 @@
         "confirmed": 0
       },
       "rich5": {
-        "any": 3340,
+        "any": 3341,
         "confirmed": 0
       }
     }
