@@ -3119,6 +3119,7 @@
 {"cid":"100296","attr":"TOILET_COUNT","value":5,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100297","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100298","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
+{"cid":"100298","attr":"HOT_WATER","value":true,"grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=A9Ovrmv0klk","at":"2026-12-14T07:11:00+09:00","quote":"해야 되잖아 솔직히 기름 다 기름이라서 그래 온수 잘 나오잖아 아니 그럼 고무장갑 껴야 되잖아 이거 한 개는 인간적으로 해랑 나중에 먹자 나중에 뜨겁게 먹을 필요가 있나 3일 동안 보고용 하나만 찍겠습니다"}
 {"cid":"100298","attr":"SHOWER_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100298","attr":"TOILET_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100299","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
@@ -6610,7 +6611,7 @@
 {"cid":"loc-35344f20","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z","text":"제공"}
 {"cid":"loc-36446e26","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.962Z","text":"제공"}
 {"cid":"loc-37315e7f","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z","text":"제공"}
-{"cid":"loc-37746f04","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
+{"cid":"loc-37746f04","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"24시간"}
 {"cid":"loc-38624a36","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z","text":"제공"}
 {"cid":"loc-49040cbe","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.962Z"}
 {"cid":"loc-054659b8","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.869Z","text":"제공"}
