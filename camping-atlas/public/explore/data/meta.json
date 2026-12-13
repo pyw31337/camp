@@ -714,9 +714,9 @@
     "with_no_tags": 2364,
     "with_notices": 225
   },
-  "updated_at": "2026-12-13T07:10:00.671Z",
+  "updated_at": "2026-12-13T08:19:33.143Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-13T07:10:01.550Z",
+    "generated_at": "2026-12-13T08:19:33.748Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 74,
@@ -729,9 +729,9 @@
     "sites_read": 1578
   },
   "spec_sheet": {
-    "generated_at": "2026-12-13T07:10:01.979Z",
+    "generated_at": "2026-12-13T08:19:34.077Z",
     "campgrounds_with_spec": 4700,
-    "roundup_reviews_skipped": 16672,
+    "roundup_reviews_skipped": 16673,
     "fields": {
       "CHECKIN_TIME": {
         "official": 913,
@@ -779,7 +779,7 @@
       },
       "POWER_W": {
         "official": 597,
-        "mention": 465
+        "mention": 466
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -787,7 +787,7 @@
       },
       "SITE_SIZE": {
         "official": 288,
-        "mention": 638
+        "mention": 639
       },
       "REFUND_POLICY": {
         "official": 687,
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-13T07:10:41.177Z",
+    "generated_at": "2026-12-13T08:19:58.773Z",
     "campgrounds": 5723,
     "with_pros": 5112,
-    "with_cons": 1720,
-    "reviews": 127089,
-    "sanity_dropped": 1752
+    "with_cons": 1719,
+    "reviews": 127108,
+    "sanity_dropped": 1753
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-13T07:10:48.484Z",
+    "generated_at": "2026-12-13T08:20:03.786Z",
     "campgrounds": 7819,
     "details": 7819
   },
   "profiles": {
-    "generated_at": "2026-12-13T07:10:57.578Z",
+    "generated_at": "2026-12-13T08:20:10.033Z",
     "total": 7827,
     "fields": {
       "TYPE": {
@@ -869,7 +869,7 @@
         "facts": 290
       },
       "POWER": {
-        "any": 723,
+        "any": 724,
         "facts": 373
       },
       "PARKING": {
@@ -921,10 +921,10 @@
       "MOUNTAIN": 2542,
       "CARAVAN": 488,
       "FAMILY": 2349,
-      "WINTER": 3214,
+      "WINTER": 3215,
       "WATER_PLAY": 1669,
       "BEACH": 383,
-      "REVIEW_QUIET": 1793,
+      "REVIEW_QUIET": 1792,
       "FOREST": 2327,
       "AUTO": 859,
       "PET_OK": 2594,
@@ -955,7 +955,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-13T07:12:53.172Z",
+    "measured_at": "2026-12-13T08:21:29.340Z",
     "total": 7827,
     "goal": 2500,
     "fields": {
@@ -988,7 +988,7 @@
         "confirmed": 2243
       },
       "power_w": {
-        "any": 996,
+        "any": 997,
         "confirmed": 605
       },
       "site_types": {
