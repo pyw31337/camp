@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T00:42:47.991Z",
+ "generated_at": "2026-12-13T03:00:03.720Z",
  "date": "2026-12-13",
  "totals": {
   "campgrounds": 7827,
-  "facts": 312799,
+  "facts": 312791,
   "pairs": 244026,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
@@ -1952,13 +1952,13 @@
    "confirmed_pct": 18.5,
    "corroborated": 961,
    "conflicts": 36,
-   "weak": 1912,
+   "weak": 1913,
    "status": {
     "VERIFIED": 343,
     "CORROBORATED": 330,
-    "WEAK": 1912,
+    "WEAK": 1913,
     "CONFIRMED": 398,
-    "SINGLE": 990,
+    "SINGLE": 989,
     "CONFLICT": 36
    }
   },
