@@ -283,7 +283,7 @@
     if (sdkPromise) return sdkPromise;
     sdkPromise = new Promise((res) => {
       const s = document.createElement("script");
-      s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3";
+      s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=20261211d";
       s.defer = true;
       s.onload = () => res(window.LetsAuth || null);
       s.onerror = () => res(null);
