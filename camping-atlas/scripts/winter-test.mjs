@@ -5,6 +5,8 @@ const base = (process.argv[2] || "http://127.0.0.1:8765/").replace(/#.*$/, "");
 const shots = process.env.SHOTS_DIR || "";
 const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
 const fails = [];
+// 외부 사진·요청이 늦으면 networkidle은 끝나지 않는다 → domcontentloaded + 필요한 선택자 대기(홈은 2단 렌더 완료까지).
+const settleHome = (p) => p.waitForFunction(() => !document.querySelector(".home-feed-wait"), null, { timeout: 90000 }).catch(() => {});
 const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
 for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, ...(w < 500 ? { isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : {}) });
@@ -12,8 +14,9 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   const errs = [];
   page.on("pageerror", (e) => { if (!/_leaflet_pos/.test(e.message)) errs.push(e.message); });
   if (process.env.STUB_MEDIA !== "0") await page.route(/\/media\//, async (r) => { const x = await r.fetch().catch(() => null); return x && x.ok() ? r.fulfill({ response: x }) : r.fulfill({ status: 200, contentType: "image/png", body: png }); });
-  await page.goto(base, { waitUntil: "networkidle" });
+  await page.goto(base, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(".card", { timeout: 30000 });
+  await settleHome(page);
   const cat = await page.evaluate(async () => { const r = await fetch("./explore/data/campgrounds.json"); const a = await r.json(); return Object.fromEntries(a.map((c) => [String(c.id), [c.win ?? null, c.heat ?? []]])); });
   // 1) 홈 겨울 줄: 카드가 3장 이상이고 모두 겨울 운영
   const row = await page.$('.trow[aria-label="겨울 캠핑"]');
@@ -31,7 +34,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   });
   if (unwantedWxBadges > 0) fails.push(`${tag} 홈: 썸네일에 불필요한 날씨 예보 배지(${unwantedWxBadges}개)가 남아있음`);
   // 3) 목록 겨울 운영(확인된 곳만) → 모두 c.win=1, 조건 줄에 같은 글자 중복 허용(조건 확인 표시)
-  await page.goto(`${base}list?win=1&strict=1`, { waitUntil: "networkidle" });
+  await page.goto(`${base}list?win=1&strict=1`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(".card", { timeout: 30000 });
   const lids = await page.$$eval(".card[data-id]", (cs) => cs.map((c) => c.dataset.id));
   const lbad = lids.filter((id) => cat[id]?.[0] !== 1);
@@ -42,7 +45,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   // 4) 난방 글램핑 상세 및 주간 날씨 주말 강조
   const hid = Object.entries(cat).find(([, v]) => v[1].includes("g"))?.[0];
   if (hid) {
-    await page.goto(`${base}place/${encodeURIComponent(hid)}`, { waitUntil: "networkidle" });
+    await page.goto(`${base}place/${encodeURIComponent(hid)}`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector(".d-bdgs", { timeout: 20000 });
     const t = await page.$eval(".d-bdgs", (e) => e.textContent);
     if (!/난방 글램핑/.test(t)) fails.push(`${tag} 상세(${hid}): 난방 글램핑 배지 없음`);

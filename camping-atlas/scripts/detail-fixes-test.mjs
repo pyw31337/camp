@@ -18,7 +18,7 @@ const fails = [];
 }
 for (const [w, h, tag] of [[1366, 900, "1366"], [320, 800, "320"]]) {
   const page = await browser.newPage({ viewport: { width: w, height: h } });
-  await page.goto(`${base}place/${id}`, { waitUntil: "networkidle" });
+  await page.goto(`${base}place/${id}`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(".d-sec .sec-title .ic", { timeout: 30000 });
   // 아래 섹션은 화면에 들어올 때 그려지므로 끝까지 내린다.
   for (let i = 0; i < 40; i++) { await page.mouse.wheel(0, 800); await page.waitForTimeout(120); }
@@ -44,7 +44,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [320, 800, "320"]]) {
   const ep = await browser.newPage({ viewport: { width: w, height: h } });
   const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
   await ep.route(/\/culture\/images\/|tong\.visitkorea|ticketimage\.interpark|kopis\.or\.kr|culture\.go\.kr/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: png }));
-  await ep.goto(`${base}place/${process.env.EVENT_ID || "4"}`, { waitUntil: "networkidle" });
+  await ep.goto(`${base}place/${process.env.EVENT_ID || "4"}`, { waitUntil: "domcontentloaded" });
   await ep.waitForSelector(".d-title", { timeout: 30000 });
   await ep.$eval("[data-events]", (s) => s.scrollIntoView()).catch(() => fails.push(`${tag}: 축제 칸 없음`));
   await ep.waitForSelector("[data-events] .ev-card", { timeout: 20000 }).catch(() => fails.push(`${tag}: 축제 카드 없음`));
@@ -57,7 +57,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [320, 800, "320"]]) {
   // 3) 방문후기: 보이는 카드 대부분에 썸네일이 있으면 통과하고, 작은 판(130×130·type=w2/w80) 대신 고화질 주소를 쓴다.
   const rp = await browser.newPage({ viewport: { width: w, height: h } });
   await rp.route(/kakaocdn\.net|pstatic\.net/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: png }));
-  await rp.goto(`${base}#/c/${id}`, { waitUntil: "networkidle" });
+  await rp.goto(`${base}#/c/${id}`, { waitUntil: "domcontentloaded" });
   await rp.waitForSelector(".d-title", { timeout: 30000 });
   for (let i = 0; i < 40 && !(await rp.$("#sec-reviews .media-card")); i++) { await rp.mouse.wheel(0, 800); await rp.waitForTimeout(150); }
   await rp.$eval("#sec-reviews", (s) => s.scrollIntoView()).catch(() => fails.push(`${tag}: 방문후기 칸 없음`));
@@ -77,7 +77,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [320, 800, "320"]]) {
   else { if (ad.right > 2) fails.push(`${tag}: 주소 아이콘이 오른쪽 끝이 아님(${ad.right}px)`); if (!ad.overlap) fails.push(`${tag}: 주소 아이콘이 다른 줄로 내려감`); if (ad.lines > 4) fails.push(`${tag}: 주소가 ${ad.lines}줄로 잘게 끊김`); }
   // 5) 예약 방법: 긴 안내를 첫 문장만 잘라 보이지 않고("12.", "야영장은 추첨제.") 항목마다 줄을 나눈다.
   const bp = await browser.newPage({ viewport: { width: w, height: h } });
-  await bp.goto(`${base}place/${process.env.BOOKING_ID || "8217"}`, { waitUntil: "networkidle" });
+  await bp.goto(`${base}place/${process.env.BOOKING_ID || "8217"}`, { waitUntil: "domcontentloaded" });
   await bp.waitForSelector("#sec-booking .uses", { timeout: 30000 }).catch(() => fails.push(`${tag}: 예약 방법 칸 없음`));
   const bk = await bp.$$eval("#sec-booking .use-val", (vs) => vs.map((v) => ({ t: v.textContent.trim(), lines: v.querySelectorAll(".bo-lines > span").length })));
   if (bk.some((x) => /^\d{1,2}\.$/.test(x.t))) fails.push(`${tag}: 예약 오픈 날짜가 "12."처럼 잘림`);
