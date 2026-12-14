@@ -87,7 +87,20 @@ async function points(rail) {
     if (!hit || !(it === hit || it.contains(hit))) return null;
     // 사진이 아직 없거나(지워진 사진) 크기가 0이면 썸네일 검사를 건너뛴다(좌표 0,0을 끌지 않게).
     const usableThumb = tb && tb.width > 8 && tb.height > 8;
-    return { body: bodyPt, thumb: usableThumb ? { x: Math.min(tb.left + tb.width * 0.7, rb.right - 20), y: tb.top + tb.height / 2, multi: !!multi } : null };
+    // 누르기 검사용 좌표: 카드 링크(.card-hit)가 실제로 덮고 있는 자리를 고른다.
+    // 카드 안에도 지도·VR 같은 다른 링크가 얹혀 있어, 아무 데나 누르면 그 링크로 새 탭이 열려 '안 열림'으로 오판한다.
+    const tapPt = (() => {
+      const cand = [];
+      for (const fy of [0.5, 0.35, 0.65, 0.8]) for (const fx of [0.35, 0.5, 0.2, 0.7, 0.8]) cand.push([ib.left + ib.width * fx, bb ? bb.top + bb.height * fy : ib.top + ib.height * fy]);
+      for (const [x, y] of cand) {
+        const el = document.elementFromPoint(Math.min(x, rb.right - 12), y);
+        const a = el?.closest("a[href]");
+        // 앱 안에서 열리는 링크만(지도·VR 같은 바깥 링크를 눌러 새 탭이 열리면 '안 열림'으로 오판한다).
+        if (a && !/^(https?:|#|mailto:|tel:)/i.test(a.getAttribute("href") || "")) return { x: Math.min(x, rb.right - 12), y };
+      }
+      return null;
+    })();
+    return { body: bodyPt, tap: tapPt, thumb: usableThumb ? { x: Math.min(tb.left + tb.width * 0.7, rb.right - 20), y: tb.top + tb.height / 2, multi: !!multi } : null };
   });
 }
 
@@ -177,11 +190,11 @@ for (const mode of ["mouse", "touch"]) {
       await page.waitForTimeout(300);
       await waitLayoutStable(page);
       const p4 = await points(first);
-      if (!p4) continue;
-      const h0 = await page.evaluate(() => location.pathname);
-      if (mode === "touch") await page.touchscreen.tap(p4.body.x, p4.body.y); else await page.mouse.click(p4.body.x, p4.body.y);
+      if (!p4 || !p4.tap) continue;
+      const h0 = await page.evaluate(() => location.pathname + location.search);
+      if (mode === "touch") await page.touchscreen.tap(p4.tap.x, p4.tap.y); else await page.mouse.click(p4.tap.x, p4.tap.y);
       await page.waitForTimeout(800);
-      const h1 = await page.evaluate(() => location.pathname);
+      const h1 = await page.evaluate(() => location.pathname + location.search);
       if (h1 === h0) fails.push(`${mode}: 레일 카드를 눌러도 열리지 않음`);
       tapped = true;
       break;
