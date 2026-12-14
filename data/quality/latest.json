@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T07:24:34.789Z",
+ "generated_at": "2026-12-14T08:44:18.551Z",
  "date": "2026-12-14",
  "totals": {
   "campgrounds": 7829,
-  "facts": 312971,
-  "pairs": 244053,
+  "facts": 312976,
+  "pairs": 244058,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
   "corroborated": 6216,
@@ -13,7 +13,7 @@
  },
  "attrs": {
   "AMENITY_PLAYGROUND": {
-   "coverage": 2328,
+   "coverage": 2329,
    "coverage_pct": 29.7,
    "mean_confidence": 0.856,
    "confirmed_pct": 100,
@@ -21,7 +21,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2224,
+    "CONFIRMED": 2225,
     "VERIFIED": 104
    }
   },
@@ -842,18 +842,18 @@
    }
   },
   "PET_POLICY": {
-   "coverage": 4265,
+   "coverage": 4266,
    "coverage_pct": 54.5,
    "mean_confidence": 0.853,
    "confirmed_pct": 86,
    "corroborated": 1482,
    "conflicts": 317,
-   "weak": 247,
+   "weak": 248,
    "status": {
     "CONFLICT": 317,
     "CONFIRMED": 3201,
     "VERIFIED": 469,
-    "WEAK": 247,
+    "WEAK": 248,
     "CORROBORATED": 1,
     "SINGLE": 30
    }
@@ -976,7 +976,7 @@
    }
   },
   "REVIEW_COUNT": {
-   "coverage": 5300,
+   "coverage": 5301,
    "coverage_pct": 67.7,
    "mean_confidence": 0.546,
    "confirmed_pct": 0,
@@ -984,34 +984,34 @@
    "conflicts": 0,
    "weak": 1171,
    "status": {
-    "SINGLE": 4129,
+    "SINGLE": 4130,
     "WEAK": 1171
    }
   },
   "REVIEW_PRO_CLEAN_FACILITY": {
-   "coverage": 2558,
+   "coverage": 2559,
    "coverage_pct": 32.7,
    "mean_confidence": 0.373,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2394,
+   "weak": 2395,
    "status": {
-    "WEAK": 2394,
+    "WEAK": 2395,
     "SINGLE": 164
    }
   },
   "REVIEW_PRO_PET_FRIENDLY": {
-   "coverage": 1993,
+   "coverage": 1994,
    "coverage_pct": 25.5,
    "mean_confidence": 0.386,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1768,
+   "weak": 1769,
    "status": {
     "SINGLE": 225,
-    "WEAK": 1768
+    "WEAK": 1769
    }
   },
   "REVIEW_PRO_EASY_PARKING": {

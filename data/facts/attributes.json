@@ -434,10 +434,10 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4265,
+    "campgrounds": 4266,
     "by_grade": {
      "CONFIRMED": 4062,
-     "MENTION": 2852,
+     "MENTION": 2853,
      "OPERATOR": 907,
      "VERIFIED": 64
     }
@@ -833,9 +833,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2328,
+    "campgrounds": 2329,
     "by_grade": {
-     "CONFIRMED": 3529,
+     "CONFIRMED": 3530,
      "OPERATOR": 100,
      "VERIFIED": 7
     }
@@ -2146,9 +2146,9 @@
    "review_label": "시설 깔끔·쾌적",
    "pref": "‘시설 깔끔·쾌적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2558,
+    "campgrounds": 2559,
     "by_grade": {
-     "MENTION": 2558
+     "MENTION": 2559
     }
    }
   },
@@ -2210,9 +2210,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1993,
+    "campgrounds": 1994,
     "by_grade": {
-     "MENTION": 1993
+     "MENTION": 1994
     }
    }
   },
@@ -2256,9 +2256,9 @@
    "unit": "건",
    "filter": "min",
    "coverage": {
-    "campgrounds": 5300,
+    "campgrounds": 5301,
     "by_grade": {
-     "MENTION": 5300
+     "MENTION": 5301
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-14T07:24:11.225Z"
+ "generated_at": "2026-12-14T08:44:02.679Z"
 }
