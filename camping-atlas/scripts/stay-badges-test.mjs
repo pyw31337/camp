@@ -7,6 +7,9 @@ const base = (process.argv[2] || "http://127.0.0.1:8765/").replace(/#.*$/, "");
 const shots = process.env.SHOTS_DIR || "";
 const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
 const fails = [];
+// 사진·외부 요청이 늦으면 waitUntil:"networkidle"은 영영 끝나지 않는다(2026-12-14 PR #1389: stay-badges 30초 타임아웃).
+// 화면에 필요한 것은 아래 waitForSelector들이 기다리므로 domcontentloaded로 충분하고, 홈만 2단 렌더(요약→목록)를 기다린다.
+const settleHome = (p) => p.waitForFunction(() => !document.querySelector(".home-feed-wait"), null, { timeout: 90000 }).catch(() => {});
 const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=", "base64");
 for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, ...(w < 500 ? { isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : {}) });
@@ -21,7 +24,9 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
     return labels.filter((l) => rest.split(" · ").some((t) => t.replace(/\s[\d,]+$/, "") === l)).map((l) => `${c.dataset.id}:${l}`);
   })).then((d) => { if (d.length) fails.push(`${tag} ${where}: 배지와 타입 줄 중복 ${d.slice(0, 5).join(", ")}`); });
   // 1) 홈
-  await page.goto(base, { waitUntil: "networkidle" });
+  await page.goto(base, { waitUntil: "domcontentloaded" });
+  await page.waitForSelector(".card", { timeout: 30000 });
+  await settleHome(page);
   await page.waitForSelector(".card", { timeout: 30000 });
   if (!(await page.$(".card [data-stay]"))) fails.push(`${tag} 홈: 숙박 상품 배지 없음`);
   await dupCheck("홈");
@@ -35,7 +40,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
     if (hr.bad.length) fails.push(`${tag} 홈 칩: 배지 없는 결과 ${hr.bad.slice(0, 5).join(",")}`);
   }
   // 3) 목록 조건(상품=글램핑)
-  await page.goto(`${base}list?kind=GLAMPING&strict=1`, { waitUntil: "networkidle" });
+  await page.goto(`${base}list?kind=GLAMPING&strict=1`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(".card", { timeout: 30000 });
   {
     const r = await page.$$eval(".card[data-id]", (cs) => ({ n: cs.length, bad: cs.filter((c) => !c.querySelector('[data-stay="GLAMPING"]')).map((c) => c.dataset.id) }));
@@ -47,7 +52,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
     if (shots) await page.screenshot({ path: `${shots}/stay-badges-list-${tag}.png` });
     // 4) 상세
     const id = await page.$eval(".card[data-id]", (c) => c.dataset.id);
-    await page.goto(`${base}place/${encodeURIComponent(id)}`, { waitUntil: "networkidle" });
+    await page.goto(`${base}place/${encodeURIComponent(id)}`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector(".d-bdgs", { timeout: 20000 });
     if (!(await page.$('.d-bdgs [data-stay="GLAMPING"]'))) fails.push(`${tag} 상세(${id}): 글램핑 배지 없음`);
     if (shots) await page.screenshot({ path: `${shots}/stay-badges-detail-${tag}.png` });
