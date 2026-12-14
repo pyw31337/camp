@@ -70,7 +70,7 @@
 .may-explorer-direct > div:first-child > span { display: inline-flex; align-items: center; gap: 5px; color: var(--may-green-deep); font-size: max(12px, .6875rem); font-weight: 800; }
 .may-explorer-direct h2 { margin: 5px 0 0; color: var(--may-ink); font-size: 1.125rem; letter-spacing: -.055em; }
 .may-explorer-direct p { max-width: 610px; margin: 6px 0 0; color: #607469; font-size: max(12px, .75rem); line-height: 1.55; }
-.may-explorer-stats { display: grid; gap: 4px; min-width: 207px; padding-left: 22px; border-left: 1px solid #cfe3d6; }
+.may-explorer-stats { display: grid; gap: 4px; min-width: 207px; padding-left: 22px; }
 .may-explorer-stats b { color: var(--may-green-deep); font-size: 1.375rem; letter-spacing: -.055em; }
 .may-explorer-stats span { color: #63766b; font-size: max(12px, .6875rem); line-height: 1.5; }
 .may-explorer-direct > a { min-height: 44px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; border-radius: 12px; background: var(--may-green); color: #fff; font-size: max(12px, .75rem); font-weight: 800; white-space: nowrap; }
