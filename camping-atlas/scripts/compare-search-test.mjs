@@ -17,7 +17,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   const saved = () => stored("mc-saved");
   const picked = () => stored("mc-pick");
   const cols = () => page.$$eval(".cmp-table thead th:not(.corner)", (t) => t.length);
-  await page.goto(`${base}compare`, { waitUntil: "networkidle" });
+  await page.goto(`${base}compare`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector("[data-sample], .cmp-table", { timeout: 30000 });
   // 빈 화면: 예시 안내 + 검색창, 제목은 ‘캠핑장 비교’
   if (!(await page.$("[data-cmp-empty]"))) fails.push(`${tag}: 비교 후보 0곳 빈 화면 없음`);
@@ -64,7 +64,7 @@ for (const [w, h, tag] of [[1366, 900, "1366"], [390, 844, "390"]]) {
   // 칩 하트 = 찜 해제. 찜을 심어 picker 칩을 띄우고, 해제해도 비교 후보는 유지되는지 본다.
   const hid = String((await picked())[0]);
   await page.evaluate((id) => localStorage.setItem("mc-saved", JSON.stringify([id])), hid);
-  await page.reload({ waitUntil: "networkidle" });
+  await page.reload({ waitUntil: "domcontentloaded" });
   await page.waitForSelector(".picks .pick-wrap.on .heart.on", { timeout: 30000 });
   await page.click(`.picks .heart[data-save="${hid}"]`); await page.waitForTimeout(300);
   if ((await saved()).includes(hid)) fails.push(`${tag}: 칩 하트로 찜 해제 안 됨`);
