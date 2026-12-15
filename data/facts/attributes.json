@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4208,
+    "campgrounds": 4210,
     "by_grade": {
-     "MENTION": 22782
+     "MENTION": 22788
     }
    }
   },
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4138,
+    "campgrounds": 4139,
     "by_grade": {
-     "MENTION": 5939,
+     "MENTION": 5940,
      "OPERATOR": 920,
      "REFERENCE": 500,
      "CONFIRMED": 5
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-15T13:50:17.419Z"
+ "generated_at": "2026-12-15T14:44:45.458Z"
 }
