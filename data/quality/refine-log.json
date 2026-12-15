@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T14:44:45.458Z",
+ "generated_at": "2026-12-15T16:00:12.213Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 361,
- "recoded": 221,
+ "recoded": 222,
  "scoped": 980,
  "items": [
   {
@@ -987,6 +987,17 @@
    "quote": "22:00 매너타임- 23:00~다음날 07:00 애견 동반불가 양도,양수불가 안전하고 쾌적한 캠핑을 위해 이용수칙이 지켜지지 않을시...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100434",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=cFrycd0dRlM",
+   "quote": "남 무안군 현경면 홀통길 183 🐶 특징: 애견 동반 가능, 선착순 입실, 신축 시설, 오션뷰 카페 운영 🌊 무안 캠핑명소 소개 및 캠핑 로그 타임라인 [00:00] 캠핑 시작 - 전남 무안으로 출발!",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100490",

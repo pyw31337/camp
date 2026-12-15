@@ -1,8 +1,57 @@
 {
- "generated_at": "2026-12-15T14:45:01.741Z",
+ "generated_at": "2026-12-15T16:00:30.794Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 424,
+ "count": 425,
  "items": [
+  {
+   "cid": "100538",
+   "name": "남해 포레스 오토캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/2124",
+      "at": "2026-12-12T08:19:32.388Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.984,
+    "sources": 4,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/2124",
+      "at": "2026-12-12T08:19:32.388Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/leena-/224298335770",
+      "at": "2026-05-27",
+      "quote": "0507-1353-8138 애견동반 가능 (대형견 불가) 남편이랑 낭랑이랑 바다있는 동네로 캠핑겸 여행겸 떠나자 !"
+     }
+    ]
+   }
+  },
   {
    "cid": "373",
    "name": "구시포 노을 캠핑장",
@@ -298,55 +347,6 @@
    }
   },
   {
-   "cid": "100538",
-   "name": "남해 포레스 오토캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/2124",
-      "at": "2026-12-12T08:19:32.388Z",
-      "quote": "반려동물 동반은 불가능합니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.96,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/2124",
-      "at": "2026-12-12T08:19:32.388Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/leena-/224298335770",
-      "at": "2026-05-27",
-      "quote": "0507-1353-8138 애견동반 가능 (대형견 불가) 남편이랑 낭랑이랑 바다있는 동네로 캠핑겸 여행겸 떠나자 !"
-     }
-    ]
-   }
-  },
-  {
    "cid": "101084",
    "name": "청포대오토캠핑장",
    "attr": "PET_POLICY",
@@ -489,6 +489,55 @@
       "url": "https://www.youtube.com/watch?v=JlZ4BOIJmO0",
       "at": "2026-12-07",
       "quote": "️ 도로가 근처라 차량 소음 살짝 있음! 📌애견동반 가능(대형견은 별도 문의 추천) -------------------------------------------------------------------"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100575",
+   "name": "도토리 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/731",
+      "at": "2026-12-12T07:53:25.444Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.958,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/731",
+      "at": "2026-12-12T07:53:25.444Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=OMn1hfLNafU",
+      "at": "2026-12-16",
+      "quote": "\ude8e타고 멍뭉🐶 집에서 가까운 거리에 카라반+애견동반 캠핑장이 있어서 좋다. 2019.9.11~9.15 #토마토캠핑장#카라반캠핑 #애견동반캠핑장#애견캠핑 #랜더스카라반"
      }
     ]
    }
@@ -6221,48 +6270,6 @@
       "src": "operator_homepage",
       "url": "https://campingfriend.co.kr/listing-camp-detail/1173",
       "at": "2026-12-12T07:50:43.329Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "100575",
-   "name": "도토리 캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/731",
-      "at": "2026-12-12T07:53:25.444Z",
-      "quote": "반려동물 동반은 불가능합니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/731",
-      "at": "2026-12-12T07:53:25.444Z",
       "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
      }
     ]
@@ -16435,6 +16442,55 @@
       "url": "https://www.youtube.com/watch?v=PizNgDmeiGc",
       "at": "2026-12-11T18:54:00+09:00",
       "quote": "장 사이트 21개와 돔 하우스 6동이 있다. 애견 동반 입장도 가능하다. 넓지는 않지만 부대시설은 잘 갖추어져 있어서 조용하고 여유롭게 멋진 해변 뷰를 즐길 수 있다 비수기 주중 [월 ~ 목] 30,000원"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100473",
+   "name": "노을숲캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.903,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/camfit/224308664527",
+      "at": "2026-06-08",
+      "quote": "A·B·C존 모두 반려동물 동반이 불가해요."
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.61,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=kwZIpVnSsZc",
+      "at": "2026-12-16",
+      "quote": "ng #solocamping 차박 솔로 차박 애견동반캠핑 캠핑브이로그 여자 솔캠 솔캠 여자 솔로캠핑 캠핑요리 korea camping"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=kwZIpVnSsZc",
+      "at": "2026-12-16T00:35:00+09:00",
+      "quote": "ng #solocamping 차박 솔로 차박 애견동반캠핑 캠핑브이로그 여자 솔캠 솔캠 여자 솔로캠핑 캠핑요리 korea camping"
      }
     ]
    }
