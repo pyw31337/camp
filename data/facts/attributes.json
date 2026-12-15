@@ -2320,9 +2320,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "고기를 현지에서 살 건가요?",
    "coverage": {
-    "campgrounds": 7766,
+    "campgrounds": 7774,
     "by_grade": {
-     "CONFIRMED": 7766
+     "CONFIRMED": 7774
     }
    }
   },
@@ -2350,9 +2350,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 7757,
+    "campgrounds": 7765,
     "by_grade": {
-     "CONFIRMED": 7757
+     "CONFIRMED": 7765
     }
    }
   },
@@ -2366,9 +2366,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "반려견과 가나요(비상시 동물병원)?",
    "coverage": {
-    "campgrounds": 7619,
+    "campgrounds": 7628,
     "by_grade": {
-     "CONFIRMED": 7619
+     "CONFIRMED": 7628
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-15T08:37:04.907Z"
+ "generated_at": "2026-12-15T13:50:17.419Z"
 }
