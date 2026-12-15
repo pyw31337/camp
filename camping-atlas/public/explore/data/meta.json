@@ -714,9 +714,9 @@
     "with_no_tags": 2364,
     "with_notices": 225
   },
-  "updated_at": "2026-12-15T05:41:36.418Z",
+  "updated_at": "2026-12-15T06:14:38.953Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-15T05:41:37.334Z",
+    "generated_at": "2026-12-15T06:14:39.619Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 74,
@@ -729,7 +729,7 @@
     "sites_read": 1578
   },
   "spec_sheet": {
-    "generated_at": "2026-12-15T05:41:37.832Z",
+    "generated_at": "2026-12-15T06:14:39.990Z",
     "campgrounds_with_spec": 4702,
     "roundup_reviews_skipped": 16693,
     "fields": {
@@ -828,7 +828,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-15T05:42:13.863Z",
+    "generated_at": "2026-12-15T06:15:05.983Z",
     "campgrounds": 5724,
     "with_pros": 5114,
     "with_cons": 1718,
@@ -836,12 +836,12 @@
     "sanity_dropped": 1751
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-15T05:42:20.314Z",
+    "generated_at": "2026-12-15T06:15:10.265Z",
     "campgrounds": 7819,
     "details": 7819
   },
   "profiles": {
-    "generated_at": "2026-12-15T05:42:29.268Z",
+    "generated_at": "2026-12-15T06:15:16.670Z",
     "total": 7829,
     "fields": {
       "TYPE": {
@@ -862,7 +862,7 @@
       },
       "PRICE": {
         "any": 4174,
-        "facts": 733
+        "facts": 732
       },
       "EXTRA_FEE": {
         "any": 763,
@@ -944,24 +944,24 @@
     },
     "facts_distribution": {
       "0-5": 4996,
-      "6-9": 2187,
-      "10-13": 515,
+      "6-9": 2188,
+      "10-13": 514,
       "14-18": 131
     },
     "price": {
       "published": 4107,
-      "operator": 733,
-      "mention": 3374
+      "operator": 732,
+      "mention": 3375
     }
   },
   "coverage": {
-    "measured_at": "2026-12-15T05:44:30.903Z",
+    "measured_at": "2026-12-15T06:16:42.597Z",
     "total": 7829,
     "goal": 2500,
     "fields": {
       "price": {
         "any": 4338,
-        "confirmed": 795
+        "confirmed": 794
       },
       "checkin": {
         "any": 4139,
