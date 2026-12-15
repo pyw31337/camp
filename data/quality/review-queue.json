@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:03:27.038Z",
+ "generated_at": "2026-12-15T05:44:56.933Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 424,
  "items": [
@@ -14459,7 +14459,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.805,
+    "confidence": 0.804,
     "sources": 2,
     "evidence": [
      {
@@ -14501,7 +14501,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.799,
+    "confidence": 0.798,
     "sources": 2,
     "evidence": [
      {
@@ -14641,7 +14641,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.761,
+    "confidence": 0.76,
     "sources": 2,
     "evidence": [
      {
@@ -15208,41 +15208,6 @@
    }
   },
   {
-   "cid": "648",
-   "name": "늘푸른 체험학교",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ZONE_ONLY",
-    "confidence": 0.725,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping_intro",
-      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=648",
-      "at": "2025-01-15T00:00:00+09:00",
-      "quote": "오토캠핑장의 경우 반려견 동반이 가능하지만, 글램핑은 허용하지 않는다."
-     }
-    ]
-   }
-  },
-  {
    "cid": "1920",
    "name": "(주)신어산 자연숲캠핑장",
    "attr": "CHECKOUT_TIME",
@@ -15329,6 +15294,41 @@
       "url": "https://www.youtube.com/watch?v=ol7oW34qPY0",
       "at": "2026-12-08",
       "quote": "이젠 필수!!❄️) 여기 캠핑장을 12시에 퇴실인데 대부분 11시면 모두 퇴실을 하기때문에 체크인 시간이 2시여도 미리 와서 자리를 찜해놓으시는게 좋은 것 같아요!! 저희의 오늘 캠핑 메뉴는 👩🏻‍🍳"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "648",
+   "name": "늘푸른 체험학교",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ZONE_ONLY",
+    "confidence": 0.724,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping_intro",
+      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=648",
+      "at": "2025-01-15T00:00:00+09:00",
+      "quote": "오토캠핑장의 경우 반려견 동반이 가능하지만, 글램핑은 허용하지 않는다."
      }
     ]
    }
@@ -15446,7 +15446,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.688,
+    "confidence": 0.687,
     "sources": 2,
     "evidence": [
      {
