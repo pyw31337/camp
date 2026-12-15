@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T10:26:45.640Z",
+ "generated_at": "2026-12-15T15:13:37.268Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 424,
+ "count": 422,
  "items": [
   {
    "cid": "100538",
@@ -1152,7 +1152,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2026-12-16",
+      "at": "2026-12-15",
       "quote": ""
      }
     ]
@@ -14732,7 +14732,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=6449&res_dt=20261219",
-      "at": "2026-12-16",
+      "at": "2026-12-15",
       "quote": ""
      }
     ]
@@ -17063,6 +17063,41 @@
    }
   },
   {
+   "cid": "100587",
+   "name": "자작자작 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ho9camping/224447465499",
+      "at": "2026-10-20",
+      "quote": "횡성 애견동반 캠핑장 자작자작캠핑장｜대형견 가능, 개별 울타리와 강아지 운동장이 있는 숲속 캠핑장...."
+     }
+    ]
+   }
+  },
+  {
    "cid": "100696",
    "name": "잭슨글램핑",
    "attr": "PET_POLICY",
@@ -17672,7 +17707,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14423&res_dt=20261219",
-      "at": "2026-12-16",
+      "at": "2026-12-15",
       "quote": ""
      },
      {
