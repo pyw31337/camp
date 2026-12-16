@@ -45,6 +45,7 @@ permissions:
 
 env:
   GH_TOKEN: ${{ github.token }}  # land-on-main.sh (gh)
+  LAND_MERGE_ACTOR: github-actions[bot]
 
 concurrency:
   # PR 검증의 장시간 보조 수집이 main의 실제 기준 카탈로그 발행을 막지 않게
