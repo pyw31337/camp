@@ -1286,7 +1286,7 @@
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 353,
+   "weak": 352,
    "status": {
     "WEAK": 353,
     "SINGLE": 1
@@ -1524,8 +1524,8 @@
    }
   },
   "PRIVATE_BATHROOM": {
-   "coverage": 665,
-   "coverage_pct": 8.5,
+   "coverage": 660,
+   "coverage_pct": 8.4,
    "mean_confidence": 0.863,
    "confirmed_pct": 100,
    "corroborated": 59,
@@ -1533,7 +1533,7 @@
    "weak": 0,
    "status": {
     "VERIFIED": 61,
-    "CONFIRMED": 604
+    "CONFIRMED": 599
    }
   },
   "OPEN_AUTUMN": {

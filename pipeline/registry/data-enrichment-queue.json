@@ -144015,6 +144015,59 @@
       }
     },
     {
+      "id": "osm-w1594027037",
+      "name": "별난수목원",
+      "sido": "경기",
+      "sigungu": "용인시 처인구",
+      "kind": "day-use",
+      "priority": 106,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "booking",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "예약 경로",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 6,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-14T16:58:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2026-12-28T07:58:00.000Z",
+        "next_web_due": null,
+        "priority_score": 115
+      }
+    },
+    {
       "id": "osm-r14899377",
       "name": "보람뜰공원",
       "sido": "세종",
