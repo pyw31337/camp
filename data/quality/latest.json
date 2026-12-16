@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T15:54:05.914Z",
+ "generated_at": "2026-12-16T16:21:30.957Z",
  "date": "2026-12-17",
  "totals": {
   "campgrounds": 7829,
-  "facts": 313469,
+  "facts": 313470,
   "pairs": 244130,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
@@ -2072,12 +2072,5 @@
    }
   }
  },
- "regressions": [
-  {
-   "attr": "POWER_MAX_W",
-   "kind": "confidence",
-   "from": 0.753,
-   "to": 0.728
-  }
- ]
+ "regressions": []
 }
