@@ -4529,6 +4529,20 @@ scroll-padding: 0;
 @media (max-width: 759px) {
 .my-taste-rail > .card { flex-basis: 80vw; }
 }
+/* t64u: 내 취향 요약 카드는 내용이 적어 옆 캠핑장 카드보다 좁게, 높이는 내용만큼(위쪽 맞춤) */
+.my-taste-rail > .card.my-taste-setup-card {
+flex: 0 0 236px;
+width: 236px;
+align-self: flex-start;
+}
+@media (max-width: 759px) {
+.my-taste-rail > .card.my-taste-setup-card { flex-basis: min(236px, 68vw); width: min(236px, 68vw); }
+}
+.my-taste-setup-card .taste-setup-media { height: 112px; }
+.my-taste-setup-card .taste-setup-chips { margin-bottom: 0; }
+.my-taste-setup-card .taste-badge { max-width: 100%; height: auto; min-height: 26px; white-space: normal; overflow-wrap: anywhere; }
+.my-taste-setup-card .taste-setup-btn { max-width: 100%; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+.my-taste-setup-card .taste-setup-title, .my-taste-setup-card .taste-setup-desc { overflow-wrap: anywhere; }
 .my-taste-setup-card {
 display: flex;
 flex-direction: column;
