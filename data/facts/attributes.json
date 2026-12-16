@@ -181,7 +181,7 @@
     "campgrounds": 4973,
     "by_grade": {
      "CONFIRMED": 6290,
-     "MENTION": 8681,
+     "MENTION": 8683,
      "OPERATOR": 2526
     }
    }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4210,
+    "campgrounds": 4212,
     "by_grade": {
-     "MENTION": 22803
+     "MENTION": 22820
     }
    }
   },
@@ -833,9 +833,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2329,
+    "campgrounds": 2330,
     "by_grade": {
-     "CONFIRMED": 3530,
+     "CONFIRMED": 3531,
      "OPERATOR": 100,
      "VERIFIED": 7
     }
@@ -1762,9 +1762,9 @@
    "review_label": "가족·모임 힐링",
    "pref": "‘가족·모임 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1473,
+    "campgrounds": 1474,
     "by_grade": {
-     "MENTION": 1473
+     "MENTION": 1474
     }
    }
   },
@@ -1810,9 +1810,9 @@
    "review_label": "아이들 놀기 좋음",
    "pref": "‘아이들 놀기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 849,
+    "campgrounds": 850,
     "by_grade": {
-     "MENTION": 849
+     "MENTION": 850
     }
    }
   },
@@ -1826,9 +1826,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2700,
+    "campgrounds": 2701,
     "by_grade": {
-     "MENTION": 2700
+     "MENTION": 2701
     }
    }
   },
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1308,
+    "campgrounds": 1309,
     "by_grade": {
-     "MENTION": 1308
+     "MENTION": 1309
     }
    }
   },
@@ -2162,9 +2162,9 @@
    "review_label": "바베큐·불멍 힐링",
    "pref": "‘바베큐·불멍 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 410,
+    "campgrounds": 411,
     "by_grade": {
-     "MENTION": 410
+     "MENTION": 411
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-16T08:35:18.086Z"
+ "generated_at": "2026-12-16T09:54:35.374Z"
 }
