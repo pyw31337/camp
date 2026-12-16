@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T11:08:58.593Z",
+ "generated_at": "2026-12-16T15:54:05.914Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 428,
+ "count": 430,
  "items": [
   {
    "cid": "100538",
@@ -14690,7 +14690,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.76,
+    "confidence": 0.759,
     "sources": 2,
     "evidence": [
      {
@@ -15252,6 +15252,48 @@
       "url": "https://www.youtube.com/watch?v=mqMD_dtv8aQ",
       "at": "2026-12-14T18:37:00+09:00",
       "quote": "리 칼국수 /포천 엉클킴스 캠핑장 #우중캠핑#애견동반캠핑#캠핑 *드론을 포함한 모든 영상 촬영 및 편집을 혼자 하는 1인 크리에이터 입니다. 본 영상은 ‘내셔널지오그래픽 어패럴’의 유료 광고를 포함하고 있습"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100934",
+   "name": "포레스트",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.74,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/somin5048/224463731179",
+      "at": "2026-11-03",
+      "quote": "소울 포레스트 소울은 할로윈캠핑을 하고 싶어서 찾아보다 발견했는데요~ 놀랍게도 이곳은 노키즈존에 반려견 가능!"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=2obJss16yMU",
+      "at": "2026-12-17T00:29:00+09:00",
+      "quote": "[애견동반캠핑] 아워포레스트 / 애견호텔뺨치는 애견전용글램핑&캠핑장 #가평애견동반캠핑#가평애견동반글램핑#애견동반여행#신생캠핑장 [애견동반캠핑] 아워포레스트 / 애견"
      }
     ]
    }
@@ -16148,6 +16190,48 @@
       "url": "https://www.youtube.com/watch?v=IyhgTXSwRyI",
       "at": "2026-12-12T20:12:00+09:00",
       "quote": "하기가 왜 이렇게 힘들죠 | 나홀로 차박 | 애견동반 | 셀토스 차박 | 정읍 일곱식구캠핑장 2만원짜리 타프로 어닝 만들어봤어요! 그런데 저는 우중 차박하기가 왜 이렇게 힘들죠 | 나홀로 차박 | 애견동반"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100902",
+   "name": "풍경소리캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.643,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/guuuusa/224427942914",
+      "at": "2026-10-01",
+      "quote": "퇴실 11시 매너타임 22시 강아지 가능 주변, 시설 둘러보기 구불구불 산길을 올라가다보면 캠핑장이 나오는데...주시는데 퇴실할때 이름에 맞게 넣어 버리면 끝이에요."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=UKi79KqQsvM",
+      "at": "2026-12-17T00:29:00+09:00",
+      "quote": "n life winter camping 여행 애견동반 에어텐트"
      }
     ]
    }
