@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:21:30.958Z",
+ "generated_at": "2026-12-16T18:49:26.214Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 430,
  "items": [
@@ -14711,41 +14711,6 @@
    }
   },
   {
-   "cid": "1311",
-   "name": "벳소캠프",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "SMALL_ONLY",
-    "confidence": 0.741,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping_intro",
-      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=1311",
-      "at": "2025-02-06T00:00:00+09:00",
-      "quote": "7kg 이하의 반려견은 동반 가능하다."
-     }
-    ]
-   }
-  },
-  {
    "cid": "398",
    "name": "국립천관산자연휴양림",
    "attr": "PET_POLICY",
@@ -14783,6 +14748,41 @@
       "url": "https://www.youtube.com/watch?v=D46IIbmy8GU",
       "at": "2026-11-27T15:25:00+09:00",
       "quote": "동백꽃 동백군락지 동백꽃명소 천관산 반려견 반려견동반객실 반려견동반숙소 반려견산책로 천관산자연휴양림 억새 장흥 장흥휴양림"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "1311",
+   "name": "벳소캠프",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "SMALL_ONLY",
+    "confidence": 0.74,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping_intro",
+      "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=1311",
+      "at": "2025-02-06T00:00:00+09:00",
+      "quote": "7kg 이하의 반려견은 동반 가능하다."
      }
     ]
    }
