@@ -4,7 +4,7 @@
    회귀 테스트: camping-atlas/scripts/layout-shell-test.mjs (320·390·1366에서 헤더 높이·로고 위치·푸터 폭·본문 여백 비교). */
 :root {
   --content: var(--lds-page-max, 1320px);                    /* 본문 최대 폭 */
-  --gut: var(--lds-gutter, clamp(16px, 4vw, 32px));      /* 본문 좌우 여백(헤더·푸터·본문 공통) */
+  --gut: var(--lds-gutter, clamp(20px, 4vw, 32px));      /* 본문 좌우 여백(헤더·푸터·본문 공통) */
   --head-h: 64px;                       /* 헤더 높이(모바일 56px) */
   --tabbar-h: 64px;                     /* 모바일 하단 탭 높이 */
   --page-pad-bottom: var(--lds-sec-gap, clamp(40px, 6vw, 72px));
