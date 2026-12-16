@@ -45,11 +45,12 @@ permissions:
 
 env:
   GH_TOKEN: ${{ github.token }}  # land-on-main.sh (gh)
+  LAND_MERGE_ACTOR: github-actions[bot]
 
 concurrency:
   # PR 검증의 장시간 보조 수집이 main의 실제 기준 카탈로그 발행을 막지 않게
   # ref별로 대기열을 분리한다. 같은 ref 안에서는 순차 실행되어 원본 파일 충돌을 막는다.
-  group: letscamp-data-${{ github.workflow }}
+  group: letscamp-data-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -71,19 +72,27 @@ jobs:
         working-directory: pipeline
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 2
       - uses: actions/setup-node@v4
+        timeout-minutes: 2
         with:
           node-version: 22
       - run: npm ci
+        timeout-minutes: 5
       - run: npm run validate
+        timeout-minutes: 5
       - run: npm run calendar -- 120
+        timeout-minutes: 5
       - run: npm run ics -- 120
+        timeout-minutes: 5
       - name: Check data.go.kr key (never prints the key)
+        timeout-minutes: 2
         run: npm run check:keys
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
           DATA_GO_KR_CHECK_SCOPE: ESSENTIAL
       - name: Plan shared data.go.kr request budget
+        timeout-minutes: 2
         # 고캠핑 imageList와 TourAPI는 개발 키의 일일 1,000건 한도를 공유한다.
         # 사진이 없는 시설을 빨리 메우는 날과 TourAPI 상품·요금을 넓히는 날을 분리한다.
         id: source-plan
@@ -126,11 +135,13 @@ jobs:
           } >> "$GITHUB_OUTPUT"
           echo "data.go.kr profile=$profile imageList=$image_calls photos_per_camp=$max_stored_per_camp nearby=$nearby_calls fee=$fee_calls products=$product_calls free_audit=$collect_free"
       - name: Sync GoCamping (skips when the key secret is not set)
+        timeout-minutes: 35
         run: npm run sync:gocamping
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
       # 전국 기준 시설·예약 캘린더는 부가 시설 수집 실패와 관계없이 먼저 공개한다.
       - name: Build the read-only GitHub Pages data payload
+        timeout-minutes: 10
         run: npm run publish:web-catalog
         env:
           # 공개 카탈로그에 기준 시설을 내보내려면 공공데이터포털의 보존·재배포 조건을
@@ -140,12 +151,14 @@ jobs:
           # 일시적 API 실패·취소된 실행은 직전 검증 카탈로그를 유지한다.
           ALLOW_GOCAMPING_CATALOG_WITHDRAWAL: ${{ vars.ALLOW_GOCAMPING_CATALOG_WITHDRAWAL }}
       - name: Restore GoCamping imageList cache
+        timeout-minutes: 5
         uses: actions/cache@v4
         with:
           path: pipeline/.cache/gocamping-images.json
           key: gocamping-images-v1-${{ github.run_id }}
           restore-keys: gocamping-images-v1-
       - name: Check out the media branch (orphan, images only)
+        timeout-minutes: 5
         # 사진 수집은 TourAPI·무료 후보 조사보다 먼저 실행한다. 같은 키의 일일 한도가
         # 앞 단계에서 소진되어 공식 사진이 0건으로 끝나는 문제를 막는다.
         id: media
@@ -176,6 +189,7 @@ jobs:
           R2_BUCKET: ${{ vars.R2_BUCKET }}
           R2_PUBLIC_BASE: ${{ vars.R2_PUBLIC_BASE }}
       - name: Sync official campground images (webp)
+        timeout-minutes: 30
         id: images
         if: steps.media.outcome == 'success'
         continue-on-error: true
@@ -191,6 +205,7 @@ jobs:
           # Pages 1GB 한도 때문의 900MB 상한 — 사진을 R2에 두면 20GB(R2 무료 10GB를 넘기 전에 현황판에서 확인)
           IMAGE_BUDGET_MB: ${{ steps.media.outputs.budget || '900' }}
       - name: Restore geocode cache
+        timeout-minutes: 5
         uses: actions/cache@v4
         with:
           path: |
@@ -209,9 +224,11 @@ jobs:
             source-cache-v4-
             source-cache-v3-
       - name: Week key for the OSM extract
+        timeout-minutes: 2
         id: osmweek
         run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
       - name: Restore OSM Korea extract
+        timeout-minutes: 10
         uses: actions/cache@v4
         with:
           path: pipeline/.cache/osm-extract.json
@@ -240,6 +257,7 @@ jobs:
           fi
           echo "OSM_EXTRACT=$PWD/.cache/osm-extract.json" >> "$GITHUB_ENV"
       - name: Sync public toilets and link to campgrounds
+        timeout-minutes: 20
         continue-on-error: true
         run: npm run sync:toilets
         env:
@@ -250,6 +268,7 @@ jobs:
           # 초기 전량 보강만 workflow_dispatch 입력값으로 30,000건을 명시한다.
           GEOCODE_MAX_CALLS: ${{ github.event_name == 'pull_request' && '0' || (github.event_name == 'workflow_dispatch' && inputs.geocode_max_calls) || '2000' }}
       - name: Restore collected caches from the shared data branch
+        timeout-minutes: 10
         # 여러 날에 걸쳐 쌓는 후기·웹 언급 캐시는 Actions 캐시만으로는 잃기 쉽다(실패한 실행은 저장 안 됨, 일부만 복원).
         # collected-data 브랜치(단일 커밋)가 원본이다. 다른 에이전트도 git fetch origin collected-data로 바로 읽는다.
         continue-on-error: true
@@ -268,6 +287,7 @@ jobs:
             echo "collected-data 브랜치가 아직 없습니다(첫 저장 때 만들어짐)."
           fi
       - name: Sync campground social search (Kakao Daum blog/cafe/image/video)
+        timeout-minutes: 20
         # 사람들의 후기·사진·영상(링크와 썸네일 주소만 저장, 이미지 재호스팅 안 함). 다음 검색 한도 일 5만·종류별 3만. 소유자 2026-11-11 잔여 쿼터 집중 소진 지시(일 18,200회로 상향).
         continue-on-error: true
         run: npm run sync:social
@@ -275,6 +295,7 @@ jobs:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           SOCIAL_MAX_CALLS: ${{ github.event_name == 'pull_request' && '0' || '18200' }}
       - name: Find thumbnails for Kakao reviews (Daum image search, same post only)
+        timeout-minutes: 15
         # 카카오 후기 글 중 썸네일이 없는 글(약 40%)의 사진을 다음 이미지 검색에서 찾는다(원문 주소가 같은 결과만). registry/review-thumbs.json
         continue-on-error: true
         run: node scripts/sync-review-thumbs.mjs
@@ -282,6 +303,7 @@ jobs:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           REVIEW_THUMB_MAX_CALLS: ${{ github.event_name == 'pull_request' && '0' || '6000' }}
       - name: Discover new opened campgrounds across 250 districts (Camfit/Naver/Kakao discovery)
+        timeout-minutes: 20
         # 전국 250개 시·군·구 단위로 캠핏·네이버예약에만 존재하는 신규 오픈 캠핑장 자동 발굴
         if: github.event_name != 'pull_request'
         continue-on-error: true
@@ -315,6 +337,7 @@ jobs:
           SEARCH_MINUTES: "12"
           BODY_MINUTES: ${{ github.event_name == 'pull_request' && '0' || '15' }}
       - name: Save collected caches to the shared data branch (single commit, force push)
+        timeout-minutes: 15
         # 수집 직후 바로 저장한다(뒤 단계가 실패해도 남게). 다른 에이전트 공유용: cache/*.json.gz(누적 캐시), out/*.json.gz(이번 결과), MANIFEST.json
         if: always() && github.event_name != 'pull_request'
         continue-on-error: true
@@ -353,12 +376,14 @@ jobs:
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       - name: Publish collected web mentions to the site now (incremental)
+        timeout-minutes: 15
         # 수집 직후 최신 main 데이터에 새 글만 덧붙이고 파생 정보를 다시 계산해 바로 커밋한다(실행 끝까지 기다리지 않음).
         # 커버리지가 줄면 커밋하지 않는다. 사이트는 main 푸시로 곧바로 다시 배포된다.
         if: always() && github.event_name != 'pull_request'
         continue-on-error: true
         run: bash scripts/publish-incremental.sh "Naver web mentions" --web out/campground-web.json --social out/campground-social.json
       - name: Sync rest areas and drowsy shelters
+        timeout-minutes: 15
         continue-on-error: true
         run: npm run sync:rest-stops
         env:
@@ -374,12 +399,14 @@ jobs:
           NEARBY_TOUR_MAX_CALLS: ${{ steps.source-plan.outputs.nearby_calls }}
           NEARBY_OSM_TIME_BUDGET_MS: '480000'
       - name: Discover free public camp sites (candidates only)
+        timeout-minutes: 20
         if: steps.source-plan.outputs.collect_free == 'true'
         continue-on-error: true
         run: npm run discover:public-free
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
       - name: Collect official fee notes (TourAPI) and match to GoCamping
+        timeout-minutes: 15
         # 관광공사에 운영자가 등록한 안내 요금·예약 안내 문구. 하루 호출 한도 안에서 캐시로 나눠 채운다.
         if: steps.source-plan.outputs.collect_tour == 'true'
         run: npm run sync:tour-fees
@@ -388,6 +415,7 @@ jobs:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
           TOUR_DAILY_CAP: ${{ steps.source-plan.outputs.fee_calls }}
       - name: Collect official products & photos (TourAPI stay/campsite) and match to GoCamping
+        timeout-minutes: 20
         # 관광공사 숙박(32)·야영장(28) 객실/사이트 상품·공식 등록 기준가·공식 사진. 하루 상한 안에서 캐시로 나눠 채운다.
         if: steps.source-plan.outputs.collect_tour == 'true'
         run: npm run sync:tour-products
@@ -396,16 +424,19 @@ jobs:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
           PRODUCT_MAX_CALLS: ${{ steps.source-plan.outputs.product_calls }}
       - name: Collect Seoul public reservation status (camping)
+        timeout-minutes: 10
         # 서울시·자치구 공영 캠핑장 예약 상품의 접수 상태·접수 기간(서울 열린데이터광장). 키 없으면 건너뜀.
         run: npm run sync:seoul-yeyak
         continue-on-error: true
         env:
           SEOUL_OPEN_API_KEY: ${{ secrets.SEOUL_OPEN_API_KEY }}
       - name: Collect campground licences (LOCALDATA) and match to GoCamping
+        timeout-minutes: 15
         # 키 불필요. 고캠핑에 없는 숨은 캠핑장 후보, 인허가 폐업인데 고캠핑에 남은 곳, 시설 규모 등 인허가 세부 정보.
         run: npm run sync:localdata-campgrounds
         continue-on-error: true
       - name: Migrate PostgreSQL and import the full source snapshot
+        timeout-minutes: 30
         # PR에서는 운영 DB에 절대 쓰지 않는다.
         # 전체 스냅샷 적재(캠핑장·주변·인허가 upsert)는 시설이 거의 안 바뀌므로
         # 일요일(KST) 또는 workflow_dispatch full_db_import=true 때만 한다.
@@ -432,6 +463,7 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DATABASE_SSL: ${{ vars.DATABASE_SSL }}
       - name: Load today's real files into a throwaway PostgreSQL (twice)
+        timeout-minutes: 20
         # 고정 표본 검증이 못 잡는 실데이터 문제를 운영 DB 전에 잡는다.
         # 전체 적재와 같은 날(일요일·강제·PR)만 돌린다. 평일 매일 두 번 넣는 비용은 불필요하다.
         if: always()
@@ -458,6 +490,7 @@ jobs:
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       - name: Build and publish the refreshed public catalog and explorer
+        timeout-minutes: 20
         id: publish-data
         # 생성물은 마지막에 한 번만 커밋한다. 중간에 catalog를 먼저 push하면 장시간 주변 정보
         # 수집 중 들어온 main 변경과 비FF 충돌해 explorer 발행이 실패할 수 있다.
@@ -592,6 +625,7 @@ jobs:
           MEDIA_DIR: ${{ steps.media.outputs.dir }}
           GISCUS_CONFIG: ${{ vars.GISCUS_CONFIG }}
       - name: Publish the media branch (single commit, force push)
+        timeout-minutes: 15
         # 소유자 요청(2026-10-13)으로 공식 사진을 자체 저장한다. 권리자 요청 시 media 브랜치에서 지우고 재배포한다.
         if: steps.images.outcome == 'success' && steps.publish-data.outcome == 'success' && github.event_name != 'pull_request' && vars.GOCAMPING_IMAGES_PUBLISH != 'false'
         working-directory: ${{ steps.media.outputs.dir }}
@@ -626,6 +660,7 @@ jobs:
           R2_BUCKET: ${{ vars.R2_BUCKET }}
           R2_PUBLIC_BASE: ${{ vars.R2_PUBLIC_BASE }}
       - name: Load the fact store into the throwaway PostgreSQL (twice)
+        timeout-minutes: 20
         # data/facts(원자 사실)가 db/011 제약(확정 등급은 원천 URL 필수 등)을 지키는지 실데이터로 확인한다.
         if: always()
         run: |
@@ -643,6 +678,7 @@ jobs:
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       - uses: actions/upload-artifact@v4
+        timeout-minutes: 5
         if: always()
         with:
           name: pipeline-out

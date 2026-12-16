@@ -76,6 +76,15 @@ if [ -z "$PR" ]; then
   PR="$(gh pr list -R "$REPO" --head "$BR" --base main --state open --json number -q '.[0].number')"
 fi
 echo "PR #${PR} ← ${BR} @ ${SHA:0:9}"
+# 병합 주체 고정: 지정한 봇이 만든 PR만 병합한다(사람이 같은 브랜치로 연 PR을 자동 병합하지 않음).
+EXPECTED_MERGE_ACTOR="${LAND_MERGE_ACTOR:-github-actions[bot]}"
+PR_AUTHOR="$(gh pr view "$PR" -R "$REPO" --json author -q '.author.login')"
+[ "$PR_AUTHOR" = "app/github-actions" ] && PR_AUTHOR="github-actions[bot]"
+if [ "$PR_AUTHOR" != "$EXPECTED_MERGE_ACTOR" ]; then
+  echo "::error::병합 주체 불일치 — 기대: ${EXPECTED_MERGE_ACTOR}, PR 작성자: ${PR_AUTHOR:-unknown}"
+  exit 1
+fi
+echo "병합 주체 확인: ${PR_AUTHOR}"
 gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
 deadline=$(( $(date +%s) + ${LAND_TIMEOUT_SEC:-1800} ))
 poll="${LAND_POLL_SEC:-15}"
