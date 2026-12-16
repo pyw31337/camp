@@ -22,6 +22,14 @@ for (const name of readdirSync(workflowDir).filter((n) => n.endsWith(".yml") || 
   } else if (!group.startsWith(expectedDataPrefix) || group === "letscamp-data-publish") {
     errors.push(`${name}: concurrency group must be workflow-scoped (${expectedDataPrefix}\${{ github.workflow }}), got ${group || "(missing)"}`);
   }
+  if (name === "data-sync.yml") {
+    if (!text.includes("group: letscamp-data-${{ github.workflow }}-${{ github.ref }}")) errors.push(`${name}: concurrency group must be ref-scoped, got ${group || "(missing)"}`);
+    const lines = text.split(String.fromCharCode(10)).map((l) => l.trimStart());
+    const stepCount = lines.filter((l) => l.startsWith("- name:") || l.startsWith("- uses:") || l.startsWith("- run:")).length;
+    const timeoutCount = lines.filter((l) => l.startsWith("timeout-minutes:")).length - 1;
+    if (timeoutCount < stepCount) errors.push(`${name}: every step must set timeout-minutes (${timeoutCount}/${stepCount})`);
+    if (!text.includes("LAND_MERGE_ACTOR: github-actions[bot]")) errors.push(`${name}: merge actor must be pinned to github-actions[bot]`);
+  }
   if (/cancel-in-progress:\s*true/.test(text)) errors.push(`${name}: writer workflows must queue, not cancel an active publisher`);
 }
 
