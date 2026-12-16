@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T17:43:33.084Z",
+ "generated_at": "2026-12-16T04:24:09.118Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 361,
- "recoded": 222,
+ "recoded": 223,
  "scoped": 980,
  "items": [
   {
@@ -3872,6 +3872,17 @@
    "quote": "애견동반 시 추가 요금 1만원 (대형견 입장 금지)",
    "action": "recode",
    "why": "크기 제한(대형견 불가 등)을 동반 불가로 읽음"
+  },
+  {
+   "cid": "100612",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=PQERPMCP6es",
+   "quote": "그건 걱정하실 필요 없습니다 커플 부부 솔캠 애견 동반까지 다 가능합니다 그리고 13실 13 실이고 그리고 텐트 카라반 트레일러 다 가능한데 이제 카라반 사이트가 아마 정해져 있는 걸로 알고 있어요 근데 제",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100624",

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T17:43:49.394Z",
+ "generated_at": "2026-12-16T04:24:26.213Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 425,
+ "count": 426,
  "items": [
   {
    "cid": "100538",
@@ -14396,6 +14396,48 @@
    }
   },
   {
+   "cid": "100587",
+   "name": "자작자작 캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.831,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/ho9camping/224447465499",
+      "at": "2026-10-20",
+      "quote": "횡성 애견동반 캠핑장 자작자작캠핑장｜대형견 가능, 개별 울타리와 강아지 운동장이 있는 숲속 캠핑장...."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=fFuRwuX7pLA",
+      "at": "2026-12-16",
+      "quote": "오늘 하루는 끝이 났습니다 아 그리고 아 그 애견 캠핑장 전 여기 애견이 되는 줄 알았어요 되는 줄 알고 왔는데 여쭤보니까 하 애견이 안 된다 그러더라고요 아 나 진짜 왜 이럴까 죄송합니다 다음에 진짜 또"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100330",
    "name": "어은돌오토캠핑장",
    "attr": "CHECKOUT_TIME",
@@ -15985,6 +16027,55 @@
    }
   },
   {
+   "cid": "100620",
+   "name": "영도 마리노 오토캠핑장",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "12:00",
+    "confidence": 0.973,
+    "sources": 4,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://www.yeongdo.go.kr/marinocamping/main.web",
+      "at": "2026-10-15T23:29:33.938Z",
+      "quote": "퇴실시간 : 12:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://cafe.daum.net/rocksoccer/ADs1/1464824",
+      "at": "2025-12-14",
+      "quote": "보니 영도구에서 정식으로 캠핑장 만든거라고 하네요 캠핑장 도착해 관리사무실에서 체크인(2시 입실-12시 퇴실,전기 무료,매점X,반려동물X) 사무실 옆에 있는 분리..."
+     }
+    ]
+   },
+   "rival": {
+    "value": "11:00",
+    "confidence": 0.641,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=R0P2zXRu25k",
+      "at": "2026-12-16",
+      "quote": "장은 지자체 캠핑장 닿게 입실 시간이 2시고 퇴실이 11시인가 12시인가 뭐 그렇게 되는 걸로 알고 있는데 지금 2시 50분쯤 됐어요. 집에서 어영부영하다가 나오기는 했는데 오늘 날씨도 해가 아까까지 되게"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=R0P2zXRu25k",
+      "at": "2026-12-16T07:41:00+09:00",
+      "quote": "장은 지자체 캠핑장 닿게 입실 시간이 2시고 퇴실이 11시인가 12시인가 뭐 그렇게 되는 걸로 알고 있는데 지금 2시 50분쯤 됐어요. 집에서 어영부영하다가 나오기는 했는데 오늘 날씨도 해가 아까까지 되게"
+     }
+    ]
+   }
+  },
+  {
    "cid": "434",
    "name": "그린스톤오토캠핑장&펜션",
    "attr": "PET_POLICY",
@@ -16666,41 +16757,6 @@
       "url": "https://blog.naver.com/dmsdk3614/224463963775",
       "at": "2026-11-03",
       "quote": "(울산)헤이캠프클럽 할로윈 캠핑 후기, 애견동반 가능한 오션뷰 캠핑장."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "100587",
-   "name": "자작자작 캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.6,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/ho9camping/224447465499",
-      "at": "2026-10-20",
-      "quote": "횡성 애견동반 캠핑장 자작자작캠핑장｜대형견 가능, 개별 울타리와 강아지 운동장이 있는 숲속 캠핑장...."
      }
     ]
    }
