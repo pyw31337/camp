@@ -2072,5 +2072,12 @@
    }
   }
  },
- "regressions": []
+ "regressions": [
+  {
+   "attr": "POWER_MAX_W",
+   "kind": "confidence",
+   "from": 0.753,
+   "to": 0.728
+  }
+ ]
 }
