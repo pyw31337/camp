@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T09:54:35.374Z",
+ "generated_at": "2026-12-16T10:06:56.535Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 361,
- "recoded": 223,
+ "dropped": 363,
+ "recoded": 224,
  "scoped": 980,
  "items": [
   {
@@ -2982,6 +2982,26 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "100868",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=xGrHl0LV264",
+   "quote": "양평 용문 \"다문188캠핑장\" C2사이트 (애견불가) 날 씨 : 기온 낮 10도 밤 : 영하 0도 촬영일 : 2024년 2월 12일(월)~2월 13일(화) 캠핑메뉴 : 저녁 : 소고기문어김치삼합 아침: 당",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100868",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=xGrHl0LV264",
+   "quote": "양평 용문 \"다문188캠핑장\" C2사이트 (애견불가) 날 씨 : 기온 낮 10도 밤 : 영하 0도 촬영일 : 2024년 2월 12일(월)~2월 13일(화) 캠핑메뉴 : 저녁 : 소고기문어김치삼합 아침: 당",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
    "cid": "101020",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -3298,6 +3318,17 @@
    "src": "review_search",
    "url": "https://blog.naver.com/jinfu_/224099002011",
    "quote": "[충북/음성] 충북 음성 더봄날캠핑장 겨울 캠핑(애견동반 가능,주변 .....",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100705",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=I4pWJtyz4RI",
+   "quote": "장,초정216캠핑장/업소용 식기세척기가 있는/애견동반 가능 사이트👌/크리스마스캠핑 역대급강추위에 텐트치러 나왔다니.. 그래도 크리스마스니까 즐기자!/청주 신생캠핑장,초정216캠핑장/업소용 식기세척기가 있는",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },

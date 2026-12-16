@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T09:54:51.101Z",
+ "generated_at": "2026-12-16T10:07:18.585Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 426,
+ "count": 428,
  "items": [
   {
    "cid": "100538",
@@ -48,6 +48,55 @@
       "url": "https://blog.naver.com/leena-/224298335770",
       "at": "2026-05-27",
       "quote": "0507-1353-8138 애견동반 가능 (대형견 불가) 남편이랑 낭랑이랑 바다있는 동네로 캠핑겸 여행겸 떠나자 !"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100837",
+   "name": "감동스테이캠프",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/1705",
+      "at": "2026-12-12T07:55:46.402Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.977,
+    "sources": 4,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/1705",
+      "at": "2026-12-12T07:55:46.402Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/tkfkd4688/224337017109",
+      "at": "2026-07-05",
+      "quote": "[경북 칠곡] 감동스테이캠프, 애견동반 울타리 있는 캠핑장 추천, 대형견도 가능."
      }
     ]
    }
@@ -1420,55 +1469,6 @@
       "url": "https://blog.naver.com/purplesb/224421212829",
       "at": "2026-09-23",
       "quote": "대부도 캠핑장 추천 젤리캠핑장 타프존 애견동반가능 오션뷰."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "100837",
-   "name": "감동스테이캠프",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/1705",
-      "at": "2026-12-12T07:55:46.402Z",
-      "quote": "반려동물 동반은 불가능합니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.94,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/1705",
-      "at": "2026-12-12T07:55:46.402Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/tkfkd4688/224337017109",
-      "at": "2026-07-05",
-      "quote": "[경북 칠곡] 감동스테이캠프, 애견동반 울타리 있는 캠핑장 추천, 대형견도 가능."
      }
     ]
    }
@@ -15425,6 +15425,48 @@
    }
   },
   {
+   "cid": "100808",
+   "name": "홍천태극캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.708,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/camwoori/224454651436",
+      "at": "2026-10-31",
+      "quote": "샤워실, 바베큐, 매점, 수영장, 놀이터를 갖추고 있고 반려견 동반도 가능해요."
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=FnG6m1KSzhM",
+      "at": "2026-12-16T18:42:00+09:00",
+      "quote": "st 타프도킹ㅣ파세코 무동력팬3 #임시보호 #애견캠핑 #대형견 #캠핑 #camping 고구마를 혼자 먹을 수 없는 삶.. 태극캠핑장은 최대 2견이지만 평일 찬스+임보강아지가 있다고 말씀드려 사장님께서 양해해"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100555",
    "name": "스마일 캠핑장",
    "attr": "PET_POLICY",
@@ -15644,6 +15686,90 @@
       "url": "https://www.youtube.com/watch?v=bacC4lTusbw",
       "at": "2026-12-12T20:12:00+09:00",
       "quote": "핏 루프박스 포레스트유 자충매트 숲캠핑 불멍 애견캠핑 애견동반캠핑 푸들 결로 에어매트 세퍼레이트 애견캠핑장 텐트 전업유튜버 메인터넌스 도쿄크래프트 로우테이블 로타리리버시블로우테이블 슬릭모던테이블 코드유닛 메"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100677",
+   "name": "캠핑중DOG",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.675,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=Dz_Gm29SADI",
+      "at": "2026-12-16",
+      "quote": "aver.com/campingjungdog #애견동반캠핑 #캠핑중DOG #애견동반여행 애견캠핑장 애견전용 캠핑중독 캠핑중도그 캠핑중dog 강원도 강원도캠핑장 강원도애견전용캠핑장 강원도애견동반 홍천애견동반 홍"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=Dz_Gm29SADI",
+      "at": "2026-12-16T18:42:00+09:00",
+      "quote": "aver.com/campingjungdog #애견동반캠핑 #캠핑중DOG #애견동반여행 애견캠핑장 애견전용 캠핑중독 캠핑중도그 캠핑중dog 강원도 강원도캠핑장 강원도애견전용캠핑장 강원도애견동반 홍천애견동반 홍"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100696",
+   "name": "잭슨글램핑",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.675,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=N3NihxJIDxQ",
+      "at": "2026-12-16",
+      "quote": "용품 캠핑장비 감성캠핑 충주글램핑 애견글램핑 애견캠핑장 충주애견글램핑 잭슨글램핑 충주잭슨글램핑 충주애견글램핑추천"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=N3NihxJIDxQ",
+      "at": "2026-12-16T18:42:00+09:00",
+      "quote": "용품 캠핑장비 감성캠핑 충주글램핑 애견글램핑 애견캠핑장 충주애견글램핑 잭슨글램핑 충주잭슨글램핑 충주애견글램핑추천"
      }
     ]
    }
@@ -16792,41 +16918,6 @@
       "url": "https://blog.naver.com/dkdl8330/224400174451",
       "at": "2026-09-03",
       "quote": "이번 일곱번째 캠핑장은 가평에 있는 오샤캠핑장 반려동물 가능 오샤캠핑장 경기도 가평군 북면 화악산로207번길 15-140 이번 캠핑은 엄마랑 함께 하려고 TREE7,8 2사이트를 예약했는데 엄마의 갑작스런 취소로 7번사이트는 팔았음 이게 이번 캠핑 …"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "100696",
-   "name": "잭슨글램핑",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "SMALL_ONLY",
-    "confidence": 0.6,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://tasting-spoon.tistory.com/3",
-      "at": "2026-11-09",
-      "quote": "게다가 단순히 애견동반만 가능한 곳이 아니라, 이렇게 넓은 소형견 전용 놀이터까지 따로 마련되어 있더라고요!"
      }
     ]
    }
