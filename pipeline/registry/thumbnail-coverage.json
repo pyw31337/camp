@@ -1,24 +1,39 @@
 {
-  "generated_at": "2026-12-09T01:12:33.570Z",
+  "generated_at": "2026-12-16T07:57:02.778Z",
   "summary": {
-    "total": 7821,
-    "official": 2424,
-    "fallback": 2420,
-    "pending": 2597,
-    "no_candidate": 380,
+    "total": 7829,
+    "official": 2427,
+    "fallback": 2428,
+    "pending": 2596,
+    "no_candidate": 378,
     "rejected": 0,
     "broken_media_refs": 0
   },
   "pending": [
     {
-      "id": "102390",
-      "name": "노을 캠프",
-      "candidates": 27
+      "id": "102262",
+      "name": "토교힐링파크",
+      "candidates": 7
     },
     {
       "id": "102399",
-      "name": "섬이림 오토캠핑장",
+      "name": "섬이림",
       "candidates": 1
+    },
+    {
+      "id": "102405",
+      "name": "멍때리개",
+      "candidates": 3
+    },
+    {
+      "id": "102406",
+      "name": "바다수용소",
+      "candidates": 2
+    },
+    {
+      "id": "102390",
+      "name": "노을 캠프",
+      "candidates": 27
     },
     {
       "id": "102160",
@@ -36,6 +51,11 @@
       "candidates": 3
     },
     {
+      "id": "102384",
+      "name": "왜목 석문산 야영장",
+      "candidates": 19
+    },
+    {
       "id": "102385",
       "name": "캠프투나잇",
       "candidates": 7
@@ -48,7 +68,7 @@
     {
       "id": "102374",
       "name": "삼상리마켓 캠프닉",
-      "candidates": 56
+      "candidates": 63
     },
     {
       "id": "102376",
@@ -66,11 +86,6 @@
       "candidates": 5
     },
     {
-      "id": "102262",
-      "name": "토교힐링파크",
-      "candidates": 7
-    },
-    {
       "id": "102358",
       "name": "호스피탤러티인터내셔널 유한회사",
       "candidates": 2
@@ -79,6 +94,11 @@
       "id": "102269",
       "name": "농업회사법인(주) 탑그린",
       "candidates": 9
+    },
+    {
+      "id": "102334",
+      "name": "주식회사 불멍빌리지",
+      "candidates": 39
     },
     {
       "id": "102335",
@@ -213,12 +233,12 @@
     {
       "id": "101170",
       "name": "빌리지 스톤",
-      "candidates": 29
+      "candidates": 30
     },
     {
       "id": "101733",
       "name": "안녕 라브리사",
-      "candidates": 1
+      "candidates": 2
     },
     {
       "id": "102029",
@@ -293,7 +313,7 @@
     {
       "id": "101444",
       "name": "월성 무지개 펜션 앤 캠핑",
-      "candidates": 13
+      "candidates": 14
     },
     {
       "id": "100723",
@@ -308,7 +328,7 @@
     {
       "id": "100444",
       "name": "불국사 한옥 글램핑",
-      "candidates": 53
+      "candidates": 59
     },
     {
       "id": "pilot-002-sureui",
@@ -338,12 +358,12 @@
     {
       "id": "pilot-010-yumyeongsan",
       "name": "[국립] 가평 유명산자연휴양림 야영장",
-      "candidates": 36
+      "candidates": 49
     },
     {
       "id": "pilot-014-dutasan",
       "name": "[국립] 두타산자연휴양림",
-      "candidates": 37
+      "candidates": 39
     },
     {
       "id": "hangang-gwangnaru",
@@ -489,36 +509,12 @@
       "id": "park-52111-00006-p7wwg",
       "name": "산성공원",
       "candidates": 27
-    },
-    {
-      "id": "park-48740-00004-1mpv5",
-      "name": "작약공원(함박산테마공원)",
-      "candidates": 6
-    },
-    {
-      "id": "park-51110-00124-1odqf",
-      "name": "의암체육공원",
-      "candidates": 30
-    },
-    {
-      "id": "park-51110-00124-6ytu0",
-      "name": "송암체육공원",
-      "candidates": 24
-    },
-    {
-      "id": "park-47170-00036-1nsy8",
-      "name": "하프콤밸리공원",
-      "candidates": 1
     }
   ],
   "no_candidate": [
     {
       "id": "2496",
       "name": "월촌캠핑야영장 농업회사법인(주)대웅영농산업개발"
-    },
-    {
-      "id": "102388",
-      "name": "저맘때 글램핑"
     },
     {
       "id": "102386",
@@ -547,10 +543,6 @@
     {
       "id": "102325",
       "name": "득심계(得心溪)"
-    },
-    {
-      "id": "102322",
-      "name": "글램치프"
     },
     {
       "id": "102120",
@@ -911,14 +903,22 @@
     {
       "id": "park-43113-00077-1kj83",
       "name": "남촌공원(64호)"
+    },
+    {
+      "id": "park-47850-00038-73kxo",
+      "name": "석적-근린공원1(동락공원)"
+    },
+    {
+      "id": "park-46820-00007-13x4h",
+      "name": "산이 근린공원"
     }
   ],
   "previous": {
-    "total": 7758,
-    "official": 2419,
-    "fallback": 2394,
-    "pending": 2572,
-    "no_candidate": 373,
+    "total": 7821,
+    "official": 2424,
+    "fallback": 2420,
+    "pending": 2597,
+    "no_candidate": 380,
     "rejected": 0,
     "broken_media_refs": 0
   }
