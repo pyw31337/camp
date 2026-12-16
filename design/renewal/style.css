@@ -1983,7 +1983,7 @@ body[data-view="detail"] { padding-bottom: 0; }
 .sec-head.big { flex-wrap: wrap; }
 }
 /* 1박 요금대 필터 & 사이트 규격/요금 표 */
-.fee-filter { width: 100%; max-width: 1400px; margin: 0 auto; padding: 4px var(--side-pad, 20px) 14px; }
+.fee-filter { width: 100%; max-width: 1320px; margin: 0 auto; padding: 4px var(--side-pad, 20px) 14px; }
 .fee-bands { display: flex; align-items: center; gap: var(--lds-sp-2, 8px); overflow-x: auto; scrollbar-width: none; }
 .fee-bands::-webkit-scrollbar { display: none; }
 .fee-band-lbl { font-size: var(--lds-fs-sm, 13px); font-weight: 800; color: var(--ink-2); margin-right: var(--lds-sp-1, 4px); white-space: nowrap; }
