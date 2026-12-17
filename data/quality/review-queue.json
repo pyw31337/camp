@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T04:11:33.858Z",
+ "generated_at": "2026-12-17T06:27:16.645Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 432,
+ "count": 429,
  "items": [
   {
    "cid": "100538",
@@ -5100,48 +5100,6 @@
    }
   },
   {
-   "cid": "7074",
-   "name": "토함산관광농원(캠프5)",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11446",
-      "at": "2026-12-12T07:55:01.955Z",
-      "quote": "반려동물 동반은 불가능합니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11446",
-      "at": "2026-12-12T07:55:01.955Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     }
-    ]
-   }
-  },
-  {
    "cid": "7098",
    "name": "황방농원 캠핑장",
    "attr": "PET_POLICY",
@@ -9804,48 +9762,6 @@
    }
   },
   {
-   "cid": "loc-00fa5a07",
-   "name": "이화만리 캠핑 체험마을",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11359",
-      "at": "2026-12-12T07:49:19.885Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "localdata",
-      "url": "https://www.localdata.go.kr",
-      "at": "2026-11-10T00:41:54.936Z",
-      "quote": "확인필요"
-     }
-    ]
-   },
-   "rival": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11359",
-      "at": "2026-12-12T07:49:19.885Z",
-      "quote": "반려동물 동반은 불가능합니다."
-     }
-    ]
-   }
-  },
-  {
    "cid": "loc-08ae0b13",
    "name": "하늘바라기캠핑장",
    "attr": "PET_POLICY",
@@ -10093,48 +10009,6 @@
       "url": "http://www.xn--pi2b34r3nehmiz2i.com/default/app/app_info.php?topmenu=4",
       "at": "2026-12-04T23:55:04.818Z",
       "quote": "반려견 동반금지 캠핑장 입니다."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "loc-c3680834",
-   "name": "토함산관광농원(캠프5)",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11446",
-      "at": "2026-12-12T07:49:18.545Z",
-      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "localdata",
-      "url": "https://www.localdata.go.kr",
-      "at": "2026-11-10T00:41:54.934Z",
-      "quote": "확인필요"
-     }
-    ]
-   },
-   "rival": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "https://campingfriend.co.kr/listing-camp-detail/11446",
-      "at": "2026-12-12T07:49:18.545Z",
-      "quote": "반려동물 동반은 불가능합니다."
      }
     ]
    }
