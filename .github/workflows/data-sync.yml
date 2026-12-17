@@ -376,7 +376,7 @@ jobs:
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       - name: Publish collected web mentions to the site now (incremental)
-        timeout-minutes: 15
+        timeout-minutes: 35
         # 수집 직후 최신 main 데이터에 새 글만 덧붙이고 파생 정보를 다시 계산해 바로 커밋한다(실행 끝까지 기다리지 않음).
         # 커버리지가 줄면 커밋하지 않는다. 사이트는 main 푸시로 곧바로 다시 배포된다.
         if: always() && github.event_name != 'pull_request'
@@ -490,7 +490,9 @@ jobs:
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       - name: Build and publish the refreshed public catalog and explorer
-        timeout-minutes: 20
+        # 빌드(약 15분)+land-on-main 검사 대기(기본 30분)를 모두 담아야 한다.
+        # 20분이면 PR이 착지한 뒤에도 단계가 타임아웃으로 실패해 동기화가 중단된 것처럼 남는다.
+        timeout-minutes: 50
         id: publish-data
         # 생성물은 마지막에 한 번만 커밋한다. 중간에 catalog를 먼저 push하면 장시간 주변 정보
         # 수집 중 들어온 main 변경과 비FF 충돌해 explorer 발행이 실패할 수 있다.
@@ -558,6 +560,8 @@ jobs:
           # 열어 보니 없는 예약·홈페이지 링크(registry/link-health.json)를 c.dl로 표시해 화면 버튼에서 뺀다.
           node pipeline/scripts/build-portal-links.mjs
           node pipeline/scripts/build-link-health.mjs
+          # 지역·누락·중복·죽은 링크·요금: 삭제 없이 값 보완 + 표시용 플래그(c.dq)
+          node pipeline/scripts/apply-data-quality-flags.mjs
           # 공식 사진이 없는 곳의 카드 대표 사진(registry/card-fallback.json — 검색 썸네일·원문 링크)을 c.pt로 붙인다.
           node pipeline/scripts/build-card-fallback.mjs
           # 데이터 누적 정책(docs/DATA_MERGE_POLICY.md): 최신 main에 있던 값이 이번 결과에서 지워지거나 줄었으면 되살린다(리셋 금지).

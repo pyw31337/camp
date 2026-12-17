@@ -40,6 +40,8 @@ jobs:
       - run: npm run build
       - name: Data sync safety (media/profile regression)
         run: node --test ../pipeline/test/data-sync-safety.test.mjs
+      - name: Data quality flags (region/dup/dead-link/fee, no deletion)
+        run: node --test ../pipeline/test/data-quality-flags.test.mjs
       - name: Data merge policy (merge-policy unit/property tests)
         run: node --test ../pipeline/test/merge-policy.test.mjs
       - name: Theme chips & sort (t45u regression)
