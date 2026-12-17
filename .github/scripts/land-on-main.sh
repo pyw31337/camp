@@ -38,6 +38,33 @@ preserve_baseline_fields() {
   fi
 }
 
+# rebase가 '-X theirs'로도 못 푸는 충돌(한쪽 삭제·한쪽 수정 등)이면 스크립트가 통째로 멈췄다(2026-12-16 Data sync).
+# 그때는 rebase를 접고, 이번 실행이 바꾼·추가한 파일만 최신 main 위에 다시 얹는다. 삭제는 옮기지 않는다(지우지 않는다 원칙).
+rebase_onto_main() {
+  if git rebase -q -X theirs origin/main; then return 0; fi
+  git rebase --abort >/dev/null 2>&1 || true
+  local tip base files
+  tip="$(git rev-parse HEAD)"; base="$(git merge-base "$tip" origin/main)"
+  files="$(git diff --name-only --no-renames --diff-filter=d "$base" "$tip")"
+  echo "::warning::rebase 충돌 — 이번 결과(바뀐·추가 파일 $(printf '%s\n' "$files" | grep -c . || true)개)를 최신 main 위에 다시 얹습니다(삭제 제외)."
+  git reset -q --hard origin/main
+  if [ -n "$files" ]; then
+    printf '%s\n' "$files" | git checkout "$tip" --pathspec-from-file=-
+    git diff --cached --quiet || git commit -q -m "chore(data): ${LABEL} 결과를 최신 main 위에 재적용(rebase 충돌, 삭제 제외)"
+  fi
+}
+# GitHub GraphQL(gh pr …)은 가끔 504를 낸다(2026-12-15 PR 생성 실패). REST(gh api)로 부르고 일시 오류는 다시 시도한다.
+OWNER="${REPO%%/*}"
+gh_retry() {
+  local out n
+  for n in 1 2 3 4 5; do
+    if out="$(gh api "$@")"; then printf '%s' "$out"; return 0; fi
+    echo "::warning::gh api 실패(${n}/5): $*" >&2; sleep $((n * 10))
+  done
+  return 1
+}
+open_pr_number() { gh_retry "repos/${REPO}/pulls?head=${OWNER}:${BR}&base=main&state=open&per_page=1" -q '.[0].number // empty'; }
+
 pushed=""
 baseline_sha=""
 for i in 1 2 3 4 5; do
@@ -47,7 +74,7 @@ for i in 1 2 3 4 5; do
   baseline_sha="$(git rev-parse origin/main)"
   git fetch -q origin "+refs/heads/${BR}:refs/remotes/origin/${BR}" 2>/dev/null || true
   # 새 결과(이 실행의 커밋)를 최신 main 위로 옮긴다. 충돌은 새 결과 우선.
-  git rebase -q -X theirs origin/main
+  rebase_onto_main
   # 아직 병합 안 된 이전 봇 커밋이 있으면 합친다(겹치면 이번 결과 우선).
   if git rev-parse -q --verify "refs/remotes/origin/${BR}" >/dev/null && ! git merge-base --is-ancestor "origin/${BR}" origin/main; then
     git merge -q --no-edit -X ours "origin/${BR}" -m "merge previous ${BR}" || { git merge --abort || true; git push -q --force origin "HEAD:refs/heads/${BR}" && { pushed=1; break; }; }
@@ -69,16 +96,18 @@ clear_pending_pr_runs() {
         [ "$(gh api "repos/${REPO}/actions/runs/${id}/jobs" -q '.total_count' 2>/dev/null)" = "0" ] && gh api -X DELETE "repos/${REPO}/actions/runs/${id}" >/dev/null 2>&1 || true
       done
 }
-PR="$(gh pr list -R "$REPO" --head "$BR" --base main --state open --json number -q '.[0].number')"
+PR="$(open_pr_number)"
 if [ -z "$PR" ]; then
-  gh pr create -R "$REPO" --head "$BR" --base main --title "chore(data): ${LABEL} 자동 갱신" \
-    --body "자동 데이터 갱신(${GITHUB_WORKFLOW:-}) — 필수 검사 통과 시 봇이 바로 병합합니다. run: ${GITHUB_SERVER_URL:-}/${REPO}/actions/runs/${GITHUB_RUN_ID:-}" >/dev/null
-  PR="$(gh pr list -R "$REPO" --head "$BR" --base main --state open --json number -q '.[0].number')"
+  # 504 뒤에 실제로는 만들어졌을 수 있으므로 생성 실패는 무시하고 다시 조회한다.
+  gh_retry -X POST "repos/${REPO}/pulls" -f head="$BR" -f base=main -f title="chore(data): ${LABEL} 자동 갱신" \
+    -f body="자동 데이터 갱신(${GITHUB_WORKFLOW:-}) — 필수 검사 통과 시 봇이 바로 병합합니다. run: ${GITHUB_SERVER_URL:-}/${REPO}/actions/runs/${GITHUB_RUN_ID:-}" -q .number >/dev/null || true
+  PR="$(open_pr_number)"
 fi
+[ -n "$PR" ] || { echo "::error::${BR} PR을 만들거나 찾지 못했습니다"; exit 1; }
 echo "PR #${PR} ← ${BR} @ ${SHA:0:9}"
 # 병합 주체 고정: 지정한 봇이 만든 PR만 병합한다(사람이 같은 브랜치로 연 PR을 자동 병합하지 않음).
 EXPECTED_MERGE_ACTOR="${LAND_MERGE_ACTOR:-github-actions[bot]}"
-PR_AUTHOR="$(gh pr view "$PR" -R "$REPO" --json author -q '.author.login')"
+PR_AUTHOR="$(gh_retry "repos/${REPO}/pulls/${PR}" -q '.user.login')"
 [ "$PR_AUTHOR" = "app/github-actions" ] && PR_AUTHOR="github-actions[bot]"
 if [ "$PR_AUTHOR" != "$EXPECTED_MERGE_ACTOR" ]; then
   echo "::error::병합 주체 불일치 — 기대: ${EXPECTED_MERGE_ACTOR}, PR 작성자: ${PR_AUTHOR:-unknown}"
@@ -121,17 +150,14 @@ done
 clear_pending_pr_runs
 for attempt in 1 2; do
   for i in 1 2 3; do
-    if gh pr merge "$PR" -R "$REPO" --merge --match-head-commit "$SHA"; then echo "병합 완료: PR #${PR}"; exit 0; fi
+    if gh api -X PUT "repos/${REPO}/pulls/${PR}/merge" -f merge_method=merge -f sha="$SHA" >/dev/null; then echo "병합 완료: PR #${PR}"; exit 0; fi
     sleep $((i * 8))
   done
   if [ "$attempt" -eq 2 ]; then break; fi
   echo "PR #${PR} 병합 경합 감지 — 최신 main 위로 자동 재배치 후 재검증합니다."
   git fetch -q origin main
   baseline_sha="$(git rev-parse origin/main)"
-  if ! git rebase -q -X theirs origin/main; then
-    git rebase --abort >/dev/null 2>&1 || true
-    echo "::error::PR #${PR} 자동 rebase 충돌"; exit 1
-  fi
+  rebase_onto_main
   preserve_baseline_fields
   git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"
   SHA="$(git rev-parse HEAD)"

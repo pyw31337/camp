@@ -1,5 +1,14 @@
 # 인수인계
 
+## 📌 Data sync 연속 실패(12-13·15·16·17) 원인 수정: 전체 발행이 drive/ 등 남의 파일을 지움 · 착지 충돌·504 대비 (2026-12-17, Claude)
+
+- **원인**: `scripts/publish-explorer-pages.mjs` 전체 발행이 `camping-atlas/public/explore/`를 통째로 지우고 다시 만들면서, 다른 작업이 넣는 `data/drive/*.json`(내비 이동시간 44개)·`takedowns.json`·`operator-verified.json`·`vacancy.json`까지 삭제한 커밋을 만들었다. 같은 날 drive-times가 그 파일을 고치면 착지 rebase가 '삭제 vs 수정' 충돌로 멈췄다(12-16). 성공했다면 사이트의 이동시간이 통째로 사라졌을 것.
+- **수정 1** `publish-explorer-pages.mjs`: 지우기 전에 위 4종을 임시 폴더로 옮겼다가 되돌린다(KEEP 목록). 새 외부 산출물이 explore/data에 생기면 KEEP에 추가할 것.
+- **수정 2** `.github/scripts/land-on-main.sh`:
+  - `rebase_onto_main`: `-X theirs`로 못 푸는 충돌이면 rebase를 접고 이번 실행이 바꾼·추가한 파일만 최신 main 위에 다시 얹는다(삭제는 옮기지 않음). 병합 경합 뒤 재배치도 같은 함수.
+  - `gh pr list/create/view/merge`(GraphQL, 12-15 504로 실패) → `gh api` REST + 5회 재시도(`gh_retry`). 생성 504 뒤에는 다시 조회해 중복 생성 없이 이어 간다.
+- 시간 초과(12-17)는 같은 날 #1447·#1455가 단계 제한을 늘려 해결.
+
 ## 📢 전체 에이전트 인수인계: Data sync 타임아웃/모니터링 복구 및 로컬 데이터 외장하드 통합 이관 완료 (2026-11-26 기준)
 
 ### 1. 최근 작업 완료 내역 요약 (2026-11-26 오후)
