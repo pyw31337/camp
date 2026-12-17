@@ -14,5 +14,5 @@ test("#33 찜 화면 '찜한 캠핑장' — 마이페이지(me.html)로 이어�
   assert.match(me, /<title>마이페이지 · 렛츠캠핑<\/title>/);
   assert.match(me, /data-lets-app="camp"/);
   assert.match(me, /lets\/sdk\/lets-mypage\.js/);
-  assert.match(rd("design/renewal/index.html"), /<a href="\.\/me\.html" data-nav="me">마이페이지<\/a>/);
+  assert.match(rd("design/renewal/index.html"), /<a[^>]*href="\.\/me\.html" data-nav="me">마이페이지<\/a>/);
 });

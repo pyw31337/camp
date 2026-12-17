@@ -57,6 +57,8 @@ node pipeline/scripts/apply-pins.mjs
 node pipeline/scripts/publish-sanity.mjs
 node pipeline/scripts/build-portal-links.mjs
 node pipeline/scripts/build-link-health.mjs
+# 지역·누락·중복·죽은 링크·요금: 삭제 없이 값 보완 + 표시용 플래그(c.dq)
+node pipeline/scripts/apply-data-quality-flags.mjs
 node pipeline/scripts/build-card-fallback.mjs
 # 기존 값이 지워지거나 줄어든 곳은 최신 main 값으로 되살린다(채우기 우선 — 리셋 금지). 기록: pipeline/registry/merge-review.ndjson
 node "$SRC/scripts/field-guard.mjs" "$BASEROOT" . --heal

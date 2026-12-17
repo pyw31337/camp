@@ -41,6 +41,15 @@ const esc = (s) => displayText(s).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<
 const fmt = (n) => Number(n).toLocaleString("ko-KR");
 // 카드·목록의 1박 요금 표기를 한 형식으로: 4만~5만원, 2만~2.5만원대(후기 언급처럼 어림값이면 ‘대’).
 const manWon = (n) => (n % 10000 === 0 ? `${n / 10000}만` : n >= 10000 ? `${(n / 10000).toFixed(1).replace(/\.0$/, "")}만` : `${Math.round(n / 1000)}천`);
+// 데이터 품질 플래그(c.dq, pipeline/lib/data-quality-flags.mjs) 중 이용자가 알아야 할 것만 안내한다.
+const dqNotes = (c) => {
+  const dq = Array.isArray(c.dq) ? c.dq : [];
+  const notes = [];
+  if (dq.some((x) => x.startsWith("dup:"))) notes.push("같은 이름·주소로 등록된 곳이 또 있어요. 예약 전 운영처를 확인해 주세요.");
+  if (dq.includes("dead_link")) notes.push("연결되지 않는 홈페이지 링크는 버튼에서 제외했어요.");
+  if (dq.includes("fee_review") || dq.includes("fee_stale") || dq.includes("fee_tier_mismatch")) notes.push("요금 정보 확인이 필요해요. 예약 전 최신 요금을 확인해 주세요.");
+  return notes;
+};
 function feeLabel(fee) {
   if (!fee) return null;
   const lo = Number(fee.min), hi = Number(fee.max ?? fee.min);
@@ -8762,7 +8771,8 @@ function infoHtml(c) {
   ].filter(Boolean).filter(([, v]) => v);
   const savedMapH = Number(store.get("mc-detail-map-h", 280));
   const detailMapHeight = Number.isFinite(savedMapH) && savedMapH >= 160 && savedMapH <= 800 ? savedMapH : 280;
-  return `<section class="d-sec info-sec" id="sec-info"><div class="sec-head">${iconTitle("store-pin", "업체 정보")}${c.gc_url ? `<a class="link" href="${esc(c.gc_url)}" target="_blank" rel="noopener">고캠핑 ${ic("right")}</a>` : ""}</div>
+  const dqNoteList = dqNotes(c);
+    return `<section class="d-sec info-sec" id="sec-info">${dqNoteList.length ? `<div class="hr-notices" role="note"><h3>${ic("report")}정보 확인 안내</h3><ul>${dqNoteList.map((n) => `<li><span>${esc(n)}</span></li>`).join("")}</ul></div>` : ""}<div class="sec-head">${iconTitle("store-pin", "업체 정보")}${c.gc_url ? `<a class="link" href="${esc(c.gc_url)}" target="_blank" rel="noopener">고캠핑 ${ic("right")}</a>` : ""}</div>
     ${vrUrl(c) ? `
     <div class="detail-vr-banner">
       <a href="${esc(vrUrl(c))}" target="_blank" rel="noopener" class="detail-vr-link">
