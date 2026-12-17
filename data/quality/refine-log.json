@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T01:12:33.475Z",
+ "generated_at": "2026-12-17T02:25:08.610Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 363,
- "recoded": 224,
- "scoped": 979,
+ "dropped": 365,
+ "recoded": 227,
+ "scoped": 983,
  "items": [
   {
    "cid": "101335",
@@ -2909,6 +2909,26 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "101165",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=R5BDgasekq4",
+   "quote": "캠핑장소 : 석모도 해그림캠핑장 풀사이트 (애견불가) 날 씨 : 기온 낮 3도 밤 : 영하 7도 촬영일 : 2024년 1월 14일(일)~1월 15일(월) 캠핑메뉴 : 저녁 : 분식(순대튀김,떡복이,오뎅)",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101165",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=R5BDgasekq4",
+   "quote": "캠핑장소 : 석모도 해그림캠핑장 풀사이트 (애견불가) 날 씨 : 기온 낮 3도 밤 : 영하 7도 촬영일 : 2024년 1월 14일(일)~1월 15일(월) 캠핑메뉴 : 저녁 : 분식(순대튀김,떡복이,오뎅)",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
    "cid": "101673",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -3149,6 +3169,17 @@
    "quote": "전객실 반려견 동반 불가",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101176",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=h73rKtVaqII",
+   "quote": "기! 주말 예약 널널한 홍천 생슐피스 캠핑장(애견동반 가능, 키즈존, 커플존 운영) 가을 캠핑은 여기! 주말 예약 널널한 홍천 생슐피스 캠핑장(애견동반 가능, 키즈존, 커플존 운영)",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101657",
@@ -4006,6 +4037,28 @@
    "quote": "퇴촌 13시, 매너타임 22시~7시 애견동반불가, 매점, 방방이, 와이파이(때에따라 잘 안됨) 캠핏 캠핑로그가 너무 좋았던...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101315",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=-Fkk3heVAkk",
+   "quote": "소나무 숲 속리산 사내리 캠핑장 (애견동반 가능) 소나무 숲 속리산 사내리 캠핑장 (애견동반 가능) 대전 근교 소나무 숲 시원한 사내리 캠핑장 #속리산#법주사#캠핑장 속리산 법주사 사내리캠핑장 대",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101315",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=-Fkk3heVAkk",
+   "quote": "소나무 숲 속리산 사내리 캠핑장 (애견동반 가능) 소나무 숲 속리산 사내리 캠핑장 (애견동반 가능) 대전 근교 소나무 숲 시원한 사내리 캠핑장 #속리산#법주사#캠핑장 속리산 법주사 사내리캠핑장 대",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "7916",
