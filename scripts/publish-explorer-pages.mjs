@@ -2,10 +2,11 @@
 // camping-atlas/public/ 및 camping-atlas/public/explore/ 아래에 index.html + data/*.json을 쓰면 Pages 빌드가 그대로 포함한다.
 // 사용: (pipeline) npm run build:explore → node scripts/publish-explorer-pages.mjs
 // KAKAO_JS_KEY: 브라우저에 노출되는 지도 키(카카오 개발자 콘솔의 도메인 제한으로 보호). 없으면 지도 없이 목록만.
-import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { dirname, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
+import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -41,8 +42,23 @@ if (rawTarget && !existsSync(`${out}data/campgrounds.json`) && !existsSync(`${ro
 }
 
 if (!rawTarget) {
+  // explore/ 를 통째로 지우고 다시 만들되, **다른 작업이 만드는 파일은 보존**한다(docs/DATA_MERGE_POLICY.md: 지우지 않는다).
+  // 2026-12-15~16 Data sync가 이 파일들을 지운 커밋을 만들어, 매일 갱신되는 drive/ 와 착지(rebase) 충돌로 연속 실패했다.
+  //  - data/drive/                 내비 이동시간(drive-times.yml)
+  //  - data/takedowns.json         승인된 내리기 요청(operator-submissions.yml)
+  //  - data/operator-verified.json 운영자 확인 배지(operator-submissions.yml)
+  //  - data/vacancy.json           빈자리(thankq.yml) — 아래에서 design/renewal 원본이 있으면 그것으로 덮어쓴다
+  const KEEP = ["data/drive", "data/takedowns.json", "data/operator-verified.json", "data/vacancy.json"];
+  const keepTmp = await mkdtemp(join(tmpdir(), "explore-keep-"));
+  const kept = [];
+  for (const k of KEEP) {
+    if (existsSync(`${out}${k}`)) { await cp(`${out}${k}`, join(keepTmp, k), { recursive: true }); kept.push(k); }
+  }
   await rm(out, { recursive: true, force: true });
   await mkdir(`${out}data`, { recursive: true });
+  for (const k of kept) await cp(join(keepTmp, k), `${out}${k}`, { recursive: true });
+  await rm(keepTmp, { recursive: true, force: true });
+  if (kept.length) console.log(`다른 작업이 만든 파일 보존: ${kept.join(", ")}`);
 }
 
 const kakaoKey = (process.env.KAKAO_JS_KEY ?? "").replace(/[^A-Za-z0-9]/g, "");
