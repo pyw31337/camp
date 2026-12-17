@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T00:18:28.453Z",
+ "generated_at": "2026-12-17T01:32:35.653Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 429,
+ "count": 428,
  "items": [
   {
    "cid": "100538",
@@ -984,6 +984,55 @@
    }
   },
   {
+   "cid": "100963",
+   "name": "솔밭캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/1904",
+      "at": "2026-12-12T07:56:18.983Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.945,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/1904",
+      "at": "2026-12-12T07:56:18.983Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/with_joyvely/224483821091",
+      "at": "2026-11-19",
+      "quote": "11:00 🌀서비스 오토캠핑 파쇄석 반려동물 가능 사이트 옆 주차 가능 솔밭캠핑장 경상북도 포항시 북구 송라면 해안로 2952 대구에서 출발하니 한 시간 반 정도...밖에 없어서 시끄럽지않게 적당히 힐링할 수 있었어요 매너타임도 다들 잘 지켜주셔서 "
+     }
+    ]
+   }
+  },
+  {
    "cid": "101592",
    "name": "포레스트사운드 캠핑장",
    "attr": "PET_POLICY",
@@ -1103,7 +1152,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      }
     ]
@@ -1838,7 +1887,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=545&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      }
     ]
@@ -1887,7 +1936,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=545&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      }
     ]
@@ -10525,7 +10574,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      },
      {
@@ -14683,7 +14732,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=6449&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      }
     ]
@@ -15341,48 +15390,6 @@
    }
   },
   {
-   "cid": "100934",
-   "name": "포레스트",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.708,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/somin5048/224463731179",
-      "at": "2026-11-03",
-      "quote": "소울 포레스트 소울은 할로윈캠핑을 하고 싶어서 찾아보다 발견했는데요~ 놀랍게도 이곳은 노키즈존에 반려견 가능!"
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=2obJss16yMU",
-      "at": "2026-12-17T00:29:00+09:00",
-      "quote": "[애견동반캠핑] 아워포레스트 / 애견호텔뺨치는 애견전용글램핑&캠핑장 #가평애견동반캠핑#가평애견동반글램핑#애견동반여행#신생캠핑장 [애견동반캠핑] 아워포레스트 / 애견"
-     }
-    ]
-   }
-  },
-  {
    "cid": "543",
    "name": "나무새 캠핑장",
    "attr": "CHECKOUT_TIME",
@@ -15819,6 +15826,48 @@
       "url": "https://www.youtube.com/watch?v=N3NihxJIDxQ",
       "at": "2026-12-16T18:42:00+09:00",
       "quote": "용품 캠핑장비 감성캠핑 충주글램핑 애견글램핑 애견캠핑장 충주애견글램핑 잭슨글램핑 충주잭슨글램핑 충주애견글램핑추천"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "100934",
+   "name": "포레스트",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.675,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/somin5048/224463731179",
+      "at": "2026-11-03",
+      "quote": "소울 포레스트 소울은 할로윈캠핑을 하고 싶어서 찾아보다 발견했는데요~ 놀랍게도 이곳은 노키즈존에 반려견 가능!"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=2obJss16yMU",
+      "at": "2026-12-17T00:29:00+09:00",
+      "quote": "[애견동반캠핑] 아워포레스트 / 애견호텔뺨치는 애견전용글램핑&캠핑장 #가평애견동반캠핑#가평애견동반글램핑#애견동반여행#신생캠핑장 [애견동반캠핑] 아워포레스트 / 애견"
      }
     ]
    }
@@ -17056,41 +17105,6 @@
    }
   },
   {
-   "cid": "100595",
-   "name": "캠프위드펫&애견글램핑",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.6,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/ggom_doll_e/224436980851",
-      "at": "2026-10-10",
-      "quote": "서울근교 가평애견글램핑 (대형견 동반가능)."
-     }
-    ]
-   }
-  },
-  {
    "cid": "100882",
    "name": "캠프 어라운드",
    "attr": "PET_POLICY",
@@ -17434,7 +17448,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1609&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      },
      {
@@ -17492,41 +17506,6 @@
       "url": "https://blog.naver.com/hyrbin/224383984584",
       "at": "2026-08-20",
       "quote": "️ 2시 입실 - 1시 퇴실"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "7932",
-   "name": "별빛가득 야영장",
-   "attr": "CHECKIN_TIME",
-   "label": "입실 시각",
-   "ui": true,
-   "top": {
-    "value": "14:00",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "booking_engine",
-      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=15505&res_dt=20261219",
-      "at": "2026-12-17",
-      "quote": ""
-     }
-    ]
-   },
-   "rival": {
-    "value": "15:00",
-    "confidence": 0.6,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/dsi3706/224012434755",
-      "at": "2025-09-18",
-      "quote": "경북 성주군 선남면 선노로 23-25 성주대교에서 2분거리 입실 : 15:00 퇴실 : 11:00 ***-****-**** 카라반 (객실형) (해.별.달) 3개동 복층 팬션 (A.B.C.D...대구 불멍 팬션 대구 불멍 카라반 ~ 붉게 타오르는 대구…"
      }
     ]
    }
@@ -17700,7 +17679,7 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14423&res_dt=20261219",
-      "at": "2026-12-17",
+      "at": "2026-12-16",
       "quote": ""
      },
      {

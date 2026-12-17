@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T00:18:09.957Z",
+ "generated_at": "2026-12-17T01:32:14.901Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 363,
- "recoded": 223,
- "scoped": 935,
+ "dropped": 359,
+ "recoded": 219,
+ "scoped": 932,
  "items": [
   {
    "cid": "100498",
@@ -741,6 +741,17 @@
   },
   {
    "cid": "7647",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/min51345/224342057012",
+   "quote": "10kg 이하 반려동물이라면 같이 입장이 가능해서, 사랑하는 반려견과 함께 강원도의 자연 속을 뛰어놀며 힐링 캠핑을 즐길 수 있답니다.",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "190",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
    "to": "SMALL_ONLY",
