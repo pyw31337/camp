@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T05:53:41.889Z",
+ "generated_at": "2026-12-18T15:41:41.943Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 365,
- "recoded": 229,
+ "dropped": 364,
+ "recoded": 230,
  "scoped": 987,
  "items": [
   {
@@ -139,16 +139,6 @@
    "quote": "와이파이",
    "action": "drop",
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "102392",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/giovannistark/224512478211",
-   "quote": "매너타임은 밤 10시부터 다음 날 오전 7시까지이며, 캠핑장 전 구역은 금연이고 반려동물 동반은 불가하다고 안내되어...",
-   "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   },
   {
    "cid": "8122",
@@ -2834,6 +2824,17 @@
    "quote": "동의보감촌 한방치유&middot;수영장 없음&middot;지역주민 우선예약&middot;반려견 불가&middot;방문 전 체크리스트&middot;FAQ 포",
    "action": "drop",
    "why": "홍보·목록 제목(규칙 아님)"
+  },
+  {
+   "cid": "101751",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=9SIm8kmY_Ks",
+   "quote": "적 있으신가요?\"#부라보캠프 #양양캠핑장 #애견동반캠핑 #반려견캠핑 🐶 \"강아지 때문에 캠핑장을 포기한 적 있으신가요?\" 부라보캠프는 소형견, 대형견 구분 없이 함께할 수 있는 반려견 캠핑장입니다. 눈치",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "448",
