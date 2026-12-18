@@ -122,7 +122,7 @@ const sh = (cmd, args, opts = {}) => execFileSync(cmd, args, { cwd: repo, encodi
 let result = "실패";
 try {
   // 이 클론은 야간 작업 전용(install.sh가 ~/.letscamp/camp에 만든다) — 늘 최신 main에서 시작한다.
-  sh("git", ["fetch", "-q", "origin", "main"]);
+  sh("git", ["fetch", "-q", "--prune", "origin", "main"]);
   sh("git", ["checkout", "-q", "-B", "nightshift", "origin/main"]);
   sh("git", ["reset", "-q", "--hard", "origin/main"]);
   const lockHash = sh("git", ["hash-object", "pipeline/package-lock.json"]);
@@ -154,7 +154,8 @@ try {
     sh("git", ["commit", "-q", "-m", `chore(data): macmini ${job.id}`]);
     const token = sh("gh", ["auth", "token"]);
     sh("/bin/bash", [".github/scripts/land-on-main.sh", `macmini-${job.id}`], {
-      env: { ...process.env, GITHUB_REPOSITORY: "pyw31337/camp", GITHUB_REF_NAME: "main", GH_TOKEN: token }, timeout: 45 * 60e3,
+      // gh auth token(사용자 토큰)으로 PR을 만들면 작성자가 pyw31337이므로, 병합 주체 확인도 같은 값으로 맞춘다.
+      env: { ...process.env, GITHUB_REPOSITORY: "pyw31337/camp", GITHUB_REF_NAME: "main", GH_TOKEN: token, LAND_MERGE_ACTOR: "pyw31337" }, timeout: 45 * 60e3,
     });
     result = "올림";
   } else result = "변경 없음";
