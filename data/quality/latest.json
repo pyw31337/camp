@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T05:53:56.305Z",
- "date": "2026-12-18",
+ "generated_at": "2026-12-18T15:42:00.975Z",
+ "date": "2026-12-19",
  "totals": {
   "campgrounds": 7829,
-  "facts": 313833,
-  "pairs": 244199,
+  "facts": 313864,
+  "pairs": 244201,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.6,
-  "corroborated": 6323,
+  "corroborated": 6329,
   "conflicts": 432,
   "decisions": 69
  },
@@ -842,19 +842,19 @@
    }
   },
   "PET_POLICY": {
-   "coverage": 4272,
+   "coverage": 4273,
    "coverage_pct": 54.6,
    "mean_confidence": 0.853,
    "confirmed_pct": 85.7,
-   "corroborated": 1500,
+   "corroborated": 1502,
    "conflicts": 325,
    "weak": 245,
    "status": {
     "CONFLICT": 325,
-    "CONFIRMED": 3176,
-    "VERIFIED": 486,
+    "CONFIRMED": 3173,
+    "VERIFIED": 489,
     "WEAK": 245,
-    "CORROBORATED": 11,
+    "CORROBORATED": 12,
     "SINGLE": 29
    }
   },
@@ -911,16 +911,16 @@
    }
   },
   "POWER_MAX_W": {
-   "coverage": 137,
-   "coverage_pct": 1.7,
-   "mean_confidence": 0.712,
-   "confirmed_pct": 63.5,
+   "coverage": 138,
+   "coverage_pct": 1.8,
+   "mean_confidence": 0.709,
+   "confirmed_pct": 63,
    "corroborated": 1,
    "conflicts": 0,
-   "weak": 50,
+   "weak": 51,
    "status": {
     "VERIFIED": 24,
-    "WEAK": 50,
+    "WEAK": 51,
     "CONFIRMED": 63
    }
   },
@@ -950,16 +950,16 @@
    }
   },
   "PRICE_MENTION": {
-   "coverage": 4224,
+   "coverage": 4225,
    "coverage_pct": 54,
    "mean_confidence": 0.374,
    "confirmed_pct": 0,
-   "corroborated": 765,
+   "corroborated": 767,
    "conflicts": 0,
-   "weak": 3459,
+   "weak": 3458,
    "status": {
-    "WEAK": 3459,
-    "CORROBORATED": 765
+    "WEAK": 3458,
+    "CORROBORATED": 767
    }
   },
   "RENTAL_ITEM": {
@@ -1664,7 +1664,7 @@
    "coverage_pct": 14.3,
    "mean_confidence": 0.837,
    "confirmed_pct": 94.7,
-   "corroborated": 86,
+   "corroborated": 88,
    "conflicts": 0,
    "weak": 59,
    "status": {
@@ -1980,15 +1980,15 @@
    }
   },
   "EARLY_CHECKIN": {
-   "coverage": 326,
+   "coverage": 325,
    "coverage_pct": 4.2,
    "mean_confidence": 0.42,
-   "confirmed_pct": 14.7,
+   "confirmed_pct": 14.8,
    "corroborated": 14,
    "conflicts": 0,
-   "weak": 276,
+   "weak": 275,
    "status": {
-    "WEAK": 276,
+    "WEAK": 275,
     "CONFIRMED": 48,
     "CORROBORATED": 1,
     "SINGLE": 1
@@ -2072,12 +2072,5 @@
    }
   }
  },
- "regressions": [
-  {
-   "attr": "POWER_MAX_W",
-   "kind": "confidence",
-   "from": 0.753,
-   "to": 0.712
-  }
- ]
+ "regressions": []
 }

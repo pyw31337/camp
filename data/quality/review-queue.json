@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:53:56.306Z",
+ "generated_at": "2026-12-18T15:42:00.976Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 432,
  "items": [
@@ -3413,7 +3413,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.928,
+    "confidence": 0.927,
     "sources": 2,
     "evidence": [
      {
@@ -3630,55 +3630,6 @@
    }
   },
   {
-   "cid": "101212",
-   "name": "옴니버스 캠핑장",
-   "attr": "CHECKOUT_TIME",
-   "label": "퇴실 시각",
-   "ui": true,
-   "top": {
-    "value": "11:00",
-    "confidence": 0.939,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://xn--9i1bq8po4ef3d.com/?page_id=6445",
-      "at": "2026-10-20T01:32:59.561Z",
-      "quote": "퇴실 : 11:00 이전"
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/llemona_/223627961735",
-      "at": "2024-10-21",
-      "quote": "퇴실 11:00 옴니버스 캠핑장 경기도 연천군 장남면 장백로 391 연천에 레트로 컨셉의 이색적인 캠핑장이 있다고 해서 다녀와봤어요!"
-     }
-    ]
-   },
-   "rival": {
-    "value": "12:00",
-    "confidence": 0.92,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "booking_engine",
-      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14347&res_dt=20261219",
-      "at": "2026-12-18",
-      "quote": ""
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/saladin324/223373233232",
-      "at": "2024-03-05",
-      "quote": "연천 옴니버스캠핑장 체크인 시간 : 13시 ~ 20시 사이 체크아웃 시간 : 익일 12시까지 에티켓타임 : 22시 ~ 07시 은근 캠핑 와서 에티켓타임 안..."
-     }
-    ]
-   }
-  },
-  {
    "cid": "101432",
    "name": "베네치아 야영장",
    "attr": "PET_POLICY",
@@ -3723,6 +3674,55 @@
       "url": "https://blog.naver.com/kdy9618z/223370439658",
       "at": "2024-03-01",
       "quote": "부산 애견동반 가능: 부산항북항 친수공원."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "101212",
+   "name": "옴니버스 캠핑장",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "11:00",
+    "confidence": 0.938,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://xn--9i1bq8po4ef3d.com/?page_id=6445",
+      "at": "2026-10-20T01:32:59.561Z",
+      "quote": "퇴실 : 11:00 이전"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/llemona_/223627961735",
+      "at": "2024-10-21",
+      "quote": "퇴실 11:00 옴니버스 캠핑장 경기도 연천군 장남면 장백로 391 연천에 레트로 컨셉의 이색적인 캠핑장이 있다고 해서 다녀와봤어요!"
+     }
+    ]
+   },
+   "rival": {
+    "value": "12:00",
+    "confidence": 0.919,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=14347&res_dt=20261219",
+      "at": "2026-12-18",
+      "quote": ""
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/saladin324/223373233232",
+      "at": "2024-03-05",
+      "quote": "연천 옴니버스캠핑장 체크인 시간 : 13시 ~ 20시 사이 체크아웃 시간 : 익일 12시까지 에티켓타임 : 22시 ~ 07시 은근 캠핑 와서 에티켓타임 안..."
      }
     ]
    }

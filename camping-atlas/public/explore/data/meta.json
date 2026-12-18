@@ -722,9 +722,9 @@
     "with_no_tags": 2364,
     "with_notices": 223
   },
-  "updated_at": "2026-12-18T05:51:42.412Z",
+  "updated_at": "2026-12-18T15:39:15.153Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-18T05:51:43.028Z",
+    "generated_at": "2026-12-18T15:39:16.008Z",
     "campgrounds": 256,
     "w": 80,
     "pk": 74,
@@ -737,9 +737,9 @@
     "sites_read": 1578
   },
   "spec_sheet": {
-    "generated_at": "2026-12-18T05:51:43.378Z",
+    "generated_at": "2026-12-18T15:39:16.427Z",
     "campgrounds_with_spec": 4705,
-    "roundup_reviews_skipped": 16732,
+    "roundup_reviews_skipped": 16733,
     "fields": {
       "CHECKIN_TIME": {
         "official": 911,
@@ -779,7 +779,7 @@
       },
       "PET_POLICY": {
         "official": 851,
-        "mention": 2273
+        "mention": 2274
       },
       "PARKING": {
         "official": 399,
@@ -836,20 +836,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-18T05:52:09.798Z",
+    "generated_at": "2026-12-18T15:39:46.029Z",
     "campgrounds": 5724,
     "with_pros": 5114,
     "with_cons": 1719,
-    "reviews": 127446,
-    "sanity_dropped": 1752
+    "reviews": 127459,
+    "sanity_dropped": 1753
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-18T05:52:14.896Z",
+    "generated_at": "2026-12-18T15:39:51.954Z",
     "campgrounds": 7827,
     "details": 7827
   },
   "profiles": {
-    "generated_at": "2026-12-18T05:52:21.332Z",
+    "generated_at": "2026-12-18T15:39:59.714Z",
     "total": 7829,
     "fields": {
       "TYPE": {
@@ -929,7 +929,7 @@
       "MOUNTAIN": 2542,
       "CARAVAN": 488,
       "FAMILY": 2343,
-      "WINTER": 3215,
+      "WINTER": 3214,
       "WATER_PLAY": 1664,
       "BEACH": 383,
       "REVIEW_QUIET": 1793,
@@ -943,7 +943,7 @@
       "REVIEW_VIEW": 298,
       "GLAMPING": 662,
       "CAR_CAMPING": 16,
-      "HIGH_POWER": 74,
+      "HIGH_POWER": 75,
       "REVIEW_HOST": 31,
       "LAKE": 147,
       "CITY": 185,
@@ -963,7 +963,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-18T05:53:41.257Z",
+    "measured_at": "2026-12-18T15:41:41.166Z",
     "total": 7829,
     "goal": 2500,
     "fields": {
