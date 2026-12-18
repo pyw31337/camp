@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T14:59:33.095Z",
+ "generated_at": "2026-12-18T18:57:45.094Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -323728,6 +323728,20 @@
      ]
     }
    ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "osm-w1591823268": {
+   "checked_at": "2026-12-18T18:57:42.856Z",
+   "place": null,
+   "candidates": [],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "osm-w1594027037": {
+   "checked_at": "2026-12-18T18:57:42.889Z",
+   "place": null,
+   "candidates": [],
    "needs_homepage": true,
    "homepage": null
   }
