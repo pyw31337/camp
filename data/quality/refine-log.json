@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T21:27:33.664Z",
+ "generated_at": "2026-12-18T22:04:26.413Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 364,
- "recoded": 230,
- "scoped": 988,
+ "dropped": 365,
+ "recoded": 232,
+ "scoped": 987,
  "items": [
   {
    "cid": "101335",
@@ -1772,6 +1772,16 @@
    "why": "크기 제한 있는 허용"
   },
   {
+   "cid": "100223",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3008185&ptype=web",
+   "quote": "반려동물 출입 불가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
    "cid": "101314",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -2201,6 +2211,17 @@
    "quote": "가평 캠핑장 하늘숲빌리지글램핑과 관련된 자주 묻는 질문으로는, 반려동물 동반이 불가하다는 점과 늦은 입실 시 사전 문의가...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101990",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_homepage",
+   "url": "https://www.roava.co.kr/fourseason/reservation/guide",
+   "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "1096",
@@ -2970,6 +2991,17 @@
    "quote": "밀양 캠프뽀미에 입실14:00, 퇴실 12:00 매너타임 22:00 소등시간 23:00 사이트 옆 주차가능 반려동물 동반 사이트 근처 주차 불가 (짐 옮길때 사이트 앞 주차 가능) 매점 운영 (커피, 장작 등 필요물품 구매 가능)...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100960",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_homepage",
+   "url": "http://gimjeju.co.kr/reserve",
+   "quote": "애견 동반 객실만 애견 입실 가능",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101144",
