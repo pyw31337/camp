@@ -1,21 +1,10 @@
 {
- "generated_at": "2026-12-15T15:13:20.643Z",
+ "generated_at": "2026-12-18T01:06:27.383Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 356,
- "recoded": 216,
- "scoped": 926,
+ "dropped": 365,
+ "recoded": 229,
+ "scoped": 987,
  "items": [
-  {
-   "cid": "100498",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/ye_es/224243202868",
-   "quote": "원주 칠봉 두루뭉 캠핑장 선착순 강자갈 사이트 (5m X 10m) ⏰입실 13:00-21:00 퇴실 12:00 반려동물 동반 가능 사이트 옆 주차 칠봉...",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
   {
    "cid": "101335",
    "attr": "PET_POLICY",
@@ -31,12 +20,12 @@
    "cid": "100984",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
-   "to": "SMALL_ONLY",
+   "to": "ZONE_ONLY",
    "src": "review_search",
-   "url": "https://blog.naver.com/leejintour/223756347951",
-   "quote": "퇴실 : 오전11시 (매너타임 : 22:30 ~ 익일 08:00) 10kg 미만 반려견동반가능 (1마리당 3만원 추가 요금) 입실이...",
+   "url": "https://blog.naver.com/simple-and-good/223980796786",
+   "quote": "힐링브릿지캠프 주소 강원 춘천시 남면 박암관천길 511-24 힐링브릿지캠프(박암리 519-1) 전화번호 010-****-**** 기타 입실 15시, 퇴실 11시 매너타임 22:30~8:00 대중교통 이용시 입실 픽업 애견동반가능카라반 있음...",
    "action": "recode",
-   "why": "크기 제한 있는 허용"
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "7360",
@@ -162,16 +151,6 @@
    "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   },
   {
-   "cid": "7828",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/tomomemo/224515007001",
-   "quote": "내돈내산 인증 방문 럭셔리 비토섬 제이글램핑 경상남도 사천시 서포면 비토리 12-23 더보기 더 프라이빗 글램핑27번 프리미엄 바베큐+조식(애견불가 2026.12.예약 …",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
    "cid": "8122",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -288,6 +267,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "102362",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/parkjp0821/224386333994",
+   "quote": "아쉽지만 김해 루미테라 베이커리 카페는 반려동물 동반이 불가한...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "102118",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -325,7 +314,7 @@
    "value": "ALLOWED",
    "to": "ZONE_ONLY",
    "src": "review_search",
-   "url": "https://triple.guide/hotels/1b3f9f5c-0c6d-47ba-8273-6dac0e2a3a6d?checkIn=2024-02-17&checkOut=2024-02-18&numberOfAdults=2&agesOfChildren&skipInitialCache=true&_triple_no_navbar=true",
+   "url": "https://kr.trip.com/hotels/jecheon-si-hotel-detail-120254723/jecheon-deokdong-hidden-valley-camp-pension/",
    "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
@@ -663,17 +652,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "100983",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/tragic63/224500029315",
-   "quote": "충주 충주호더쉼캠핑장(*** **** ****) 개별화장실 노키즈(부모1명중학생부터1명최대2인가능) 남성2인불가 애견동반1-4사이트만가능1마리만가…",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "7084",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -694,6 +672,16 @@
    "quote": "계곡, 숯불구이에 비냉이면 끝!! 짱크루, 애견동반 가능, 포천 계곡 캠핑장 37도 폭염캠핑을 즐기는 방법! 우중캠핑, 여름소나기, 시원한 계곡, 숯불구이에 비냉이면 끝!! 짱크루, 애견동반 가능, 포천",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "2987",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://emespic.tistory.com/75",
+   "quote": "산책로, 숲속놀이터, 잔디광장, 강변 자전거도로도 기재돼 있고 반려동물은 출입 불가로 표시돼 있어요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "2990",
@@ -729,6 +717,27 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "101500",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3007981&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "101500",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/pori_ripo/224443618170",
+   "quote": "캠핑카 차박 실시간예약 오토캠핑 애견동반가능 카라반 jukdo.or.kr 죽도 해변 야영장에는 사이트가 다양하게 많았고 저희는 차박이 가능한 C-5 사이트에 예약을...C-1에 피칭을 하게 된 슬픈사연...) 입실- 14:00 퇴실-11:00 매너타…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "101327",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -740,37 +749,15 @@
    "why": "일부 객실·구역만 허용"
   },
   {
-   "cid": "7647",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "SMALL_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/min51345/224342057012",
-   "quote": "10kg 이하 반려동물이라면 같이 입장이 가능해서, 사랑하는 반려견과 함께 강원도의 자연 속을 뛰어놀며 힐링 캠핑을 즐길 수 있답니다.",
-   "action": "recode",
-   "why": "크기 제한 있는 허용"
-  },
-  {
    "cid": "190",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
    "to": "SMALL_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/min51345/224342057012",
-   "quote": "10kg 이하 반려동물이라면 같이 입장이 가능해서, 사랑하는 반려견과 함께 강원도의 자연 속을 뛰어놀며 힐링 캠핑을 즐길 수 있답니다.",
+   "src": "operator_homepage",
+   "url": "https://www.turtlecamp.co.kr/bbs/board.php?bo_table=reservation_info",
+   "quote": "기타 ▷ 소형 반려동물 동반 가능 합니다 (7Kg 이하) , 다른 캠퍼님들께 피해가 가지 않도록 잘 보살펴 주세요.",
    "action": "recode",
    "why": "크기 제한 있는 허용"
-  },
-  {
-   "cid": "398",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/prkac/224503803581",
-   "quote": "반려동물 동반 가능 객실과…",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "420",
@@ -875,6 +862,16 @@
    "quote": "기타사항: 두가족 캠핑장, 계곡, 수영장, 두가족 캠핑, 애견동반 가능, 와이파이❌ 광양 진틀펜션 캠핑장은 옥룡계곡 상류에 위치해 여름 계곡 캠핑장으로 추천드리는 곳이에요.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "7072",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/hwi4490/224466235070",
+   "quote": "차량 1대 무료 주차 가능 수영장 이용시간 오후 3시~7시 (온수 미제공) 개인 캠핑 텐트 및 장비 반입 불가 반려동물 동반 불가 객실 내 육류 및 생선류 조리...및 불멍은 사전 신청 여부와 이용 방법을 확인해 주세요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "7208",
@@ -992,6 +989,27 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "100434",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=cFrycd0dRlM",
+   "quote": "남 무안군 현경면 홀통길 183 🐶 특징: 애견 동반 가능, 선착순 입실, 신축 시설, 오션뷰 카페 운영 🌊 무안 캠핑명소 소개 및 캠핑 로그 타임라인 [00:00] 캠핑 시작 - 전남 무안으로 출발!",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100490",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/rim_cookie_/224038826612",
+   "quote": "AM 11:00 편의시설 및 서비스 독채, 개별바베큐, 글램핑, 키즈테마, 수영장, 놀이터, 와이파이, 주차 가능 O 주의 사항 개인 숯, 장작 반입 및 사용 금지 애견동반 불가 추가...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "100687",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1021,17 +1039,6 @@
    "quote": "이외 객실은 애견동반이 불가합니다.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "100974",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/j___hhhyun/224005384528",
-   "quote": "전남 ‘해남 고구마글램핑’ 내돈내산 솔직 후기(애견동반가능).",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101057",
@@ -1076,16 +1083,6 @@
    "why": "일부 객실·구역만 허용"
   },
   {
-   "cid": "101734",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/toefinger/224503645283",
-   "quote": "내돈내산 인증 방문 루미너스글램핑 전남광주통합특별시 여수시 돌산읍 평사리 1292-18 더보기 루미너스 6동 (무한BBQ) 애견동반 불가능 2026.12.예약 루미너스글램핑 전남광주통합특별시 여수시 돌산읍 안굴전길 76-23 루미너스 글램핑 여수 여…",
-   "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
-  },
-  {
    "cid": "101779",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1108,12 +1105,13 @@
   {
    "cid": "101938",
    "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
    "src": "review_search",
-   "url": "https://blog.naver.com/h2llo_j/224434149820",
-   "quote": "땡큐캠핑 사이트 구성 A구역 (애견동반불가) B구역 (애견동반가능)...",
-   "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+   "url": "https://blog.naver.com/phyunji219/224437875612",
+   "quote": "캠프 네버랜드 캠핑장 키즈 & 애견 동반 가능한 캠핑장 키즈는 되지만 키즈를 위한 놀이공간은 X 애견은 B존만 예약 가능 !",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "102253",
@@ -1251,6 +1249,17 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "7108",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/amethyst6816/224494481881",
+   "quote": "포천글램핑, 애견동반 가능 카라반 숙박 '라루체 글램핑 꿈을 노래하다'.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "101024",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1280,6 +1289,17 @@
    "quote": "제주 시내 분위기 좋은 캠핑장 추천 '해달별작은캠핑' (명당자리추천,애견동반가능,백패킹,애견운동장).",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "102182",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/shiaru/224398008281",
+   "quote": "참고로, 애견동반 캠핑은 9kg 이하 소형견만 가능합니다.",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "102119",
@@ -1396,16 +1416,6 @@
    "why": "크기 제한 있는 허용"
   },
   {
-   "cid": "379",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://www.waug.com/ko/accommodations/1484",
-   "quote": "* 전객실 애견동반 불가능합니다.",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
    "cid": "100322",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1465,16 +1475,6 @@
    "quote": "항목 상세 캠핑장명 구름포숲속야영장 주소 충남 태안군 소원면 구름포길 106 캠핑 유형 오토캠핑 체크인/아웃 입실...화장실, 매점 반려견 동반 10kg 이하 소형견만 가능 (리드줄 2m 필수) 매너타임 22시 30분 ~ 7시 최대 인원 …",
    "action": "recode",
    "why": "크기 제한 있는 허용"
-  },
-  {
-   "cid": "102131",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/camzoa/224243759534",
-   "quote": "30분 매너 타임 이후에는 소음방지 및 안전을 위해 사용 제한 ❌️반려동물은 샤워실 및 개수대 내부로 입장 불가 화로대사용 반드시 전용 받침대 위에서 사용해...등 고 전력 기기 사용 금지입니다.",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "101111",
@@ -1571,8 +1571,8 @@
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
-   "url": "https://blog.naver.com/lssy7084/224503605104",
-   "quote": "전 객실 금연, 반려동물 동반 불가...요청처럼 미리 알고 가야 할 규칙이 꽤 있어요.",
+   "url": "https://blog.naver.com/xpavlox/224052357858",
+   "quote": "퇴실 11시 반려동물 동반 불가 7호로...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -1608,12 +1608,33 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "101295",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/hin1530/224407911234",
+   "quote": "파주 테라피크닉 - 경기 파주시 탄현면 웅지로110번길 68-13 - 문의 : 010-****-**** - 애견동반 가능, 당일...",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "101767",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://blog.naver.com/imei5151/224312687646",
    "quote": "제임스글램핑 주소 : 경기 포천시 이동면 화동로 2406 입실 시간 3:00 퇴실 시간 11:00 반려동물 동반 불가 제임스글램핑은 백운계곡에서 차량으로…",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "400",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://tmhub.co.kr/1435",
+   "quote": "반려동물 동반 금지 , 물놀이 시설 폐쇄, 산불조심기간(2026.11.1~2027.5.15) 바비큐 전체 불가 (숲나들e).",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -1696,6 +1717,17 @@
    "quote": "반려동물 동반 불가이며 근처에 여러 가지 조형물과 야생초화원, 생태연못, 놀이터, 폭포, 다목적 잔디광장, 억새밭 등 다양한 볼거리가 있는 생태공원이 근처에 있어 함께 둘러보기 좋다.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101290",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ihhihh/224293982156",
+   "quote": "항목 상세 캠핑장명 하슬라캠핑장 주소 강원 강릉시 강동면 언별리 1335-1 (단경골 유원지 초입) 캠핑 유형 오토캠핑...화장실, 매점, 수영장, 반려견 동반 가능 구역 레저 시설 등산, 계곡 매너타임 23:00 ~ 07:00 체크인/아웃…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101640",
@@ -1975,16 +2007,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "101635",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/hy6_6un/224191908354",
-   "quote": "보이는 금강호국민여가캠핑장 사이트와 세세한 후기 시작 할 게요 장작 불멍가능 애견동반금지 A.B 구역...",
-   "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
-  },
-  {
    "cid": "3354",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -2228,8 +2250,8 @@
    "value": "ALLOWED",
    "to": "SMALL_ONLY",
    "src": "review_search",
-   "url": "https://blog.naver.com/tnrdml63/224102065251",
-   "quote": "파쇄석캠핑은 애견동반이 가능하며 (10kg미만) 추가요금이 발생하니 미리 문의 부탁드립니다!",
+   "url": "https://blog.naver.com/romi0890/223723268218",
+   "quote": "파쇄석캠핑은 애견동반이 가능하며 (10kg미만) 추가요금이 발생하니…",
    "action": "recode",
    "why": "크기 제한 있는 허용"
   },
@@ -2265,6 +2287,17 @@
    "quote": "※ 애견동반캠핑 이용 수칙 애견동반캠핑은 A사이트, B사이트에 가능합니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "721",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/hyunzzhyungg/224470774538",
+   "quote": "반려견 : 동반 가능 (1팀당 1마리, 10kg 이하)",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "2958",
@@ -2380,16 +2413,6 @@
    "why": "크기 제한(대형견 불가 등)을 동반 불가로 읽음"
   },
   {
-   "cid": "101960",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/caulfzg618/224477144960",
-   "quote": "퇴실일 09:00-11:00 반려동물 동반 입실 불가 외부 전경 대구 근교 카라반 글램핑…",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
    "cid": "1678",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -2410,16 +2433,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "101921",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/pjt00700070/224513630874",
-   "quote": "7744 - 참숯가마 운영시간: 오전 9시~오후 11시 - 펜션 입실: 오후 3시 - 펜션 퇴실: 오전 11시 - 주차: 가능 - 반려동물 동반 입실: 불가 - 공식 홈페이지: https://www.soot5447744.co.kr/ 수목원 숯굽는 마…",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
    "cid": "101347",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -2429,6 +2442,16 @@
    "quote": "영월 계곡 캠핑장 블루밍캠프 후기(애견동반 가능).",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101901",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/yonggi_camping/224395986333",
+   "quote": "반려동물 출입 불가 매점 운영",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "7171",
@@ -2467,10 +2490,10 @@
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "operator_homepage",
-   "url": "http://www.xn--bj0b46pn1aqw69ae4kqppdkf200a63f.kr/04reser02.html",
-   "quote": "- 반려동물 절대 동반 불가능 합니다.(단 B6동은 가능)",
+   "url": "http://www.xn--bj0b46pn1aqw69ae4kqppdkf200a63f.kr/04reser.html",
+   "quote": "- 애견 바깥산책은 불가 입니다.",
    "action": "drop",
-   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "101876",
@@ -2689,6 +2712,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "101879",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/lovely_weekday/224412703569",
+   "quote": "그리고 강아지는 수영장 입수가 불가능하기 때문에 수영장은...객실이 랜덤으로 배정돼요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "101568",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -2803,17 +2836,6 @@
    "why": "홍보·목록 제목(규칙 아님)"
   },
   {
-   "cid": "101774",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/vodathe2022/224504351588",
-   "quote": "경기도 여주 비원 캠핑장&바베큐(애견동반 가능) 찐경험.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "448",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -2822,6 +2844,17 @@
    "quote": "왔던 합천 글램핑 포스팅 :) 23.07.29 - 30 방문 글램핑 스토리 패밀리룸 입실시간 15:00 ~ 21:00 퇴실시간 : 11:00 애견동반 입장 불가 주차를 사이트 근처에 할 수 있는데 입구쪽에 가능해서 했더니 등산길?같은 길에...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "101711",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/gogo_jcy/223897061282",
+   "quote": "애견동반 가능 , 매점, 강변 …",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "873",
@@ -2965,26 +2998,6 @@
    "src": "review_search",
    "url": "https://blog.naver.com/dodohanjewelry/224431291828",
    "quote": "직접 제작: 여행지니 → 포천 마루 글램핑 카라반 바로가기 사진 출처: 여기어때 마루 글램핑 카라반 (1박 상품) 위치 : 포천시 영북면, 산정호수 차량 4분 반려견 : 전 객실 애완동물 출입 불가로 안내됨...",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "100873",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/hison93/224464040567",
-   "quote": "취사장, 매점, 어린이 놀이시설 - 사이트 : 오토캠핑 32면, 개인 카라반 사이트 7면 - 반려동물 : 장애인 보조견 외 출입 금지 - 매너타임 : 22:00~07:00 예약 페이지 평택항 국민여가캠핑장 | 캠핑톡 2023년 11월 24일 신규오픈!",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "100887",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/akzjon/224505559803",
-   "quote": "오후 3시, 체크아웃 오전 11시 주차 전용 주차장 이용 반려동물 동반 불가 매너타임 오후 10시~다음 날 오전 8시 수영장 계절 운영, 겨울철 미운영 기간 있음...방식이에요.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -3223,6 +3236,16 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "100837",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ssoom_m/224270449735",
+   "quote": "스테이 캠프 > 사이트 : 2번 -> 3번 2박 3일 160,000원 크기(m) : 5 x 5 특징 : 애견 전용 캠핑장 (반려견 없이 이용 불가) : 애견 샤워장 (유료) : 오프리쉬...최대 높이 3.2m",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "100884",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -3265,17 +3288,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "100931",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/phyewon01/224502459761",
-   "quote": "[당진_서해랑83/내돈내산] 오션뷰+반려견 동반 가능 카라반 숙소 후기.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "100961",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -3283,6 +3295,28 @@
    "src": "review_search",
    "url": "https://triple.guide/hotels/9af770b5-29d2-4b22-88c3-4155e7acbcc1?checkIn=2025-09-13&checkOut=2025-09-14&numberOfAdults=2&agesOfChildren&skipInitialCache=true&_triple_no_navbar=true",
    "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100964",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/dms1thf2/223859350018",
+   "quote": "다음날 휴무~>< 신나게 놀 계획짜다가 급 캠핑이 가고 싶어 근처 애견동반가능 글램핑장으로 예약했다 생각보다 애견동반 글램핑장이 귀한..",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100980",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/paradise-93/224462770656",
+   "quote": "캠핑카, 애견 가능(가능한 사이트가 정해져있어서 사전에 문의 필요합니다!), 초대캠 가능 핼러윈을 맞아 핼러윈 이벤트를 하는 캠핑장을 알아보다 찾…",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -3382,6 +3416,28 @@
    "quote": "만 E2(애견동반가능)",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101504",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=xzSW2LaaeNg",
+   "quote": "스 / 캠핑 / 대형견캠핑 / 소형견캠핑 / 반려견동반캠핑 / 애견동반캠핑장 / 볼케이노화로대 / 우드앤번마이스토브미니 새로운 동계텐트를 소개합니다 네셔널지오그래픽 코티지하우스 / 캠핑 / 대형견캠핑 / 소",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "101504",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=xzSW2LaaeNg",
+   "quote": "스 / 캠핑 / 대형견캠핑 / 소형견캠핑 / 반려견동반캠핑 / 애견동반캠핑장 / 볼케이노화로대 / 우드앤번마이스토브미니 새로운 동계텐트를 소개합니다 네셔널지오그래픽 코티지하우스 / 캠핑 / 대형견캠핑 / 소",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "101582",
@@ -3716,17 +3772,6 @@
    "why": "크기 제한 있는 허용"
   },
   {
-   "cid": "101367",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/eunming_n/224512438433",
-   "quote": "바다 전망 글램핑 반려견 동반 가능 객실 전남 겨울 글램핑 추천 신안 천사섬캠핑&글램핑",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "100314",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -3858,6 +3903,17 @@
    "quote": "입실 낮 2시 퇴실 낮 12시 매너타임 : 오후 10시 ~ 오전 7시 놀이터 이용 : 오전 8시 ~ 오후 8시 애견 동반 불가 괴산 북두칠성 캠핑장 배치도...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100498",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ye_es/224243202868",
+   "quote": "원주 칠봉 두루뭉 캠핑장 선착순 강자갈 사이트 (5m X 10m) ⏰입실 13:00-21:00 퇴실 12:00 반려동물 동반 가능 사이트 옆 주차 칠봉...",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100566",
@@ -4170,17 +4226,6 @@
    "quote": "매점, 놀이터, 수영장, 트램폴린 체크인/아웃 캠핏에서 확인해주세요 매너타임 23:00 ~ 07:00 반려동물 불가 (전 존) 주변 관광지 명지산, 운악산, 조정천, 아침고요수목원, 리앤리CC, 썬힐CC ✨ 이 캠핑장만의 특별한 점 가평 캠핑장 중에…",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "100492",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/juc879/224502834637",
-   "quote": "연천 달그린캠프- 애견 동반 가능 사이트 운영.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100509",
@@ -4597,6 +4642,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "park-41220-00067-101pu",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/sieun3535/224249854712",
+   "quote": "입실 14시, 퇴실 11시 캠핑용품 대여: 매점에서 가능 매점 031-657-0844 주차안내: 무료 반려동물: 입장 불가 주소: 경기 평택시 팽성읍 내리길...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "park-46130-00170-op7lw",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4605,6 +4660,27 @@
    "quote": "또한 ▲만 13세 미만 어린이나 영유아 단독입장 불가 ▲출입명부 작성 ▲반려견 인식표 착용 ▲놀이터 내 음식물 반입 금지 등 운영 수칙을 준수해야 한다.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "park-43760-00025-14z6t",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://tmhub.co.kr/1434",
+   "quote": "휴양림 이용 규정 (2026년 공지): 반려동물 동반 금지, 산불조심기간(2026.11.1~2027.5.15) 바비큐 전체 불가 , 전체 구역 와이파이 사용 불가",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "park-47111-00027-15m52",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://triple.guide/hotels/e100fe76-7a30-457d-8342-fa9052ebe1e2?checkIn=2024-02-24&checkOut=2024-02-25&numberOfAdults=2&agesOfChildren&skipInitialCache=true&_triple_no_navbar=true",
+   "quote": "반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불 받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "park-11290-00001-y1mf",
@@ -4626,6 +4702,16 @@
    "quote": "애견동반 불가 ( 1동, 2동, 3동은 애견동반 가능 )",
    "action": "drop",
    "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "osm-r7004603",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://neweveryinfo.com/124",
+   "quote": "필수 전기릴선(오토캠핑), 데크팩 등 장비 챙기기 반려동물 출입 불가, 매너타임(23:00~07:00) 엄수 매점 운영시간(9:00~22:00) 참고, 식재료·생필품 넉넉히...임진각 평화누리공원, 헤이리 예술마을 등 차량 20분 내외 파주 출판도시…",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "osm-w286555214",
@@ -4667,6 +4753,38 @@
    "quote": "시설 트램폴린, 샤워실, 매점, 놀이터 매너타임 23:00 ~ 07:00 체크인/아웃 캠핏에서 확인해주세요 반려동물 펫 불가 (전 사이트 기준) 주변 관광지 바다향기수목원, 갯벌체험, 구봉도 해루질체험, 유리섬박물관, 종이박물관 예약 캠핏 앱/웹 예…",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "osm-w610095375",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/hsansls/224038268196",
+   "quote": "애견 동반으로 내부 이용 시에는 방바닥을 꼭 닦은 후 퇴실하기 털갈이 또는 털 빠짐 심한 반려견은 입실 불가 아침 일찍 오시는 분들 카운터...옆에는 아이스크림도 판매 중이고요~ 화장실은 건물의 층마다 있어요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "osm-w32660867",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://leports.sailing-blog.click/4407",
+   "quote": "반려동물은 대형견이나 소형견 구분 없이 동반 입장이 가능하지만 목줄 착용과 배변 봉투를 지참해야 하며, 대형견은 입마개가 필수다.",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "osm-w800017934",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/yongtanglee/223707814377",
+   "quote": "입실 :오후 1시부터 퇴실: 다음날 오전 11시까지 10kg 이하 애견 동반 가능 매너 타임: 오후 10시 30 ~오전 06...",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "osm-w682668137",
@@ -4728,38 +4846,6 @@
    "quote": "악양 슬로우시티 연계·반려견 동반 불가·방문 전 체크리스트·FAQ 포함.",
    "action": "drop",
    "why": "홍보·목록 제목(규칙 아님)"
-  },
-  {
-   "cid": "101500",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "src": "operator_homepage",
-   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3007981&ptype=web",
-   "quote": "반려동물 출입 가능",
-   "action": "drop",
-   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "101500",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/pori_ripo/224443618170",
-   "quote": "캠핑카 차박 실시간예약 오토캠핑 애견동반가능 카라반 jukdo.or.kr 죽도 해변 야영장에는 사이트가 다양하게 많았고 저희는 차박이 가능한 C-5 사이트에 예약을...C-1에 피칭을 하게 된 슬픈사연...) 입실- 14:00 퇴실-11:00 매너타…",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "190",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "SMALL_ONLY",
-   "src": "operator_homepage",
-   "url": "https://www.turtlecamp.co.kr/bbs/board.php?bo_table=reservation_info",
-   "quote": "기타 ▷ 소형 반려동물 동반 가능 합니다 (7Kg 이하) , 다른 캠퍼님들께 피해가 가지 않도록 잘 보살펴 주세요.",
-   "action": "recode",
-   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "100802",
