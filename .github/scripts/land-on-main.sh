@@ -114,7 +114,12 @@ if [ "$PR_AUTHOR" != "$EXPECTED_MERGE_ACTOR" ]; then
   exit 1
 fi
 echo "병합 주체 확인: ${PR_AUTHOR}"
+# PR 생성·브랜치 갱신(GITHUB_TOKEN)은 승인 대기(action_required, 작업 0개) pull_request 실행을 만든다.
+# 실제 검사는 아래 workflow_dispatch 실행이므로, 이 빈 실행은 생긴 직후 지워 Actions 목록에 남지 않게 한다.
+clear_pending_pr_runs
 gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
+sleep 10
+clear_pending_pr_runs
 deadline=$(( $(date +%s) + ${LAND_TIMEOUT_SEC:-1800} ))
 poll="${LAND_POLL_SEC:-15}"
 run_id=""
@@ -145,6 +150,8 @@ while :; do
     fi
   fi
   [ "$(date +%s)" -lt "$deadline" ] || { clear_pending_pr_runs; echo "::error::필수 검사 시간초과 — PR #${PR}"; exit 1; }
+  poll_n=$(( ${poll_n:-0} + 1 ))
+  [ $((poll_n % 4)) -eq 0 ] && clear_pending_pr_runs
   sleep "$poll"
 done
 clear_pending_pr_runs
@@ -162,6 +169,8 @@ for attempt in 1 2; do
   git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"
   SHA="$(git rev-parse HEAD)"
   gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
+  sleep 10
+  clear_pending_pr_runs
   run_id=""
   deadline=$(( $(date +%s) + ${LAND_TIMEOUT_SEC:-1800} ))
   while :; do
@@ -181,6 +190,8 @@ for attempt in 1 2; do
       fi
     fi
     [ "$(date +%s)" -lt "$deadline" ] || { clear_pending_pr_runs; echo "::error::재검증 시간초과 — PR #${PR}"; exit 1; }
+    poll_n=$(( ${poll_n:-0} + 1 ))
+    [ $((poll_n % 4)) -eq 0 ] && clear_pending_pr_runs
     sleep "$poll"
   done
   clear_pending_pr_runs
