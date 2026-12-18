@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T20:42:48.851Z",
+  "generated_at": "2026-12-18T23:15:55.391Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "10": {
       "status": "OK",
       "name": "(주)아웃오브파크",
       "url": "http://outofpark.com/main/",
-      "checked_at": "2026-12-11T23:16:20.458Z",
+      "checked_at": "2026-12-18T23:20:59.560Z",
       "pages": [
         "http://outofpark.com/main/"
       ],
@@ -28,7 +28,7 @@
       "status": "FETCH_FAILED",
       "name": "브루조아",
       "url": "http://gangchonfarm.com/",
-      "checked_at": "2026-12-11T23:16:19.350Z",
+      "checked_at": "2026-12-18T23:20:58.429Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -37,7 +37,7 @@
       "status": "OK",
       "name": "국립나주박물관 야외체험장",
       "url": "http://naju.museum.go.kr/",
-      "checked_at": "2026-12-05T00:25:20.140Z",
+      "checked_at": "2026-12-18T23:17:42.855Z",
       "pages": [
         "http://naju.museum.go.kr/",
         "https://naju.museum.go.kr/kor/sub01_02_01.do",
@@ -356,21 +356,21 @@
       "status": "OK",
       "name": "그날카라반",
       "url": "http://mujucaravan.com/",
-      "checked_at": "2026-12-05T00:35:09.512Z",
+      "checked_at": "2026-12-18T23:28:14.688Z",
       "pages": [
         "http://mujucaravan.com/",
         "http://mujucaravan.com/bbs/board.php?bo_table=01_03",
         "http://mujucaravan.com/01_02.htm",
-        "http://mujucaravan.com/bbs/board.php?bo_table=04_01",
+        "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01",
         "http://mujucaravan.com/bbs/board.php?bo_table=04_02",
         "http://mujucaravan.com/bbs/board.php?bo_table=05_01",
-        "http://mujucaravan.com/bbs/board.php?bo_table=04_01&amp;wr_id=26581",
-        "http://mujucaravan.com/bbs/board.php?bo_table=04_01&amp;wr_id=26580",
-        "http://mujucaravan.com/bbs/board.php?bo_table=04_01&amp;wr_id=26579",
         "http://mujucaravan.com/bbs/board.php?bo_table=01_03&amp;sop=and&amp;sst=wr_datetime&amp;sod=desc&amp;sfl=&amp;stx=&amp;page=1",
         "http://mujucaravan.com/bbs/board.php?bo_table=01_03&amp;sop=and&amp;sst=wr_hit&amp;sod=desc&amp;sfl=&amp;stx=&amp;page=1",
         "http://mujucaravan.com/bbs/board.php?bo_table=01_03&amp;wr_id=1",
-        "http://mujucaravan.com/bbs/board.php?bo_table=04_01&amp;wr_id=26578",
+        "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01&amp;wr_id=295456",
+        "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01&amp;wr_id=295455",
+        "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01&amp;wr_id=295454",
+        "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01&amp;wr_id=295453",
         "http://mujucaravan.com/bbs/board.php?bo_table=04_02&amp;wr_id=7",
         "http://mujucaravan.com/bbs/board.php?bo_table=04_02&amp;wr_id=6",
         "http://mujucaravan.com/bbs/board.php?bo_table=04_02&amp;wr_id=5"
@@ -418,27 +418,59 @@
         },
         {
           "text": "이용후기 1 페이지 | 그날 카라반&펜션",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
-          "text": "청라 가라오케 문의ㅣ010 3970 1282 청라쩜오 늦은밤가능 주말 문의 안내｜근처 청라 확인｜당일 비용 …",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "text": "괴안동 레깅스 위치ㅣ010 3492 5532 평일추천 방문 준비 사항｜근처 괴안동 확인｜상담 전 예약 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
-          "text": "석남동 노래클럽 010 3970 1282 평일추천 비교 포인트｜방문 전 조건 확인",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "text": "오목교 하퍼 예약ㅣ010 9616 7388 오목교하퍼 오목교셔츠룸 주말예약 초행길 안내｜일정 확정 전 위치 …",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
-          "text": "영종도 풀싸롱 픽업ㅣ010 3970 1282 영종도노래빵 평일추천 위치 문의 방법｜문의 전 예약 확인",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "text": "이충동 셔츠룸 당일ㅣ010 9932 6245 평일추천 방문 준비 사항｜근처 이충동 확인｜선택 전 현황 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
-          "text": "검단 다국적노래방 문의ㅣ010 3970 1282 검단구미식 빠른응대 주말 문의 안내｜출발 전 동선 확인",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "text": "안산 셔츠룸 문의ㅣ010 9932 6245 평일추천 방문 준비 사항｜근처 안산 확인｜선택 전 예약 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
-          "text": "영종도 가라오케 010 3970 1282 영종도노래빵 평일추천 위치 문의 방법｜이용 전 위치 확인",
-          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01"
+          "text": "안양 쓰리노 픽업ㅣ010 9932 6245 평일추천 방문 준비 사항｜근처 안양 확인｜문의 전 위치 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "대치동노래방 010 9616 7388 대치동가라오케 늦은밤가능 주말 문의 안내｜근처 대치동 확인｜출발 전 예…",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "낙성대룸빵 010 9616 7388 낙성대하퍼 낙성대셔츠룸 주말예약 초행길 안내｜일정 확정 전 위치 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "야탑가라오케 010 9932 6245 평일추천 방문 준비 사항｜근처 야탑 확인｜상담 전 분위기 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "강남구청역하이퍼블릭 010 9616 7388 강남구청역클럽 평일추천 위치 문의 방법｜이용 전 비용 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "성정동 쩜오 예약ㅣ010 9932 6245 평일추천 방문 준비 사항｜근처 성정동 확인｜최종 선택 전 안내 확…",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "사당하이퍼블릭 010 9616 7388 사당노래방 늦은밤가능 주말 문의 안내｜근처 사당 확인｜방문 전 예약 …",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "흑석 미러초이스 010 9616 7388 흑석하퍼 흑석셔츠룸 주말예약 초행길 안내｜일정 확정 전 위치 확인",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
+        },
+        {
+          "text": "인천 러시아노래방 위치ㅣ010 3492 5532 인천미러초이스 초행길안심 주말 문의 안내｜근처 인천 확인｜당…",
+          "url": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01"
         },
         {
           "text": "포토스토리 1 페이지 | 그날 카라반&펜션",
@@ -550,7 +582,7 @@
         },
         {
           "url": "http://mujucaravan.com/img/sub/img/s_t04_01.jpg",
-          "page": "http://mujucaravan.com/bbs/board.php?bo_table=04_01",
+          "page": "http://mujucaravan.com/bbs/board.php?bo_table=04_01_01",
           "alt": "",
           "layout": false
         },
@@ -1010,7 +1042,7 @@
       "status": "OK",
       "name": "금박산관광농원",
       "url": "http://xn--bj0b46pg2o8vgljd67d.com/default/",
-      "checked_at": "2026-12-11T23:15:22.493Z",
+      "checked_at": "2026-12-18T23:20:03.680Z",
       "pages": [
         "http://xn--bj0b46pg2o8vgljd67d.com/default/",
         "http://xn--bj0b46pg2o8vgljd67d.com/default/sub_page_01_01.php",
@@ -1175,7 +1207,7 @@
       "status": "FETCH_FAILED",
       "name": "금오산 야영장",
       "url": "http://camp.geumo.net/",
-      "checked_at": "2026-12-11T23:16:19.043Z",
+      "checked_at": "2026-12-18T23:20:56.824Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1193,7 +1225,7 @@
       "status": "OK",
       "name": "나봄야영장",
       "url": "http://www.nabomresort.com/",
-      "checked_at": "2026-12-11T23:19:19.753Z",
+      "checked_at": "2026-12-18T23:24:00.660Z",
       "pages": [
         "http://www.nabomresort.com/",
         "http://www.nabomresort.com/home_action/introchk/",
@@ -1207,7 +1239,7 @@
       "status": "FETCH_FAILED",
       "name": "봉산극기체험센터캠핑장",
       "url": "http://www.bongsan.kr/html/sub.php?menu=page&menu_id=16",
-      "checked_at": "2026-12-11T23:15:43.528Z",
+      "checked_at": "2026-12-18T23:20:24.723Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1221,7 +1253,8 @@
         "http://www.neuraengigol.com/main/main.php"
       ],
       "snippets": [],
-      "images": []
+      "images": [],
+      "last_failed_at": "2026-12-18T23:17:42.916Z"
     },
     "640": {
       "status": "OK",
@@ -1831,7 +1864,7 @@
       "status": "OK",
       "name": "다인카라반",
       "url": "http://www.dyneresort.co.kr/index.php",
-      "checked_at": "2026-12-11T23:12:52.151Z",
+      "checked_at": "2026-12-18T23:16:56.011Z",
       "pages": [
         "http://www.dyneresort.co.kr/index.php"
       ],
@@ -1849,7 +1882,7 @@
       "status": "FETCH_FAILED",
       "name": "달빛고운 월성캠핑장",
       "url": "http://dalbitgoun.co.kr/index.html",
-      "checked_at": "2026-12-11T23:12:40.088Z",
+      "checked_at": "2026-12-18T23:16:44.569Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -1858,7 +1891,7 @@
       "status": "OK",
       "name": "대궐오토캠핑장",
       "url": "http://daegwolcamp.imweb.me/",
-      "checked_at": "2026-12-11T23:18:22.734Z",
+      "checked_at": "2026-12-18T23:22:59.134Z",
       "pages": [
         "http://daegwolcamp.imweb.me/",
         "https://daegwolcamp.imweb.me/50480ued",
@@ -2325,7 +2358,7 @@
       "status": "FETCH_FAILED",
       "name": "덕유산 자연휴양림",
       "url": "http://www.huyang.go.kr/main.action",
-      "checked_at": "2026-12-11T23:12:49.070Z",
+      "checked_at": "2026-12-18T23:16:52.540Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -2334,7 +2367,7 @@
       "status": "OK",
       "name": "덕풍계곡마을야영장",
       "url": "http://valley.invil.org/index.html",
-      "checked_at": "2026-12-11T23:15:11.563Z",
+      "checked_at": "2026-12-18T23:19:51.410Z",
       "pages": [
         "http://valley.invil.org/index.html",
         "https://invil.org/best-museums",
@@ -2457,7 +2490,7 @@
       "status": "FETCH_FAILED",
       "name": "돌풀마루",
       "url": "http://xn--pq1by0hgta924f.com/",
-      "checked_at": "2026-12-11T23:13:32.347Z",
+      "checked_at": "2026-12-18T23:17:43.715Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -2466,7 +2499,7 @@
       "status": "OK",
       "name": "반려견호텔 랩도그빌",
       "url": "http://lapdogvill.xyz/",
-      "checked_at": "2026-12-11T23:13:47.038Z",
+      "checked_at": "2026-12-18T23:17:57.351Z",
       "pages": [
         "http://lapdogvill.xyz/",
         "https://lapdogvill.xyz/1069143745",
@@ -3117,7 +3150,7 @@
       "status": "OK",
       "name": "휴식관광농원캠핑장",
       "url": "http://www.mywayr.com/sub02_2.php",
-      "checked_at": "2026-12-11T23:21:04.512Z",
+      "checked_at": "2026-12-18T23:25:39.780Z",
       "pages": [
         "http://www.mywayr.com/sub02_2.php",
         "http://www.mywayr.com/sub01_5.php",
@@ -3456,7 +3489,7 @@
       "status": "FETCH_FAILED",
       "name": "몽산포 홀리데이파크",
       "url": "http://mscaravan.co.kr/",
-      "checked_at": "2026-12-11T23:16:14.429Z",
+      "checked_at": "2026-12-18T23:20:56.000Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3465,7 +3498,7 @@
       "status": "FETCH_FAILED",
       "name": "밤별2 캠핑장",
       "url": "http://www.bambyul.co.kr/",
-      "checked_at": "2026-12-11T23:15:12.250Z",
+      "checked_at": "2026-12-18T23:19:52.558Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3474,7 +3507,7 @@
       "status": "FETCH_FAILED",
       "name": "버디버디",
       "url": "http://www.buddycamping.com/index.php",
-      "checked_at": "2026-12-11T23:19:59.056Z",
+      "checked_at": "2026-12-18T23:24:39.287Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3483,7 +3516,7 @@
       "status": "FETCH_FAILED",
       "name": "보또피아힐링파크",
       "url": "http://botopia.co.kr/h/d6661/home.php",
-      "checked_at": "2026-12-11T23:13:13.818Z",
+      "checked_at": "2026-12-18T23:17:17.658Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3492,7 +3525,7 @@
       "status": "FETCH_FAILED",
       "name": "사선대캠핑장",
       "url": "http://www.iscd.kr/",
-      "checked_at": "2026-12-11T23:20:24.906Z",
+      "checked_at": "2026-12-18T23:25:03.095Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3511,7 +3544,7 @@
       "status": "FETCH_FAILED",
       "name": "서울 YMCA 다락원 캠프장",
       "url": "http://www.ydarakwon.or.kr/",
-      "checked_at": "2026-12-11T23:16:19.101Z",
+      "checked_at": "2026-12-18T23:20:57.777Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -3520,7 +3553,7 @@
       "status": "OK",
       "name": "서울대공원야영장",
       "url": "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
-      "checked_at": "2026-12-11T23:13:57.506Z",
+      "checked_at": "2026-12-18T23:18:07.832Z",
       "pages": [
         "http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634",
         "http://grandpark.seoul.go.kr/board/list/ko/S001001003007/B030.do",
@@ -4054,7 +4087,7 @@
       "status": "OK",
       "name": "에이원 글램핑장 리조트",
       "url": "http://www.xn--bj0b46p12lnmldme.kr/",
-      "checked_at": "2026-12-11T23:17:01.899Z",
+      "checked_at": "2026-12-18T23:21:40.571Z",
       "pages": [
         "http://www.xn--bj0b46p12lnmldme.kr/"
       ],
@@ -4324,7 +4357,7 @@
       "status": "OK",
       "name": "영월별마로펜션캠핑",
       "url": "http://www.xn--sk4b78fdsau01b.net/",
-      "checked_at": "2026-12-11T23:18:57.073Z",
+      "checked_at": "2026-12-18T23:23:32.440Z",
       "pages": [
         "http://www.xn--sk4b78fdsau01b.net/",
         "https://www.xn--sk4b78fdsau01b.net/bbs/board.php?bo_table=yb_introduction02",
@@ -4592,7 +4625,7 @@
       "status": "FETCH_FAILED",
       "name": "오투스토리 캠핑장",
       "url": "http://www.o2story.co.kr/",
-      "checked_at": "2026-12-11T23:13:57.701Z",
+      "checked_at": "2026-12-18T23:18:08.906Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4686,7 +4719,7 @@
       "status": "FETCH_FAILED",
       "name": "왕산가족오토캠핑장",
       "url": "http://themacamping.com/goods_detail.php?goodsIdx=108",
-      "checked_at": "2026-12-11T23:13:58.959Z",
+      "checked_at": "2026-12-18T23:18:09.168Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4700,7 +4733,7 @@
       "status": "FETCH_FAILED",
       "name": "우니메이카홍천본점",
       "url": "http://www.woony.co.kr/",
-      "checked_at": "2026-12-11T23:15:02.142Z",
+      "checked_at": "2026-12-18T23:19:40.326Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4714,7 +4747,7 @@
       "status": "FETCH_FAILED",
       "name": "원삼오토캠핑장",
       "url": "https://farmhousecamp.com/",
-      "checked_at": "2026-12-11T23:22:45.348Z",
+      "checked_at": "2026-12-18T23:27:23.281Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4723,7 +4756,7 @@
       "status": "FETCH_FAILED",
       "name": "제주파인비치 카라반",
       "url": "http://jejupinebeach.com/",
-      "checked_at": "2026-12-11T23:18:57.833Z",
+      "checked_at": "2026-12-18T23:23:33.270Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4732,7 +4765,7 @@
       "status": "FETCH_FAILED",
       "name": "주막거리캠프",
       "url": "http://www.thebestcamp.co.kr/",
-      "checked_at": "2026-12-11T23:12:31.899Z",
+      "checked_at": "2026-12-18T23:16:37.625Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -4897,7 +4930,7 @@
       "status": "OK",
       "name": "카라반 르 몽드",
       "url": "http://www.xn--zs5brxr7k1uh.com/",
-      "checked_at": "2026-12-11T23:16:42.670Z",
+      "checked_at": "2026-12-18T23:21:20.568Z",
       "pages": [
         "http://www.xn--zs5brxr7k1uh.com/",
         "https://www.xn--zs5brxr7k1uh.com/information",
@@ -5533,7 +5566,7 @@
       "status": "FETCH_FAILED",
       "name": "코레일낙산연수원 야영장",
       "url": "http://www.naksanresort.co.kr/",
-      "checked_at": "2026-12-11T23:16:19.063Z",
+      "checked_at": "2026-12-18T23:20:57.747Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5542,7 +5575,7 @@
       "status": "FETCH_FAILED",
       "name": "토함산자연휴양림",
       "url": "http://rest.gyeongju.go.kr/",
-      "checked_at": "2026-12-11T23:18:09.570Z",
+      "checked_at": "2026-12-18T23:22:47.601Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5551,7 +5584,7 @@
       "status": "FETCH_FAILED",
       "name": "파인벨리펜션앤글램핑",
       "url": "http://p-valley.kr/",
-      "checked_at": "2026-12-11T23:13:58.978Z",
+      "checked_at": "2026-12-18T23:18:11.386Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -5565,7 +5598,7 @@
       "status": "OK",
       "name": "페리오캠핑장",
       "url": "http://xn--oy2b25smrl.com/",
-      "checked_at": "2026-12-11T23:13:21.284Z",
+      "checked_at": "2026-12-18T23:17:23.157Z",
       "pages": [
         "http://xn--oy2b25smrl.com/"
       ],
@@ -5656,7 +5689,7 @@
       "status": "OK",
       "name": "포레스트카라반(천안무지개캠핑장)",
       "url": "http://www.forestcamping.net/",
-      "checked_at": "2026-12-11T23:12:39.213Z",
+      "checked_at": "2026-12-18T23:16:42.663Z",
       "pages": [
         "http://www.forestcamping.net/",
         "https://www.forestcamping.net/reservation",
@@ -6084,7 +6117,7 @@
       "status": "OK",
       "name": "수피야글램핑",
       "url": "http://xn--bj0b94tskpvgck0ivna.com/",
-      "checked_at": "2026-12-11T23:14:00.725Z",
+      "checked_at": "2026-12-18T23:18:13.138Z",
       "pages": [
         "http://xn--bj0b94tskpvgck0ivna.com/",
         "http://xn--bj0b94tskpvgck0ivna.com/reserve"
@@ -6407,7 +6440,7 @@
       "status": "FETCH_FAILED",
       "name": "한탄강관광지오토캠핑장",
       "url": "http://www.hantan.co.kr/",
-      "checked_at": "2026-12-11T23:13:06.165Z",
+      "checked_at": "2026-12-18T23:17:09.992Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -6421,7 +6454,7 @@
       "status": "OK",
       "name": "휴파크(홍길동테마파크 자동차야영장)",
       "url": "http://www.hupark.com/",
-      "checked_at": "2026-12-11T23:14:02.583Z",
+      "checked_at": "2026-12-18T23:18:13.978Z",
       "pages": [
         "http://www.hupark.com/"
       ],
@@ -6445,7 +6478,7 @@
       "status": "FETCH_FAILED",
       "name": "힐포인트",
       "url": "http://www.healpoint.co.kr/main/index.html",
-      "checked_at": "2026-12-11T23:17:27.566Z",
+      "checked_at": "2026-12-18T23:22:05.968Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -6459,7 +6492,7 @@
       "status": "OK",
       "name": "바람흔적 글램핑 앤 카라반",
       "url": "http://baramcamp.com/",
-      "checked_at": "2026-12-11T23:21:11.547Z",
+      "checked_at": "2026-12-18T23:25:46.947Z",
       "pages": [
         "http://baramcamp.com/",
         "https://www.baramcamp.com/%EC%8B%9C%EC%84%A4-%EC%9C%84%EC%B9%98",
@@ -6746,7 +6779,7 @@
       "status": "OK",
       "name": "대천해수욕장 야영장",
       "url": "http://daecheonbeach.kr/",
-      "checked_at": "2026-12-11T23:23:23.718Z",
+      "checked_at": "2026-12-18T23:28:00.450Z",
       "pages": [
         "http://daecheonbeach.kr/",
         "http://daecheonbeach.kr/notice?bo_table=notice",
@@ -6882,39 +6915,15 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_9ZHU0A3q_0c3675e862de1e9693cfc89f57134a385702ef68_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_JMvQRkKZ_19e1927eea695255393409faec94427d402d226c_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "보령 갈매못 천주교 순교지(保寧 갈매못 天主敎 殉敎地)",
+          "alt": "성주산꽃무릇공원",
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_x5vUbXey_be596d481648acc5d2348333a0ab37136bf0e8bd_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_QU4mzDAL_364e0fd29901b46291c516ee7937f850e3f7b479_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "충청수영해안경관전망대",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_6Od3hgJF_e3f0ef465c2694d39d776c1ac5f6e2800f6af842_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "다보도",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_CoBJLh9z_2b65efc03177008113b069a8cd3ff044ff529762_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "남포벼루",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_s50kQpuE_01e23f5a43a478489f1eba70a8a4dda31838a026_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "남포관아문<진서루.내삼문.외동헌>",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_snjCoTHc_539e0f88c3daf321149f45242c561f9a310edb3b_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "녹도",
+          "alt": "2경 죽도 상화원",
           "layout": false
         },
         {
@@ -6924,15 +6933,21 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_Rmlyt1rn_7f1f1a837fac2b268a025cc27e94f19bd507d19f_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_oafRdC2h_7bc0c45314f98cabfae2f5dbb0e62fe0665439b8_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "원산도",
+          "alt": "개화예술공원",
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_Ij04FkQ2_3488f7a99d26a065a277348c2c9ebff7ea71986b_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour9/thumb-143e4215c3460a2bfb251a65c68ece0a_viJZDSeo_ceb0a27f65a8b8d69403d610d0676d1fa47dc552_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "6경 외연도",
+          "alt": "무창포주꾸미.도다리축제",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour9/thumb-143e4215c3460a2bfb251a65c68ece0a_5UNhrV04_ff6509f49db71468983ac18c1009a29ef004d4ec_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "천북굴축제",
           "layout": false
         },
         {
@@ -6942,45 +6957,15 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour2/thumb-143e4215c3460a2bfb251a65c68ece0a_lW6Ugi1r_40c4b20335e537a795eb281e0146e9f2bdf6bd4b_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_Rmlyt1rn_7f1f1a837fac2b268a025cc27e94f19bd507d19f_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "대천항",
+          "alt": "원산도",
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_SntV1cEi_01cf823fb98a5399b192e3ee2a197cce65986c62_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_DNFkpavC_9e93281ef9266ed165b1aee431151188a942c6c2_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "8경 냉풍욕장",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour2/thumb-143e4215c3460a2bfb251a65c68ece0a_Swuakngz_de6a7ebe84a8b26ef4edbc6c7d772c2946cab400_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "오천항",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour9/thumb-143e4215c3460a2bfb251a65c68ece0a_4GXrhnP3_a186c4f2fe204737164bc1bff183ad7023044820_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "무창포 대하전어축제",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour6/thumb-143e4215c3460a2bfb251a65c68ece0a_JMvQRkKZ_19e1927eea695255393409faec94427d402d226c_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "성주산꽃무릇공원",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour5/thumb-143e4215c3460a2bfb251a65c68ece0a_DNFkpavC_9e93281ef9266ed165b1aee431151188a942c6c2_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "보령호",
-          "layout": false
-        },
-        {
-          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_GhXnyaio_7c9ef656b43bb7a8e6044574cc9861cee9fc1efd_440x300.jpg",
-          "page": "http://daecheonbeach.kr/",
-          "alt": "독산(홀뫼)해수욕장",
+          "alt": "9경 보령호",
           "layout": false
         },
         {
@@ -6990,15 +6975,63 @@
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_1U563H8z_2f4d3b9f8130a794b3481173cb6154aae5d0f1ec_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_CoBJLh9z_2b65efc03177008113b069a8cd3ff044ff529762_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "용두해수욕장",
+          "alt": "남포벼루",
           "layout": false
         },
         {
-          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_DSBxCe4h_4eb25fe9eb52f27e132abf0bf6cd3e4ec9e2f625_440x300.jpg",
+          "url": "http://daecheonbeach.kr/data/file/tour1/thumb-143e4215c3460a2bfb251a65c68ece0a_9YVaC4UE_36ee1ea230ea3b53c95fdd4ade5f03f28402d334_440x300.jpg",
           "page": "http://daecheonbeach.kr/",
-          "alt": "무창포해수욕장",
+          "alt": "호도",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour8/thumb-143e4215c3460a2bfb251a65c68ece0a_v6czieH8_f48e8155e5c48cf52ddb1d2799262b35944256d1_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "스카이바이크",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour8/thumb-143e4215c3460a2bfb251a65c68ece0a_zGYWkEpn_84cd6c7eacbf70a7c8d4011d16eedd67f8f3e9a9_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "대천카드",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour5/thumb-143e4215c3460a2bfb251a65c68ece0a_DNFkpavC_9e93281ef9266ed165b1aee431151188a942c6c2_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "보령호",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_oPe7F25K_0b9a16a7a059c4b2ef5a5e95657342c306535cfc_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "보령 수부리 귀부 및 이수( 保寧 水芙里 龜趺 및 螭首 )",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour12/thumb-143e4215c3460a2bfb251a65c68ece0a_GhXnyaio_7c9ef656b43bb7a8e6044574cc9861cee9fc1efd_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "독산(홀뫼)해수욕장",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour3/thumb-143e4215c3460a2bfb251a65c68ece0a_SntV1cEi_01cf823fb98a5399b192e3ee2a197cce65986c62_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "8경 냉풍욕장",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour13/thumb-143e4215c3460a2bfb251a65c68ece0a_Asv9rF7R_be5b6f5467fff143c653f358e352d03597e43f25_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "김좌진장군 묘(金佐鎭 將軍 墓)",
+          "layout": false
+        },
+        {
+          "url": "http://daecheonbeach.kr/data/file/tour11/thumb-143e4215c3460a2bfb251a65c68ece0a_pKkGd19S_65fb9b0276038fff8d42ad722e6f577c3bedfeff_440x300.jpg",
+          "page": "http://daecheonbeach.kr/",
+          "alt": "대천김",
           "layout": false
         }
       ]
@@ -7012,7 +7045,7 @@
       "status": "OK",
       "name": "진틀펜션캠핑장",
       "url": "http://www.baekuncamp.co.kr/",
-      "checked_at": "2026-12-11T23:14:16.417Z",
+      "checked_at": "2026-12-18T23:18:27.749Z",
       "pages": [
         "http://www.baekuncamp.co.kr/",
         "http://www.baekuncamp.co.kr/page/sub1_6",
@@ -7504,7 +7537,7 @@
       "status": "FETCH_FAILED",
       "name": "파인 관광농원",
       "url": "http://www.pinenongwon.com/intro/intro.html",
-      "checked_at": "2026-12-11T23:21:18.668Z",
+      "checked_at": "2026-12-18T23:25:54.746Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7513,7 +7546,7 @@
       "status": "FETCH_FAILED",
       "name": "해금강호텔 야영장",
       "url": "http://haegeumgang.co.kr/sub02_04.php",
-      "checked_at": "2026-12-11T23:17:27.541Z",
+      "checked_at": "2026-12-18T23:22:04.910Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7522,7 +7555,7 @@
       "status": "OK",
       "name": "라루체글램핑 모험을 시작하다",
       "url": "http://xn--bj0bw3p2d5oy1ojml4yeh0v16igwgsvf.com/",
-      "checked_at": "2026-12-11T23:15:02.120Z",
+      "checked_at": "2026-12-18T23:19:40.229Z",
       "pages": [
         "http://xn--bj0bw3p2d5oy1ojml4yeh0v16igwgsvf.com/"
       ],
@@ -7675,7 +7708,7 @@
       "status": "FETCH_FAILED",
       "name": "가족소풍",
       "url": "http://familypicnic.blog.me/",
-      "checked_at": "2026-12-11T23:12:31.883Z",
+      "checked_at": "2026-12-18T23:16:37.574Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7689,7 +7722,7 @@
       "status": "OK",
       "name": "아름다운글램핑장",
       "url": "http://www.bcamping.co.kr/",
-      "checked_at": "2026-12-11T23:14:19.332Z",
+      "checked_at": "2026-12-18T23:18:31.841Z",
       "pages": [
         "http://www.bcamping.co.kr/",
         "https://www.bglamping.co.kr/login?back_url=L3Nob3BfbXlwYWdl&type=mypage"
@@ -7820,7 +7853,7 @@
       "status": "FETCH_FAILED",
       "name": "파인포레스트 글램핑",
       "url": "http://www.pine4rest.co.kr/",
-      "checked_at": "2026-12-11T23:21:19.079Z",
+      "checked_at": "2026-12-18T23:25:54.785Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -7829,7 +7862,7 @@
       "status": "OK",
       "name": "함평자연생태글램핑앤오토캠핑장지점",
       "url": "http://www.bbcamp.kr/",
-      "checked_at": "2026-12-11T23:14:29.640Z",
+      "checked_at": "2026-12-18T23:18:42.176Z",
       "pages": [
         "http://www.bbcamp.kr/",
         "http://www.bbcamp.kr/?sid=11",
@@ -8233,7 +8266,7 @@
       "status": "OK",
       "name": "관리도캠핑장",
       "url": "https://islandcamping.imweb.me/",
-      "checked_at": "2026-12-11T23:13:31.321Z",
+      "checked_at": "2026-12-18T23:17:33.047Z",
       "pages": [
         "https://islandcamping.imweb.me/"
       ],
@@ -8251,7 +8284,7 @@
       "status": "OK",
       "name": "송림오토캠핑장",
       "url": "http://songrimauto.co.kr/",
-      "checked_at": "2026-12-11T23:23:25.478Z",
+      "checked_at": "2026-12-18T23:28:16.411Z",
       "pages": [
         "http://songrimauto.co.kr/",
         "http://songrimauto.co.kr/theme/basic/intro.php"
@@ -8678,7 +8711,7 @@
       "status": "FETCH_FAILED",
       "name": "소풍 스테이",
       "url": "http://sjrcamp.co.kr/",
-      "checked_at": "2026-12-11T23:12:48.020Z",
+      "checked_at": "2026-12-18T23:16:52.519Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -8687,7 +8720,7 @@
       "status": "FETCH_FAILED",
       "name": "동해글램핑장",
       "url": "http://www.junoglamping.co.kr/juno/room_list.php?juno_id=8",
-      "checked_at": "2026-12-11T23:15:12.671Z",
+      "checked_at": "2026-12-18T23:19:53.582Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -8696,7 +8729,7 @@
       "status": "OK",
       "name": "호랑이 캠핑(가평점)",
       "url": "http://tiger-camping2.com/?intro=ok",
-      "checked_at": "2026-12-11T23:18:15.029Z",
+      "checked_at": "2026-12-18T23:22:52.703Z",
       "pages": [
         "http://tiger-camping2.com/?intro=ok",
         "https://tiger-camping2.com/notice.php",
@@ -9508,7 +9541,7 @@
       "status": "FETCH_FAILED",
       "name": "(주)화원684",
       "url": "http://hw684.kr/",
-      "checked_at": "2026-12-11T23:14:30.520Z",
+      "checked_at": "2026-12-18T23:18:42.532Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -9517,7 +9550,7 @@
       "status": "OK",
       "name": "아지트글램핑",
       "url": "http://agitcamp.co.kr/",
-      "checked_at": "2026-12-11T23:19:16.435Z",
+      "checked_at": "2026-12-18T23:23:57.336Z",
       "pages": [
         "http://agitcamp.co.kr/",
         "https://agitcamp.co.kr/winter-camping-electricity-use/",
@@ -10078,7 +10111,7 @@
       "status": "FETCH_FAILED",
       "name": "(유)금강 두승산 글램핑",
       "url": "http://www.xn--939ak0bwa745dloek2qgoddr5c.com/",
-      "checked_at": "2026-12-11T23:15:12.278Z",
+      "checked_at": "2026-12-18T23:19:52.579Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10087,7 +10120,7 @@
       "status": "OK",
       "name": "블루밍",
       "url": "http://blooming1974.com/",
-      "checked_at": "2026-12-11T23:22:00.985Z",
+      "checked_at": "2026-12-18T23:26:37.239Z",
       "pages": [
         "http://blooming1974.com/",
         "http://blooming1974.com/about/sub01.php",
@@ -10407,11 +10440,20 @@
         }
       ]
     },
+    "8012": {
+      "status": "FETCH_FAILED",
+      "name": "화순 고인돌 오토캠핑장",
+      "url": "https://dc.hwasun.go.kr/",
+      "checked_at": "2026-12-18T23:19:07.713Z",
+      "pages": [],
+      "snippets": [],
+      "images": []
+    },
     "8028": {
       "status": "FETCH_FAILED",
       "name": "(주)드윌레저캠프 양촌지점",
       "url": "https://www.theharucamp.co.kr/",
-      "checked_at": "2026-12-11T23:13:13.834Z",
+      "checked_at": "2026-12-18T23:17:17.676Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10420,7 +10462,7 @@
       "status": "OK",
       "name": "안림딸기마을 캠핑장",
       "url": "http://ddalgi.invil.org/index.html",
-      "checked_at": "2026-12-11T23:13:29.087Z",
+      "checked_at": "2026-12-18T23:17:32.002Z",
       "pages": [
         "http://ddalgi.invil.org/index.html",
         "https://invil.org/best-museums",
@@ -10543,7 +10585,7 @@
       "status": "OK",
       "name": "경주시종합자원화단지 별빛카라반",
       "url": "http://www.xn--oi2bv4eitat0ab45dqwcn8f.kr/intro/intro.php",
-      "checked_at": "2026-12-11T23:12:41.670Z",
+      "checked_at": "2026-12-18T23:16:45.470Z",
       "pages": [
         "http://www.xn--oi2bv4eitat0ab45dqwcn8f.kr/intro/intro.php"
       ],
@@ -10568,7 +10610,7 @@
       "status": "OK",
       "name": "뷰델카라반펜션",
       "url": "http://viewdel.co.kr/",
-      "checked_at": "2026-12-11T23:13:13.758Z",
+      "checked_at": "2026-12-18T23:17:17.619Z",
       "pages": [
         "http://viewdel.co.kr/",
         "http://viewdel.co.kr/about.html?id=2",
@@ -10644,7 +10686,7 @@
       "status": "OK",
       "name": "(주)크리스월드더레지던스",
       "url": "http://chrisworld.co.kr/",
-      "checked_at": "2026-12-11T23:12:40.054Z",
+      "checked_at": "2026-12-18T23:16:44.545Z",
       "pages": [
         "http://chrisworld.co.kr/"
       ],
@@ -10655,7 +10697,7 @@
       "status": "FETCH_FAILED",
       "name": "아빌라 더 오아시스",
       "url": "http://amountainangler.com/",
-      "checked_at": "2026-12-11T23:21:12.374Z",
+      "checked_at": "2026-12-18T23:25:46.970Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10664,7 +10706,7 @@
       "status": "FETCH_FAILED",
       "name": "토리글램핑",
       "url": "http://toricamping.com/",
-      "checked_at": "2026-12-11T23:21:52.572Z",
+      "checked_at": "2026-12-18T23:26:27.259Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -10673,7 +10715,7 @@
       "status": "OK",
       "name": "웨이브파크 카라반",
       "url": "https://wavepark.co.kr/wave/caravanInfo",
-      "checked_at": "2026-12-11T23:23:12.933Z",
+      "checked_at": "2026-12-18T23:27:47.101Z",
       "pages": [
         "https://wavepark.co.kr/wave/caravanInfo"
       ],
@@ -10686,19 +10728,40 @@
       "url": null
     },
     "100149": {
-      "status": "FETCH_FAILED",
+      "status": "OK",
       "name": "아메리카 RV CAMP PARK",
       "url": "http://www.rvcamppark.co.kr/",
-      "checked_at": "2026-12-11T23:21:52.592Z",
-      "pages": [],
+      "checked_at": "2026-12-18T23:26:28.822Z",
+      "pages": [
+        "http://www.rvcamppark.co.kr/"
+      ],
       "snippets": [],
-      "images": []
+      "images": [
+        {
+          "url": "https://domain.whois.co.kr/forward/img2/img_https.svg",
+          "page": "http://www.rvcamppark.co.kr/",
+          "alt": "���ȼ���������",
+          "layout": false
+        },
+        {
+          "url": "http://www.rvcamppark.co.kr/Tpl/S/6/img/whois.jpg",
+          "page": "http://www.rvcamppark.co.kr/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://www.rvcamppark.co.kr/Tpl/S/6/img/copyright.jpg",
+          "page": "http://www.rvcamppark.co.kr/",
+          "alt": "",
+          "layout": false
+        }
+      ]
     },
     "100166": {
       "status": "OK",
       "name": "몽리치",
       "url": "http://montriche.net/",
-      "checked_at": "2026-12-11T23:13:05.938Z",
+      "checked_at": "2026-12-18T23:17:09.745Z",
       "pages": [
         "http://montriche.net/",
         "http://montriche.net/contents/main.html",
@@ -10869,7 +10932,7 @@
       "status": "OK",
       "name": "선재해림 카라반",
       "url": "https://www.sj-haelim.com/",
-      "checked_at": "2026-12-11T23:21:18.595Z",
+      "checked_at": "2026-12-18T23:25:54.246Z",
       "pages": [
         "https://www.sj-haelim.com/",
         "https://www.sj-haelim.com/about",
@@ -11197,7 +11260,7 @@
       "status": "OK",
       "name": "더빌리지캠핑장",
       "url": "http://www.the-village.kr/html/index.html",
-      "checked_at": "2026-12-11T23:18:39.867Z",
+      "checked_at": "2026-12-18T23:23:14.185Z",
       "pages": [
         "http://www.the-village.kr/html/index.html",
         "https://www.the-village.kr/html/sub5_map.html?menu=5&sub=1",
@@ -11594,7 +11657,7 @@
       "status": "OK",
       "name": "K-글램핑 애월점",
       "url": "https://kglamping.com/",
-      "checked_at": "2026-12-11T23:21:23.283Z",
+      "checked_at": "2026-12-18T23:25:59.334Z",
       "pages": [
         "https://kglamping.com/",
         "https://www.kglamping.com/location",
@@ -11996,7 +12059,7 @@
       "status": "FETCH_FAILED",
       "name": "포유카라반파크",
       "url": "http://xn--2r5b17u.kr/?intro=OK",
-      "checked_at": "2026-12-11T23:21:23.301Z",
+      "checked_at": "2026-12-18T23:25:59.352Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12005,7 +12068,7 @@
       "status": "OK",
       "name": "골드바베큐 당일캠핑장",
       "url": "https://www.goldbbqcamp.net/",
-      "checked_at": "2026-12-11T23:12:47.997Z",
+      "checked_at": "2026-12-18T23:16:52.496Z",
       "pages": [
         "https://www.goldbbqcamp.net/"
       ],
@@ -12327,7 +12390,7 @@
       "status": "OK",
       "name": "벅스글램핑",
       "url": "https://bugsglamping.qrsvc.kr/",
-      "checked_at": "2026-12-11T23:14:31.612Z",
+      "checked_at": "2026-12-18T23:19:08.767Z",
       "pages": [
         "https://bugsglamping.qrsvc.kr/"
       ],
@@ -12338,7 +12401,7 @@
       "status": "FETCH_FAILED",
       "name": "인디언숲 캠프닉",
       "url": "http://www.xn--2z1bu2wkvcf5b.com/",
-      "checked_at": "2026-12-11T23:22:43.054Z",
+      "checked_at": "2026-12-18T23:27:19.301Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12347,7 +12410,7 @@
       "status": "OK",
       "name": "새솔캠핑장&펜션",
       "url": "http://www.saesolcamping.co.kr/",
-      "checked_at": "2026-12-11T23:15:03.061Z",
+      "checked_at": "2026-12-18T23:19:42.238Z",
       "pages": [
         "http://www.saesolcamping.co.kr/"
       ],
@@ -12358,7 +12421,7 @@
       "status": "OK",
       "name": "산중계곡캠핑장",
       "url": "http://sj-camping.com/",
-      "checked_at": "2026-12-11T23:21:47.580Z",
+      "checked_at": "2026-12-18T23:26:23.758Z",
       "pages": [
         "http://sj-camping.com/",
         "http://sj-camping.com/bbs/board.php?bo_table=yb_map01",
@@ -12722,7 +12785,7 @@
       "status": "OK",
       "name": "소백산자연누리야영장",
       "url": "http://www.sbstown.com/#/",
-      "checked_at": "2026-12-11T23:21:48.683Z",
+      "checked_at": "2026-12-18T23:26:24.603Z",
       "pages": [
         "http://www.sbstown.com/#/"
       ],
@@ -12738,7 +12801,7 @@
       "status": "FETCH_FAILED",
       "name": "노블레스 글렘핑 카라반",
       "url": "https://noblessecamping.com/",
-      "checked_at": "2026-12-11T23:21:49.778Z",
+      "checked_at": "2026-12-18T23:26:24.672Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12747,7 +12810,7 @@
       "status": "FETCH_FAILED",
       "name": "파라반",
       "url": "http://www.paravan.kr/",
-      "checked_at": "2026-12-11T23:21:49.800Z",
+      "checked_at": "2026-12-18T23:26:24.694Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -12756,7 +12819,7 @@
       "status": "OK",
       "name": "더 플래츠 글램핑",
       "url": "https://gpartsalon.imweb.me/",
-      "checked_at": "2026-12-11T23:12:51.288Z",
+      "checked_at": "2026-12-18T23:16:55.175Z",
       "pages": [
         "https://gpartsalon.imweb.me/",
         "https://gpartsalon.imweb.me/admin/?type=page"
@@ -12773,7 +12836,7 @@
       "status": "OK",
       "name": "하이락카라반",
       "url": "http://highlark.co.kr/index.html",
-      "checked_at": "2026-12-11T23:14:38.212Z",
+      "checked_at": "2026-12-18T23:19:15.354Z",
       "pages": [
         "http://highlark.co.kr/index.html",
         "http://highlark.co.kr/community.html?table=notice",
@@ -12852,7 +12915,7 @@
           "layout": false
         },
         {
-          "url": "http://gonylab2.speedgabia.com/common/reserve_top_ttl.jpg",
+          "url": "https://gonylab-image.com/common/reserve_top_ttl.jpg",
           "page": "http://highlark.co.kr/reserve.html?reserve=gd",
           "alt": "",
           "layout": false
@@ -12869,7 +12932,7 @@
       "status": "OK",
       "name": "별그리다 캠핑장",
       "url": "http://drawstar.co.kr/",
-      "checked_at": "2026-12-11T23:21:52.365Z",
+      "checked_at": "2026-12-18T23:26:27.240Z",
       "pages": [
         "http://drawstar.co.kr/",
         "http://drawstar.co.kr/archive/1020",
@@ -13077,7 +13140,7 @@
       "status": "FETCH_FAILED",
       "name": "올캠프(ALL camp)",
       "url": "http://solbat42.com/",
-      "checked_at": "2026-12-11T23:15:00.442Z",
+      "checked_at": "2026-12-18T23:19:36.898Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13091,7 +13154,7 @@
       "status": "OK",
       "name": "하늘아래 캠핑",
       "url": "http://www.skyocean.kr/",
-      "checked_at": "2026-12-11T23:22:44.021Z",
+      "checked_at": "2026-12-18T23:27:22.083Z",
       "pages": [
         "http://www.skyocean.kr/"
       ],
@@ -13107,7 +13170,7 @@
       "status": "OK",
       "name": "두랭이해변 오토 캠핑장",
       "url": "http://doorangicamping.com/",
-      "checked_at": "2026-12-11T23:14:40.091Z",
+      "checked_at": "2026-12-18T23:19:16.191Z",
       "pages": [
         "http://doorangicamping.com/"
       ],
@@ -13123,7 +13186,7 @@
       "status": "FETCH_FAILED",
       "name": "클럽아일랜드 글램핑카라반",
       "url": "http://lespia.co.kr/intro.html",
-      "checked_at": "2026-12-11T23:16:57.892Z",
+      "checked_at": "2026-12-18T23:21:39.658Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13132,7 +13195,7 @@
       "status": "OK",
       "name": "해브솔캠핑",
       "url": "http://www.havesol.kr/html/index.html",
-      "checked_at": "2026-12-11T23:19:49.719Z",
+      "checked_at": "2026-12-18T23:24:29.780Z",
       "pages": [
         "http://www.havesol.kr/html/index.html",
         "https://www.havesol.kr/html/sub6_reser.html",
@@ -13607,7 +13670,7 @@
       "status": "FETCH_FAILED",
       "name": "달토 풀 글램핑",
       "url": "http://daltoglamping.com/",
-      "checked_at": "2026-12-11T23:16:57.915Z",
+      "checked_at": "2026-12-18T23:21:39.679Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13616,7 +13679,7 @@
       "status": "FETCH_FAILED",
       "name": "정원워케이션",
       "url": "https://www.suncheon.go.kr/tour/worcation/0004/",
-      "checked_at": "2026-12-11T23:14:40.266Z",
+      "checked_at": "2026-12-18T23:19:16.406Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13625,7 +13688,7 @@
       "status": "OK",
       "name": "보니타 카라반",
       "url": "http://bonita-caravan.com/",
-      "checked_at": "2026-12-11T23:16:14.405Z",
+      "checked_at": "2026-12-18T23:20:55.939Z",
       "pages": [
         "http://bonita-caravan.com/",
         "http://bonita-caravan.com/about.html",
@@ -13805,7 +13868,7 @@
       "status": "FETCH_FAILED",
       "name": "별이랑 달이랑 글램핑",
       "url": "http://xn--bk1b21gba534c4ppca.com/",
-      "checked_at": "2026-12-11T23:19:50.223Z",
+      "checked_at": "2026-12-18T23:24:30.450Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13814,7 +13877,7 @@
       "status": "FETCH_FAILED",
       "name": "에스이(SE)클럽관광농원야영장",
       "url": "http://www.seclub.kr/24",
-      "checked_at": "2026-12-11T23:16:18.662Z",
+      "checked_at": "2026-12-18T23:20:56.610Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13823,7 +13886,7 @@
       "status": "FETCH_FAILED",
       "name": "에코이글루",
       "url": "http://ecoigloo.co.kr/",
-      "checked_at": "2026-12-11T23:19:50.593Z",
+      "checked_at": "2026-12-18T23:24:30.471Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -13832,7 +13895,7 @@
       "status": "OK",
       "name": "돌머리 해변 글램핑 야영장",
       "url": "https://www.5454.kr/?channel=page9&rquid=2",
-      "checked_at": "2026-12-11T23:14:41.654Z",
+      "checked_at": "2026-12-18T23:19:17.783Z",
       "pages": [
         "https://www.5454.kr/?channel=page9&rquid=2"
       ],
@@ -14567,7 +14630,7 @@
       "status": "OK",
       "name": "청솔글램핑장",
       "url": "http://xn--im4bz6r2pb8vl.com/",
-      "checked_at": "2026-12-11T23:20:16.794Z",
+      "checked_at": "2026-12-18T23:24:54.174Z",
       "pages": [
         "http://xn--im4bz6r2pb8vl.com/",
         "http://xn--im4bz6r2pb8vl.com/?page_id=6445",
@@ -15129,7 +15192,7 @@
       "status": "OK",
       "name": "뚜띠아모 캠핑장",
       "url": "https://ttuttiamo.co.kr/",
-      "checked_at": "2026-12-11T23:15:00.397Z",
+      "checked_at": "2026-12-18T23:19:36.130Z",
       "pages": [
         "https://ttuttiamo.co.kr/",
         "https://ttuttiamo.co.kr/about",
@@ -15218,7 +15281,7 @@
           "url": "https://ttuttiamo.co.kr/bbs/board.php?bo_table=reservation?&amp;mode=info"
         },
         {
-          "text": "1박 2일 2박 3일 3박 4일 4박 5일 5박 6일 6박 7일 7박 8일 8박 9일 9박 10일 10박 11일",
+          "text": "1박 2일 2박 3일 3박 4일 4박 5일",
           "url": "https://ttuttiamo.co.kr/bbs/board.php?bo_table=reservation?&amp;mode=info"
         },
         {
@@ -15779,14 +15842,14 @@
       "status": "OK",
       "name": "이 밤",
       "url": "https://ibamcaravan.kr/",
-      "checked_at": "2026-12-11T23:20:23.796Z",
+      "checked_at": "2026-12-18T23:25:02.264Z",
       "pages": [
         "https://ibamcaravan.kr/",
         "https://www.ibamcaravan.kr/reservation/guide"
       ],
       "snippets": [
         {
-          "text": "포항 이밤카라반 | 객실·시설·예약 안내 ROAVA HOSPITALITY & DIGITAL",
+          "text": "포항 이밤카라반 | 객실·시설·예약 안내",
           "url": "https://ibamcaravan.kr/"
         },
         {
@@ -16077,7 +16140,7 @@
       "status": "FETCH_FAILED",
       "name": "팜 스프링캠프",
       "url": "http://www.farmspringcamp.com/",
-      "checked_at": "2026-12-11T23:20:23.821Z",
+      "checked_at": "2026-12-18T23:25:02.288Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -16086,7 +16149,7 @@
       "status": "OK",
       "name": "가평캠핑장숨캠핑장",
       "url": "https://sumcamping.imweb.me/",
-      "checked_at": "2026-12-11T23:19:58.017Z",
+      "checked_at": "2026-12-18T23:24:38.794Z",
       "pages": [
         "https://sumcamping.imweb.me/",
         "https://sumcamping.imweb.me/admin/?type=page"
@@ -16098,7 +16161,7 @@
       "status": "OK",
       "name": "양주 캠프랩 당일치기바베큐장",
       "url": "http://camplab-bbq.com/",
-      "checked_at": "2026-12-11T23:19:55.796Z",
+      "checked_at": "2026-12-18T23:24:36.658Z",
       "pages": [
         "http://camplab-bbq.com/",
         "http://camplab-bbq.com/document/intro?location=Y",
@@ -16279,61 +16342,13 @@
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a799a49b5522b89317fbcd49a4312b97.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/db5036a149e72b74341f92e11640a5bf.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/5e6c898f4632e701c6b3e188b6ff0f4a.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/378ac32b5c91c14c4cc5d87eba5785d4.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/21bf398c9e43198ea0c0dd52c98a49ac.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
           "url": "http://camplab-bbq.com/uploads/banner/2024/01/9ef40c4b83a34a8fdc56beeb7fdcf8c1.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f27fd7fc67cc2da875ada821e9afdd46.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1dc253f2b7db15217cf31269e2b3e724.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/277fba3bdfe3414b77a55dad1a46c49a.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a846df8a47bedbca5cae9fa08fc9bb35.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/839ee0f0ad91b401a95d6ddd89fff482.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16345,19 +16360,19 @@
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/77ee0a6bc3b607f98dbddd3867b49f78.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f27fd7fc67cc2da875ada821e9afdd46.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ceb218a037ef85cae68ed84f17348428.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/4d20ee25abe2b63acdb826b46e6f2919.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ed532f1e9e328d678fd4fb89450a0ce8.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/5e6c898f4632e701c6b3e188b6ff0f4a.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16369,25 +16384,7 @@
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a07ad8fc99d065b18374b47a4b9c8d28.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1eb0483033e0235ae5afdda0d4d21956.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/8569191d1dd8a97dfadd9e03af34e664.jpg",
-          "page": "http://camplab-bbq.com/",
-          "alt": "",
-          "layout": false
-        },
-        {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/01a7ce67e17ad149682ce2da8488d020.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f296fcae9dd9d71e6b0e98e6199a7f57.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16399,13 +16396,79 @@
           "layout": false
         },
         {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/d22b39bdaf53f504a48c8c43ac2b1290.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1c937089d5bcaac9ace0c68bef35400a.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a846df8a47bedbca5cae9fa08fc9bb35.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/378ac32b5c91c14c4cc5d87eba5785d4.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/757cfe3cb234612a3ecfe0b024a25405.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/1dc253f2b7db15217cf31269e2b3e724.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/ceb218a037ef85cae68ed84f17348428.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a799a49b5522b89317fbcd49a4312b97.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/01a7ce67e17ad149682ce2da8488d020.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/a07ad8fc99d065b18374b47a4b9c8d28.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/277fba3bdfe3414b77a55dad1a46c49a.jpg",
+          "page": "http://camplab-bbq.com/",
+          "alt": "",
+          "layout": false
+        },
+        {
           "url": "http://camplab-bbq.com/uploads/banner/2024/01/62414bb860a798d41b3899436fb5bbdb.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
         },
         {
-          "url": "http://camplab-bbq.com/uploads/banner/2024/01/f296fcae9dd9d71e6b0e98e6199a7f57.jpg",
+          "url": "http://camplab-bbq.com/uploads/banner/2024/01/db5036a149e72b74341f92e11640a5bf.jpg",
           "page": "http://camplab-bbq.com/",
           "alt": "",
           "layout": false
@@ -16421,19 +16484,19 @@
       "status": "OK",
       "name": "바다풍경관광농원",
       "url": "http://eoeundol.net/",
-      "checked_at": "2026-12-11T23:19:33.070Z",
+      "checked_at": "2026-12-18T23:24:14.963Z",
       "pages": [
         "http://eoeundol.net/",
         "http://eoeundol.net/bbs/board.php?bo_table=notice",
-        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=20",
-        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=19",
         "http://eoeundol.net/theme/sample06/html/greeting.php",
         "http://eoeundol.net/theme/sample06/html/traffic.php",
         "http://eoeundol.net/theme/sample06/html/reservation.php",
         "http://eoeundol.net/theme/sample06/html/location.php",
-        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=13",
         "http://eoeundol.net/bbs/board.php?bo_table=tour",
         "http://eoeundol.net/bbs/board.php?bo_table=gallery",
+        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=20",
+        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=19",
+        "http://eoeundol.net/bbs/board.php?bo_table=notice&amp;wr_id=13",
         "http://eoeundol.net/bbs/board.php?bo_table=tour&amp;wr_id=7",
         "http://eoeundol.net/bbs/board.php?bo_table=tour&amp;wr_id=6",
         "http://eoeundol.net/bbs/board.php?bo_table=tour&amp;wr_id=5",
@@ -16910,7 +16973,7 @@
       "status": "FETCH_FAILED",
       "name": "별빛갯벌캠핑장",
       "url": "https://star-campnic.kr/",
-      "checked_at": "2026-12-11T23:12:32.574Z",
+      "checked_at": "2026-12-18T23:16:37.719Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -16929,7 +16992,7 @@
       "status": "OK",
       "name": "봉포레이크 글램핑 오토캠핑장",
       "url": "http://www.lakehanok.com/",
-      "checked_at": "2026-12-11T23:20:45.782Z",
+      "checked_at": "2026-12-18T23:25:25.643Z",
       "pages": [
         "http://www.lakehanok.com/",
         "http://www.lakehanok.com/sub1.html",
@@ -17451,7 +17514,7 @@
       "status": "FETCH_FAILED",
       "name": "페리도트 풀빌리지",
       "url": "http://www.peridotvillage.co.kr/",
-      "checked_at": "2026-12-11T23:21:18.690Z",
+      "checked_at": "2026-12-18T23:25:54.765Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17460,7 +17523,7 @@
       "status": "OK",
       "name": "가평운악카라반파크",
       "url": "http://ulaanpak.staynt.co.kr/",
-      "checked_at": "2026-12-11T23:15:45.224Z",
+      "checked_at": "2026-12-18T23:20:26.422Z",
       "pages": [
         "http://ulaanpak.staynt.co.kr/",
         "http://ulaanpak.staynt.co.kr/about/pension"
@@ -17521,7 +17584,7 @@
       "status": "FETCH_FAILED",
       "name": "람보 캠핑장",
       "url": "http://www.rambocamp.com/",
-      "checked_at": "2026-12-11T23:20:45.838Z",
+      "checked_at": "2026-12-18T23:25:26.161Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17535,7 +17598,7 @@
       "status": "OK",
       "name": "안성용설호 관광농원 야영장",
       "url": "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/",
-      "checked_at": "2026-12-11T23:16:57.778Z",
+      "checked_at": "2026-12-18T23:21:36.611Z",
       "pages": [
         "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/",
         "https://www.xn--zb0b8a28vbqu3b916awscbjz73j.kr/bbs/board.php?bo_table=yb_introduction01",
@@ -17740,7 +17803,7 @@
       "status": "FETCH_FAILED",
       "name": "수푸로 카라반",
       "url": "http://soopurocaravan.com/",
-      "checked_at": "2026-12-11T23:20:37.573Z",
+      "checked_at": "2026-12-18T23:25:17.478Z",
       "pages": [],
       "snippets": [],
       "images": []
@@ -17749,7 +17812,7 @@
       "status": "OK",
       "name": "네츄럴밸리 풀램핑 4계절온수풀",
       "url": "https://naturalvalley1.com/",
-      "checked_at": "2026-12-11T23:16:00.749Z",
+      "checked_at": "2026-12-18T23:20:42.292Z",
       "pages": [
         "https://naturalvalley1.com/",
         "https://naturalvalley1.com/_dbook/page/location.html",
@@ -17989,7 +18052,7 @@
         },
         {
           "url": "https://img.cafe24.com/images/common/cafe24.svg",
-          "page": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_jV3k-PPQXP58LwM7xlRMCfhaNzxGi1X8KEBf8fm28DBUiHsHD9OgqDTNsm1MCHtaLJMhlnTNOPl8VNjaT4xHooMmjCEWaxcBcHdhJyF-9Jn6WgqwppQ9nxWD4gNUvoixC3g9qgllH34x4azPo9kT6GEZoplXB8bU2m7nnUH3o8-OSRSNpHz8uJFlSgPw&url=aHR0cHM6Ly9uYXR1cmFsdmFsbGV5MS5jb20vYm9hcmQvZnJlZS93cml0ZS5odG1sP2JvYXJkX25vPTE",
+          "page": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_iUkOBqRgm9GlPgoi3hCn6mgzM4Q1kLAraTwYEDZpLLXKjqIf8IVdFiHKrbHvygzcDIW1C62nwgGGAKxxNLT3Dm9fUOyVJfH8hrJnVpDEly3-M5An6rjAqUcs0PtKGjHN11yHIRy35qgz6CUkdD4nBliby0W4L0Ltlw8uj6nATkrr_mGUQ_Lv67jnIfBg&url=aHR0cHM6Ly9uYXR1cmFsdmFsbGV5MS5jb20vYm9hcmQvZnJlZS93cml0ZS5odG1sP2JvYXJkX25vPTE",
           "alt": "cafe24",
           "layout": false
         }
@@ -18004,7 +18067,7 @@
       "status": "OK",
       "name": "별빛담은캠핑",
       "url": "http://starlightcamping.net/contents/main.html",
-      "checked_at": "2026-12-11T23:20:37.553Z",
+      "checked_at": "2026-12-18T23:25:15.579Z",
       "pages": [
         "http://starlightcamping.net/contents/main.html",
         "http://starlightcamping.net/nf_brd/board.php?bo_table=notc",
@@ -18062,26 +18125,30 @@
       "status": "OK",
       "name": "동화힐링캠프",
       "url": "https://www.dwhealing.com/",
-      "checked_at": "2026-12-11T23:17:27.482Z",
+      "checked_at": "2026-12-18T23:22:04.509Z",
       "pages": [
         "https://www.dwhealing.com/",
         "https://www.dwhealing.com/notice",
         "https://www.dwhealing.com/20",
         "https://www.dwhealing.com/room",
+        "https://www.dwhealing.com/23",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168817619&t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168792544&t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168474654&t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168395798&t=board",
+        "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&amp;bmode=view&amp;idx=177084423&amp;t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171257849&t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=28783918&t=board",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&page=1",
         "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&category=81T4b7x7R6",
-        "https://www.dwhealing.com/notice/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&bmode=view&idx=168817619&t=board",
-        "https://www.dwhealing.com/notice/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&bmode=view&idx=168792544&t=board",
-        "https://www.dwhealing.com/notice/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&bmode=view&idx=168474654&t=board"
+        "https://www.dwhealing.com/notice/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&bmode=view&idx=168817619&t=board"
       ],
       "snippets": [
+        {
+          "text": "파주 글램핑·카라반 | 동화힐링캠프",
+          "url": "https://www.dwhealing.com/"
+        },
         {
           "text": "공지사항 사이트에서 보내는 중요한 공지를 실시간으로 알려줍니다.",
           "url": "https://www.dwhealing.com/"
@@ -18212,6 +18279,10 @@
         },
         {
           "text": "바베큐장 텐트 : 50,000원 (4시간 이용)",
+          "url": "https://www.dwhealing.com/20"
+        },
+        {
+          "text": "Copyright ⓒ 2026 파주 글램핑·카라반 | 동화힐링캠프 All rights reserved.",
           "url": "https://www.dwhealing.com/20"
         },
         {
@@ -18363,27 +18434,55 @@
           "url": "https://www.dwhealing.com/room"
         },
         {
-          "text": "야외데크, BBQ그릴, 6인테이블, 의자, 싱크대",
-          "url": "https://www.dwhealing.com/room"
+          "text": "겨울철 난방",
+          "url": "https://www.dwhealing.com/23"
+        },
+        {
+          "text": "예약 및 입.퇴실",
+          "url": "https://www.dwhealing.com/23"
+        },
+        {
+          "text": "예약 변경 및 취소는 어떻게 하나요?",
+          "url": "https://www.dwhealing.com/23"
+        },
+        {
+          "text": "입실과 퇴실 시간은 어떻게 되나요?",
+          "url": "https://www.dwhealing.com/23"
+        },
+        {
+          "text": "[신규] 패밀리 캠핑 오픈 (일반 캠핑 사이트) : 파주 글램핑·카라반 | 동화힐링캠프",
+          "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168817619&t=board"
         },
         {
           "text": "공지 [신규] 패밀리 캠핑 오픈 (일반 캠핑 사이트)",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168817619&t=board"
         },
         {
+          "text": "(이벤트) 동화힐링캠프 2025 겨울축제 : 파주 글램핑·카라반 | 동화힐링캠프",
+          "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168792544&t=board"
+        },
+        {
           "text": "공지 (이벤트) 동화힐링캠프 2025 겨울축제",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168792544&t=board"
+        },
+        {
+          "text": "동화힐링캠프 단체바베큐 : 파주 글램핑·카라반 | 동화힐링캠프",
+          "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168474654&t=board"
         },
         {
           "text": "공지 동화힐링캠프 단체바베큐",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168474654&t=board"
         },
         {
+          "text": ": 파주 글램핑·카라반 | 동화힐링캠프",
+          "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168395798&t=board"
+        },
+        {
           "text": "공지 동화힐링 캠프 약과만들기 체험 신청하세요!!!",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168395798&t=board"
         },
         {
-          "text": "동화힐링캠프 2026년 수영장 OPEN 일정 : 동화힐링캠프",
+          "text": "동화힐링캠프 2026년 수영장 OPEN 일정 : 파주 글램핑·카라반 | 동화힐링캠프",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171257849&t=board"
         },
         {
@@ -18391,7 +18490,7 @@
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171257849&t=board"
         },
         {
-          "text": "2024년 수영장 일정 : 동화힐링캠프",
+          "text": "2024년 수영장 일정 : 파주 글램핑·카라반 | 동화힐링캠프",
           "url": "https://www.dwhealing.com/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=28783918&t=board"
         },
         {
@@ -18404,12 +18503,6 @@
         }
       ],
       "images": [
-        {
-          "url": "https://cdn.imweb.me/upload/S20240430cc87a5aa48a18/4dd2642df87cb.png",
-          "page": "https://www.dwhealing.com/",
-          "alt": "",
-          "layout": false
-        },
         {
           "url": "https://cdn.imweb.me/upload/S20240430cc87a5aa48a18/948ddbd80887f.png",
           "page": "https://www.dwhealing.com/",
@@ -18425,13 +18518,13 @@
         {
           "url": "https://cdn.imweb.me/thumbnail/20251105/98db3517069cb.png",
           "page": "https://www.dwhealing.com/",
-          "alt": "동화힐링캠프",
+          "alt": "파주 글램핑·카라반 | 동화힐링캠프",
           "layout": false
         },
         {
           "url": "https://cdn.imweb.me/thumbnail/20251105/a9c6ef595efed.png",
           "page": "https://www.dwhealing.com/",
-          "alt": "동화힐링캠프",
+          "alt": "파주 글램핑·카라반 | 동화힐링캠프",
           "layout": false
         },
         {
@@ -18547,6 +18640,12 @@
           "page": "https://www.dwhealing.com/room",
           "alt": "",
           "layout": false
+        },
+        {
+          "url": "https://cdn.imweb.me/thumbnail/20240530/acb85f52dbc16.jpeg",
+          "page": "https://www.dwhealing.com/room",
+          "alt": "",
+          "layout": false
         }
       ]
     },
@@ -18578,7 +18677,7 @@
       "status": "OK",
       "name": "ROCKON글램핑",
       "url": "https://www.rockonglamping.co.kr/",
-      "checked_at": "2026-12-11T23:13:17.237Z",
+      "checked_at": "2026-12-18T23:17:21.072Z",
       "pages": [
         "https://www.rockonglamping.co.kr/",
         "https://www.rockonglamping.co.kr/%EC%88%99%EC%86%8C%EC%86%8C%EA%B0%9C",
@@ -18967,7 +19066,7 @@
       "status": "OK",
       "name": "홍천제이(J)글램핑",
       "url": "https://xn--bj0b46pu8mgtar8oi6oiub.kr/",
-      "checked_at": "2026-12-11T23:12:47.104Z",
+      "checked_at": "2026-12-18T23:16:51.598Z",
       "pages": [
         "https://xn--bj0b46pu8mgtar8oi6oiub.kr/",
         "https://xn--bj0b46pu8mgtar8oi6oiub.kr/Introduction",
@@ -20255,7 +20354,7 @@
       "status": "OK",
       "name": "어메이징빌리지 김포점",
       "url": "https://kpv.amazingticket.site",
-      "checked_at": "2026-12-11T23:22:47.343Z",
+      "checked_at": "2026-12-18T23:27:29.655Z",
       "pages": [
         "https://kpv.amazingticket.site"
       ],
@@ -20266,7 +20365,7 @@
       "status": "OK",
       "name": "반딧불 자연휴양림",
       "url": "https://tour.muju.go.kr/bandiland/contents.do?key=399",
-      "checked_at": "2026-12-11T23:23:03.077Z",
+      "checked_at": "2026-12-18T23:27:46.250Z",
       "pages": [
         "https://tour.muju.go.kr/bandiland/contents.do?key=399",
         "https://tour.muju.go.kr/bandiland/contents.do?key=375",
