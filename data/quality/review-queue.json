@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T15:42:00.976Z",
+ "generated_at": "2026-12-18T17:11:23.453Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 432,
+ "count": 434,
  "items": [
   {
    "cid": "100538",
@@ -10427,6 +10427,83 @@
       "grade": "OPERATOR",
       "src": "booking_engine",
       "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=354&res_dt=20261219",
+      "at": "2026-12-18",
+      "quote": ""
+     }
+    ]
+   }
+  },
+  {
+   "cid": "2616",
+   "name": "자라섬 캠핑장",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "13:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1&res_dt=20261219",
+      "at": "2026-12-18",
+      "quote": ""
+     }
+    ]
+   },
+   "rival": {
+    "value": "14:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://www.gpfmc.or.kr/page/selectPage.do?muNo=649",
+      "at": "2026-10-20T01:11:55.142Z",
+      "quote": "입·퇴실 시간 : 14:00 ~ 익일 12:00"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "2616",
+   "name": "자라섬 캠핑장",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "12:00",
+    "confidence": 0.935,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://www.gpfmc.or.kr/page/selectPage.do?muNo=649",
+      "at": "2026-10-20T01:11:55.142Z",
+      "quote": "입·퇴실 시간 : 14:00 ~ 익일 12:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/gdjy2719/224419709438",
+      "at": "2026-09-22",
+      "quote": "자라섬캠핑장 031-8078-8029 경기 가평군 가평읍 자라섬로 60 사이트 A, B 입실 14:00 퇴실 다음날 12:00 카라반 B, C 입실..."
+     }
+    ]
+   },
+   "rival": {
+    "value": "10:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=1&res_dt=20261219",
       "at": "2026-12-18",
       "quote": ""
      }
