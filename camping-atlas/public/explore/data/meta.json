@@ -691,7 +691,7 @@
     "with_self_hosted_photo": 2360,
     "with_nearby": 3103,
     "field_conditions": 7831,
-    "electricity_registered": 3878,
+    "electricity_registered": 3879,
     "shelter_setup_registered": 0,
     "site_size_registered": 1259,
     "ground_registered": 1628,
@@ -703,20 +703,20 @@
     "surveyed_condition_facts": 3010,
     "confirmed_condition_facts": 4797,
     "parking_tent_side": 1361,
-    "parking_cart_required": 212,
+    "parking_cart_required": 213,
     "parking_shared": 27,
     "power_high_w": 84,
-    "firewood_allowed": 3943,
+    "firewood_allowed": 3944,
     "firewood_prohibited": 322,
     "private_bathroom": 670,
-    "kids_play_features": 5097,
+    "kids_play_features": 5099,
     "with_house_rules": 1080,
     "with_no_tags": 2371,
     "with_notices": 224
   },
-  "updated_at": "2026-12-19T07:06:10.262Z",
+  "updated_at": "2026-12-19T13:13:33.692Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-19T07:06:10.966Z",
+    "generated_at": "2026-12-19T13:13:34.596Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 75,
@@ -729,9 +729,9 @@
     "sites_read": 1600
   },
   "spec_sheet": {
-    "generated_at": "2026-12-19T07:06:11.357Z",
+    "generated_at": "2026-12-19T13:13:35.099Z",
     "campgrounds_with_spec": 4715,
-    "roundup_reviews_skipped": 16885,
+    "roundup_reviews_skipped": 16930,
     "fields": {
       "CHECKIN_TIME": {
         "official": 913,
@@ -771,7 +771,7 @@
       },
       "PET_POLICY": {
         "official": 862,
-        "mention": 2277
+        "mention": 2278
       },
       "PARKING": {
         "official": 400,
@@ -787,7 +787,7 @@
       },
       "SITE_SIZE": {
         "official": 289,
-        "mention": 658
+        "mention": 659
       },
       "REFUND_POLICY": {
         "official": 686,
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-19T07:06:37.239Z",
+    "generated_at": "2026-12-19T13:14:11.120Z",
     "campgrounds": 5724,
-    "with_pros": 5116,
-    "with_cons": 1720,
-    "reviews": 127924,
-    "sanity_dropped": 1737
+    "with_pros": 5118,
+    "with_cons": 1721,
+    "reviews": 128037,
+    "sanity_dropped": 1740
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-19T07:06:42.523Z",
+    "generated_at": "2026-12-19T13:14:17.372Z",
     "campgrounds": 7827,
     "details": 7827
   },
   "profiles": {
-    "generated_at": "2026-12-19T07:06:49.722Z",
+    "generated_at": "2026-12-19T13:14:26.179Z",
     "total": 7831,
     "fields": {
       "TYPE": {
@@ -873,8 +873,8 @@
         "facts": 373
       },
       "PARKING": {
-        "any": 2250,
-        "facts": 1473
+        "any": 2251,
+        "facts": 1474
       },
       "FIRE": {
         "any": 3771,
@@ -919,6 +919,7 @@
     },
     "tags": {
       "VALLEY": 673,
+      "REVIEW_VIEW": 293,
       "MOUNTAIN": 2545,
       "FOREST": 2328,
       "GLAMPING": 664,
@@ -927,7 +928,7 @@
       "WINTER": 3219,
       "WATER_PLAY": 1669,
       "PET_OK": 2608,
-      "REVIEW_QUIET": 1794,
+      "REVIEW_QUIET": 1793,
       "AUTO": 859,
       "SITE_PARKING": 1403,
       "HIGH_POWER": 80,
@@ -937,7 +938,6 @@
       "LAKE": 148,
       "RIVER": 359,
       "REVIEW_CLEAN": 37,
-      "REVIEW_VIEW": 292,
       "CAR_CAMPING": 16,
       "REVIEW_HOST": 29,
       "FIREWOOD": 32
@@ -955,7 +955,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-19T07:08:21.102Z",
+    "measured_at": "2026-12-19T13:16:25.363Z",
     "total": 7831,
     "goal": 2500,
     "fields": {
@@ -984,8 +984,8 @@
         "confirmed": 1015
       },
       "parking": {
-        "any": 2261,
-        "confirmed": 2250
+        "any": 2262,
+        "confirmed": 2251
       },
       "power_w": {
         "any": 1020,
