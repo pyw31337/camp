@@ -11,6 +11,9 @@ export const ATTR = new Map(DICTIONARY.attributes.map((a) => [a.code, a]));
 // REFERENCE: 법정·표준 조례 기준 참고값(업장 미공지). 확정값처럼 쓰지 않는다 — 조회 기본 최소 등급(MENTION)보다 낮다(2026-10-22). DB grade_rank가 smallint라 정수 0.
 export const GRADE_RANK = { VERIFIED: 4, OPERATOR: 3, CONFIRMED: 2, MENTION: 1, REFERENCE: 0 };
 
+// 고캠핑 캠핑장 상세 주소는 콘텐츠 번호(c_no)로 정해진다. gc_url이 비어도 숫자 cid면 이 주소를 쓸 수 있다.
+export const gocampingUrl = (cid) => (/^\d+$/.test(String(cid ?? "")) ? `https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=${cid}` : null);
+
 // 원천 코드 → 사람이 읽는 이름
 export const SOURCES = {
   pilot_verified: "렛츠 캠핑 파일럿 원문 대조",
@@ -116,7 +119,7 @@ export function factsOf(c, d, { site = null, details = null, digest = null, kaka
   // ── 고캠핑 등록값(CONFIRMED) 및 인허가 야영장 기본값
   const fc = c.field_conditions ?? {};
   // 파일럿 캠핑장 및 인허가 캠핑장은 고캠핑 링크가 없어 원문 출처를 쓴다.
-  const defaultUrl = c.gc_url ?? fc.source?.url ?? c.src_url ?? (isLocalData ? "https://www.localdata.go.kr" : null);
+  const defaultUrl = c.gc_url ?? fc.source?.url ?? c.src_url ?? (isLocalData ? "https://www.localdata.go.kr" : c.du ? null : gocampingUrl(cid));
   const defaultAt = c.modified_at ?? fc.source?.checked_at ?? c.src_at ?? (isLocalData ? "2026-11-10T00:00:00Z" : null);
   const gc = { url: defaultUrl, at: defaultAt };
   const fcAt = { url: fc.source?.url ?? gc.url, at: fc.source?.checked_at ?? gc.at };

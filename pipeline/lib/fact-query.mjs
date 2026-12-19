@@ -5,7 +5,7 @@
 // 사용처: 에이전트·화면·CLI(scripts/query-facts.mjs). 입력은 data/facts/*.ndjson 또는 같은 모양의 배열.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ATTR, GRADE_RANK } from "./fact-store.mjs";
+import { ATTR, GRADE_RANK, gocampingUrl } from "./fact-store.mjs";
 
 /** data/facts 디렉터리 → { camps: Map(cid→기준표 행), facts: Map(cid→Map(attr→사실[])) }. 고캠핑 url·at 생략분을 채운다. */
 export function loadFactStore(dir, { groups = null } = {}) {
@@ -14,7 +14,14 @@ export function loadFactStore(dir, { groups = null } = {}) {
   const files = readdirSync(dir).filter((f) => f.endsWith(".ndjson") && f !== "campgrounds.ndjson" && (!groups || groups.includes(f.replace(/\.ndjson$/, ""))));
   const all = [];
   for (const f of files) for (const x of lines(f)) {
-    if (x.src === "gocamping") { const r = camps.get(x.cid); x.url ??= r?.gc_url ?? null; x.at ??= r?.gc_at ?? null; }
+    if (x.src === "gocamping") {
+      const r = camps.get(x.cid);
+      // 기준표(campgrounds.ndjson)에 그 캠핑장이 없거나 gc_url이 비어 있어도(다른 실행의 발행본이
+      // 섞여 기준표와 사실 파일이 어긋난 경우) 콘텐츠 번호(cid)로 고캠핑 상세 주소를 되살린다.
+      // db/011 체크 제약(campground_fact_source_required)은 MENTION을 뺀 모든 등급에 원천 URL을 요구한다.
+      x.url ??= r?.gc_url ?? gocampingUrl(x.cid);
+      x.at ??= r?.gc_at ?? null;
+    }
     all.push(x);
   }
   return { camps, facts: indexFacts(all) };

@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { indexFacts, matchCampgrounds, parseCondition, PRESETS, resolveFact } from "../lib/fact-query.mjs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { indexFacts, loadFactStore, matchCampgrounds, parseCondition, PRESETS, resolveFact } from "../lib/fact-query.mjs";
 import { ATTR } from "../lib/fact-store.mjs";
 
 const F = (cid, attr, value, grade, extra = {}) => ({ cid, attr, value, grade, src: grade === "MENTION" ? "review_search" : "gocamping", url: "https://x", ...extra });
@@ -50,4 +53,22 @@ test("조건 파서와 묶음은 사전에 있는 속성만 쓴다", () => {
   assert.deepEqual(parseCondition("ENV_VALLEY eq true", { must: true }).value, true);
   for (const p of Object.values(PRESETS)) for (const c of p.conditions) assert.ok(ATTR.has(c.attr), c.attr);
   assert.throws(() => matchCampgrounds(store, [{ attr: "NOPE", op: "eq", value: 1 }]));
+});
+
+test("loadFactStore: 기준표에 없는 고캠핑 사실도 콘텐츠 번호로 원천 URL을 채운다", () => {
+  const dir = mkdtempSync(join(tmpdir(), "facts-"));
+  try {
+    writeFileSync(join(dir, "campgrounds.ndjson"), JSON.stringify({ cid: "7", name: "일곱", gc_url: "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7", gc_at: "2026-01-01T00:00:00Z" }) + "\n");
+    writeFileSync(join(dir, "amenity.ndjson"), [
+      JSON.stringify({ cid: "7", attr: "AMENITY_SPORTS", value: true, grade: "CONFIRMED", src: "gocamping" }),
+      // 다른 실행의 기준표가 섞여 campgrounds.ndjson에 190이 없고 url도 생략된 사실
+      JSON.stringify({ cid: "190", attr: "AMENITY_SPORTS", value: true, grade: "CONFIRMED", src: "gocamping", text: "운동시설" }),
+    ].join("\n") + "\n");
+    writeFileSync(join(dir, "manifest.json"), "{}");
+    const loaded = loadFactStore(dir);
+    assert.equal(loaded.facts.get("7").get("AMENITY_SPORTS")[0].url, "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7");
+    assert.equal(loaded.facts.get("190").get("AMENITY_SPORTS")[0].url, "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=190");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
