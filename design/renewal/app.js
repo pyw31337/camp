@@ -39,6 +39,21 @@ function displayText(value) {
 }
 const esc = (s) => displayText(s).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m]);
 const fmt = (n) => Number(n).toLocaleString("ko-KR");
+/* LDS §27 — 화면에 보이는 날짜·시각은 한국 표준시 `YYYY.MM.DD (요일) HH:MM` 로만 쓴다 */
+const KO_DOW = ["일", "월", "화", "수", "목", "금", "토"];
+function ksParts(ms) { const d = new Date(ms + 9 * 3600e3); return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), dow: d.getUTCDay(), hh: d.getUTCHours(), mi: d.getUTCMinutes(), ss: d.getUTCSeconds() }; }
+function ksDateStr(v) {
+  const t = typeof v === "number" ? v : Date.parse(v ?? "");
+  if (!Number.isFinite(t)) return typeof v === "string" ? v : "";
+  const p = ksParts(t), z = (n) => String(n).padStart(2, "0");
+  return `${p.y}.${z(p.m)}.${z(p.d)} (${KO_DOW[p.dow]})`;
+}
+function ksDateTimeStr(v) {
+  const t = typeof v === "number" ? v : Date.parse(v ?? "");
+  if (!Number.isFinite(t)) return typeof v === "string" ? v : "";
+  const p = ksParts(t), z = (n) => String(n).padStart(2, "0");
+  return `${p.y}.${z(p.m)}.${z(p.d)} (${KO_DOW[p.dow]}) ${z(p.hh)}:${z(p.mi)}`;
+}
 // 카드·목록의 1박 요금 표기를 한 형식으로: 4만~5만원, 2만~2.5만원대(후기 언급처럼 어림값이면 ‘대’).
 const manWon = (n) => (n % 10000 === 0 ? `${n / 10000}만` : n >= 10000 ? `${(n / 10000).toFixed(1).replace(/\.0$/, "")}만` : `${Math.round(n / 1000)}천`);
 // 데이터 품질 플래그(c.dq, pipeline/lib/data-quality-flags.mjs) 중 이용자가 알아야 할 것만 안내한다.
@@ -2171,8 +2186,7 @@ function todayCard([c, rank], k, dateLabel) {
 function todaySection() {
   const picks = todayPicks();
   if (picks.length < 2) return "";
-  const d = new Date(Date.now() + 9 * 3600e3);
-  const dateLabel = `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+  const dateLabel = ksDateStr(Date.now());
   const n = picks.length;
   return `<section class="today" aria-labelledby="today-t">
     <div class="sec-head"><div><h2 id="today-t">오늘의 <em>캠핑장</em></h2></div></div>
@@ -6488,7 +6502,7 @@ function nearSheet(onPick) {
 // ── 이번 주말(토·일) — KST 기준. 오늘이 일요일이면 남은 오늘 하루만 본다.
 const kstDay = (ms) => { const d = new Date(ms + 9 * 3600e3); return { m: d.getUTCMonth() + 1, d: d.getUTCDate(), dow: d.getUTCDay(), str: `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")}` }; };
 const weekendDays = () => { const t = kstDay(Date.now()); if (t.dow === 0) return [t]; const off = (6 - t.dow + 7) % 7; return [kstDay(Date.now() + off * 864e5), kstDay(Date.now() + (off + 1) * 864e5)]; };
-const weekendLabel = () => { const ds = weekendDays(); return ds.length === 1 ? `${ds[0].m}월 ${ds[0].d}일(일)` : `${ds[0].m}월 ${ds[0].d}일~${ds[1].d}일`; };
+const weekendLabel = () => { const ds = weekendDays(); if (!ds.length) return ""; const a = ksDateStr(ds[0].str); return ds.length === 1 ? a : `${a}~${ksDateStr(ds[1].str).slice(5)}`; };
 const weekendOnly = () => new URLSearchParams(curHash().split("?")[1] ?? "").get("weekend") === "1";
 const openingIsWeekend = (c) => { const o = openingOf(c); if (!o) return false; return weekendDays().some((d) => d.str === kstDay(Date.parse(o.at)).str); };
 
@@ -7396,7 +7410,7 @@ function reserveCard(c) {
     : "";
   return `<div class="reserve">
     <div class="rs-top"><span>${esc(main ? bookingLabel(main) : "예약")}${main ? " · 1순위" : ""}</span>${o ? `<span class="rs-dd">${esc(o.txt ?? o.kind)}</span>` : ""}</div>
-    ${o ? `<p class="rs-open">${openingIcon(o.label)}<span><b>${esc(new Date(o.at).toLocaleString("ko-KR", { month: "numeric", day: "numeric", weekday: "short", hour: "2-digit", minute: "2-digit" }))}</b><span>${esc(o.label ?? "")}</span></span></p>` : ""}
+    ${o ? `<p class="rs-open">${openingIcon(o.label)}<span><b>${esc(ksDateTimeStr(o.at))}</b><span>${esc(o.label ?? "")}</span></span></p>` : ""}
     <div class="rs-btns">
       ${main ? reserveSplit(c, { inline: true }) : ""}
       ${c.tel ? `<a class="btn ghost" href="tel:${esc(c.tel)}">${ic("phone")}전화</a>` : ""}
@@ -7483,7 +7497,7 @@ function asOf(at) {
   if (!Number.isFinite(t)) return "";
   const d = new Date(t);
   if (d.getFullYear() >= new Date().getFullYear()) return "";
-  return `<em class="asof">(${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")} 기준)</em>`;
+  return `<em class="asof">(${ksDateStr(t)} 기준)</em>`;
 }
 const asOfMention = (x) => (x?.g === "m" ? `<span class="badge-check">확인필요</span>${asOf(x.src?.at)}` : "");
 const SRC_LABEL = { gocamping: "한국관광공사 고캠핑 등록값", gocamping_intro: "고캠핑 소개글", kakao_local: "카카오 장소 분류", naver_local: "네이버 장소 분류", operator_homepage: "운영자 홈페이지", blog_mention: "블로그 후기 언급", cafe_mention: "카페 글 언급", kin: "지식iN 언급" };
@@ -7733,7 +7747,7 @@ function priceRows(c, d) {
       if (!groups.has(k)) groups.set(k, { ...x, names: [] });
       groups.get(k).names.push(x.name);
     }
-    const day = bs.date ? `${mdKst(`${bs.date}T12:00:00+09:00`)}(토)` : "";
+    const day = bs.date ? ksDateStr(`${bs.date}T12:00:00+09:00`) : "";
     for (const g of groups.values()) {
       const ns = g.names, name = serviceText(ns.length > 2 ? `${ns[0]} ~ ${ns.at(-1)}` : ns.join(", "), 30);
       const label = [name, g.kind, `${ns.length}개`, g.size ? `${g.size[0]}×${g.size[1]}m` : "", g.floor, g.people ? String(g.people).replace(/^기준인원\s*/, "기준 ") : "", g.parking ? serviceText(String(g.parking).replace(/주차$/, " 주차"), 14) : "", g.carCamp ? "차박 가능" : "", g.pet ? "반려견 동반" : ""].filter(Boolean).join(" · ");
@@ -8217,7 +8231,7 @@ function bookingHtml(c, d) {
   const g = d?.guide;
   const pf = g?.platform ?? {};
   const o = openingOf(c) ?? (S.openings.get(String(c.id)) ?? null);
-  const openTimeStr = o?.at ? new Date(o.at).toLocaleString("ko-KR", { month: "numeric", day: "numeric", weekday: "short", hour: "2-digit", minute: "2-digit" }) : "";
+  const openTimeStr = o?.at ? ksDateTimeStr(o.at) : "";
   const cycleText = detailedOpeningCycle(pf.opening);
   const meta = [
     o ? ["다음 오픈", [o.txt, openTimeStr, o.label].filter(Boolean).join(" · ")] : null,
@@ -9884,7 +9898,7 @@ function parseKstDate(dateStr) {
   else if (diffDays === 0) rel = "오늘";
   else if (diffDays === 1) rel = "내일";
   else if (diffDays === 2) rel = "모레";
-  return { rel, dayName, diffDays, fullDate: `${String(y).slice(2)}.${String(m).padStart(2, "0")}.${String(d).padStart(2, "0")} (${dayName})`, tabLabel: diffDays === 0 ? `오늘(${dayName})` : `${m}.${d}(${dayName})` };
+  return { rel, dayName, diffDays, fullDate: `${String(y).slice(2)}.${String(m).padStart(2, "0")}.${String(d).padStart(2, "0")} (${dayName})`, tabLabel: diffDays === 0 ? `오늘 (${dayName})` : `${String(m).padStart(2, "0")}.${String(d).padStart(2, "0")} (${dayName})` };
 }
 
 function weatherSectionHtml(c) {
@@ -10931,7 +10945,7 @@ function openAlertsHtml(saved) {
   const list = savedOpenings(saved);
   const note = `<p class="oa-note">캠핏·네이버예약의 빈자리는 공식 제휴가 없어 알려 드릴 수 없어요. 대신 공개된 <b>예약 오픈 일시</b>를 휴대폰 캘린더에 넣어 10분 전·1시간 전에 알림을 받으세요.</p>`;
   if (!list.length) return "";
-  const fmtAt = (iso) => { const d = new Date(Date.parse(iso) + 9 * 3600e3); return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 ${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`; };
+  const fmtAt = (iso) => ksDateTimeStr(iso);
   return `<section class="open-alerts"><h2>${ic("calendar")}예약 오픈 알림 <i>${fmt(list.length)}</i></h2>
     <ul>${list.map(([c, o]) => { const dd = Math.ceil((Date.parse(o.at) - Date.now()) / 864e5); return `<li><a href="${APP_BASE}place/${encodeURIComponent(c.id)}"><b>${esc(nameOf(c).name)}</b><span>${esc(fmtAt(o.at))} · ${esc(o.platform ?? o.kind ?? "")}${o.stay ? ` · ${esc(o.stay)}` : ""}</span></a><em class="${dd <= 3 ? "soon" : ""}">${dd <= 0 ? "오늘" : `D-${dd}`}</em><button type="button" class="chip" data-ics="${esc(c.id)}">${ic("calendar")}캘린더</button></li>`; }).join("")}</ul>
     <div class="oa-foot"><button type="button" class="btn primary btn-sm" data-ics="all">${ic("calendar")}모두 캘린더에 넣기</button></div>${note}</section>`;

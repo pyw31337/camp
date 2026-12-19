@@ -4841,3 +4841,25 @@ height: 14px;
 /* 후기 알약: 라벨 13px > 숫자 12px (최소 글자 12px 유지 + 숫자는 라벨보다 작게) */
 .c-rv-pill { font-size: var(--lds-fs-sm, 13px); }
 .c-rv-pill > i:not(.ic) { font-size: var(--lds-fs-caption, 12px) !important; }
+
+/* ==========================================================================
+   2026-12-19 — UI 감사 2조(렛츠캠핑) 반영
+   ========================================================================== */
+/* 1) 조건 시트(홈 '조건으로 찾기'·지도 '조건으로 거르기') 320px: 칩이 시트 오른쪽에서 잘리지 않게 줄바꿈 */
+@media (max-width: 759px) {
+  .cond-chips, .cond-near { flex-wrap: wrap; overflow-x: visible; }
+  .cond-near input { flex: 1 1 100%; }
+}
+/* 2) 히어로 꽃 장식이 헤더 띠(마이페이지 글자 등) 위를 덮지 않게 — 효과 캔버스를 헤더 아래부터 그린다 */
+.hero-fx-canvas { clip-path: inset(calc(var(--head-h) + env(safe-area-inset-top, 0px)) 0 0 0); }
+/* 3) 하단 탭바의 '마이페이지'와 머리말 '마이페이지' 중복 제거 (LDS §14.1) */
+@media (max-width: 759px) {
+  .top-me { display: none !important; }
+}
+/* 4) 작은 버튼·링크의 터치 히트 영역을 44px로 (LDS §29-11 · §31-4) */
+.more-link, .car-nav, .heart, .c-act-btn, .c-cmt-write-btn, .td-btn, .td-thumb, .unique-feature-chip, .brand { position: relative; }
+.more-link::after { content: ""; position: absolute; inset: -10px 0; }
+.car-nav::after, .heart::after { content: ""; position: absolute; inset: -6px; }
+.c-act-btn::after, .c-cmt-write-btn::after, .td-btn::after, .td-thumb::after { content: ""; position: absolute; inset: -10px; }
+.unique-feature-chip::after { content: ""; position: absolute; inset: -10px 0; }
+.brand::after { content: ""; position: absolute; inset: -7px 0; }
