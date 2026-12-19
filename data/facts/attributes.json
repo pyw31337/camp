@@ -467,9 +467,9 @@
    "filter": "max",
    "note": "항목별 1행. 성수기·평일 구분은 period/label",
    "coverage": {
-    "campgrounds": 1760,
+    "campgrounds": 1762,
     "by_grade": {
-     "OPERATOR": 9527,
+     "OPERATOR": 9534,
      "CONFIRMED": 3
     }
    }
@@ -574,7 +574,7 @@
     "campgrounds": 4143,
     "by_grade": {
      "MENTION": 6023,
-     "OPERATOR": 923,
+     "OPERATOR": 926,
      "CONFIRMED": 6,
      "REFERENCE": 501
     }
@@ -591,7 +591,7 @@
     "campgrounds": 4098,
     "by_grade": {
      "MENTION": 6146,
-     "OPERATOR": 879,
+     "OPERATOR": 882,
      "CONFIRMED": 3,
      "REFERENCE": 495
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-19T05:46:04.100Z"
+ "generated_at": "2026-12-19T07:08:21.852Z"
 }

@@ -714,9 +714,9 @@
     "with_no_tags": 2371,
     "with_notices": 224
   },
-  "updated_at": "2026-12-19T05:43:55.903Z",
+  "updated_at": "2026-12-19T07:06:10.262Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-19T05:43:56.590Z",
+    "generated_at": "2026-12-19T07:06:10.966Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 75,
@@ -729,7 +729,7 @@
     "sites_read": 1600
   },
   "spec_sheet": {
-    "generated_at": "2026-12-19T05:43:56.971Z",
+    "generated_at": "2026-12-19T07:06:11.357Z",
     "campgrounds_with_spec": 4715,
     "roundup_reviews_skipped": 16885,
     "fields": {
@@ -828,7 +828,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-19T05:44:23.725Z",
+    "generated_at": "2026-12-19T07:06:37.239Z",
     "campgrounds": 5724,
     "with_pros": 5116,
     "with_cons": 1720,
@@ -836,12 +836,12 @@
     "sanity_dropped": 1737
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-19T05:44:28.097Z",
+    "generated_at": "2026-12-19T07:06:42.523Z",
     "campgrounds": 7827,
     "details": 7827
   },
   "profiles": {
-    "generated_at": "2026-12-19T05:44:34.748Z",
+    "generated_at": "2026-12-19T07:06:49.722Z",
     "total": 7831,
     "fields": {
       "TYPE": {
@@ -861,8 +861,8 @@
         "facts": 440
       },
       "PRICE": {
-        "any": 4213,
-        "facts": 733
+        "any": 4214,
+        "facts": 736
       },
       "EXTRA_FEE": {
         "any": 763,
@@ -945,23 +945,23 @@
     "facts_distribution": {
       "0-5": 4990,
       "6-9": 2196,
-      "10-13": 515,
-      "14-18": 130
+      "10-13": 514,
+      "14-18": 131
     },
     "price": {
-      "published": 4146,
-      "operator": 733,
-      "mention": 3413
+      "published": 4147,
+      "operator": 736,
+      "mention": 3411
     }
   },
   "coverage": {
-    "measured_at": "2026-12-19T05:46:03.367Z",
+    "measured_at": "2026-12-19T07:08:21.102Z",
     "total": 7831,
     "goal": 2500,
     "fields": {
       "price": {
         "any": 4371,
-        "confirmed": 791
+        "confirmed": 794
       },
       "checkin": {
         "any": 4143,
