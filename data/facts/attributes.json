@@ -210,9 +210,9 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 141,
+    "campgrounds": 143,
     "by_grade": {
-     "MENTION": 62,
+     "MENTION": 64,
      "OPERATOR": 64,
      "VERIFIED": 24
     }
@@ -434,10 +434,10 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4281,
+    "campgrounds": 4283,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3228,
+     "MENTION": 3244,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -467,9 +467,9 @@
    "filter": "max",
    "note": "항목별 1행. 성수기·평일 구분은 period/label",
    "coverage": {
-    "campgrounds": 1757,
+    "campgrounds": 1760,
     "by_grade": {
-     "OPERATOR": 9519,
+     "OPERATOR": 9527,
      "CONFIRMED": 3
     }
    }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4247,
     "by_grade": {
-     "MENTION": 23300
+     "MENTION": 23310
     }
    }
   },
@@ -573,8 +573,8 @@
    "coverage": {
     "campgrounds": 4139,
     "by_grade": {
-     "MENTION": 6014,
-     "OPERATOR": 920,
+     "MENTION": 6017,
+     "OPERATOR": 923,
      "CONFIRMED": 6,
      "REFERENCE": 501
     }
@@ -590,8 +590,8 @@
    "coverage": {
     "campgrounds": 4095,
     "by_grade": {
-     "MENTION": 6136,
-     "OPERATOR": 876,
+     "MENTION": 6143,
+     "OPERATOR": 879,
      "CONFIRMED": 3,
      "REFERENCE": 495
     }
@@ -633,9 +633,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3127,
+    "campgrounds": 3128,
     "by_grade": {
-     "MENTION": 4367,
+     "MENTION": 4371,
      "CONFIRMED": 7,
      "OPERATOR": 170,
      "REFERENCE": 513
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1124,
+    "campgrounds": 1130,
     "by_grade": {
      "CONFIRMED": 1086,
      "OPERATOR": 195,
-     "MENTION": 253,
+     "MENTION": 266,
      "VERIFIED": 34
     }
    }
@@ -770,8 +770,8 @@
     "campgrounds": 1728,
     "by_grade": {
      "CONFIRMED": 1989,
-     "MENTION": 876,
-     "OPERATOR": 900,
+     "MENTION": 878,
+     "OPERATOR": 905,
      "VERIFIED": 45
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-19T00:59:27.622Z"
+ "generated_at": "2026-12-19T04:01:55.636Z"
 }
