@@ -6344,6 +6344,7 @@
 {"cid":"102398","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102398","attr":"SHOWER_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102398","attr":"TOILET_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"imjingak-peace-nuri","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://ggtour.or.kr/camping/","at":"2026-12-19","text":"제공"}
 {"cid":"loc-0a96a807","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z","text":"24시간"}
 {"cid":"loc-0ac24f43","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ok0bo7fm1e4tfmxotjat01c.com/?page_id=6950","at":"2026-12-05T00:00:06.333Z","quote":"온수풀 | 오늘여기카라반"}
 {"cid":"loc-0ac24f43","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z","text":"24시간"}
@@ -6355,6 +6356,7 @@
 {"cid":"loc-0b128b73","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-0b929ea3","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z","text":"제공"}
 {"cid":"loc-0c5c5694","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.938Z"}
+{"cid":"loc-0cff8516","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z","text":"제공"}
 {"cid":"loc-0d088f9e","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.970Z","text":"24시간"}
 {"cid":"loc-0ece4318","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.914Z","text":"제공"}
 {"cid":"loc-0f0cf976","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.930Z","text":"제공"}
@@ -6881,8 +6883,10 @@
 {"cid":"osm-n9548742587","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/node/9548742587","at":"2026-12-19","text":"제공"}
 {"cid":"osm-n10651918639","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/node/10651918639","at":"2026-12-19","text":"24시간"}
 {"cid":"osm-n11050464235","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/node/11050464235","at":"2026-12-19","text":"제공"}
+{"cid":"osm-r11313014","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/relation/11313014","at":"2026-12-19","text":"제공"}
 {"cid":"osm-r15731759","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/relation/15731759","at":"2026-12-19","text":"제공"}
 {"cid":"osm-w256957045","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/256957045","at":"2026-12-19"}
+{"cid":"osm-w468696651","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/468696651","at":"2026-12-19","text":"제공"}
 {"cid":"osm-w469664946","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/469664946","at":"2026-12-19","text":"제공"}
 {"cid":"osm-w470895444","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/470895444","at":"2026-12-19"}
 {"cid":"osm-w472545129","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/472545129","at":"2026-12-19","text":"제공"}
