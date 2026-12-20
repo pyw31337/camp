@@ -22,6 +22,43 @@ function nav(h, { replace = false } = {}) {
 })();
 // index.html의 머리말·아래 탭 링크(./map 등)는 깊은 주소(/camp/place/1)에서도 맞도록 절대 경로로 바꾼다.
 for (const a of document.querySelectorAll('a[href^="./"]')) { const r = a.getAttribute("href").slice(2); if (!/\.(?:svg|png|webmanifest|json)$/.test(r)) a.setAttribute("href", APP_BASE + r); }
+/* LDS §32 (v5.9.0) — 공용 마이크로인터랙션 SDK(sdk/lds-motion.js) 로더 대기.
+   lets-auth.js 가 비동기로 싣기 때문에 첫 상호작용 시점에 아직 없을 수 있어 50ms 간격으로 재시도한다. */
+function whenMotion(fn, tries = 100) {
+  (function tick(left) {
+    if (window.LDSMotion) { try { fn(window.LDSMotion); } catch (e) { /* 화면을 막지 않는다 */ } return; }
+    if (left <= 0) return;
+    setTimeout(() => tick(left - 1), 50);
+  })(tries);
+}
+/* LDS §32-1·2 — 마지막으로 누른 버튼(시트 펼치기 출발점)과 카드 사각형(상세 펼치기 출발점)을 기억한다 */
+let _ldsClickSrc = null, _ldsCardRect = null;
+document.addEventListener("click", (e) => {
+  const t = e.target;
+  if (!t || !t.closest) return;
+  _ldsClickSrc = t.closest("button, a, .chip, [role='button']");
+  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+    const a = t.closest('a.card-hit, a[href*="/place/"]');
+    if (a) {
+      const card = a.closest(".card, .mi, .tr-card, .lrow, .review-pick, .saved-memo-card") || a;
+      const r = card.getBoundingClientRect();
+      _ldsCardRect = (r && r.width > 0) ? { left: r.left, top: r.top, width: r.width, height: r.height, right: r.right, bottom: r.bottom, x: r.x, y: r.y } : null;
+    } else _ldsCardRect = null;
+  }
+}, true);
+/* LDS §32-2 그 자리에서 펼치기 — 누른 버튼 자리에서 시트가 펼쳐진다 */
+function ldsShowSheet(dlg) {
+  dlg.showModal();
+  const src = _ldsClickSrc;
+  if (!src || !src.isConnected) return;
+  const panel = dlg.querySelector(".sheet-in") || dlg;
+  whenMotion(m => m.expandInPlace(src, () => {}, { target: panel }));
+}
+/* LDS §32-6 뼈대 먼저 보이기 — 데이터를 기다리는 화면 자리에 스켈레톤 */
+function viewSkeleton(label = "캠핑장 정보를 불러오는 중") {
+  const cards = Array.from({ length: 6 }).map(() => `<div class="skel-card" aria-hidden="true"><div class="lds-skeleton lds-skeleton--img"></div><span class="lds-skeleton lds-skeleton--title"></span><span class="lds-skeleton lds-skeleton--text"></span><span class="lds-skeleton lds-skeleton--text" style="width:58%"></span></div>`).join("");
+  return `<div class="lds-view-skel" role="status" aria-busy="true" aria-label="${label}"><div class="lds-skeleton lds-skeleton--block skel-hero" aria-hidden="true"></div><div class="skel-grid">${cards}</div></div>`;
+}
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 // 원천의 가운뎃점·공백 엔티티만 읽기 쉬운 문자로 바꾼다. HTML 태그/기타 엔티티는
@@ -1007,7 +1044,7 @@ function imageTag(u, alt, { eager = false, sizes = "(max-width: 759px) 80vw, 320
   const srcset = high !== photoUrl(u) ? ` srcset="${esc(src)} 480w, ${esc(high)} 1280w" sizes="${sizes}"` : "";
   // 외부 원본(블로그 사진 등)은 리퍼러를 보내지 않아야 열린다
   const ref = /^https?:/i.test(src) ? ' referrerpolicy="no-referrer"' : "";
-  return `<img src="${esc(src)}"${origAttr(u)}${srcset} alt="${alt}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" draggable="false"${ref}>`;
+  return `<img src="${esc(src)}"${origAttr(u)}${srcset} alt="${alt}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" draggable="false"${ref} data-lds-blur>`;
 }
 // 비교·찜처럼 사진이 보조 역할인 곳은 빈 src를 만들지 않고, 사진 미보유를 중립적인 아이콘으로 표시한다.
 function campThumb(c, { alt = "", sizes } = {}) {
@@ -1107,11 +1144,11 @@ function carousel(c, { eager = false, cls = "", single = false } = {}) {
   const alt = esc(nameOf(c).name);
   if (!ph.length) return `<div class="car car-empty ${cls}">${ic("tent")}</div>`;
   if (single || ph.length === 1) {
-    return `<div class="car car-single ${cls}"><img class="car-img" src="${esc(photoView(ph[0]))}"${origAttr(ph[0])} alt="${alt}" loading="${eager ? "eager" : "lazy"}" decoding="async" draggable="false"${/^https?:/i.test(photoUrl(ph[0])) ? ' referrerpolicy="no-referrer"' : ""}></div>`;
+    return `<div class="car car-single ${cls}"><img class="car-img" src="${esc(photoView(ph[0]))}"${origAttr(ph[0])} alt="${alt}" loading="${eager ? "eager" : "lazy"}" decoding="async" draggable="false"${/^https?:/i.test(photoUrl(ph[0])) ? ' referrerpolicy="no-referrer"' : ""} data-lds-blur></div>`;
   }
   const slides = ph.map((u, i) => i === 0
     ? imageTag(u, alt, { eager })
-    : `<img data-src="${esc(photoView(u))}"${origAttr(u)} data-hi-src="${esc(photoHiUrl(u))}" alt="" decoding="async" draggable="false" referrerpolicy="no-referrer">`).join("");
+    : `<img data-src="${esc(photoView(u))}"${origAttr(u)} data-hi-src="${esc(photoHiUrl(u))}" alt="" decoding="async" draggable="false" referrerpolicy="no-referrer" data-lds-blur>`).join("");
   const dots = ph.length > 1 ? `<span class="car-dots" aria-hidden="true">${ph.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</span>` : "";
   const nav = ph.length > 1 ? `<button class="car-nav prev" type="button" aria-label="이전 사진">${ic("left")}</button><button class="car-nav next" type="button" aria-label="다음 사진">${ic("right")}</button>` : "";
   return `<div class="car car-multi ${cls}" data-n="${ph.length}"><div class="car-track">${slides}</div>${dots}${nav}</div>`;
@@ -1596,7 +1633,7 @@ async function ensureFull(ids) {
 function isSaved(id) { return S.saved.includes(String(id)); }
 function heartBtn(c, { label = false } = {}) {
   const on = isSaved(c.id);
-  return `<button class="heart${on ? " on" : ""}${label ? " heart-label" : ""}" type="button" data-save="${esc(c.id)}" aria-pressed="${on}" aria-label="${on ? "찜 해제" : "찜하기"}">${ic(on ? "heart" : "heart-o")}${label ? `<span>찜</span>` : ""}</button>`;
+  return `<button class="heart${on ? " on" : ""}${label ? " heart-label" : ""}" type="button" data-save="${esc(c.id)}" data-lds-heart="true" aria-pressed="${on}" aria-label="${on ? "찜 해제" : "찜하기"}">${ic(on ? "heart" : "heart-o")}${label ? `<span>찜</span>` : ""}</button>`;
 }
 function cardReviewPills(rv, c) {
   if (!rv) return "";
@@ -2049,13 +2086,18 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-save]");
   if (!b) return;
   e.preventDefault(); e.stopPropagation();
+  e.stopImmediatePropagation(); /* LDS 자동 훅과 중복되지 않게 여기서만 제어한다 */
   const id = String(b.dataset.save);
   const action = isSaved(id) ? "remove" : "add";
   if (action === "remove") {
     const prevSaved = [...S.saved];
     S.saved = S.saved.filter((x) => x !== id);
     toastUndo(`찜에서 뺐어요 · 찜 ${S.saved.length}곳`, () => { S.saved = prevSaved; saveCommit(id); syncAccountLike(id); });
-  } else { S.saved.unshift(id); toast(`찜 ${S.saved.length}곳`); }
+  } else {
+    S.saved.unshift(id); toast(`찜 ${S.saved.length}곳`);
+    /* LDS §32-1 하트 터뜨리기 — 담을 때만 · SDK 자동 훅이 먼저 터뜨렸으면 겹치지 않는다 */
+    if (!document.querySelector(".lds-heart-burst")) whenMotion(m => m.heartBurst(b, { size: 96 }));
+  }
   saveCommit(id);
   syncAccountLike(id);
 });
@@ -5470,7 +5512,7 @@ function initHeroDynamicEngine(v) {
         titleBEl.innerHTML = `<em>${esc(theme.titleB)}</em>`;
       }
       if (summaryEl) {
-        summaryEl.innerHTML = `전국 <b class="hero-n" data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(theme.summary)}`;
+        summaryEl.innerHTML = `전국 <b class="hero-n" data-lds-roll data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-lds-roll data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-lds-roll data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(theme.summary)}`;
       }
     }
   }
@@ -5710,7 +5752,7 @@ function openMyTasteDialog() {
   }
   S._tasteDraft = { ...getMyTaste(), types: [...(getMyTaste().types ?? [])] };
   paintMyTasteDialog();
-  dlg.showModal();
+  ldsShowSheet(dlg);
 }
 
 function paintMyTasteDialog() {
@@ -5769,7 +5811,7 @@ function heroSection() {
         <span class="h1-a" data-hero-title-a>${esc(initialTheme.titleA)}</span>
         <span class="h1-b" data-hero-title-b><em>${esc(initialTheme.titleB)}</em></span>
       </h1>
-      <p class="hero-summary" data-hero-summary>전국 <b class="hero-n" data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(initialTheme.summary)}</p>
+      <p class="hero-summary" data-hero-summary>전국 <b class="hero-n" data-lds-roll data-hero-total>${fmt(heroCounts().total)}</b>곳 (캠핑장 <b data-lds-roll data-hero-stay>${fmt(heroCounts().stay)}</b>곳 · 당일 나들이 <b data-lds-roll data-hero-day>${fmt(heroCounts().day)}</b>곳), ${esc(initialTheme.summary)}</p>
       <div class="finder"><div class="rail chips finder-regions" aria-label="지역">${AREAS.map(([k, l]) => `<button type="button" class="chip" data-area="${k}" aria-pressed="${regionSelected(k)}">${l}</button>`).join("")}</div>${commonFinderForm({ formAttr: "data-search", isList: false })}</div>
       <p class="hero-guide">지역·조건을 골라 캠핑장을 찾으세요.</p>
     </div>
@@ -5780,12 +5822,22 @@ function themeCatalogSection() {
   const themeItems = THEMES.map(([key, label, test]) => {
     const imgSrc = themeImg(key);
     const isWp = key === "WATER_PLAY";
-    return `<a class="theme-card${isWp ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${imgSrc}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${isWp ? `<span class="theme-closed-badge">운영종료</span>` : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
+    return `<a class="theme-card${isWp ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img data-lds-blur src="${imgSrc}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${isWp ? `<span class="theme-closed-badge">운영종료</span>` : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
   }).join("");
   return themeItems ? `<section class="themes-catalog" aria-labelledby="theme-t">
     <div class="sec-head"><h2 id="theme-t">테마로 <em>고르기</em></h2><div class="sec-side"><a class="link more-link" href="${APP_BASE}theme/ALL">더보기 ${ic("right")}</a></div></div>
     <div class="rail theme-catalog-rail">${themeItems}</div>
   </section>` : "";
+}
+/* LDS §32-5 숫자 굴리기 — 결과 수는 요소를 유지한 채 숫자만 바꿔서 SDK 가 굴리게 한다 */
+function setResCount(n, tipHtml) {
+  const rc = $("[data-res-count]");
+  if (!rc) return;
+  let nEl = $("[data-res-n]", rc);
+  if (!nEl) { rc.innerHTML = `검색된 결과 <b data-lds-roll data-res-n></b>건 <span data-res-tip></span>`; nEl = $("[data-res-n]", rc); }
+  if (nEl) nEl.textContent = fmt(n);
+  const tEl = $("[data-res-tip]", rc);
+  if (tEl) tEl.innerHTML = tipHtml ? tip(tipHtml, "이 숫자의 기준") : "";
 }
 function resultsSection() {
   return `<section class="results" id="results">
@@ -5793,7 +5845,7 @@ function resultsSection() {
       ${filterModules()}
     </div>
     <div class="list-tools res-tools">
-      <span class="list-result" data-res-count>검색된 결과</span>
+      <span class="list-result" data-res-count>검색된 결과 <b data-lds-roll data-res-n>0</b>건 <span data-res-tip></span></span>
       <div class="list-tools-right">
         <label class="list-sort" aria-label="정렬"><select data-sort>
           <option value="rec"${S.sort === "rec" ? " selected" : ""}>추천순</option>
@@ -5822,10 +5874,11 @@ function homeView() {
 // 첫 화면 미리보기: 16MB 목록(campgrounds.lite.json)을 기다리지 않고 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다.
 // 아래 테마·조건·결과 줄은 목록이 도착하면 homeView()로 채운다.
 function homePreview() {
+  const cards = Array.from({ length: 4 }).map(() => `<div class="skel-card" aria-hidden="true"><div class="lds-skeleton lds-skeleton--img"></div><span class="lds-skeleton lds-skeleton--title"></span><span class="lds-skeleton lds-skeleton--text"></span></div>`).join("");
   return `${heroSection()}
   ${todaySection()}
   ${trendingShell()}
-  <section class="home-feed-wait" aria-live="polite" style="display:grid;place-items:center;min-height:180px"><div class="loading" role="status" aria-label="캠핑장 목록을 불러오는 중"></div></section>`;
+  <section class="home-feed-wait" aria-live="polite" aria-busy="true" style="display:block;max-width:var(--content,1320px);margin:0 auto;padding:0 var(--gut,20px)"><div class="skel-grid" role="status" aria-label="캠핑장 목록을 불러오는 중">${cards}</div></section>`;
 }
 // 사진이 없는 곳은 카드로 보이지 않는다(소유자: 사진 없는 썸네일 금지). 이름 검색일 때만 아래 글 목록으로 남긴다.
 const hasPhoto = (c) => photosOf(c).length > 0;
@@ -5905,7 +5958,7 @@ function renderResults({ reset = true } = {}) {
   const rows = $("[data-rows]"), noph = $("[data-nophoto]");
   // 둘러보기(검색어·테마·사이트 타입 없음): 테마·사이트 타입마다 한 줄씩 가로로 넘기는 줄(소유자 요청). 고르면 격자.
   if (!S.q && !S.theme && !S.stype) {
-    const rc = $("[data-res-count]"); if (rc) rc.innerHTML = `검색된 결과 ${fmt(list.length)}건 ${tip(HOME_COUNT_INFO_HTML, "이 숫자의 기준")}`;
+    setResCount(list.length, HOME_COUNT_INFO_HTML);
     const themeList = THEMES.filter(([k]) => k !== "POPULAR");
     const defs = [
       ...themeList.slice(0, 3),
@@ -5940,7 +5993,7 @@ function renderResults({ reset = true } = {}) {
   // 공원 테마는 사진이 없어도 공공 원장 카드로 읽힌다. 일반 목록은 사진 없는
   // 업장을 포스터처럼 진열하지 않는 기존 원칙을 유지한다.
   const renderable = parkTheme ? list : shown;
-  const rc = $("[data-res-count]"); if (rc) rc.innerHTML = `검색된 결과 ${fmt(renderable.length)}건 ${tip(parkTheme ? HOME_COUNT_PARK_INFO_HTML : HOME_COUNT_PHOTO_INFO_HTML, "이 숫자의 기준")}`;
+  setResCount(renderable.length, parkTheme ? HOME_COUNT_PARK_INFO_HTML : HOME_COUNT_PHOTO_INFO_HTML);
   grid.innerHTML = renderable.length ? renderable.slice(0, S.shown).map((c, i) => isPublicPark(c) ? publicParkCard(c) : card(c, i)).join("") : bare.length ? "" : `<div class="empty">${ic("search")}<b>맞는 곳이 없어요</b><span>${emptyHint()}</span><button class="btn ghost" data-clear="all">조건 지우기</button></div>`;
   $("[data-more]").hidden = renderable.length <= S.shown;
   noph.innerHTML = !parkTheme && S.q && bare.length ? `<h4>사진 없는 곳 ${fmt(bare.length)}</h4><ul>${bare.slice(0, 30).map((c) => `<li><a href="${APP_BASE}place/${encodeURIComponent(c.id)}"><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></a>${heartBtn(c)}</li>`).join("")}</ul>` : "";
@@ -6138,7 +6191,7 @@ function condSheet() {
   S.feeDraft = S.feeBand ?? "";
   S.strictDraft = Boolean(S.condStrict);
   paintCondSheet();
-  dlg.showModal();
+  ldsShowSheet(dlg);
 }
 function paintCondSheet() {
   const dlg = $("#cond-dialog"), k = S.condDraft;
@@ -6376,7 +6429,7 @@ function bindList() {
 function themesView() {
   const cards = THEMES.map(([key, label, test]) => {
     const closed = key === "WATER_PLAY";
-    return `<a class="theme-card${closed ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img src="${themeImg(key)}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${closed ? '<span class="theme-closed-badge">운영종료</span>' : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
+    return `<a class="theme-card${closed ? " is-closed" : ""}" href="${APP_BASE}theme/${encodeURIComponent(key)}" draggable="false"><img data-lds-blur src="${themeImg(key)}" alt="${esc(label)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.style.display='none';">${closed ? '<span class="theme-closed-badge">운영종료</span>' : ""}<span><b>${thIc(key)}${esc(label)}</b><i>${fmt(countOf(test))}곳</i></span></a>`;
   }).join("");
 
   return `<section class="themes-page"><header class="themes-head shell"><h1>캠핑 테마별 <em>캠핑장 찾기</em></h1><p class="sec-sub">원하는 캠핑 스타일과 분위기부터 골라보세요.</p></header><div class="themes-grid shell">${cards}</div></section>`;
@@ -6496,7 +6549,7 @@ function nearSheet(onPick) {
   }
   dlg._pick = pick;
   paint();
-  dlg.showModal();
+  ldsShowSheet(dlg);
 }
 
 // ── 이번 주말(토·일) — KST 기준. 오늘이 일요일이면 남은 오늘 하루만 본다.
@@ -7147,7 +7200,7 @@ function nearbyCard(x) {
   const open = x.imgU ? ` data-open="${esc(x.imgU)}" title="사진 원문 보기${x.imgS ? ` · ${esc(x.imgS)}` : ""}"` : "";
   // 사진이 없는 프랜차이즈는 브랜드 글자 표식(브랜드 색)으로(소유자 2026-10-23: “업체 로고를 보여주도록”)
   const brand = !photo ? brandMark(x.name) : null;
-  const lead = brand ? `<span class="nb-logo" style="--lb:${brand[1]};--lf:${brand[2]}" aria-hidden="true">${esc(brand[0])}</span>` : photo ? `<img class="nb-thumb${x.imgU ? " nb-photo" : ""}" src="${esc(photo)}" alt="${esc(x.name)} 사진" loading="lazy" decoding="async" referrerpolicy="no-referrer"${open} onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'nb-ic',innerHTML:this.dataset.ic}))" data-ic="${esc(ic(icon))}">` : `<span class="nb-ic">${ic(icon)}</span>`;
+  const lead = brand ? `<span class="nb-logo" style="--lb:${brand[1]};--lf:${brand[2]}" aria-hidden="true">${esc(brand[0])}</span>` : photo ? `<img class="nb-thumb${x.imgU ? " nb-photo" : ""}" data-lds-blur src="${esc(photo)}" alt="${esc(x.name)} 사진" loading="lazy" decoding="async" referrerpolicy="no-referrer"${open} onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'nb-ic',innerHTML:this.dataset.ic}))" data-ic="${esc(ic(icon))}">` : `<span class="nb-ic">${ic(icon)}</span>`;
   const credit = photo && x.imgU ? `<small class="nb-credit">사진 · ${esc(x.imgS || "블로그")}</small>` : "";
   const dist = x.summary === true || !Number.isFinite(x.m) ? "" : km(x.m);
   const body = `${lead}<span class="nb-txt"><b>${esc(x.name)}</b><i>${esc(label)}${x.sub ? ` · ${esc(x.sub)}` : ""}${x.summary && x.summary !== true ? ` · ${x.summary}` : ""}</i>${credit}</span>${dist ? `<span class="nb-dist" aria-label="캠핑장에서 ${esc(dist)}">${esc(dist)}</span>` : ""}`;
@@ -7598,7 +7651,7 @@ function openProductModal(prod) {
   if (!prod) return;
   document.getElementById("sp-modal")?.remove();
   const photos = prod.photos || (prod.img ? [prod.img] : []);
-  const gallery = photos.map((u, i) => `<button type="button" class="sp-gallery-btn" data-sp-img-idx="${i}" aria-label="${esc(prod.name)} 사진 ${i + 1} 크게 보기"><img src="${esc(u)}" alt="${esc(prod.name)}" loading="lazy" referrerpolicy="no-referrer"><span class="sp-gallery-zoom-badge">${ic("search")}</span></button>`).join("");
+  const gallery = photos.map((u, i) => `<button type="button" class="sp-gallery-btn" data-sp-img-idx="${i}" aria-label="${esc(prod.name)} 사진 ${i + 1} 크게 보기"><img data-lds-blur src="${esc(u)}" alt="${esc(prod.name)}" loading="lazy" referrerpolicy="no-referrer"><span class="sp-gallery-zoom-badge">${ic("search")}</span></button>`).join("");
   document.body.insertAdjacentHTML("beforeend", `<div class="sp-modal-backdrop" id="sp-modal"><div class="sp-modal-content"><button type="button" class="sp-modal-close" data-sp-close aria-label="닫기">✕</button><h3 class="sp-modal-title">${esc(prod.name)}</h3><div class="sp-badges">${prod.floor ? `<span class="sp-badge">${esc(prod.floor)}</span>` : ""}${prod.size ? `<span class="sp-badge">${esc(prod.size)}</span>` : ""}${prod.power ? `<span class="sp-badge accent">${esc(prod.power)}</span>` : ""}</div>${prod.price ? `<p class="sp-price" style="font-size:16px;margin:8px 0 10px;">1박 ${fmt(prod.price)}원~</p>` : ""}${prod.desc ? `<p class="sp-desc" style="white-space:normal;margin-bottom:12px;">${esc(prod.desc)}</p>` : ""}${photos.length ? `<div class="sp-modal-gallery">${gallery}</div>` : ""}</div></div>`);
   const modal = document.getElementById("sp-modal");
   modal?.addEventListener("click", (e) => {
@@ -7620,7 +7673,7 @@ function siteProductsHtml(c, d) {
     const thumb = p.photos?.[0] || p.img || "";
     const cnt = p.photos?.length || 0;
     const priceStr = p.price ? `${fmt(p.price)}원~` : (p.fee_text || "");
-    return `<div class="sp-card" data-sp-idx="${idx}" role="button" tabindex="0" aria-label="${esc(p.name)} 사진"><div class="sp-thumb-wrap">${thumb ? `<img class="sp-thumb" src="${esc(thumb)}" alt="${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.sp-thumb-wrap').innerHTML='<div class=\\\'sp-thumb\\\' style=\\\'display:flex;align-items:center;justify-content:center;color:#98a2b3;\\\'>${esc(ic("tent"))}</div>';">` : `<div class="sp-thumb" style="display:flex;align-items:center;justify-content:center;color:#98a2b3;">${ic("tent")}</div>`}${cnt > 1 ? `<span class="sp-photo-cnt">${cnt}장</span>` : ""}</div><div class="sp-body"><h4 class="sp-title">${esc(p.name)}</h4><div class="sp-badges">${p.floor ? `<span class="sp-badge">${esc(p.floor)}</span>` : ""}${p.size ? `<span class="sp-badge">${esc(p.size)}</span>` : ""}${p.power ? `<span class="sp-badge accent">${esc(p.power)}</span>` : ""}</div>${priceStr ? `<p class="sp-price">${esc(priceStr)}</p>` : ""}${p.desc ? `<p class="sp-desc">${esc(p.desc)}</p>` : ""}</div></div>`;
+    return `<div class="sp-card" data-sp-idx="${idx}" role="button" tabindex="0" aria-label="${esc(p.name)} 사진"><div class="sp-thumb-wrap">${thumb ? `<img class="sp-thumb" data-lds-blur src="${esc(thumb)}" alt="${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.sp-thumb-wrap').innerHTML='<div class=\\\'sp-thumb\\\' style=\\\'display:flex;align-items:center;justify-content:center;color:#98a2b3;\\\'>${esc(ic("tent"))}</div>';">` : `<div class="sp-thumb" style="display:flex;align-items:center;justify-content:center;color:#98a2b3;">${ic("tent")}</div>`}${cnt > 1 ? `<span class="sp-photo-cnt">${cnt}장</span>` : ""}</div><div class="sp-body"><h4 class="sp-title">${esc(p.name)}</h4><div class="sp-badges">${p.floor ? `<span class="sp-badge">${esc(p.floor)}</span>` : ""}${p.size ? `<span class="sp-badge">${esc(p.size)}</span>` : ""}${p.power ? `<span class="sp-badge accent">${esc(p.power)}</span>` : ""}</div>${priceStr ? `<p class="sp-price">${esc(priceStr)}</p>` : ""}${p.desc ? `<p class="sp-desc">${esc(p.desc)}</p>` : ""}</div></div>`;
   }).join("");
   return `<section class="d-sec sp-sec"><div class="sec-head">${iconTitle("tent", "구역·객실별 실물 사진 & 세부 규격")}<span class="sec-side" style="font-size:12px;color:var(--ink-3);font-weight:700;">${prods.length}개 구역</span></div><div class="sp-rail rail">${cards}</div></section>`;
 }
@@ -7991,7 +8044,7 @@ function priceHtml(c, d) {
     const isM = r.kind === "후기 언급", val = String(r.text || "예약처 확인").replace(/(방문객)\s+\1/g, "$1"), isNo = !r.won && /불가|금지/.test(val);
     const { thumb, photos, prod } = !r.isExtra ? feeRowProduct(r, c, d) : { thumb: null, photos: [], prod: null };
     const pCnt = photos.length, bHtml = pCnt > 1 ? `<span class="pl-photo-badge">${ic("photo")}${pCnt}장</span>` : "";
-    const tHtml = thumb ? `<div class="pl-thumb-wrap"><img class="pl-thumb" src="${esc(thumb)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.pl-thumb-wrap').remove();">${bHtml}</div>` : "";
+    const tHtml = thumb ? `<div class="pl-thumb-wrap"><img class="pl-thumb" data-lds-blur src="${esc(thumb)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.pl-thumb-wrap').remove();">${bHtml}</div>` : "";
     const pIdx = prod && d?.site_products ? d.site_products.indexOf(prod) : -1;
     return `<li class="pl-${isM ? "m" : "c"}${r.isExtra ? " pl-extra" : ""}${thumb ? " has-thumb" : ""}"${pIdx >= 0 ? ` data-sp-idx="${pIdx}"` : ""}>${tHtml}<div class="pl-info"><b${isNo ? ' class="is-no"' : ""}>${r.won ? `${fmt(r.won)}원` : esc(val)}</b><span class="pl-lbl">${esc(feeRowLabel(r.label))}</span></div>${isM ? '<i class="pl-kind">확인필요</i>' : ""}${r.extra && isM ? r.extra : ""}${r.fact ? srcTip(r.fact, `요금 정보 ${i + 1}`) : ""}</li>`;
   };
@@ -8276,7 +8329,7 @@ function thumbLinks(list, label) {
 function operatorMediaHtml(d) {
   const imgs = (d?.operator_media?.images ?? []).filter((x) => x.url).slice(0, 8);
   if (!imgs.length) return "";
-  const cards = imgs.map((x, i) => `<a class="media-card" href="${esc(x.page || x.url)}" target="_blank" rel="noopener"><div class="media-card-photo"><img src="${esc(x.url)}" alt="${esc(x.alt || "운영자 사진")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.media-card').remove()"></div><div class="media-card-body"><i>${x.layout ? "배치·시설" : "운영자 사진"}</i><b>${esc(x.alt || `사진 ${i + 1}`)}</b></div></a>`).join("");
+  const cards = imgs.map((x, i) => `<a class="media-card" href="${esc(x.page || x.url)}" target="_blank" rel="noopener"><div class="media-card-photo"><img data-lds-blur src="${esc(x.url)}" alt="${esc(x.alt || "운영자 사진")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.media-card').remove()"></div><div class="media-card-body"><i>${x.layout ? "배치·시설" : "운영자 사진"}</i><b>${esc(x.alt || `사진 ${i + 1}`)}</b></div></a>`).join("");
   return `<section class="d-sec"><div class="sec-head">${iconTitle("layers", "운영자 제공 사진")}</div><div class="media-grid">${cards}</div></section>`;
 }
 // 시설 배치도·캠퍼 사진: 누르면 이 화면 안 라이트박스에서 원본 그림을 크게 연다(소유자 2026-10-19).
@@ -8942,9 +8995,9 @@ function renderCardCmtInner(id, cmts = [], isOpen = false) {
       <form class="c-cmt-form" data-card-cmt-form="${esc(id)}"${isWriteOpen ? "" : ' style="display:none;"'}>
         <div class="c-cmt-nick-row">
           <div class="c-cmt-avatar" data-cmt-form-avatar="${esc(id)}" style="--comment-color:${savedCommentColor(myNick)}">${myInitial}</div>
-          <input type="text" name="nickname" class="c-cmt-nick-input" placeholder="닉네임" maxlength="20" value="${esc(myNick)}" required aria-label="닉네임">
+          <input type="text" name="nickname" class="c-cmt-nick-input lds-field" placeholder="닉네임" maxlength="20" value="${esc(myNick)}" required aria-label="닉네임">
         </div>
-        <div class="comment-editor"><textarea name="content" class="c-cmt-textarea" placeholder="현장 팁이나 메모를 남겨보세요" maxlength="500" rows="1" required aria-label="댓글 내용"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions c-cmt-form-actions"><button type="button" class="c-cmt-btn c-cmt-btn-cancel" data-cmt-cancel="${esc(id)}">취소</button><button type="submit" class="c-cmt-btn c-cmt-btn-submit">저장</button></div></div></div>
+        <div class="comment-editor lds-field"><textarea name="content" class="c-cmt-textarea" placeholder="현장 팁이나 메모를 남겨보세요" maxlength="500" rows="1" required aria-label="댓글 내용"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions c-cmt-form-actions"><button type="button" class="c-cmt-btn c-cmt-btn-cancel" data-cmt-cancel="${esc(id)}">취소</button><button type="submit" class="c-cmt-btn c-cmt-btn-submit">저장</button></div></div></div>
       </form>
     </div>
   `;
@@ -9251,7 +9304,7 @@ function commentsHtml(c) {
   if (!SB.url || !c?.id || c.du === "park" || String(c.id).startsWith("osm-") || String(c.id).startsWith("hangang-")) return "";
   const profile = typeof savedCommentProfile === "function" ? savedCommentProfile() : { nickname: store.get("mc-cmt-nick", "") };
   return `<section class="d-sec" id="cmt"><div class="sec-head">${iconTitle("chat-bubble", "댓글")}</div>
-    <form class="cmt-form" data-cmt="${esc(c.id)}"><input name="nickname" maxlength="20" value="${esc(profile.nickname || store.get("mc-cmt-nick", ""))}" placeholder="닉네임" required aria-label="닉네임" autocomplete="nickname"><div class="comment-editor"><textarea name="content" maxlength="500" rows="1" placeholder="다녀온 소식, 현장 팁" required aria-label="내용"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions"><button class="btn primary" type="submit">남기기</button></div></div></div></form>
+    <form class="cmt-form" data-cmt="${esc(c.id)}"><input class="lds-field" name="nickname" maxlength="20" value="${esc(profile.nickname || store.get("mc-cmt-nick", ""))}" placeholder="닉네임" required aria-label="닉네임" autocomplete="nickname"><div class="comment-editor lds-field"><textarea name="content" maxlength="500" rows="1" placeholder="다녀온 소식, 현장 팁" required aria-label="내용"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions"><button class="btn primary" type="submit">남기기</button></div></div></div></form>
     <ul class="cmts" data-cmts><li class="muted">불러오는 중…</li></ul></section>`;
 }
 
@@ -9580,8 +9633,8 @@ function savedCommentsHtml(c) {
     </div>
     <div class="saved-comments-panel" data-saved-comments-panel hidden>
       <form class="saved-comment-form" data-saved-comment-form>
-        <div class="saved-comment-author"><span class="saved-comment-avatar" data-saved-comment-avatar style="--comment-color:${p.color}" aria-hidden="true">${esc(savedCommentInitial(p.nickname))}</span><input name="nickname" maxlength="20" value="${esc(p.nickname)}" placeholder="작성자 이름" required aria-label="작성자 이름" autocomplete="nickname"></div>
-        <div class="comment-editor"><textarea name="content" maxlength="500" rows="1" placeholder="현장 팁이나 메모를 남겨보세요" required aria-label="댓글"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions saved-comment-actions"><button type="button" class="btn ghost btn-sm" data-saved-comment-cancel>취소</button><button type="submit" class="btn primary btn-sm">저장</button></div></div></div>
+        <div class="saved-comment-author"><span class="saved-comment-avatar" data-saved-comment-avatar style="--comment-color:${p.color}" aria-hidden="true">${esc(savedCommentInitial(p.nickname))}</span><input class="lds-field" name="nickname" maxlength="20" value="${esc(p.nickname)}" placeholder="작성자 이름" required aria-label="작성자 이름" autocomplete="nickname"></div>
+        <div class="comment-editor lds-field"><textarea name="content" maxlength="500" rows="1" placeholder="현장 팁이나 메모를 남겨보세요" required aria-label="댓글"></textarea><div class="comment-image-preview" data-comment-image-preview hidden></div><div class="comment-image-tools"><button type="button" class="comment-image-trigger" data-comment-image-trigger>사진 붙이기</button><input type="file" accept="image/*" data-comment-image-input hidden><div class="comment-actions saved-comment-actions"><button type="button" class="btn ghost btn-sm" data-saved-comment-cancel>취소</button><button type="submit" class="btn primary btn-sm">저장</button></div></div></div>
       </form>
     </div>
   </div>`;
@@ -10732,17 +10785,21 @@ function bindDetail() {
     cleanup.push(() => window.removeEventListener("scroll", onDockScroll));
   }
 
-  $$("[data-share-place], [data-dock-share]").forEach((b) => b.addEventListener("click", () => sharePlace(S.byId.get(id))));
+  $$("[data-share-place], [data-dock-share]").forEach((b) => b.addEventListener("click", () => sharePlace(S.byId.get(id), b)));
 }
 // 공유 주소는 언제나 정적 미리보기 페이지(place/{id}/) — 카카오톡 등이 Open Graph 메타(사진·이름·요약)를 읽는다.
 const placeUrl = (id) => new URL(`${APP_BASE}place/${encodeURIComponent(id)}/`, location.origin).href;
-async function sharePlace(c) {
+async function sharePlace(c, btn) {
   if (!c) return;
   const url = placeUrl(c.id);
   const title = `${nameOf(c).name} · 렛츠 캠핑`;
+  /* LDS §32-8 버튼 안 로딩 → §32-9 체크로 끝내기 */
+  if (btn) whenMotion(m => m.setButtonLoading(btn, true));
+  const done = () => { if (btn) whenMotion(m => { m.setButtonLoading(btn, false); m.setButtonDone(btn, { resetAfter: 1600 }); }); };
+  const stop = () => { if (btn) whenMotion(m => m.setButtonLoading(btn, false)); };
   // 휴대폰(터치)에서는 시스템 공유 시트, 그 밖에서는 복사.
   if (navigator.share && matchMedia("(pointer: coarse)").matches) {
-    try { await navigator.share({ title, url }); return; } catch (err) { if (err?.name === "AbortError") return; }
+    try { await navigator.share({ title, url }); stop(); return; } catch (err) { if (err?.name === "AbortError") { stop(); return; } }
   }
   try { await navigator.clipboard.writeText(url); }
   catch {
@@ -10750,6 +10807,7 @@ async function sharePlace(c) {
     document.body.append(t); t.select(); try { document.execCommand("copy"); } catch {} t.remove();
   }
   toast("링크를 복사했어요");
+  done();
 }
 function openLightbox(c, start) {
   const base = photosOf(c), have = new Set(base.map(photoName));
@@ -10763,7 +10821,7 @@ function openLightboxUrls(urls, start = 0, caption = "사진") {
   const dlg = document.createElement("dialog");
   dlg.className = "lightbox";
   dlg.setAttribute("aria-label", caption);
-  dlg.innerHTML = `<button class="icon-btn lb-x" aria-label="닫기">${ic("close")}</button>${ph.length > 1 ? `<button class="icon-btn lb-nav lb-prev" aria-label="이전 사진">${ic("left")}</button><button class="icon-btn lb-nav lb-next" aria-label="다음 사진">${ic("right")}</button>` : ""}<div class="lb-track">${ph.map((u, i) => `<img src="${esc(u.src || u.fb)}"${u.fb && u.src ? ` data-fb="${esc(u.fb)}"` : ""} alt="${esc(u.cap || `${caption} ${i + 1}`)}" decoding="async" referrerpolicy="no-referrer">`).join("")}</div><p class="lb-cap" aria-live="polite"></p>`;
+  dlg.innerHTML = `<button class="icon-btn lb-x" aria-label="닫기">${ic("close")}</button>${ph.length > 1 ? `<button class="icon-btn lb-nav lb-prev" aria-label="이전 사진">${ic("left")}</button><button class="icon-btn lb-nav lb-next" aria-label="다음 사진">${ic("right")}</button>` : ""}<div class="lb-track">${ph.map((u, i) => `<img data-lds-blur src="${esc(u.src || u.fb)}"${u.fb && u.src ? ` data-fb="${esc(u.fb)}"` : ""} alt="${esc(u.cap || `${caption} ${i + 1}`)}" decoding="async" referrerpolicy="no-referrer">`).join("")}</div><p class="lb-cap" aria-live="polite"></p>`;
   document.body.append(dlg);
   $$(".lb-track img[data-fb]", dlg).forEach((im) => im.addEventListener("error", () => { if (im.dataset.fb && im.src !== im.dataset.fb) { im.src = im.dataset.fb; delete im.dataset.fb; } }));
   dlg.showModal();
@@ -11061,7 +11119,13 @@ function drawMap() {
   const visRows = rowsIn.filter((x) => strict(x.c.lat, x.c.lng)).sort((a, b2) => a.pl - b2.pl || b2.r - a.r);
   const visible = visRows.map((x) => x.c);
   const headerCount = $("[data-map-header-count]");
-  if (headerCount) { headerCount.innerHTML = `${fmt(visible.length)}곳 지도 안 ${tip(MAP_COUNT_INFO_HTML, "이 숫자의 기준")}`; headerCount.hidden = false; }
+  if (headerCount) {
+    /* LDS §32-5 숫자 굴리기 — 지도 안 곳 수는 요소를 유지한 채 숫자만 바꿔 굴린다 */
+    if (!headerCount.querySelector("[data-mhc-n]")) headerCount.innerHTML = `<b data-lds-roll data-mhc-n>0</b><span>곳 지도 안 </span><span data-mhc-tip></span>`;
+    const nEl = headerCount.querySelector("[data-mhc-n]"); if (nEl) nEl.textContent = fmt(visible.length);
+    const tEl = headerCount.querySelector("[data-mhc-tip]"); if (tEl) tEl.innerHTML = tip(MAP_COUNT_INFO_HTML, "이 숫자의 기준");
+    headerCount.hidden = false;
+  }
   MAP.clear();
   const cell = z >= 12 ? 0 : z >= 10 ? 60 : 90, buckets = new Map();
   for (const c of inView) {
@@ -11119,6 +11183,8 @@ function bindMap() {
   document.body.classList.add("map-mode");
   cleanup.push(() => { document.body.classList.remove("map-mode"); const headerCount = $("[data-map-header-count]"); if (headerCount) headerCount.hidden = true; MAP?.remove(); MAP = null; mapListKey = ""; });
   const el = $("#map"), opts = { center: [36.2, 127.9], zoom: innerWidth < 760 ? 6 : 7 };
+  /* LDS §32-7 당김 가드 — 지도 끌기는 당김 새로고침으로 새지 않는다 */
+  if (el) ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove", "pointerup"].forEach((evt) => el.addEventListener(evt, (ev) => ev.stopPropagation(), { passive: true }));
   let alive = true;
   cleanup.push(() => { alive = false; });
   const start = (adapter) => {
@@ -11266,8 +11332,8 @@ async function render() {
     v.innerHTML = regionView(sd, sg); bindRegion(sd, sg);
   }
   else if (name === "theme") { const tk = decodeURIComponent(h.slice(8).split("?")[0]); v.innerHTML = themeView(tk); bindTheme(tk); }
-  else if (name === "detail") { v.innerHTML = `<div class="loading"></div>`; v.innerHTML = await detailView(decodeURIComponent(h.slice(8).split("?")[0])); bindDetail(); }
-  else if (name === "saves-log") { v.innerHTML = `<div class="loading"></div>`; v.innerHTML = await savesLogView(); }
+  else if (name === "detail") { v.innerHTML = viewSkeleton("캠핑장 상세를 불러오는 중"); v.innerHTML = await detailView(decodeURIComponent(h.slice(8).split("?")[0])); bindDetail(); }
+  else if (name === "saves-log") { v.innerHTML = viewSkeleton(); v.innerHTML = await savesLogView(); }
   else if (name === "alerts") { v.innerHTML = await alertsView(); bindAlerts(); }
   else if (name === "compare") { v.innerHTML = await compareView(); bindCompare(); }
   // 내 취향 — 찜한 캠핑장으로 취향을 읽고 맞춤 추천 (taste.js 가 그림)
@@ -11279,12 +11345,21 @@ async function render() {
 }
 async function route() {
   // 첫 화면 요약(home.json)만 받은 상태에서 다른 화면(상세·목록·지도)으로 가면 목록을 기다린다(빈 화면 방지).
-  if (S.partial) { $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 목록을 불러오는 중"></div>`; await CATALOG_READY; }
+  if (S.partial) { $("#view").innerHTML = viewSkeleton("캠핑장 목록을 불러오는 중"); await CATALOG_READY; }
   syncCompareBadge();
   const prev = lastRoute;
   if (prev === "home") S.homeScroll = scrollY;
+  const ldsCardRect = _ldsCardRect; _ldsCardRect = null;
   const name = await render();
   lastRoute = name;
+  /* LDS §32-2 그 자리에서 펼치기 — 누른 카드 자리에서 상세 화면이 펼쳐진다 */
+  if (name === "detail" && ldsCardRect && ldsCardRect.width > 0) {
+    const target = $("#view .detail");
+    if (target) {
+      const fakeSrc = { getBoundingClientRect: () => ldsCardRect };
+      whenMotion(m => m.expandInPlace(fakeSrc, () => {}, { target }));
+    }
+  }
   S.cameFromApp = Boolean(prev);
   if (name === "home" && (prev === "detail" || prev === "theme" || prev === "themes")) scrollTo(0, S.homeScroll);
   else if (location.hash === "#cmt" || location.hash.startsWith("#cmt")) {
@@ -11530,7 +11605,7 @@ function loadCatalog() {
   ]).then(([camps, photos, openings, cards, fcast, entityQuality]) => ({ camps, photos, openings, cards, fcast, entityQuality }));
 }
 (async function boot() {
-  $("#view").innerHTML = `<div class="loading" role="status" aria-label="캠핑장 정보를 불러오는 중"></div>`;
+  $("#view").innerHTML = viewSkeleton("캠핑장 정보를 불러오는 중");
   const configReady = ensureSupabaseConfig();
   // 홈으로 들어왔으면 요약(home.json)으로 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다. 다른 화면은 목록을 받은 뒤 한 번에 그린다.
   let previewed = false;
@@ -11617,4 +11692,11 @@ function loadCatalog() {
   }).observe($("#view") || document.body, { childList: true, subtree: true });
   // 첫 화면을 그린 뒤 한가할 때(최대 2초 뒤) 보이는 카드 샤드 미리 받기를 켠다.
   onIdle(watchIdlePrefetch);
+  /* LDS §32-7 당기면 늘어나기 — 맨 위에서 당기면 새로고침 (html 자체를 움직여 고정 도크·탭바가 어긋나지 않는다) */
+  whenMotion(m => {
+    const de = document.documentElement;
+    if (de.__ldsPullBound) return;
+    de.setAttribute("data-lds-pull", "64");
+    m.bindPull(de, { content: de, threshold: 64, onRefresh: () => location.reload() });
+  });
 })();
