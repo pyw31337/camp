@@ -12370,6 +12370,7 @@
 {"cid":"loc-aaec4c9c","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
 {"cid":"loc-aaec4c9c","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개별"}
 {"cid":"loc-aaec4c9c","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
+{"cid":"loc-aaec4c9c","attr":"FIREWOOD_SOLD","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
 {"cid":"loc-ab08a7b2","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
 {"cid":"loc-ab08a7b2","attr":"FIRE_PIT","value":"INDIVIDUAL","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z","text":"개별"}
 {"cid":"loc-ab08a7b2","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
@@ -13846,6 +13847,8 @@
 {"cid":"osm-w375165594","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/375165594","at":"2026-12-20"}
 {"cid":"osm-w468621292","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/468621292","at":"2026-12-20"}
 {"cid":"osm-w468621292","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/468621292","at":"2026-12-20"}
+{"cid":"osm-w468621929","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/468621929","at":"2026-12-20"}
+{"cid":"osm-w468621929","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/468621929","at":"2026-12-20"}
 {"cid":"osm-w469446799","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/469446799","at":"2026-12-20"}
 {"cid":"osm-w469446799","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/469446799","at":"2026-12-20"}
 {"cid":"osm-w469581256","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/469581256","at":"2026-12-20"}
@@ -13860,6 +13863,8 @@
 {"cid":"osm-w472545129","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/472545129","at":"2026-12-20"}
 {"cid":"osm-w474276185","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/474276185","at":"2026-12-20"}
 {"cid":"osm-w474276185","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/474276185","at":"2026-12-20"}
+{"cid":"osm-w476192735","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/476192735","at":"2026-12-20"}
+{"cid":"osm-w476192735","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/476192735","at":"2026-12-20"}
 {"cid":"osm-w476192772","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/476192772","at":"2026-12-20"}
 {"cid":"osm-w476192772","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/476192772","at":"2026-12-20"}
 {"cid":"osm-w477417220","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/477417220","at":"2026-12-20"}
@@ -13883,7 +13888,7 @@
 {"cid":"osm-w597824358","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/597824358","at":"2026-12-20"}
 {"cid":"osm-w597824358","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/597824358","at":"2026-12-20"}
 {"cid":"osm-w618430553","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/618430553","at":"2026-12-20"}
-{"cid":"osm-w618430553","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/618430553","at":"2026-12-20"}
+{"cid":"osm-w618430553","attr":"FIREWOOD_ALLOWED","value":false,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/618430553","at":"2026-12-20"}
 {"cid":"osm-w645627494","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/645627494","at":"2026-12-20"}
 {"cid":"osm-w645627494","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/645627494","at":"2026-12-20"}
 {"cid":"osm-w649166345","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/649166345","at":"2026-12-20"}
@@ -13912,6 +13917,8 @@
 {"cid":"osm-w998679734","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/998679734","at":"2026-12-20"}
 {"cid":"osm-w1035367369","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1035367369","at":"2026-12-20"}
 {"cid":"osm-w1035367369","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1035367369","at":"2026-12-20"}
+{"cid":"osm-w1059323632","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1059323632","at":"2026-12-20"}
+{"cid":"osm-w1059323632","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1059323632","at":"2026-12-20"}
 {"cid":"osm-w1072583047","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1072583047","at":"2026-12-20"}
 {"cid":"osm-w1072583047","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1072583047","at":"2026-12-20"}
 {"cid":"osm-w1079369625","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1079369625","at":"2026-12-20"}
@@ -13922,6 +13929,8 @@
 {"cid":"osm-w1092669350","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1092669350","at":"2026-12-20"}
 {"cid":"osm-w1103368287","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1103368287","at":"2026-12-20"}
 {"cid":"osm-w1103368287","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1103368287","at":"2026-12-20"}
+{"cid":"osm-w1124907118","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1124907118","at":"2026-12-20"}
+{"cid":"osm-w1124907118","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1124907118","at":"2026-12-20"}
 {"cid":"osm-w1153659203","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1153659203","at":"2026-12-20"}
 {"cid":"osm-w1153659203","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1153659203","at":"2026-12-20"}
 {"cid":"osm-w1157648357","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1157648357","at":"2026-12-20"}
@@ -13942,6 +13951,8 @@
 {"cid":"osm-w1252530265","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1252530265","at":"2026-12-20"}
 {"cid":"osm-w1272221552","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1272221552","at":"2026-12-20"}
 {"cid":"osm-w1272221552","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1272221552","at":"2026-12-20"}
+{"cid":"osm-w1289814941","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1289814941","at":"2026-12-20"}
+{"cid":"osm-w1289814941","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1289814941","at":"2026-12-20"}
 {"cid":"osm-w1298761448","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1298761448","at":"2026-12-20"}
 {"cid":"osm-w1298761448","attr":"FIREWOOD_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1298761448","at":"2026-12-20"}
 {"cid":"osm-w1302418697","attr":"CHARCOAL_ALLOWED","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1302418697","at":"2026-12-20"}

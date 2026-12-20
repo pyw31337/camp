@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T21:16:12.046Z",
+ "generated_at": "2026-12-20T22:38:54.734Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 365,
+ "dropped": 368,
  "recoded": 235,
- "scoped": 994,
+ "scoped": 993,
  "items": [
   {
    "cid": "100582",
@@ -4514,6 +4514,16 @@
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
+   "cid": "park-41285-00036-11naf",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/eat_nabbang_official/224520569419",
+   "quote": "백운호수 산책 후 방문해도 좋겠더라구요 다만 15kg 초과 반려견과 맹견은 출입이 제한되며 매점 내부에는 반려동물 출입이 불가능해요 리드줄 착용은 필수이고 배변패드와 매너벨트도 지참해 주세요!",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "park-29200-00004-y6e3",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -4665,6 +4675,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "park-41285-00035-11naf",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/eat_nabbang_official/224520569419",
+   "quote": "백운호수 산책 후 방문해도 좋겠더라구요 다만 15kg 초과 반려견과 맹견은 출입이 제한되며 매점 내부에는 반려동물 출입이 불가능해요 리드줄 착용은 필수이고 배변패드와 매너벨트도 지참해 주세요!",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "park-41220-00067-101pu",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4784,6 +4804,16 @@
    "src": "review_search",
    "url": "https://blog.naver.com/hsansls/224038268196",
    "quote": "애견 동반으로 내부 이용 시에는 방바닥을 꼭 닦은 후 퇴실하기 털갈이 또는 털 빠짐 심한 반려견은 입실 불가 아침 일찍 오시는 분들 카운터...옆에는 아이스크림도 판매 중이고요~ 화장실은 건물의 층마다 있어요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "osm-w998679734",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ihhihh/224316810808",
+   "quote": "수영장, 트램폴린 레저 낚시, 하이킹, 계곡 매너타임 밤 10시 ~ 아침 8시 (전체 소등 포함) 반려동물 전 사이트 펫 불가 주변 관광지 합천영상테마파크, 합천대장경테마파크, 해인사 특히 데크존 사이트 규격은 6m×4m로, 사이트 내 주차가 가능하…",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
