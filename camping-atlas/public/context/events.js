@@ -77,7 +77,9 @@ const STYLE = `.ev-sec .ev-tabs{display:flex;align-items:center;gap:16px;margin:
 .ev-kindrow{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:0;line-height:1}
 .ev-map{position:relative;z-index:2;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:999px;background:var(--soft,#f2f2f2);color:var(--ink-2,#333);font-size:12px;text-decoration:none}
 .ev-map:hover{background:var(--ink,#111);color:var(--paper,#fff)}
-.ev-filters{display:inline-flex;gap:6px;align-items:center}
+.ev-filters{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:100%}
+.ev-filters .lds-pick{max-width:100%!important;min-width:0}
+.ev-filters .lds-pick__v{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ev-filters select{height:32px;padding:0 28px 0 12px;border:1px solid var(--line,#e5e5e5);border-radius:999px;background:var(--paper,#fff) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23666' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 11px center;appearance:none;color:var(--ink,#111);font:inherit;font-size:.8rem;font-weight:800;cursor:pointer}
 .ev-credit{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 78px);padding:3px 7px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:max(12px, .66rem);font-weight:700;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .ev-empty{margin:4px 0 0;padding:18px;border-radius:14px;background:var(--soft,#f2f2f2);color:var(--ink-3,#666);font-size:.84rem;text-align:center}

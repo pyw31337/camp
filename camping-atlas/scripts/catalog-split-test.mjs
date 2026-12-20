@@ -5,7 +5,12 @@ const { chromium } = await import(process.env.PW_MODULE || "playwright");
 const url = (process.argv[2] || "http://127.0.0.1:8765/").replace(/#.*$/, "");
 const PAGES = ["#/", "#/list", "#/list?kind=GLAMPING", "#/list?kind=HOUSE,RV", "#/list?win=1&pet=1", "#/list?fee=3to5&w=600", "#/list?q=가평", "#/list?q=숲속 전기", "#/list?sido=강원&fire=1&park=1", "#/theme/WINTER", "#/theme/FAMILY", "#/map"];
 const b = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-const clean = (h) => h.replace(/<section class="hero"[\s\S]*?<\/section>/g, '<section class="hero"></section>').replace(/ (data-(drag-?init|init|h)|style)="[^"]*"/g, "").replace(/<img[^>]*>/g, (m) => m.replace(/ (loading|fetchpriority)="[^"]*"/g, "").replace(/data-src=/g, "src="));
+const LDS_RUNTIME_CLASSES = /^(is-loaded|lds-roll|lds-flip-anim|lds-btn-loading|lds-btn-done|lds-shake)$/;
+const clean = (h) => h
+  .replace(/<section class="hero"[\s\S]*?<\/section>/g, '<section class="hero"></section>')
+  .replace(/ (data-(drag-?init|init|h)|style|data-lds-[a-z-]+)="[^"]*"/g, "")
+  .replace(/ class="([^"]*)"/g, (m, c) => { const t = c.split(/\s+/).filter((x) => x && !LDS_RUNTIME_CLASSES.test(x)).join(" "); return t ? ` class="${t}"` : ""; })
+  .replace(/<img[^>]*>/g, (m) => m.replace(/ (loading|fetchpriority)="[^"]*"/g, "").replace(/data-src=/g, "src="));
 async function run(useLite, ids) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } }); const p = await ctx.newPage(); p.setDefaultTimeout(30000);
   // 원본/가벼운 판 비교에서는 같은 품질 셔플 시드를 써서 데이터 판만 비교한다.
