@@ -22,42 +22,28 @@ function nav(h, { replace = false } = {}) {
 })();
 // index.html의 머리말·아래 탭 링크(./map 등)는 깊은 주소(/camp/place/1)에서도 맞도록 절대 경로로 바꾼다.
 for (const a of document.querySelectorAll('a[href^="./"]')) { const r = a.getAttribute("href").slice(2); if (!/\.(?:svg|png|webmanifest|json)$/.test(r)) a.setAttribute("href", APP_BASE + r); }
-/* LDS §32 (v5.9.0) — 공용 마이크로인터랙션 SDK(sdk/lds-motion.js) 로더 대기.
-   lets-auth.js 가 비동기로 싣기 때문에 첫 상호작용 시점에 아직 없을 수 있어 50ms 간격으로 재시도한다. */
-function whenMotion(fn, tries = 100) {
-  (function tick(left) {
-    if (window.LDSMotion) { try { fn(window.LDSMotion); } catch (e) { /* 화면을 막지 않는다 */ } return; }
-    if (left <= 0) return;
-    setTimeout(() => tick(left - 1), 50);
-  })(tries);
-}
-/* LDS §32-1·2 — 마지막으로 누른 버튼(시트 펼치기 출발점)과 카드 사각형(상세 펼치기 출발점)을 기억한다 */
+/* LDS §32 (v5.9.0) SD 로더 대기 */
+const whenMotion = (fn, tries = 100) => (function tick(left) { if (window.LDSMotion) { try { fn(window.LDSMotion); } catch (e) {} return; } if (left > 0) setTimeout(() => tick(left - 1), 50); })(tries);
 let _ldsClickSrc = null, _ldsCardRect = null;
 document.addEventListener("click", (e) => {
-  const t = e.target;
-  if (!t || !t.closest) return;
+  const t = e.target; if (!t || !t.closest) return;
   _ldsClickSrc = t.closest("button, a, .chip, [role='button']");
-  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
-    const a = t.closest('a.card-hit, a[href*="/place/"]');
-    if (a) {
-      const card = a.closest(".card, .mi, .tr-card, .lrow, .review-pick, .saved-memo-card") || a;
-      const r = card.getBoundingClientRect();
-      _ldsCardRect = (r && r.width > 0) ? { left: r.left, top: r.top, width: r.width, height: r.height, right: r.right, bottom: r.bottom, x: r.x, y: r.y } : null;
-    } else _ldsCardRect = null;
-  }
+  if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = t.closest('a.card-hit, a[href*="/place/"]');
+  const card = a && (a.closest(".card, .mi, .tr-card, .lrow") || a);
+  const r = card && card.getBoundingClientRect();
+  _ldsCardRect = r && r.width > 0 ? { left: r.left, top: r.top, width: r.width, height: r.height } : null;
 }, true);
-/* LDS §32-2 그 자리에서 펼치기 — 누른 버튼 자리에서 시트가 펼쳐진다 */
 function ldsShowSheet(dlg) {
   dlg.showModal();
   const src = _ldsClickSrc;
-  if (!src || !src.isConnected) return;
-  const panel = dlg.querySelector(".sheet-in") || dlg;
-  whenMotion(m => m.expandInPlace(src, () => {}, { target: panel }));
+  if (src && src.isConnected) { const panel = dlg.querySelector(".sheet-in") || dlg; whenMotion(m => m.expandInPlace(src, () => {}, { target: panel })); }
 }
-/* LDS §32-6 뼈대 먼저 보이기 — 데이터를 기다리는 화면 자리에 스켈레톤 */
+function skelCards(n) {
+  return `<div class="skel-card"><div class="lds-skeleton lds-skeleton--img"></div><span class="lds-skeleton lds-skeleton--title"></span><span class="lds-skeleton lds-skeleton--text"></span></div>`.repeat(n);
+}
 function viewSkeleton(label = "캠핑장 정보를 불러오는 중") {
-  const cards = Array.from({ length: 6 }).map(() => `<div class="skel-card" aria-hidden="true"><div class="lds-skeleton lds-skeleton--img"></div><span class="lds-skeleton lds-skeleton--title"></span><span class="lds-skeleton lds-skeleton--text"></span><span class="lds-skeleton lds-skeleton--text" style="width:58%"></span></div>`).join("");
-  return `<div class="lds-view-skel" role="status" aria-busy="true" aria-label="${label}"><div class="lds-skeleton lds-skeleton--block skel-hero" aria-hidden="true"></div><div class="skel-grid">${cards}</div></div>`;
+  return `<div class="lds-view-skel" role="status" aria-busy="true" aria-label="${label}"><div class="lds-skeleton lds-skeleton--block skel-hero"></div><div class="skel-grid">${skelCards(6)}</div></div>`;
 }
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -2086,7 +2072,7 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-save]");
   if (!b) return;
   e.preventDefault(); e.stopPropagation();
-  e.stopImmediatePropagation(); /* LDS 자동 훅과 중복되지 않게 여기서만 제어한다 */
+  e.stopImmediatePropagation();
   const id = String(b.dataset.save);
   const action = isSaved(id) ? "remove" : "add";
   if (action === "remove") {
@@ -2095,7 +2081,6 @@ document.addEventListener("click", (e) => {
     toastUndo(`찜에서 뺐어요 · 찜 ${S.saved.length}곳`, () => { S.saved = prevSaved; saveCommit(id); syncAccountLike(id); });
   } else {
     S.saved.unshift(id); toast(`찜 ${S.saved.length}곳`);
-    /* LDS §32-1 하트 터뜨리기 — 담을 때만 · SDK 자동 훅이 먼저 터뜨렸으면 겹치지 않는다 */
     if (!document.querySelector(".lds-heart-burst")) whenMotion(m => m.heartBurst(b, { size: 96 }));
   }
   saveCommit(id);
@@ -5829,15 +5814,12 @@ function themeCatalogSection() {
     <div class="rail theme-catalog-rail">${themeItems}</div>
   </section>` : "";
 }
-/* LDS §32-5 숫자 굴리기 — 결과 수는 요소를 유지한 채 숫자만 바꿔서 SDK 가 굴리게 한다 */
 function setResCount(n, tipHtml) {
-  const rc = $("[data-res-count]");
-  if (!rc) return;
+  const rc = $("[data-res-count]"); if (!rc) return;
   let nEl = $("[data-res-n]", rc);
   if (!nEl) { rc.innerHTML = `검색된 결과 <b data-lds-roll data-res-n></b>건 <span data-res-tip></span>`; nEl = $("[data-res-n]", rc); }
-  if (nEl) nEl.textContent = fmt(n);
-  const tEl = $("[data-res-tip]", rc);
-  if (tEl) tEl.innerHTML = tipHtml ? tip(tipHtml, "이 숫자의 기준") : "";
+  nEl.textContent = fmt(n);
+  const tEl = $("[data-res-tip]", rc); if (tEl) tEl.innerHTML = tipHtml ? tip(tipHtml, "이 숫자의 기준") : "";
 }
 function resultsSection() {
   return `<section class="results" id="results">
@@ -5874,11 +5856,10 @@ function homeView() {
 // 첫 화면 미리보기: 16MB 목록(campgrounds.lite.json)을 기다리지 않고 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다.
 // 아래 테마·조건·결과 줄은 목록이 도착하면 homeView()로 채운다.
 function homePreview() {
-  const cards = Array.from({ length: 4 }).map(() => `<div class="skel-card" aria-hidden="true"><div class="lds-skeleton lds-skeleton--img"></div><span class="lds-skeleton lds-skeleton--title"></span><span class="lds-skeleton lds-skeleton--text"></span></div>`).join("");
   return `${heroSection()}
   ${todaySection()}
   ${trendingShell()}
-  <section class="home-feed-wait" aria-live="polite" aria-busy="true" style="display:block;max-width:var(--content,1320px);margin:0 auto;padding:0 var(--gut,20px)"><div class="skel-grid" role="status" aria-label="캠핑장 목록을 불러오는 중">${cards}</div></section>`;
+  <section class="home-feed-wait" aria-live="polite" aria-busy="true" style="display:block;max-width:var(--content,1320px);margin:0 auto;padding:0 var(--gut,20px)"><div class="skel-grid" role="status" aria-label="캠핑장 목록을 불러오는 중">${skelCards(4)}</div></section>`;
 }
 // 사진이 없는 곳은 카드로 보이지 않는다(소유자: 사진 없는 썸네일 금지). 이름 검색일 때만 아래 글 목록으로 남긴다.
 const hasPhoto = (c) => photosOf(c).length > 0;
@@ -10793,10 +10774,9 @@ async function sharePlace(c, btn) {
   if (!c) return;
   const url = placeUrl(c.id);
   const title = `${nameOf(c).name} · 렛츠 캠핑`;
-  /* LDS §32-8 버튼 안 로딩 → §32-9 체크로 끝내기 */
   if (btn) whenMotion(m => m.setButtonLoading(btn, true));
-  const done = () => { if (btn) whenMotion(m => { m.setButtonLoading(btn, false); m.setButtonDone(btn, { resetAfter: 1600 }); }); };
-  const stop = () => { if (btn) whenMotion(m => m.setButtonLoading(btn, false)); };
+  const stop = () => btn && whenMotion(m => m.setButtonLoading(btn, false));
+  const done = () => btn && whenMotion(m => { m.setButtonLoading(btn, false); m.setButtonDone(btn, { resetAfter: 1600 }); });
   // 휴대폰(터치)에서는 시스템 공유 시트, 그 밖에서는 복사.
   if (navigator.share && matchMedia("(pointer: coarse)").matches) {
     try { await navigator.share({ title, url }); stop(); return; } catch (err) { if (err?.name === "AbortError") { stop(); return; } }
@@ -11120,7 +11100,6 @@ function drawMap() {
   const visible = visRows.map((x) => x.c);
   const headerCount = $("[data-map-header-count]");
   if (headerCount) {
-    /* LDS §32-5 숫자 굴리기 — 지도 안 곳 수는 요소를 유지한 채 숫자만 바꿔 굴린다 */
     if (!headerCount.querySelector("[data-mhc-n]")) headerCount.innerHTML = `<b data-lds-roll data-mhc-n>0</b><span>곳 지도 안 </span><span data-mhc-tip></span>`;
     const nEl = headerCount.querySelector("[data-mhc-n]"); if (nEl) nEl.textContent = fmt(visible.length);
     const tEl = headerCount.querySelector("[data-mhc-tip]"); if (tEl) tEl.innerHTML = tip(MAP_COUNT_INFO_HTML, "이 숫자의 기준");
@@ -11183,8 +11162,7 @@ function bindMap() {
   document.body.classList.add("map-mode");
   cleanup.push(() => { document.body.classList.remove("map-mode"); const headerCount = $("[data-map-header-count]"); if (headerCount) headerCount.hidden = true; MAP?.remove(); MAP = null; mapListKey = ""; });
   const el = $("#map"), opts = { center: [36.2, 127.9], zoom: innerWidth < 760 ? 6 : 7 };
-  /* LDS §32-7 당김 가드 — 지도 끌기는 당김 새로고침으로 새지 않는다 */
-  if (el) ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove", "pointerup"].forEach((evt) => el.addEventListener(evt, (ev) => ev.stopPropagation(), { passive: true }));
+  if (el) "touchstart touchmove touchend touchcancel pointerdown pointermove pointerup".split(" ").forEach((evt) => el.addEventListener(evt, (ev) => ev.stopPropagation(), { passive: true }));
   let alive = true;
   cleanup.push(() => { alive = false; });
   const start = (adapter) => {
@@ -11332,7 +11310,7 @@ async function render() {
     v.innerHTML = regionView(sd, sg); bindRegion(sd, sg);
   }
   else if (name === "theme") { const tk = decodeURIComponent(h.slice(8).split("?")[0]); v.innerHTML = themeView(tk); bindTheme(tk); }
-  else if (name === "detail") { v.innerHTML = viewSkeleton("캠핑장 상세를 불러오는 중"); v.innerHTML = await detailView(decodeURIComponent(h.slice(8).split("?")[0])); bindDetail(); }
+  else if (name === "detail") { v.innerHTML = viewSkeleton(); v.innerHTML = await detailView(decodeURIComponent(h.slice(8).split("?")[0])); bindDetail(); }
   else if (name === "saves-log") { v.innerHTML = viewSkeleton(); v.innerHTML = await savesLogView(); }
   else if (name === "alerts") { v.innerHTML = await alertsView(); bindAlerts(); }
   else if (name === "compare") { v.innerHTML = await compareView(); bindCompare(); }
@@ -11345,20 +11323,16 @@ async function render() {
 }
 async function route() {
   // 첫 화면 요약(home.json)만 받은 상태에서 다른 화면(상세·목록·지도)으로 가면 목록을 기다린다(빈 화면 방지).
-  if (S.partial) { $("#view").innerHTML = viewSkeleton("캠핑장 목록을 불러오는 중"); await CATALOG_READY; }
+  if (S.partial) { $("#view").innerHTML = viewSkeleton(); await CATALOG_READY; }
   syncCompareBadge();
   const prev = lastRoute;
   if (prev === "home") S.homeScroll = scrollY;
   const ldsCardRect = _ldsCardRect; _ldsCardRect = null;
   const name = await render();
   lastRoute = name;
-  /* LDS §32-2 그 자리에서 펼치기 — 누른 카드 자리에서 상세 화면이 펼쳐진다 */
-  if (name === "detail" && ldsCardRect && ldsCardRect.width > 0) {
+  if (name === "detail" && ldsCardRect && ldsCardRect.width) {
     const target = $("#view .detail");
-    if (target) {
-      const fakeSrc = { getBoundingClientRect: () => ldsCardRect };
-      whenMotion(m => m.expandInPlace(fakeSrc, () => {}, { target }));
-    }
+    if (target) whenMotion(m => m.expandInPlace({ getBoundingClientRect: () => ldsCardRect }, () => {}, { target }));
   }
   S.cameFromApp = Boolean(prev);
   if (name === "home" && (prev === "detail" || prev === "theme" || prev === "themes")) scrollTo(0, S.homeScroll);
@@ -11605,7 +11579,7 @@ function loadCatalog() {
   ]).then(([camps, photos, openings, cards, fcast, entityQuality]) => ({ camps, photos, openings, cards, fcast, entityQuality }));
 }
 (async function boot() {
-  $("#view").innerHTML = viewSkeleton("캠핑장 정보를 불러오는 중");
+  $("#view").innerHTML = viewSkeleton();
   const configReady = ensureSupabaseConfig();
   // 홈으로 들어왔으면 요약(home.json)으로 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다. 다른 화면은 목록을 받은 뒤 한 번에 그린다.
   let previewed = false;
@@ -11692,11 +11666,6 @@ function loadCatalog() {
   }).observe($("#view") || document.body, { childList: true, subtree: true });
   // 첫 화면을 그린 뒤 한가할 때(최대 2초 뒤) 보이는 카드 샤드 미리 받기를 켠다.
   onIdle(watchIdlePrefetch);
-  /* LDS §32-7 당기면 늘어나기 — 맨 위에서 당기면 새로고침 (html 자체를 움직여 고정 도크·탭바가 어긋나지 않는다) */
-  whenMotion(m => {
-    const de = document.documentElement;
-    if (de.__ldsPullBound) return;
-    de.setAttribute("data-lds-pull", "64");
-    m.bindPull(de, { content: de, threshold: 64, onRefresh: () => location.reload() });
-  });
+  /* §32-7 당기면 새로고침 (html 자체를 움직여 고정 도크·탭바가 어긋나지 않는다) */
+  whenMotion(m => { const de = document.documentElement; if (de.__ldsPullBound) return; de.setAttribute("data-lds-pull", "64"); m.bindPull(de, { content: de, threshold: 64, onRefresh: () => location.reload() }); });
 })();
