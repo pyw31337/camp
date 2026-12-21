@@ -1,3 +1,5 @@
+/* LDS §30 공통 컨트롤(시스템 select·alert/confirm/prompt 대체) 로드 */
+(function(){try{var b="https://pyw31337.github.io/lets/",v="?v=20261218c";if(!document.querySelector('link[href*="/lets/css/lds-controls.css"]')){var l=document.createElement("link");l.rel="stylesheet";l.href=b+"css/lds-controls.css"+v;document.head.appendChild(l);}if(!document.querySelector('script[src*="/lets/js/lds-controls.js"]')){var s=document.createElement("script");s.src=b+"js/lds-controls.js"+v;s.defer=true;document.head.appendChild(s);}}catch(e){}})();
 // 상세 화면 ‘운영자 정보 바로잡기’ — GitHub 계정 없이 Supabase(public.operator_submission)에 넣기만 한다.
 // 공개 키는 INSERT만 가능(db/015). 소유자가 검토·승인한 값만 사이트에 ‘운영자 직접 등록’으로 반영된다.
 import { FORM_FIELDS, normalizeFields } from "./rules.js";
