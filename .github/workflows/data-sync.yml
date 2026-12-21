@@ -436,7 +436,7 @@ jobs:
         run: npm run sync:localdata-campgrounds
         continue-on-error: true
       - name: Migrate PostgreSQL and import the full source snapshot
-        timeout-minutes: 30
+        timeout-minutes: 45
         # PR에서는 운영 DB에 절대 쓰지 않는다.
         # 전체 스냅샷 적재(캠핑장·주변·인허가 upsert)는 시설이 거의 안 바뀌므로
         # 일요일(KST) 또는 workflow_dispatch full_db_import=true 때만 한다.
@@ -453,9 +453,13 @@ jobs:
           dow="$(TZ=Asia/Seoul date +%u)"
           if [ "$force" = "true" ] || [ "$dow" = "7" ]; then
             echo "전체 스냅샷 적재 (일요일 또는 강제)"
-            npm run db:import-gocamping
+            # 공공데이터포털이 해외 IP를 끊은 날은 결과 파일이 없다. 그날은 그 원천만 건너뛰고
+            # 나머지는 적재한다(기존 DB 값은 그대로 남는다).
+            if [ -f out/campgrounds.json ]; then npm run db:import-gocamping
+            else echo "::warning title=고캠핑 DB 적재 건너뜀::out/campgrounds.json이 없습니다(공공데이터 수집 실패). 기존 DB 값을 유지합니다."; fi
             npm run db:import-context
-            npm run db:import-licences
+            if [ -f out/localdata-campgrounds.json ]; then npm run db:import-licences
+            else echo "::warning title=인허가 DB 적재 건너뜀::out/localdata-campgrounds.json이 없습니다. 기존 DB 값을 유지합니다."; fi
           else
             echo "::notice title=PostgreSQL full import skipped::시설·주변은 주 1회(일요일)만 전체 적재합니다. 오늘은 스키마만 확인했습니다."
           fi
