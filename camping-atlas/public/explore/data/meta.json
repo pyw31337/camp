@@ -714,9 +714,9 @@
     "with_no_tags": 2371,
     "with_notices": 224
   },
-  "updated_at": "2026-12-21T00:23:43.238Z",
+  "updated_at": "2026-12-21T06:11:42.871Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-21T00:23:44.153Z",
+    "generated_at": "2026-12-21T06:11:43.795Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 75,
@@ -729,7 +729,7 @@
     "sites_read": 1600
   },
   "spec_sheet": {
-    "generated_at": "2026-12-21T00:23:44.647Z",
+    "generated_at": "2026-12-21T06:11:44.298Z",
     "campgrounds_with_spec": 4723,
     "roundup_reviews_skipped": 17194,
     "fields": {
@@ -787,7 +787,7 @@
       },
       "SITE_SIZE": {
         "official": 289,
-        "mention": 663
+        "mention": 664
       },
       "REFUND_POLICY": {
         "official": 686,
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-21T00:24:22.451Z",
+    "generated_at": "2026-12-21T06:12:20.538Z",
     "campgrounds": 5735,
     "with_pros": 5129,
     "with_cons": 1728,
     "reviews": 128844,
-    "sanity_dropped": 1754
+    "sanity_dropped": 1751
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-21T00:24:29.011Z",
+    "generated_at": "2026-12-21T06:12:27.068Z",
     "campgrounds": 7827,
     "details": 7827
   },
   "profiles": {
-    "generated_at": "2026-12-21T00:24:38.113Z",
+    "generated_at": "2026-12-21T06:12:36.342Z",
     "total": 7831,
     "fields": {
       "TYPE": {
@@ -955,7 +955,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-21T00:26:41.101Z",
+    "measured_at": "2026-12-21T06:14:37.254Z",
     "total": 7831,
     "goal": 2500,
     "fields": {
