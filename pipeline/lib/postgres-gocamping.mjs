@@ -291,31 +291,53 @@ async function upsertOne(client, sourceId, record) {
   return { productCount, inventoryCount, reservationChannels };
 }
 
-export async function importGoCampingSnapshot(pool, campgrounds, { batchSize = 50 } = {}) {
+// 원격 운영 DB는 왕복 지연이 커서, 캠핑장 3천여 곳을 한 연결로 순서대로 쓰면
+// 30분을 넘긴다(2026-12-20 Data sync 시간 초과). 캠핑장마다 다른 행만 건드리므로
+// 배치를 여러 연결로 나눠 동시에 적재한다. 배치마다 트랜잭션은 그대로다.
+export async function importGoCampingSnapshot(pool, campgrounds, { batchSize = 50, concurrency = defaultConcurrency() } = {}) {
   if (!Array.isArray(campgrounds) || !campgrounds.length) throw new Error("적재할 고캠핑 레코드가 없습니다.");
   const source = await pool.query("SELECT id FROM data_source WHERE code = 'gocamping'");
   if (!source.rows[0]?.id) throw new Error("data_source.gocamping이 없습니다. db/003_seed_source_registry.sql까지 먼저 적용하세요.");
   const sourceId = source.rows[0].id;
   const counts = { campgrounds: 0, products: 0, inventory_units: 0, reservation_channels: 0 };
 
-  for (let index = 0; index < campgrounds.length; index += batchSize) {
-    const client = await pool.connect();
-    try {
-      await client.query("BEGIN");
-      for (const record of campgrounds.slice(index, index + batchSize)) {
-        const added = await upsertOne(client, sourceId, record);
-        counts.campgrounds += 1;
-        counts.products += added.productCount;
-        counts.inventory_units += added.inventoryCount;
-        counts.reservation_channels += added.reservationChannels;
+  const starts = [];
+  for (let index = 0; index < campgrounds.length; index += batchSize) starts.push(index);
+  let next = 0;
+  let failed = null;
+
+  async function worker() {
+    while (!failed && next < starts.length) {
+      const index = starts[next++];
+      const batch = { campgrounds: 0, products: 0, inventory_units: 0, reservation_channels: 0 };
+      const client = await pool.connect();
+      try {
+        await client.query("BEGIN");
+        for (const record of campgrounds.slice(index, index + batchSize)) {
+          const added = await upsertOne(client, sourceId, record);
+          batch.campgrounds += 1;
+          batch.products += added.productCount;
+          batch.inventory_units += added.inventoryCount;
+          batch.reservation_channels += added.reservationChannels;
+        }
+        await client.query("COMMIT");
+        for (const key of Object.keys(counts)) counts[key] += batch[key];
+      } catch (error) {
+        await client.query("ROLLBACK").catch(() => {});
+        failed ??= error;
+      } finally {
+        client.release();
       }
-      await client.query("COMMIT");
-    } catch (error) {
-      await client.query("ROLLBACK");
-      throw error;
-    } finally {
-      client.release();
     }
   }
+
+  const workers = Math.max(1, Math.min(concurrency, starts.length));
+  await Promise.all(Array.from({ length: workers }, worker));
+  if (failed) throw failed;
   return counts;
+}
+
+function defaultConcurrency() {
+  const value = Number(process.env.DB_IMPORT_CONCURRENCY);
+  return Number.isInteger(value) && value > 0 ? value : 6;
 }

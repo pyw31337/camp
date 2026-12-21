@@ -1,5 +1,11 @@
 # 인수인계
 
+## 📌 Data sync 일요일 DB 전체 적재 실패 수정 (2026-12-21, Claude)
+
+- 12-20 두 번 실패 원인: ① 공공데이터포털 접속 실패로 `out/campgrounds.json`이 없는데 `db:import-gocamping`이 파일을 읽다 종료(exit 1) ② 원격 운영 DB에 캠핑장 3천여 곳을 한 연결로 순서대로 쓰느라 30분 초과.
+- 수정: 결과 파일이 없으면 그 원천만 경고 후 건너뜀(기존 DB 값 유지). `importGoCampingSnapshot`은 50건 배치를 여러 연결(기본 6, `DB_IMPORT_CONCURRENCY`)로 동시에 적재. 단계 제한 45분.
+- 검증: 로컬 Postgres 1,200곳 직렬/병렬 결과 동일, 재실행 중복 없음. pipeline 테스트 662 통과.
+
 ## 📌 Data sync 연속 실패(12-13·15·16·17) 원인 수정: 전체 발행이 drive/ 등 남의 파일을 지움 · 착지 충돌·504 대비 (2026-12-17, Claude)
 
 - **원인**: `scripts/publish-explorer-pages.mjs` 전체 발행이 `camping-atlas/public/explore/`를 통째로 지우고 다시 만들면서, 다른 작업이 넣는 `data/drive/*.json`(내비 이동시간 44개)·`takedowns.json`·`operator-verified.json`·`vacancy.json`까지 삭제한 커밋을 만들었다. 같은 날 drive-times가 그 파일을 고치면 착지 rebase가 '삭제 vs 수정' 충돌로 멈췄다(12-16). 성공했다면 사이트의 이동시간이 통째로 사라졌을 것.
