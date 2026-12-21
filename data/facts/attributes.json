@@ -434,10 +434,10 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4306,
+    "campgrounds": 4308,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3285,
+     "MENTION": 3289,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4255,
     "by_grade": {
-     "MENTION": 23521
+     "MENTION": 23526
     }
    }
   },
@@ -573,7 +573,7 @@
    "coverage": {
     "campgrounds": 4147,
     "by_grade": {
-     "MENTION": 6039,
+     "MENTION": 6040,
      "OPERATOR": 926,
      "CONFIRMED": 6,
      "REFERENCE": 501
@@ -590,7 +590,7 @@
    "coverage": {
     "campgrounds": 4103,
     "by_grade": {
-     "MENTION": 6170,
+     "MENTION": 6172,
      "OPERATOR": 882,
      "CONFIRMED": 3,
      "REFERENCE": 495
@@ -635,7 +635,7 @@
    "coverage": {
     "campgrounds": 3132,
     "by_grade": {
-     "MENTION": 4395,
+     "MENTION": 4397,
      "CONFIRMED": 7,
      "OPERATOR": 170,
      "REFERENCE": 513
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1136,
+    "campgrounds": 1137,
     "by_grade": {
      "CONFIRMED": 1086,
      "OPERATOR": 195,
-     "MENTION": 272,
+     "MENTION": 274,
      "VERIFIED": 34
     }
    }
@@ -767,10 +767,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1737,
+    "campgrounds": 1738,
     "by_grade": {
      "CONFIRMED": 1991,
-     "MENTION": 892,
+     "MENTION": 894,
      "OPERATOR": 906,
      "VERIFIED": 45
     }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-21T06:58:23.548Z"
+ "generated_at": "2026-12-21T18:36:32.298Z"
 }
