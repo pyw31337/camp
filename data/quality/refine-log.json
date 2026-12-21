@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T00:26:42.083Z",
+ "generated_at": "2026-12-21T00:53:01.590Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 368,
- "recoded": 235,
+ "recoded": 236,
  "scoped": 993,
  "items": [
   {
@@ -4512,6 +4512,17 @@
    "quote": "반려동물 출입 가능",
    "action": "drop",
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "park-41135-00002-pzbxp",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=Jhur9y759Eo",
+   "quote": "토캠핑장’으로 새롭게 단장됐다. 두 가족용, 반려견 동반용, 텐트 전용 사이트 등 다양한 라이프 스타일을 반영한 세심한 설계로 조성된 96면 규모 캠핑장은 첫 예약에서 270대 1의 경쟁률을 기록하며 도심",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "park-41285-00036-11naf",
