@@ -1,5 +1,10 @@
 # 인수인계
 
+## 📌 아침 운영 브리핑 메일 발송 경로를 라임리로 (2026-12-21, Claude)
+
+- camp에는 메일 비밀값이 없어 브리핑이 로그에만 남았다. 라임리 아침 메일·렛츠 비밀번호 재설정 메일과 같은 방식으로, `pyw31337/limery`의 `camp-brief-mail` 워크플로(09:07 KST)가 이 저장소 Daily brief mail 아티팩트(brief.html·brief.json)를 받아 라임리 네이버 SMTP 시크릿으로 보낸다.
+- 이 저장소에 NAVER_SMTP_* 를 따로 넣으면 여기서도 보내므로 중복 발송된다. 넣지 않는다.
+
 ## 📌 Data sync 일요일 DB 전체 적재 실패 수정 (2026-12-21, Claude)
 
 - 12-20 두 번 실패 원인: ① 공공데이터포털 접속 실패로 `out/campgrounds.json`이 없는데 `db:import-gocamping`이 파일을 읽다 종료(exit 1) ② 원격 운영 DB에 캠핑장 3천여 곳을 한 연결로 순서대로 쓰느라 30분 초과.
