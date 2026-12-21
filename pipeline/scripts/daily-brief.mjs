@@ -5,7 +5,7 @@
 // - 오류: 지난 24시간 실패한 GitHub Actions 실행(GITHUB_TOKEN).
 // - 진단: 수집 현황판과 같은 규칙 일부(목표의 60% 미만·7일 감소).
 // 보내기: 네이버 SMTP(587, STARTTLS) — 렛츠캘린더 functions/index.js와 같은 방식. 앱 비밀번호가 없으면 본문만 출력하고 끝낸다.
-// 사용: node pipeline/scripts/daily-brief.mjs [--send] [--out file.html]
+// 사용: node pipeline/scripts/daily-brief.mjs [--send] [--out file.html] [--meta file.json]
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -16,6 +16,8 @@ const SITE = "https://pyw31337.github.io/camp/";
 const args = process.argv.slice(2);
 const SEND = args.includes("--send");
 const OUT = args.includes("--out") ? args[args.indexOf("--out") + 1] : null;
+// --meta: 제목·텍스트 본문을 JSON으로 남긴다. 라임리 저장소의 camp-brief-mail 워크플로가 이 파일과 --out HTML을 받아 네이버 SMTP로 보낸다.
+const META = args.includes("--meta") ? args[args.indexOf("--meta") + 1] : null;
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const fmt = (n, d = 0) => (Number.isFinite(+n) ? (+n).toLocaleString("ko-KR", { maximumFractionDigits: d }) : "-");
 const sgn = (n, d = 0) => (n > 0 ? `+${fmt(n, d)}` : n < 0 ? `−${fmt(-n, d)}` : "0");
@@ -123,6 +125,7 @@ ${diag.length ? `<ul style="font-size:13px;padding-left:18px">${diag.slice(0, 15
 const text = [subject, "", `새로 등록 ${added.length}곳: ${added.slice(0, 15).map((c) => c.name).join(", ")}`, "", ...metricRows.map((r) => `${r.label} ${fmt(r.now)} (${r.d1 == null ? "-" : sgn(r.d1)})`), "", `실패한 자동 작업 ${failed.length}건`, ...failed.map((f) => `- ${f.name} ${f.url}`), "", ...diag.map(([k, t]) => `[${k}] ${t}`)].join("\n");
 
 if (OUT) writeFileSync(OUT, html);
+if (META) writeFileSync(META, JSON.stringify({ date: today, subject, text }, null, 2));
 console.log(text);
 if (!SEND) process.exit(0);
 const user = process.env.NAVER_SMTP_ACCOUNT, pass = process.env.NAVER_SMTP_APP_PASSWORD, to = process.env.BRIEF_TO || user;

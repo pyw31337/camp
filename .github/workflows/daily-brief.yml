@@ -1,12 +1,13 @@
 name: Daily brief mail
 
 # 매일 아침 운영 브리핑 메일(소유자 2026-10-31): 새로 등록된 장소 · 수집량(어제 대비) · 실패한 자동 작업 · 진단.
-# 본문은 pipeline/scripts/daily-brief.mjs. 보내기는 네이버 SMTP(렛츠캘린더와 같은 방식).
-# 필요: Secrets NAVER_SMTP_APP_PASSWORD(네이버 메일 앱 비밀번호) · Variables NAVER_SMTP_ACCOUNT(보내는 네이버 주소), BRIEF_TO(받는 주소, 없으면 보내는 주소).
-# 설정이 없으면 본문만 실행 로그에 남기고 성공으로 끝난다.
+# 본문은 pipeline/scripts/daily-brief.mjs. 만든 본문은 아티팩트 daily-brief(brief.html·brief.json)로 남긴다.
+# 보내기(2026-12-21): 라임리 아침 메일과 같은 경로를 쓴다. pyw31337/limery의 camp-brief-mail 워크플로가
+#   오늘 아티팩트를 받아 라임리 저장소의 네이버 SMTP 시크릿으로 보낸다. 이 저장소에는 메일 비밀값이 필요 없다.
+#   (이 저장소에 NAVER_SMTP_ACCOUNT·NAVER_SMTP_APP_PASSWORD를 따로 넣으면 여기서도 바로 보낸다 — 중복 발송 주의.)
 on:
   schedule:
-    # 매일 07:23 KST
+    # 매일 08:40 KST(23:40 UTC). 라임리 camp-brief-mail이 09:07 KST에 받아 보낸다.
     - cron: "40 23 * * *"
   workflow_dispatch:
 
@@ -44,10 +45,12 @@ jobs:
           DATABASE_SSL: ${{ vars.DATABASE_SSL }}
         run: |
           ln -s /tmp/m/node_modules pipeline/scripts/node_modules 2>/dev/null || true
-          node pipeline/scripts/daily-brief.mjs --send --out "$RUNNER_TEMP/brief.html"
+          node pipeline/scripts/daily-brief.mjs --send --out "$RUNNER_TEMP/brief.html" --meta "$RUNNER_TEMP/brief.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: daily-brief
-          path: ${{ runner.temp }}/brief.html
+          path: |
+            ${{ runner.temp }}/brief.html
+            ${{ runner.temp }}/brief.json
           retention-days: 7
