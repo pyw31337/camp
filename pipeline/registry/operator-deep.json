@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:46:47.340Z",
+  "generated_at": "2026-12-21T05:34:19.162Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "10": {
@@ -645,7 +645,7 @@
       "status": "OK",
       "name": "글램비글램핑",
       "url": "http://www.glambcamp.com/",
-      "checked_at": "2026-12-20T23:47:46.052Z",
+      "checked_at": "2026-12-21T05:35:20.570Z",
       "pages": [
         "http://www.glambcamp.com/",
         "https://www.glambcamp.com/information",
@@ -1260,7 +1260,7 @@
       "status": "OK",
       "name": "느티나무 캠핑장",
       "url": "https://theneuti.imweb.me/",
-      "checked_at": "2026-12-20T23:47:11.255Z",
+      "checked_at": "2026-12-21T05:34:43.974Z",
       "pages": [
         "https://theneuti.imweb.me/",
         "https://theneuti.imweb.me/faq",
@@ -19518,7 +19518,7 @@
       "status": "OK",
       "name": "화성에코팜테마파크 오토캠핑장",
       "url": "https://hsecofarm.hscity.go.kr/",
-      "checked_at": "2026-12-20T23:47:19.341Z",
+      "checked_at": "2026-12-21T05:34:52.762Z",
       "pages": [
         "https://hsecofarm.hscity.go.kr/",
         "https://hsecofarm.hscity.go.kr/reservation/info/intro.do",
@@ -19834,6 +19834,12 @@
       ],
       "images": [
         {
+          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_41186599beee4ef",
+          "page": "https://hsecofarm.hscity.go.kr/reservation/",
+          "alt": "양도양수금지",
+          "layout": false
+        },
+        {
           "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_a9379257ca9747a",
           "page": "https://hsecofarm.hscity.go.kr/reservation/",
           "alt": "1월",
@@ -19843,24 +19849,6 @@
           "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_3e75e177d174406",
           "page": "https://hsecofarm.hscity.go.kr/reservation/",
           "alt": "캠핑카_카라반 구역 팝업",
-          "layout": false
-        },
-        {
-          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_8780b227347644c",
-          "page": "https://hsecofarm.hscity.go.kr/reservation/",
-          "alt": "영농한팜 크리스마스 무드등 만들기 체험",
-          "layout": false
-        },
-        {
-          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_ddce85c42ab8475",
-          "page": "https://hsecofarm.hscity.go.kr/reservation/",
-          "alt": "입점업체 공지",
-          "layout": false
-        },
-        {
-          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_41186599beee4ef",
-          "page": "https://hsecofarm.hscity.go.kr/reservation/",
-          "alt": "양도양수금지",
           "layout": false
         },
         {
@@ -20326,7 +20314,7 @@
       "status": "OK",
       "name": "범바위포레스트",
       "url": "https://link.inpock.co.kr/bumbawi",
-      "checked_at": "2026-12-20T23:47:47.692Z",
+      "checked_at": "2026-12-21T05:35:22.345Z",
       "pages": [
         "https://link.inpock.co.kr/bumbawi"
       ],
