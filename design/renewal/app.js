@@ -1,3 +1,5 @@
+/* LDS §30 공통 컨트롤(시스템 select·alert/confirm/prompt 대체) 로드 */
+(function(){try{var b="https://pyw31337.github.io/lets/",v="?v=20261218c";if(!document.querySelector('link[href*="/lets/css/lds-controls.css"]')){var l=document.createElement("link");l.rel="stylesheet";l.href=b+"css/lds-controls.css"+v;document.head.appendChild(l);}if(!document.querySelector('script[src*="/lets/js/lds-controls.js"]')){var s=document.createElement("script");s.src=b+"js/lds-controls.js"+v;s.defer=true;document.head.appendChild(s);}}catch(e){}})();
 // 렛츠 캠핑 리뉴얼
 const MOD_ROOT = /\/(explore|renewal)\/[^/]*$/.test(new URL(import.meta.url).pathname) ? "../" : "./";
 const APP_BASE = new URL(MOD_ROOT, import.meta.url).pathname;

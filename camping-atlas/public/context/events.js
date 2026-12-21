@@ -1,3 +1,5 @@
+/* LDS §30 공통 컨트롤(시스템 select·alert/confirm/prompt 대체) 로드 */
+(function(){try{var b="https://pyw31337.github.io/lets/",v="?v=20261218c";if(!document.querySelector('link[href*="/lets/css/lds-controls.css"]')){var l=document.createElement("link");l.rel="stylesheet";l.href=b+"css/lds-controls.css"+v;document.head.appendChild(l);}if(!document.querySelector('script[src*="/lets/js/lds-controls.js"]')){var s=document.createElement("script");s.src=b+"js/lds-controls.js"+v;s.defer=true;document.head.appendChild(s);}}catch(e){}})();
 // 상세 화면 ‘주변 축제·행사’ 포스터 카드 — ./events.json(파이프라인 sync-culture-events.mjs)을 읽어 그린다.
 // 원천: CultureFlow(공연·전시·축제 모음) + 한국관광공사 TourAPI 축제. 포스터는 원래 주소를 그대로 쓰고(저장하지 않음)
 // 카드마다 캠핑장에서의 거리를 붙이고 카드 전체가 원문 링크다. 자료가 없거나 실패하면 칸을 숨긴 채 둔다.
