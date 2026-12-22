@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:39:23.262Z",
+ "generated_at": "2026-12-22T22:35:21.306Z",
  "date": "2026-12-23",
  "totals": {
   "campgrounds": 7831,
@@ -1938,14 +1938,14 @@
    "confirmed_pct": 18.2,
    "corroborated": 854,
    "conflicts": 64,
-   "weak": 1852,
+   "weak": 1853,
    "status": {
     "VERIFIED": 328,
     "CORROBORATED": 256,
-    "WEAK": 1852,
+    "WEAK": 1853,
     "CONFIRMED": 394,
     "CONFLICT": 64,
-    "SINGLE": 1069
+    "SINGLE": 1068
    }
   },
   "CHECKOUT_TIME": {
