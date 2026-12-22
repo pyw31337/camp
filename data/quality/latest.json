@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T20:58:39.249Z",
+ "generated_at": "2026-12-22T00:08:38.946Z",
  "date": "2026-12-22",
  "totals": {
   "campgrounds": 7831,
-  "facts": 315319,
-  "pairs": 244754,
+  "facts": 315374,
+  "pairs": 244801,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.5,
-  "corroborated": 6414,
+  "corroborated": 6416,
   "conflicts": 441,
   "decisions": 69
  },
@@ -645,7 +645,7 @@
    }
   },
   "NEARBY_BUTCHER_M": {
-   "coverage": 7774,
+   "coverage": 7776,
    "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -653,10 +653,58 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7774
+    "CONFIRMED": 7776
    }
   },
   "NEARBY_CONVENIENCE_M": {
+   "coverage": 7777,
+   "coverage_pct": 99.3,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 0,
+   "status": {
+    "CONFIRMED": 7777
+   }
+  },
+  "NEARBY_FUEL_M": {
+   "coverage": 7775,
+   "coverage_pct": 99.3,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 0,
+   "status": {
+    "CONFIRMED": 7775
+   }
+  },
+  "NEARBY_MART_M": {
+   "coverage": 7779,
+   "coverage_pct": 99.3,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 0,
+   "status": {
+    "CONFIRMED": 7779
+   }
+  },
+  "NEARBY_OTC_MEDICINE_M": {
+   "coverage": 7776,
+   "coverage_pct": 99.3,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 0,
+   "status": {
+    "CONFIRMED": 7776
+   }
+  },
+  "NEARBY_PHARMACY_M": {
    "coverage": 7767,
    "coverage_pct": 99.2,
    "mean_confidence": 0.85,
@@ -668,56 +716,8 @@
     "CONFIRMED": 7767
    }
   },
-  "NEARBY_FUEL_M": {
-   "coverage": 7765,
-   "coverage_pct": 99.2,
-   "mean_confidence": 0.85,
-   "confirmed_pct": 100,
-   "corroborated": 0,
-   "conflicts": 0,
-   "weak": 0,
-   "status": {
-    "CONFIRMED": 7765
-   }
-  },
-  "NEARBY_MART_M": {
-   "coverage": 7769,
-   "coverage_pct": 99.2,
-   "mean_confidence": 0.85,
-   "confirmed_pct": 100,
-   "corroborated": 0,
-   "conflicts": 0,
-   "weak": 0,
-   "status": {
-    "CONFIRMED": 7769
-   }
-  },
-  "NEARBY_OTC_MEDICINE_M": {
-   "coverage": 7766,
-   "coverage_pct": 99.2,
-   "mean_confidence": 0.85,
-   "confirmed_pct": 100,
-   "corroborated": 0,
-   "conflicts": 0,
-   "weak": 0,
-   "status": {
-    "CONFIRMED": 7766
-   }
-  },
-  "NEARBY_PHARMACY_M": {
-   "coverage": 7765,
-   "coverage_pct": 99.2,
-   "mean_confidence": 0.85,
-   "confirmed_pct": 100,
-   "corroborated": 0,
-   "conflicts": 0,
-   "weak": 0,
-   "status": {
-    "CONFIRMED": 7765
-   }
-  },
   "NEARBY_VET_M": {
-   "coverage": 7628,
+   "coverage": 7630,
    "coverage_pct": 97.4,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -725,7 +725,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7628
+    "CONFIRMED": 7630
    }
   },
   "HOMEPAGE": {
@@ -1662,17 +1662,17 @@
    }
   },
   "SITE_SURFACE": {
-   "coverage": 1137,
+   "coverage": 1138,
    "coverage_pct": 14.5,
    "mean_confidence": 0.831,
-   "confirmed_pct": 93.5,
+   "confirmed_pct": 93.4,
    "corroborated": 89,
    "conflicts": 0,
-   "weak": 74,
+   "weak": 75,
    "status": {
     "CONFIRMED": 1015,
     "VERIFIED": 48,
-    "WEAK": 74
+    "WEAK": 75
    }
   },
   "SITE_GAP_M": {
@@ -1936,13 +1936,13 @@
    "coverage_pct": 50.6,
    "mean_confidence": 0.539,
    "confirmed_pct": 18.2,
-   "corroborated": 851,
+   "corroborated": 852,
    "conflicts": 64,
-   "weak": 1854,
+   "weak": 1853,
    "status": {
     "VERIFIED": 328,
-    "CORROBORATED": 254,
-    "WEAK": 1854,
+    "CORROBORATED": 255,
+    "WEAK": 1853,
     "CONFIRMED": 394,
     "CONFLICT": 64,
     "SINGLE": 1069
@@ -1953,13 +1953,13 @@
    "coverage_pct": 51.4,
    "mean_confidence": 0.537,
    "confirmed_pct": 18.5,
-   "corroborated": 995,
+   "corroborated": 996,
    "conflicts": 37,
-   "weak": 1891,
+   "weak": 1890,
    "status": {
     "VERIFIED": 348,
-    "CORROBORATED": 358,
-    "WEAK": 1891,
+    "CORROBORATED": 359,
+    "WEAK": 1890,
     "CONFIRMED": 397,
     "SINGLE": 996,
     "CONFLICT": 37
