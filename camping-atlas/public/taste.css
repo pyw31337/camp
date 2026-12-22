@@ -27,7 +27,7 @@
 .ct-empty h2 { font-size: clamp(20px, 2.8vw, 32px); font-weight: 800; letter-spacing: -.03em; }
 .ct-empty p { margin-top: var(--lds-sp-3, 12px); max-width: 66ch; color: var(--ink-2); font-size: var(--lds-fs-body, 15px); line-height: 1.75; }
 .ct-btns { display: flex; gap: var(--lds-sp-3, 12px); flex-wrap: wrap; margin-top: var(--lds-sp-5, 20px); }
-.ct-btn { display: inline-flex; align-items: center; height: 46px; padding: 0 var(--lds-sp-6, 24px); border-radius: var(--lds-r-full, 999px); background: var(--accent); color: #fff; font-size: var(--lds-fs-body, 15px); font-weight: 800; }
+.ct-btn { display: inline-flex; align-items: center; height: var(--lds-btn-h, 40px); padding: 0 var(--lds-sp-6, 24px); border-radius: var(--lds-r-full, 999px); background: var(--accent); color: #fff; font-size: var(--lds-fs-body, 15px); font-weight: 800; }
 .ct-btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
 
 .ct-sec { padding-top: var(--lds-sp-8, 32px); }

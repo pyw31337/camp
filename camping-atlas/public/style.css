@@ -191,7 +191,7 @@ body[data-view="theme"] .top .gear-chip { background: rgba(8,18,30,.42); color: 
 .top [data-lauth="panel"],
 .top .lauth-bell { display: none !important; }
 /* ── 버튼·칩 ──────────────────────────────────────── */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--lds-sp-2, 8px); height: 48px; padding: 0 var(--lds-sp-6, 24px); border-radius: var(--lds-r-full, 999px); font-weight: 800; white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--lds-sp-2, 8px); height: var(--lds-btn-h, 40px); padding: 0 var(--lds-sp-6, 24px); border-radius: var(--lds-r-full, 999px); font-weight: 800; white-space: nowrap; }
 .btn.primary { background: var(--accent); color: var(--on-accent); }
 .btn.ghost { background: var(--soft); color: var(--ink); }
 [data-v="c"] .btn.ghost { background: #fff; border: 1px solid var(--line); }
@@ -1416,18 +1416,18 @@ display: none;
 .dock-act-btn {
 padding: 0 var(--lds-sp-3, 12px);
 width: 44px;
-height: 44px;
+height: 40px;
 }
 .dock-reserve-group {
 height: 44px;
 }
 .dock-reserve-main {
-height: 44px;
+height: 40px;
 font-size: 0.94rem;
 padding: 0 var(--lds-sp-3, 12px);
 }
 .dock-reserve-toggle {
-height: 44px;
+height: 40px;
 width: 42px;
 flex: 0 0 42px;
 }
@@ -1516,7 +1516,7 @@ width: auto;
 .cmp-search-hit em { font-style: normal; font-size:var(--lds-fs-sm, 13px); font-weight: 700; color: var(--acc, #0f8a5f); white-space: nowrap;}
 .cmp-search-empty { margin: var(--lds-sp-2, 8px) 0 0; font-size:var(--lds-fs-body, 15px); opacity:.7;}
 @media (max-width: 559px) {.cmp-search-hit em { display: none;}}
-.cmp-tab { display: inline-flex; align-items: center; gap: var(--lds-sp-2, 8px); padding: var(--lds-sp-2, 8px) var(--lds-sp-4, 16px); border-radius: calc(var(--r-s, 10px) - 2px); border: 0; background: transparent; font-size: var(--lds-fs-body, 15px); font-weight: 700; color: var(--ink-3); cursor: pointer; transition: all .15s ease; white-space: nowrap; }
+.cmp-tab { display: inline-flex; align-items: center; gap: var(--lds-sp-2, 8px); height: 36px; padding: 0 var(--lds-sp-4, 16px); border-radius: calc(var(--r-s, 10px) - 2px); border: 0; background: transparent; font-size: var(--lds-fs-body, 15px); font-weight: 700; color: var(--ink-3); cursor: pointer; transition: all .15s ease; white-space: nowrap; }
 .cmp-tab.active { background: var(--paper); color: var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); }
 .cmp-scroll { display: none; }
 .cmp-scroll.is-active { display: block; }
@@ -1807,13 +1807,13 @@ scroll-padding: 0;
 .uses.info { grid-template-columns: 1fr; }
 .uses.info dd a { color: var(--accent); font-weight: 800; }
 .maplinks { display: flex; flex-wrap: wrap; gap: var(--lds-sp-2, 8px); margin-top: var(--lds-sp-3, 12px); }
-.maplinks .btn { height: 42px; padding: 0 var(--lds-sp-4, 16px); font-size: var(--lds-fs-body, 15px); }
+.maplinks .btn { height: var(--lds-btn-h, 40px); padding: 0 var(--lds-sp-4, 16px); font-size: var(--lds-fs-body, 15px); }
 .cmt-form { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: var(--lds-sp-2, 8px); align-items: start; }
 .cmt-form input { box-sizing: border-box; width: 100%; height: 44px; padding: 0 var(--lds-sp-4, 16px); border: 1px solid var(--line); border-radius: var(--lds-r-full, 999px); background: var(--paper); font: inherit; }
 .cmt-form .comment-editor { min-width: 0; }
 .cmt-form textarea { box-sizing: border-box; width: 100%; height: 44px; min-height: var(--lds-hit, 44px); padding: var(--lds-sp-3, 12px) var(--lds-sp-5, 20px); border: 1px solid var(--line); border-radius: var(--lds-r-full, 999px); background: var(--paper); font: inherit; line-height: 22px; resize: vertical; transition: border-radius .2s ease; }
 .cmt-form textarea.is-expanded { border-radius: var(--lds-r-lg, 16px); }
-.cmt-form .btn { box-sizing: border-box; height: 44px; border-radius: var(--lds-r-full, 999px); padding: 0 var(--lds-sp-5, 20px); }
+.cmt-form .btn { box-sizing: border-box; height: var(--lds-btn-h, 40px); border-radius: var(--lds-r-full, 999px); padding: 0 var(--lds-sp-5, 20px); }
 .cmt-form .comment-actions .btn { height: 34px; min-height: 34px; padding: 0 var(--lds-sp-4, 16px); font-size: var(--lds-fs-sm, 13px); }
 .cmts { list-style: none; margin: var(--lds-sp-3, 12px) 0 0; padding: 0; display: grid; }
 .cmts li { padding: var(--lds-sp-3, 12px) 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--lds-sp-1, 4px) var(--lds-sp-2, 8px); }
@@ -1940,7 +1940,7 @@ background:
 .finder-field { height: auto; min-height: 56px; padding: var(--lds-sp-2, 8px) var(--lds-sp-3, 12px); border-radius: var(--lds-r-lg, 16px); }
 .finder-field small { font-size: var(--fs-min); margin-bottom: 2px; }
 .finder-field b, .finder-field input { font-size: var(--lds-fs-sm, 13px); }
-.finder-go { min-width: 0; height: 50px; border-radius: var(--lds-r-lg, 16px); font-size: var(--lds-fs-body, 15px); grid-column: auto; }
+.finder-go { min-width: 0; height: 40px; border-radius: calc(var(--lds-r-lg, 16px) - var(--lds-sp-1, 4px)); font-size: var(--lds-fs-body, 15px); grid-column: auto; }
 .finder-field select { font-size: var(--fs-min); }
 .finder-regions { padding: 0 2px 2px; gap: var(--lds-sp-2, 8px); }
 .finder-regions .chip { height: 32px; padding: 0 var(--lds-sp-3, 12px); font-size: var(--lds-fs-sm, 13px); }
@@ -1948,7 +1948,7 @@ background:
 .mode { flex: 1; justify-content: center; padding: 0 var(--lds-sp-2, 8px); height: 48px; font-size: .98rem; }
 .search { height: 54px; padding-left: var(--lds-sp-12, 48px); }
 .search-ic { left: 16px; }
-.search .btn { height: 44px; padding: 0 var(--lds-sp-4, 16px); }
+.search .btn { height: 40px; padding: 0 var(--lds-sp-4, 16px); }
 .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--lds-sp-2, 8px); }
 .qk { padding: var(--lds-sp-3, 12px) 2px var(--lds-sp-1, 4px); column-gap: var(--lds-sp-3, 12px); }
 .qk-ic { width: 38px; height: 38px; }
@@ -3831,7 +3831,8 @@ html, body, #view { min-height: 100%; }
   .cand-src::after, .mh-link::after, .heart::after, .car-nav::after, .icon-btn.ch-x::after, .chip::after, button.bdg::after, .brand::after {
 content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, var(--tap)); height: max(100%, var(--tap)); transform: translate(-50%, -50%);
 }
-.sort select, select.sort-select, .d-sec select, .btn, .icon-btn, [id^="mh-t-"] { min-height: var(--tap); }
+.sort select, select.sort-select, .d-sec select, .icon-btn, [id^="mh-t-"] { min-height: var(--tap); }
+.btn { min-height: 36px; } /* 글자 버튼은 얇고 넓게 (LDS §33-3) */
 .icon-btn { min-width: var(--tap); }
 span.sec-note.tip-host { position: relative; }
 span.sec-note.tip-host::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; height: max(100%, var(--tap)); transform: translate(-50%, -50%); }
@@ -3946,9 +3947,9 @@ span.sec-note.tip-host::after { content: ""; position: absolute; left: 50%; top:
 .ic { width: round(1.15em, 1px); height: round(1.15em, 1px); shape-rendering: geometricPrecision; }
 .chip .ic { width: round(1em, 1px); height: round(1em, 1px); }
 /* 예약 버튼 공통(카드·예약 칸·비교 표): [예약하기][▾], 목록은 버튼 아래 화면 안쪽에 고정(카드·표에 잘리지 않게) — 영우 님 2026-10-21 */
-.dock-reserve-group.rsv-inline { flex: 1 1 auto; width: 100%; height: 44px; }
-.dock-reserve-group.rsv-inline > .dock-reserve-main { flex: 1 1 auto; height: 44px; padding: 0 var(--lds-sp-3, 12px); background: var(--accent); color: var(--on-accent); }
-.dock-reserve-group.rsv-inline > .dock-reserve-toggle { flex: 0 0 42px; width: 42px; min-width: 42px; height: 44px; padding: 0; background: var(--accent); color: var(--on-accent); border-left-color: rgba(255, 255, 255, 0.3); }
+.dock-reserve-group.rsv-inline { flex: 1 1 auto; width: 100%; height: 40px; }
+.dock-reserve-group.rsv-inline > .dock-reserve-main { flex: 1 1 auto; height: 40px; padding: 0 var(--lds-sp-3, 12px); background: var(--accent); color: var(--on-accent); }
+.dock-reserve-group.rsv-inline > .dock-reserve-toggle { flex: 0 0 42px; width: 42px; min-width: 42px; height: 40px; padding: 0; background: var(--accent); color: var(--on-accent); border-left-color: rgba(255, 255, 255, 0.3); }
 .rsv-inline .dock-toggle-arrow { transform: rotate(180deg); }
 .rsv-inline.is-open .dock-toggle-arrow { transform: rotate(0deg); }
 .rsv-inline .dock-reserve-menu, .dock-reserve-menu.rsv-float { position: fixed; bottom: auto; width: auto; z-index: 1200; }
