@@ -1,5 +1,10 @@
 # 인수인계
 
+## 📌 모바일 버튼 높이·모양 정리 — LDS §33 (2026-12-22, Claude)
+
+- 모바일 글자 버튼은 36~40px로 얇고 넓게 한다(예전 44~50px). 공용 `(pointer: coarse)` 규칙에서 `.btn`만 36px로 분리했고 아이콘 버튼은 44px 그대로다.
+- 원본 `design/renewal/{style,taste}.css`를 고치고 `publish-explorer-pages.mjs --shell-only`로 발행했다. 규칙 원문: lets `docs/DESIGN_SYSTEM.md` §33, 점검: lets `tools/lds-shape-audit.cjs`.
+
 ## 📌 아침 운영 브리핑 메일 발송 경로를 라임리로 (2026-12-21, Claude)
 
 - camp에는 메일 비밀값이 없어 브리핑이 로그에만 남았다. 라임리 아침 메일·렛츠 비밀번호 재설정 메일과 같은 방식으로, `pyw31337/limery`의 `camp-brief-mail` 워크플로(09:07 KST)가 이 저장소 Daily brief mail 아티팩트(brief.html·brief.json)를 받아 라임리 네이버 SMTP 시크릿으로 보낸다.
