@@ -181,7 +181,7 @@
     "campgrounds": 4994,
     "by_grade": {
      "CONFIRMED": 6312,
-     "MENTION": 8727,
+     "MENTION": 8728,
      "OPERATOR": 2554
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4308,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3289,
+     "MENTION": 3290,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4256,
+    "campgrounds": 4260,
     "by_grade": {
-     "MENTION": 23536
+     "MENTION": 23546
     }
    }
   },
@@ -590,7 +590,7 @@
    "coverage": {
     "campgrounds": 4103,
     "by_grade": {
-     "MENTION": 6180,
+     "MENTION": 6181,
      "OPERATOR": 882,
      "CONFIRMED": 3,
      "REFERENCE": 495
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-22T07:22:28.946Z"
+ "generated_at": "2026-12-22T16:37:08.668Z"
 }
