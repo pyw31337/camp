@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T01:51:53.211Z",
+ "generated_at": "2026-12-22T03:07:53.940Z",
  "date": "2026-12-22",
  "totals": {
   "campgrounds": 7831,
-  "facts": 315398,
-  "pairs": 244822,
+  "facts": 315408,
+  "pairs": 244819,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.5,
-  "corroborated": 6416,
+  "corroborated": 6418,
   "conflicts": 441,
   "decisions": 69
  },
@@ -843,18 +843,18 @@
    }
   },
   "PET_POLICY": {
-   "coverage": 4309,
+   "coverage": 4308,
    "coverage_pct": 55,
    "mean_confidence": 0.851,
    "confirmed_pct": 85,
    "corroborated": 1526,
    "conflicts": 334,
-   "weak": 258,
+   "weak": 257,
    "status": {
     "CONFLICT": 334,
     "CONFIRMED": 3170,
     "VERIFIED": 492,
-    "WEAK": 258,
+    "WEAK": 257,
     "CORROBORATED": 29,
     "SINGLE": 26
    }
@@ -1646,33 +1646,33 @@
    }
   },
   "SITE_SIZE": {
-   "coverage": 1738,
+   "coverage": 1739,
    "coverage_pct": 22.2,
    "mean_confidence": 0.802,
-   "confirmed_pct": 83,
-   "corroborated": 481,
+   "confirmed_pct": 82.9,
+   "corroborated": 482,
    "conflicts": 0,
    "weak": 232,
    "status": {
     "CONFIRMED": 1237,
     "VERIFIED": 205,
     "WEAK": 232,
-    "CORROBORATED": 36,
+    "CORROBORATED": 37,
     "SINGLE": 28
    }
   },
   "SITE_SURFACE": {
-   "coverage": 1138,
-   "coverage_pct": 14.5,
-   "mean_confidence": 0.831,
-   "confirmed_pct": 93.4,
+   "coverage": 1141,
+   "coverage_pct": 14.6,
+   "mean_confidence": 0.829,
+   "confirmed_pct": 93.2,
    "corroborated": 89,
    "conflicts": 0,
-   "weak": 75,
+   "weak": 78,
    "status": {
     "CONFIRMED": 1015,
     "VERIFIED": 48,
-    "WEAK": 75
+    "WEAK": 78
    }
   },
   "SITE_GAP_M": {
@@ -1932,36 +1932,36 @@
    }
   },
   "CHECKIN_TIME": {
-   "coverage": 3966,
+   "coverage": 3963,
    "coverage_pct": 50.6,
    "mean_confidence": 0.539,
    "confirmed_pct": 18.2,
-   "corroborated": 852,
+   "corroborated": 853,
    "conflicts": 64,
-   "weak": 1856,
+   "weak": 1852,
    "status": {
     "VERIFIED": 328,
-    "CORROBORATED": 255,
-    "WEAK": 1856,
+    "CORROBORATED": 256,
+    "WEAK": 1852,
     "CONFIRMED": 394,
     "CONFLICT": 64,
     "SINGLE": 1069
    }
   },
   "CHECKOUT_TIME": {
-   "coverage": 4030,
-   "coverage_pct": 51.5,
+   "coverage": 4027,
+   "coverage_pct": 51.4,
    "mean_confidence": 0.537,
    "confirmed_pct": 18.5,
    "corroborated": 996,
    "conflicts": 37,
-   "weak": 1893,
+   "weak": 1891,
    "status": {
     "VERIFIED": 348,
     "CORROBORATED": 359,
-    "WEAK": 1893,
+    "WEAK": 1891,
     "CONFIRMED": 397,
-    "SINGLE": 996,
+    "SINGLE": 995,
     "CONFLICT": 37
    }
   },
