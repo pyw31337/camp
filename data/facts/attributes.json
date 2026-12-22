@@ -434,10 +434,10 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4308,
+    "campgrounds": 4309,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3289,
+     "MENTION": 3290,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -571,9 +571,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4147,
+    "campgrounds": 4150,
     "by_grade": {
-     "MENTION": 6042,
+     "MENTION": 6047,
      "OPERATOR": 926,
      "CONFIRMED": 6,
      "REFERENCE": 501
@@ -588,9 +588,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4103,
+    "campgrounds": 4106,
     "by_grade": {
-     "MENTION": 6176,
+     "MENTION": 6179,
      "OPERATOR": 882,
      "CONFIRMED": 3,
      "REFERENCE": 495
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-22T01:17:29.082Z"
+ "generated_at": "2026-12-22T01:51:37.091Z"
 }
