@@ -4871,3 +4871,41 @@ height: 14px;
 .lds-view-skel .skel-grid, .home-feed-wait .skel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--lds-sp-4, 16px); }
 .skel-card { display: grid; gap: var(--lds-sp-2, 8px); padding: var(--lds-sp-3, 12px); border: 1px solid var(--line, #e2e7dd); border-radius: var(--lds-r-lg, 16px); background: #fff; }
 .skel-card .lds-skeleton--img { width: 100%; height: 150px; }
+
+/* 비교표 칸(td.tip-host)은 출처 보기용 role=button이 붙어 공용 규칙 :where([role=button]){display:inline-flex}에 걸려
+   표 칸이 아니라 인라인 상자가 되고, 같은 행의 값들이 세로로 쌓였다. 표 칸 표시를 되돌린다(모든 화면 폭). */
+.cmp-table td[role="button"], .cmp-table th[role="button"] { display: table-cell; }
+
+/* ── 모바일 퍼스트: 비교 화면 축약 + 비교표 320px 맞춤 (2026-12-23) ── */
+@media (max-width: 767px) {
+  .cmp-page { padding-top: var(--lds-sp-4, 16px); }
+  .cmp-page .sec-head.big .sec-sub { display: none; }
+  .cmp-page .sec-head.big h1 { font-size: var(--lds-fs-h2, 24px); }
+  .cmp-page .cmp-count { margin: var(--lds-sp-1, 4px) 0 var(--lds-sp-2, 8px); }
+  .cmp-demo-note { display: flex; align-items: center; justify-content: space-between; gap: var(--lds-sp-2, 8px); padding: var(--lds-sp-2, 8px) var(--lds-sp-3, 12px); margin: var(--lds-sp-2, 8px) 0 var(--lds-sp-3, 12px); font-size: var(--lds-fs-min, 12px); }
+  .cmp-demo-note .cmp-demo-txt { display: none; }
+  .cmp-demo-note { justify-content: flex-start; background: none; border: 0; padding: 0; }
+  .cmp-demo-note .btn { flex: none; white-space: nowrap; }
+  .cmp-view-switcher { margin: var(--lds-sp-2, 8px) 0 var(--lds-sp-3, 12px); }
+  .cmp-scroll { overflow-x: auto; margin: 0; padding-left: 0; padding-right: 0; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding-bottom: 2px; }
+  .cmp-scroll::-webkit-scrollbar { display: block; height: 4px; }
+  .cmp-scroll::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+  /* 2곳까지는 화면 폭 안에 모든 열을 담는다 */
+  .cmp-scroll[data-cmp-cols="1"] .cmp-table, .cmp-scroll[data-cmp-cols="2"] .cmp-table,
+  .cmp-scroll:not([data-cmp-cols]) .cmp-table[data-cols="1"], .cmp-scroll:not([data-cmp-cols]) .cmp-table[data-cols="2"] { width: 100%; min-width: 0; }
+  .cmp-table tbody th, .cmp-table tbody th[scope="row"], .cmp-table .corner { width: 46px; min-width: 46px; max-width: 46px; padding-left: 6px; padding-right: 2px; font-size: var(--lds-fs-min, 12px); white-space: normal; word-break: keep-all; }
+  .cmp-table tbody th[scope="row"] .ic { display: none; }
+  .cmp-scroll[data-cmp-cols="1"] .cmp-table thead th:not(.corner), .cmp-scroll[data-cmp-cols="2"] .cmp-table thead th:not(.corner),
+  .cmp-scroll[data-cmp-cols="1"] .cmp-table td, .cmp-scroll[data-cmp-cols="2"] .cmp-table td { width: auto; min-width: 0; }
+  .cmp-scroll:not([data-cmp-cols="1"]):not([data-cmp-cols="2"]) .cmp-table thead th:not(.corner),
+  .cmp-scroll:not([data-cmp-cols="1"]):not([data-cmp-cols="2"]) .cmp-table td { width: 124px; min-width: 124px; }
+  .cmp-table thead th:not(.corner), .cmp-table td { padding: var(--lds-sp-2, 8px); font-size: var(--lds-fs-sm, 13px); }
+  .cmp-table thead th:not(.corner) .ch { padding-right: 26px; }
+  .cmp-table .ch img, .cmp-table .ch .photo-empty { width: 48px; height: 48px; }
+  .cmp-table .ch b { font-size: var(--lds-fs-sm, 13px); word-break: keep-all; }
+  .cmp-table .cmp-val { word-break: keep-all; overflow-wrap: anywhere; }
+  .cmp-table .cmp-cell-inner { gap: 2px; }
+  .cmp-table .cmp-cell-inner .ib { transform: scale(.68); margin-right: -4px; }
+  /* 3곳 이상: 표 안에서만 가로 스크롤(소유자 2026-10-22 #32: 항목 열은 고정하지 않고 함께 스크롤) + 얇은 스크롤바로 더 있다는 표시 */
+  .cmp-jump-rail { margin-bottom: var(--lds-sp-2, 8px); }
+}
