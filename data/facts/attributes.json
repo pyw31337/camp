@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 84,
+    "campgrounds": 85,
     "by_grade": {
      "OPERATOR": 51,
-     "MENTION": 9,
+     "MENTION": 10,
      "VERIFIED": 24
     }
    }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4265,
     "by_grade": {
-     "MENTION": 23561
+     "MENTION": 23565
     }
    }
   },
@@ -751,11 +751,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1143,
+    "campgrounds": 1146,
     "by_grade": {
      "CONFIRMED": 1086,
      "OPERATOR": 195,
-     "MENTION": 280,
+     "MENTION": 285,
      "VERIFIED": 34
     }
    }
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-23T06:37:52.214Z"
+ "generated_at": "2026-12-23T16:33:41.035Z"
 }
