@@ -178,10 +178,10 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 4994,
+    "campgrounds": 4995,
     "by_grade": {
      "CONFIRMED": 6312,
-     "MENTION": 8728,
+     "MENTION": 8730,
      "OPERATOR": 2554
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4308,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3290,
+     "MENTION": 3292,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4260,
+    "campgrounds": 4262,
     "by_grade": {
-     "MENTION": 23546
+     "MENTION": 23553
     }
    }
   },
@@ -767,10 +767,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1739,
+    "campgrounds": 1741,
     "by_grade": {
      "CONFIRMED": 1991,
-     "MENTION": 896,
+     "MENTION": 898,
      "OPERATOR": 907,
      "VERIFIED": 45
     }
@@ -834,9 +834,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2345,
+    "campgrounds": 2346,
     "by_grade": {
-     "CONFIRMED": 3547,
+     "CONFIRMED": 3548,
      "OPERATOR": 102,
      "VERIFIED": 7
     }
@@ -883,9 +883,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2084,
+    "campgrounds": 2086,
     "by_grade": {
-     "CONFIRMED": 2871,
+     "CONFIRMED": 2873,
      "VERIFIED": 19
     }
    }
@@ -1827,9 +1827,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2726,
+    "campgrounds": 2727,
     "by_grade": {
-     "MENTION": 2726
+     "MENTION": 2727
     }
    }
   },
@@ -2257,9 +2257,9 @@
    "unit": "건",
    "filter": "min",
    "coverage": {
-    "campgrounds": 5323,
+    "campgrounds": 5326,
     "by_grade": {
-     "MENTION": 5323
+     "MENTION": 5326
     }
    }
   },
@@ -2659,5 +2659,5 @@
    }
   }
  ],
- "generated_at": "2026-12-22T23:07:20.725Z"
+ "generated_at": "2026-12-23T00:01:25.510Z"
 }
