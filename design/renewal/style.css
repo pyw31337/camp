@@ -4941,3 +4941,11 @@ height: 14px;
 @media (max-width: 767px) {
   .cmp-page:has(> .cmp-search) > .rail.picks:empty { display: none; }
 }
+
+/* ── 모바일: 비교표·스펙 비교 카드를 화면 좌우 끝까지 꽉 채움 (2026-12-23 소유자 요청) ── */
+@media (max-width: 767px) {
+  .cmp-page > .cmp-scroll, .cmp-page > .cmp-cards-view { margin-left: calc(var(--gut) * -1); margin-right: calc(var(--gut) * -1); }
+  .cmp-page > .cmp-cards-view { max-width: none; } /* 공용 [class*="card"] max-width:100% 해제 */
+  .cmp-page .cmp-table { border-radius: 0; }
+  .cmp-page .cmp-spec-card { border-radius: 0; border-left: 0; border-right: 0; }
+}
