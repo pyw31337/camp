@@ -10841,7 +10841,7 @@ function cmpSearchHtml() {
   const q = cmpQuery;
   const hits = q.trim() ? cmpSearchResults(q) : [];
   const list = q.trim() ? (hits.length ? `<ul class="cmp-search-list">${hits.map((c) => `<li><button type="button" class="cmp-search-hit" data-pick="${esc(c.id)}">${campThumb(c, { sizes: "36px" })}<span><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></span>${ic("plus")}<em>비교에 넣기</em></button></li>`).join("")}</ul>` : `<p class="cmp-search-empty">“${esc(q.trim())}”에 맞는 캠핑장이 없어요. 이름·지역을 다르게 입력해 보세요.</p>`) : "";
-  return `<div class="cmp-search"><label class="cmp-search-box">${ic("search")}<input type="search" data-cmp-search value="${esc(q)}" placeholder="캠핑장 이름·지역으로 검색" aria-label="비교할 캠핑장 검색" autocomplete="off">${q ? `<button type="button" class="cmp-search-clear" data-cmp-search-clear aria-label="검색어 지우기">${ic("close")}</button>` : ""}</label>${list}</div>`;
+  return `<div class="cmp-search"><label class="cmp-search-box">${ic("search")}<input type="search" data-cmp-search value="${esc(q)}" placeholder="캠핑장 이름·지역으로 검색" aria-label="비교할 캠핑장 검색" autocomplete="off">${q ? `<button type="button" class="cmp-search-clear" data-cmp-search-clear aria-label="검색어 지우기">${ic("close")}</button>` : ""}</label><button type="button" class="cmp-search-go" data-cmp-search-go aria-label="검색" title="검색">${ic("search")}</button>${list}</div>`;
 }
 // 다시 그린 뒤 검색 입력값·결과·포커스를 되돌린다(route()가 화면 전체를 다시 그리기 때문이다).
 function restoreCmpSearch(focusBack) {
@@ -10950,6 +10950,15 @@ function bindCompare() {
     route().then(() => restoreCmpSearch(true));
   });
   $("[data-cmp-search-clear]")?.addEventListener("click", () => { cmpQuery = ""; route().then(() => restoreCmpSearch(true)); });
+  // 검색 버튼(2026-12-23): 검색어가 있으면 결과를 다시 그리고, 없으면 검색창에 포커스한다.
+  $("[data-cmp-search-go]")?.addEventListener("click", () => {
+    const inp = $("[data-cmp-search]");
+    if (!inp) return;
+    cmpQuery = inp.value;
+    if (!cmpQuery.trim()) { inp.focus(); return; }
+    clearTimeout(cmpSearchTimer);
+    route().then(() => restoreCmpSearch(true));
+  });
 }
 
 // ── 화면: 찜한 캠핑장 목록 (갯수 제한 없음) ────
