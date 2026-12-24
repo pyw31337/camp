@@ -182,7 +182,7 @@
     "by_grade": {
      "CONFIRMED": 6311,
      "OPERATOR": 2554,
-     "MENTION": 8739
+     "MENTION": 8741
     }
    }
   },
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4265,
+    "campgrounds": 4266,
     "by_grade": {
-     "MENTION": 23568
+     "MENTION": 23574
     }
    }
   },
@@ -556,9 +556,8 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 5,
+    "campgrounds": 4,
     "by_grade": {
-     "OPERATOR": 1,
      "MENTION": 4
     }
    }
@@ -588,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4104,
+    "campgrounds": 4105,
     "by_grade": {
-     "MENTION": 6183,
+     "MENTION": 6184,
      "CONFIRMED": 3,
      "OPERATOR": 882,
      "REFERENCE": 494
@@ -2659,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-23T23:47:15.463Z"
+ "generated_at": "2026-12-24T01:12:47.299Z"
 }
