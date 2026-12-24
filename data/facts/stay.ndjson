@@ -121,7 +121,7 @@
 {"cid":"42","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","quote":"트레일러 입장 가능"}
 {"cid":"42","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/kyoung0522_/223531167091","at":"2024-07-31","quote":"12:00 매너 타임 시간 23:00 오토캠핑 차박 가능 금토일만 운영, 오후 6시 이후 상주직원 없어요 영암 f1 오토캠핑장"}
 {"cid":"42","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://rainbo.tistory.com/15883718","at":"2024-06-04","quote":"일반야영장,글램핑. 전기,장작판매,온수,트렘폴린,물놀이장,운동장,운동시설. 고산 무궁화"}
-{"cid":"42","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://topsell.tistory.com/229","at":"2024-05-13","text":"캠핑하우스","quote":"편의점 대형 수영장 F1 오토캠핑장 일반야영장 전라남도 영암군 삼호읍 삼포리 0 40 0 6 5 2 4 온수,운동장 JB 캠핑하우스.... 전국 야영장, 캠핑장, 오토캠핑장, 글램핑장 총정리. 전국의 야"}
+{"cid":"42","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://topsell.tistory.com/229","at":"2024-05-13","text":"캠핑하우스","quote":"편의점 대형 수영장 F1 오토캠핑장 일반야영장 전라남도 영암군 삼호읍 삼포리 0 40 0 6 5 2 4 온수,운동장 JB 캠핑하우스 자동차야영장 경기도 파주시 적성면 감악산로 1270-54 0 0 0 0"}
 {"cid":"42","attr":"STAY_AUTO_SITES","value":40,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"42","attr":"STAY_CARAVAN_SITES","value":6,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"51","attr":"SITE_TOTAL","value":18,"grade":"CONFIRMED","src":"gocamping"}
@@ -372,6 +372,7 @@
 {"cid":"160","attr":"INNER_AMENITY","value":"TV","grade":"CONFIRMED","src":"gocamping","label":"GLAMPING","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실"}
 {"cid":"160","attr":"SITE_TOTAL","value":15,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"160","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":15}
+{"cid":"160","attr":"SITE_TYPE","value":"PET_SITE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/xhsl1998/224449634207","at":"2026-10-22","quote":"2026 광주 전남 반려견 동반 캠핑장 BEST 5｜애견캠핑장·강아지 글램..... 강진 큐브빌리지 글램핑｜바다 전망과 반려견 여행을"}
 {"cid":"160","attr":"STAY_GLAMPING_SITES","value":15,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"163","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"GLAMPING","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구"}
 {"cid":"163","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실,내부샤워실"}
@@ -417,7 +418,7 @@
 {"cid":"190","attr":"SITE_TYPE","value":"DECK","grade":"CONFIRMED","src":"gocamping","count":6}
 {"cid":"190","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":18}
 {"cid":"190","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://poortour.tistory.com/155","at":"2026-08-10","quote":"야영데크 30,000원 , 오토캠핑장 50,000원 이에요.. 올해 야영데크 운영은 10월 31일까지 예요."}
-{"cid":"190","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/entpicknews/224399606198","at":"2026-09-03","quote":"깎이는 폭 야영데크 오토·카라반 50% 15,000원 25,000원..."}
+{"cid":"190","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://niceturtle1.tistory.com/1083","at":"2024-05-24","quote":"글램핑앤카라반 경기 양평군 단월면 단월로 600. 글램핑코리아(주) 경기 양평군 양평"}
 {"cid":"190","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://brunch.co.kr/@ddanabojago/1249","at":"2026-11-26","quote":"한편 데크 6동과 글램핑 3동을 갖춘 화암약수 힐링캠핑장은 2026년 10월 1일 운영을 시작하"}
 {"cid":"190","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/soultaro/224420581693","at":"2026-09-25","text":"독채","quote":"🎯 추석 체크 포인트 ✔ 독채 ✔ 가족 단위 ✔ 여러 명 여행 ✔ 조용한 자연환경 7위. 양평 솔부르"}
 {"cid":"190","attr":"STAY_GENERAL_SITES","value":18,"grade":"CONFIRMED","src":"gocamping"}
@@ -1801,6 +1802,7 @@
 {"cid":"929","attr":"STAY_GENERAL_SITES","value":29,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"930","attr":"SITE_TOTAL","value":36,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"930","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":36}
+{"cid":"930","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ydlpsy/224490114710","at":"2026-11-25","text":"펜션","quote":"전남 키즈글램핑 가족펜션 아이랑 갈만한곳 실내 체험 캠핑 여행 \" ..... 또 가자고 난리네요"}
 {"cid":"930","attr":"STAY_GLAMPING_SITES","value":36,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"931","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실"}
 {"cid":"931","attr":"INNER_AMENITY","value":"BED","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실"}
@@ -1826,6 +1828,7 @@
 {"cid":"936","attr":"SITE_TYPE","value":"CARAVAN","grade":"CONFIRMED","src":"gocamping","count":16}
 {"cid":"936","attr":"SITE_TYPE","value":"DECK","grade":"CONFIRMED","src":"gocamping","count":21}
 {"cid":"936","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","count":4}
+{"cid":"936","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://james-money.tistory.com/378","at":"2026-10-21","text":"독채","quote":"숙소를 따로 구하려는 경우 땅끝마을 인근 독채 한옥은 1박 67,300원부터 단기임대로 구할 수 있습니다.. 캠핑을"}
 {"cid":"936","attr":"STAY_AUTO_SITES","value":46,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"936","attr":"STAY_CARAVAN_SITES","value":16,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"936","attr":"STAY_RV_SITES","value":4,"grade":"CONFIRMED","src":"gocamping"}
@@ -2367,6 +2370,7 @@
 {"cid":"1287","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/dream_yooon/224419222597","at":"2026-09-22","quote":"​ 춘장대 백일 오토 캠핑장은 아직은 많이 알려진 곳은 아니라 조용하게 캠핑을 즐기고 싶은 분들에게"}
 {"cid":"1287","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/information-store/224312707816","at":"2026-06-11","quote":"글램핑이나 카라반은 텐트 없이도 캠핑 분위기를 즐길 수 있어 입문자에게 추천드립니다. 4"}
 {"cid":"1287","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/information-store/224312707816","at":"2026-06-11","quote":"캠핑장, 춘장대 오토캠핑장, 중앙 솔밭 캠핑장(백일캠핑장), 해가빛 캠핑장, 해양 글램핑, 파인트리 글램핑 등 도보·차량 이동 거리 안에 다양한 선택지가 있습니"}
+{"cid":"1287","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://dogagit.tistory.com/1559","at":"2026-12-23","text":"펜션","quote":"서천 애견동반 숙소 10곳, 춘장대 펜션부터 오션뷰 캠핑장까지. 가능 서천해양글램핑 5kg 미만 최대 2마리,"}
 {"cid":"1293","attr":"SITE_TOTAL","value":8,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1293","attr":"SITE_TYPE","value":"CARAVAN","grade":"CONFIRMED","src":"gocamping","count":8}
 {"cid":"1293","attr":"SITE_TYPE","value":"DECK","grade":"CONFIRMED","src":"gocamping","count":8}
@@ -4214,7 +4218,7 @@
 {"cid":"2561","attr":"SITE_TYPE","value":"CARAVAN","grade":"OPERATOR","src":"operator_homepage","url":"https://indiaround.co.kr/","at":"2026-12-18T19:52:25.408Z","quote":"카라반 피크닉"}
 {"cid":"2561","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":13}
 {"cid":"2561","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":67}
-{"cid":"2561","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/gjqm301/223531557321","at":"2024-07-31","text":"방갈로","quote":"용품과 캠핑용품을 구매할 수 있어요 보조배터리도 대여가능! 방갈로..."}
+{"cid":"2561","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://tourbook.tistory.com/1774","at":"2022-12-21","quote":"수원산오토캠핑장. 포천 베어스 글램핑 파크. 상아골계곡오토캠핑장. 산정호수 가족글램핑."}
 {"cid":"2561","attr":"STAY_GENERAL_SITES","value":67,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2561","attr":"STAY_GLAMPING_SITES","value":13,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2563","attr":"SITE_TOTAL","value":85,"grade":"CONFIRMED","src":"gocamping"}
@@ -4688,6 +4692,7 @@
 {"cid":"2873","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":17}
 {"cid":"2873","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.vibebuilder.kr/34","at":"2026-07-13","quote":"호수랑 오토캠핑장. 그랜드 파파하우스야영장"}
 {"cid":"2873","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.vibebuilder.kr/34","at":"2026-07-13","quote":"일반야영장&middot;카라반. 호수랑 오토캠핑장. 그랜드 파파하우스야영장"}
+{"cid":"2873","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.vibebuilder.kr/34","at":"2026-07-13","quote":"김해시 일반야영장,글램핑,캠프닉 도심속 힐링 공간 도시별장 ✅ · ✅ 070-7576-1557"}
 {"cid":"2873","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/rn1811/224259154958","at":"2026-04-20","text":"독채","quote":"남해독채펜션 감성숙소 남해 36.5, 숙소 추천. 남해독채펜션 남해 36.5펜션"}
 {"cid":"2873","attr":"STAY_GENERAL_SITES","value":17,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2874","attr":"SITE_TOTAL","value":10,"grade":"CONFIRMED","src":"gocamping"}
@@ -4955,7 +4960,7 @@
 {"cid":"2987","attr":"SITE_TOTAL","value":34,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2987","attr":"SITE_TYPE","value":"AUTO","grade":"CONFIRMED","src":"gocamping","count":10}
 {"cid":"2987","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":24}
-{"cid":"2987","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/hwangdream/224428146423","at":"2026-10-01","quote":"춘천시에는 오토캠핑장뿐만 아니라 글램핑, 카라반, 반려동물 동반 캠핑장 등 다양한 형태의 캠핑장이... 춘천박사마을어린"}
+{"cid":"2987","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/kj3919/224473619868","at":"2026-11-12","quote":"3곳은 춘천 박사마을어린이글램핑장, 철원 노블레스 글램핑 카라반, 평창 휘닉스파크 포레스트..."}
 {"cid":"2987","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://leports.sailing-blog.click/370","at":"2026-11-18","text":"이글루","quote":"글램핑장은 일반형, 인디언형, 이글루형 등 아이들이 좋아할 만한 모양으로 만들고 모두 침대, 에어컨, TV,"}
 {"cid":"2987","attr":"STAY_AUTO_SITES","value":10,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2987","attr":"STAY_GLAMPING_SITES","value":24,"grade":"CONFIRMED","src":"gocamping"}
@@ -6738,6 +6743,7 @@
 {"cid":"7084","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":30}
 {"cid":"7084","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","quote":"트레일러 입장 가능"}
 {"cid":"7084","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/nansook5912/224498874235","at":"2026-11-30","quote":"가평 캠핑장 추천, 반려견과 가족이 찾는 가평물골숲계곡오토캠핑장. 기준 3인, 차량 1대 기준의 9m × 10m 넓은 파쇄석 자리예요."}
+{"cid":"7084","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ofof35/224494587942","at":"2026-11-27","quote":"포천 글램핑 추천 백운계곡 캠핑플레이스 개별화장실 바베큐 불멍. 상호명 : 포천 백운계곡 캠핑플레이스 - 주소 : 경기"}
 {"cid":"7084","attr":"SITE_TYPE","value":"TARP_ZONE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/3739214/224385616787","at":"2026-08-21","quote":"[캠핑] 포천 백운계곡 캠핑장(글램핑장) - 8월 후기, 대형수영장과 계곡이 있는 타프존 캠핑장. 맞벌이 부부는 매우 바쁘다. 그래도 8월이 지나가면 물놀이 캠"}
 {"cid":"7084","attr":"STAY_GENERAL_SITES","value":30,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7091","attr":"SITE_TYPE","value":"AUTO","grade":"OPERATOR","src":"operator_homepage","url":"https://camping.govpped.com/detail?camp=7091","at":"2026-10-19T02:27:24.679Z","quote":"거제 해금강호텔 야영장 | 야영장 글램핑 카라반 오토캠핑장 추천 - 캠퍼스토리"}
@@ -6750,7 +6756,7 @@
 {"cid":"7096","attr":"SITE_TYPE","value":"DECK","grade":"OPERATOR","src":"operator_homepage","url":"https://yeyak.hscity.go.kr/1096/3057/msNotice.do","at":"2026-12-04T23:54:31.320Z","quote":"데크사이트이며, 캠핑자동차, 텐트용 폴딩, 도킹텐트, 카라반, 트레일러 등 이용이"}
 {"cid":"7096","attr":"SITE_TYPE","value":"AUTO","grade":"CONFIRMED","src":"gocamping","count":43}
 {"cid":"7096","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/polo95781534/224337514884","at":"2026-07-06","quote":"2026 차박 가능한 곳 추천! 무료 차박지부터 차박 명소 총정리. 다만 입실·퇴실 시간과"}
-{"cid":"7096","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/sukebabo/224439079541","at":"2026-10-12","quote":"수원 근교 캠핑장 3곳, 아이랑 왕송호수 글램핑·텐트 비교. 캠핑은 의왕 왕송호수, 용인 자연휴양림, 화성 향남오토캠핑"}
+{"cid":"7096","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/masinayo/224506356079","at":"2026-12-06","quote":"노지·오토·글램핑·카라반 뭐가 다른데? | 정부가 뽑은 공공 우수야..... 목차 - 캠"}
 {"cid":"7096","attr":"STAY_AUTO_SITES","value":43,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7097","attr":"SITE_TOTAL","value":20,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7097","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":20}
@@ -6873,6 +6879,7 @@
 {"cid":"7132","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":30}
 {"cid":"7132","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","count":40}
 {"cid":"7132","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224419388835","at":"2026-09-22","text":"펜션","quote":"가을 여행 캠핑장 경북 영주 풍기소재 비로오토파크캠핑장&펜션 홈..... 비로오토파크캠핑 &펜션 = 캠핑장 + 펜션 +원두막 으로"}
+{"cid":"7132","attr":"SITE_TYPE","value":"PET_SITE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/xhsl1998/224449634207","at":"2026-10-22","quote":"2026 광주 전남 반려견 동반 캠핑장 BEST 5｜애견캠핑장·강아지 글램..... 담양 금성산성 오토캠핑장｜광주 근교 강아지와 숲속"}
 {"cid":"7132","attr":"STAY_GENERAL_SITES","value":30,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7132","attr":"STAY_GLAMPING_SITES","value":8,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7132","attr":"STAY_RV_SITES","value":40,"grade":"CONFIRMED","src":"gocamping"}
@@ -7653,6 +7660,7 @@
 {"cid":"7407","attr":"STAY_GENERAL_SITES","value":32,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7414","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/camwoori/224507122262","at":"2026-12-07","text":"펜션","quote":"보령 차박 가성비 공략, 바다야놀자 캠핑장펜션 40,000원부터. 확인해 주세요. 차량 대수는 사이트마다 달라요. 펜"}
 {"cid":"7424","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/300sss/224460914778","at":"2026-11-01","quote":"군산 무녀도오토캠핑장 관리도캠핑장 야영객을 위한 장자도여객터미널 장보기와 선유도 몽돌해변 연"}
+{"cid":"7424","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/stops5281/224483405237","at":"2026-11-19","text":"펜션","quote":"군산 관리도 1박3식 또바기펜션, 한국기행 섬밥상 총정리. ■ 관리도 캠핑장 (군산 관리도) · 특징:"}
 {"cid":"7430","attr":"SITE_TOTAL","value":21,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7430","attr":"SITE_TYPE","value":"DECK","grade":"CONFIRMED","src":"gocamping","count":21}
 {"cid":"7430","attr":"SITE_TYPE","value":"HOUSE","grade":"CONFIRMED","src":"naver_local","url":"https://mujuhyangrosan.foresttrip.go.kr","at":"2026-12-02T06:51:26.013Z","text":"펜션","quote":"숙박>펜션"}
@@ -8212,6 +8220,7 @@
 {"cid":"7647","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":10}
 {"cid":"7647","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","quote":"트레일러 입장 가능"}
 {"cid":"7647","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/camwoori/224355794306","at":"2026-07-23","quote":"양양 오토캠핑장 몰랐던 보석 — 양양꿈꾸는계곡펜션&캠핑의 계곡 힐링. 될 거예요. 예약"}
+{"cid":"7647","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://dailyinfo365.tistory.com/82","at":"2023-10-13","quote":"하조대 슈퍼카라반. 늘푸른펜션캠핑장. 삿갓펜션 캠핑장. 주식회사비브릿지글램핑. 펫힐링 달"}
 {"cid":"7647","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/dreaming26_/224351413396","at":"2026-07-20","quote":"대구 근교 캠핑장 추천, 아이랑 가기 좋은 계곡 물놀이 및 글램핑 BEST 6(특징,예약사이트). 안녕하세요! 꿈꾸는 바다입니다.🌊 이"}
 {"cid":"7647","attr":"STAY_GENERAL_SITES","value":10,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7653","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실"}
@@ -8273,6 +8282,7 @@
 {"cid":"7686","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://magnus79.tistory.com/35","at":"2025-11-03","quote":"다만 캠핑 허가 여부, 오토캠핑장 지정 여부, 관리 주체 등을 미리 확인하시는 것이 좋습니다.. 특정 기"}
 {"cid":"7686","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/jiao_s2/224298704021","at":"2026-05-28","quote":"아이와 함께｜강원도 고성 오션뷰 차박 캠핑 모래놀이 낚시 '공현진..... 강원도 고성 아이들과 캠핑하기 좋은 해"}
 {"cid":"7686","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://romance-dal315.tistory.com/308","at":"2025-10-14","quote":"강릉 금진리321카라반. 강원 강릉시 옥계면 헌화로 247-11. 대관령솔내음오토캠핑장. 소금"}
+{"cid":"7686","attr":"SITE_TYPE","value":"EQUIPPED","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/hjstylemm/223899017397","at":"2025-06-14","quote":"102-16 공현진1리 해변 야영장 강원특별자치도 고성군 죽왕면 공현진리 143-39 티피캠핑장... 강원특별자치도 고성군 토성면 신평골길 29-1 말보로맨 오토"}
 {"cid":"7686","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://romance-dal315.tistory.com/308","at":"2025-10-14","quote":"봉수대길 10-22 관리사무실 강원도 고성군 고성 탑 글램핑 농원 강원도 고성군 간성읍 탑동리 129 강원도 고성군 고성라벤더 캠핑"}
 {"cid":"7693","attr":"SITE_TOTAL","value":33,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7693","attr":"SITE_TYPE","value":"CARAVAN","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/390","at":"2026-12-12T08:00:10.978Z","quote":"글램핑/카라반 0 개"}
@@ -9045,7 +9055,7 @@
 {"cid":"7903","attr":"SITE_TOTAL","value":13,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7903","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"OPERATOR","src":"operator_homepage","url":"http://munglemungle.jalib.site/","at":"2026-12-18T19:52:48.302Z","quote":"애견동반ㅣ수영장ㅣ바베큐ㅣ개별 화장실ㅣ당일이용ㅣ단체ㅣ전기차 충천ㅣ전국 2시간 이내 위치"}
 {"cid":"7903","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":13}
-{"cid":"7903","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/pettaximalsoon/224381462863","at":"2026-08-17","text":"펜션","quote":"오늘은 서울에서 차로 1~2시간이면 닿을 수 있어 인기가 아주 많은 서울 근교 애견동반 글램핑장 4곳(양주 양주르, 가평 산책펜션&글램핑, 포천 더히로 플레이그라운드, 청주 멍글멍글 펫 글램핑장)의 생"}
+{"cid":"7903","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/minwoo8219/224512066037","at":"2026-12-11","text":"펜션","quote":"♡ #청주글램핑, #강아지글램핑, #애견동반글램핑, #멍글멍글펫글램핑, #청주글램핑장추천, #청주애견글램핑, #청주애견동반펜션, #오창글램핑, #충북애견동반숙소, #청주가족여행, #강아지와여행"}
 {"cid":"7903","attr":"STAY_GLAMPING_SITES","value":13,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7904","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://leports.sailing-blog.click/3568","at":"2025-11-24","quote":"[경상북도 청도군] 아이고오토캠핑장 (0). [경상북도 청송군] 얼음골펜션캠핑장"}
 {"cid":"7904","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://rok1.tistory.com/26","at":"2026-07-29","text":"독채","quote":"6인부터 8인까지 이용 가능한 산림휴양관부터 독채형 숲속의 집, 그리고 고요한 묵상의 집까지, 총 16동의 객실과 12면"}
@@ -9322,6 +9332,7 @@
 {"cid":"7958","attr":"SITE_TOTAL","value":20,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7958","attr":"SITE_TYPE","value":"DECK","grade":"CONFIRMED","src":"gocamping","count":20}
 {"cid":"7958","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":20}
+{"cid":"7958","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://meew.tistory.com/1128","at":"2026-10-27","quote":"대표 시설 : 연인산 다목적 캠핑장 (캐빈하우스, 모빌홈, 오토캠핑장 등)"}
 {"cid":"7958","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/hjstylemm/223899017397","at":"2025-06-14","quote":"(장호국민여가캠핑장) 성북구 삼척수련원 강원특별자치도 삼척시 근덕면 상맹방길 398-4, 성북구삼척수련원 O2카라반 강원특별자치도 삼척시 근덕면 초곡길 370 어썸비치 강원특별자치도 삼척"}
 {"cid":"7958","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ym001482/224507851691","at":"2026-12-09","text":"방갈로","quote":"시원한 계절 강추하고픈 삼척캠핑장 #성북구삼척수련원 방갈로 앞에 테이…"}
 {"cid":"7958","attr":"STAY_GENERAL_SITES","value":20,"grade":"CONFIRMED","src":"gocamping"}
@@ -13643,7 +13654,7 @@
 {"cid":"100572","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","count":8}
 {"cid":"100572","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://zoozp.tistory.com/155","at":"2023-08-05","quote":"최신 충북 차박가능 오토캠핑장(자동차 야영장, 글램핑장, 펜션, 캠..... 캠핑장 옥천군"}
 {"cid":"100572","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/mintshop-01/224439508723","at":"2026-10-15","quote":"충북 보은 가을 오토캠핑장 글램핑 추천 베스트 10. 지역 위치 및 관광지 연계하기 보은 여행 코스를 계"}
-{"cid":"100572","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://zoozp.tistory.com/155","at":"2023-08-05","text":"펜션","quote":"최신 충북 차박가능 오토캠핑장(자동차 야영장, 글램핑장, 펜션, 캠..... 캠핑장 옥천군 이원면 의평길 74-47 474오토캠핑장"}
+{"cid":"100572","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://dogagit.tistory.com/1542","at":"2026-12-18","text":"독채","quote":"옥천 애견동반 숙소 10곳, 대형견 독채 펜션부터 캠핑장까지. 이번에는 충북 옥천군에 위치한 애견동반 펜션과 독"}
 {"cid":"100572","attr":"STAY_AUTO_SITES","value":27,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100572","attr":"STAY_RV_SITES","value":8,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100573","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실"}
@@ -13706,6 +13717,7 @@
 {"cid":"100579","attr":"STAY_AUTO_SITES","value":15,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100582","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/sksseoul03/224510264511","at":"2026-12-09","quote":"com 📌파주 평화누리캠핑장 카라반 후기 파주 캠핑장 추천 …"}
 {"cid":"100582","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/kite31113/224488103964","at":"2026-11-23","quote":"[경기도 화성 당일 글램핑 라온캠프닉 후기] 외부음식 가능한 바베큐장. 부담스러울 때 가까운 곳에"}
+{"cid":"100582","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/sksseoul03/224502976510","at":"2026-12-03","text":"캐빈","quote":"화성 대형 베이커리 카페 밀마 후기 | 크리스마스 포토존·우드캐빈..... 화성 라온캠프닉에서 이용 종료 시간이 되어 나온 김에, 근처에"}
 {"cid":"100583","attr":"SITE_TOTAL","value":11,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100583","attr":"SITE_TYPE","value":"HOUSE","grade":"OPERATOR","src":"operator_homepage","url":"https://andocamping.nammyeon.kr/","at":"2026-12-18T19:56:24.521Z","text":"펜션","quote":"조합이 하는 사업 캠핑장·펜션 운영 농수산물·해조류 판매 마을 시설 관리"}
 {"cid":"100583","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"OPERATOR","src":"operator_homepage","url":"https://andocamping.nammyeon.kr/info/","at":"2026-12-18T19:56:24.521Z","quote":"개별 샤워실"}
@@ -16147,7 +16159,7 @@
 {"cid":"100904","attr":"SITE_TYPE","value":"GLAMPING","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/1595","at":"2026-12-12T07:50:45.895Z","quote":"글램핑/카라반 0 개"}
 {"cid":"100904","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":20}
 {"cid":"100904","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","quote":"트레일러 입장 가능"}
-{"cid":"100904","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/dhtpdka4065/224320354077","at":"2026-06-19","quote":"화성 조용한 차박 캠핑장소를 찾는다면 고온항으로. 고온항은 경기도 화성시 우정읍 매향리에 위치"}
+{"cid":"100904","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/jjendless/224483250272","at":"2026-11-19","quote":"화성 매향리캠핑장 선셋뷰 차박 캠핑 276th(2026.10.30~31). 이 순간의 자유로움이 캠핑을 계"}
 {"cid":"100904","attr":"STAY_GENERAL_SITES","value":20,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100905","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구"}
 {"cid":"100905","attr":"INNER_AMENITY","value":"BED","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구"}
@@ -16817,6 +16829,7 @@
 {"cid":"100983","attr":"SITE_TOTAL","value":11,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100983","attr":"SITE_TYPE","value":"AUTO","grade":"CONFIRMED","src":"gocamping","count":11}
 {"cid":"100983","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100983","attr":"SITE_TYPE","value":"DECK","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/iphone64/224496646183","at":"2026-11-29","quote":"충주호 더쉼캠핑장 1박 2일 후기 탁 트인 호수뷰 데크 사이트. 사이트만 잘 고르면 나머지는 따라오는 캠핑이구나 싶었어요. 요약 ·"}
 {"cid":"100983","attr":"STAY_AUTO_SITES","value":11,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100984","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실,내부샤워실"}
 {"cid":"100984","attr":"INNER_AMENITY","value":"BED","grade":"CONFIRMED","src":"gocamping","label":"CARAVAN","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실,내부샤워실"}
@@ -19380,7 +19393,7 @@
 {"cid":"101326","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/wlddjdh/223613999896","at":"2024-10-10","quote":"이번에 간 곳은 경주 산내에 있는 #캠핑팜 캠핑팜 오토캠핑장 입실 14:00 퇴실 12:00 매너 타임 23:00~8:00 취침시간"}
 {"cid":"101327","attr":"SITE_TYPE","value":"CARAVAN","grade":"OPERATOR","src":"operator_homepage","url":"http://beachedwhalecaravan.kr/","at":"2026-12-18T19:53:03.710Z","quote":"비치드웨일 카라반 야영장"}
 {"cid":"101327","attr":"SITE_TYPE","value":"HOUSE","grade":"OPERATOR","src":"operator_homepage","url":"http://beachedwhalecaravan.kr/html/reserve.php?cate=01","at":"2026-12-18T19:53:03.710Z","text":"펜션","quote":"· 입금 시 반드시 예약자명으로 입금 해주셔야 하며, 입금자명이 예약자명과 다를 경우 반드시 펜션으로 연락주시기 바랍니다."}
-{"cid":"101327","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/pensioncheck/223865942562","at":"2025-05-15","quote":"4 포항 더엘리트 키즈풀빌라 26 25 1 페리도트 풀빌라&풀글램핑 27 26 1 호미곶 고래마을 카라반펜션 28 22 6 비치드웨일풀빌라"}
+{"cid":"101327","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/vetson131/224338855801","at":"2026-07-07","quote":"포항 비치드웨일 카라반 최저가 예약하기 함께 보면 좋은 글 & #포항비치드웨일카라반 #포항숙소 #포항숙소추천 #포항카라반 #포항카라반추천 #포항펜션 #포항오션뷰숙소 #포항감성숙소 #포항글램핑 #포항캠핑..."}
 {"cid":"101328","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.vibebuilder.kr/28","at":"2026-07-13","quote":"031-553-0485 포레스트벨리캠프 남양주시 자동차야영장,카라반 수동 철마산 자락! 계곡과 잣나무 숲이 어우러진 캠 ✅ · ✅ 0507"}
 {"cid":"101328","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/nhyeonge/224425448436","at":"2026-09-29","quote":"​ 동두천 자연 속에서 시간제로 이용하는 당일 글램핑과 바비큐 캠핑식당이라, 숙박 준비 없이 반나절 일정으로 계획하기 좋은"}
 {"cid":"101329","attr":"SITE_TOTAL","value":13,"grade":"CONFIRMED","src":"gocamping"}
@@ -21284,6 +21297,7 @@
 {"cid":"101637","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":50}
 {"cid":"101637","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://freegle60.tistory.com/4","at":"2026-12-04","quote":"① 성남 율동공원 오토캠핑장｜경기 성남. F 반려견 사이트 12면 이 별도로 있으며, 반려견은 일반"}
 {"cid":"101637","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/entiremind/224429799753","at":"2026-10-02","quote":"가족 캠핑 글램핑이나 카라반을 선호하는 분 서울 근교에서 1박을..."}
+{"cid":"101637","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://dogagit.tistory.com/1557","at":"2026-12-23","text":"독채","quote":"여주 애견동반 숙소 12곳, 대형견 독채부터 남한강 캠핑장까지. 공공 캠핑장은 반려견 출입을 허용하더라도 차량"}
 {"cid":"101637","attr":"STAY_GENERAL_SITES","value":50,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101638","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/223761304803","at":"2025-02-15","text":"펜션","quote":"펜션 홈페이지제작 및 캠핑장예약시스템 안내도 배치도 이용 업체..... [강"}
 {"cid":"101639","attr":"SITE_TYPE","value":"AUTO","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/1842","at":"2026-11-02T21:42:35.847Z","quote":"가평물의나라 오토캠핑장"}
@@ -22310,7 +22324,7 @@
 {"cid":"101829","attr":"STAY_GENERAL_SITES","value":11,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101830","attr":"SITE_TOTAL","value":9,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101830","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":9}
-{"cid":"101830","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ljh10312/224072387003","at":"2025-11-11","quote":"화성캠핑장 경기남부 서울근교 오토캠핑장 물멍 기천저수지뷰 화성..... 기천저수지 바로 앞에 있어 아름다운 저"}
+{"cid":"101830","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ljh10312/224072387003","at":"2025-11-11","quote":"화성캠핑장 경기남부 서울근교 오토캠핑장 물멍 기천저수지뷰 화성..... ▶ 화성기천캠핑장(기천풍경캠핑장) 경기"}
 {"cid":"101830","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/wjsthwls57/224137693825","at":"2026-01-07","quote":"수원 근교 차박 명소, 화성 기천풍경캠핑장 차박 캠핑 다녀온 후기 (feat. 6번 사이트). 받으면 입실 완료! ​ ​ 캠"}
 {"cid":"101830","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/snar74123/223938719620","at":"2025-07-19","quote":"269 ⛺ 운영 형태: 일반 캠핑 9동 / 바베큐 글램핑 9동 🕑 캠핑장:입실: 오후 2시 / 퇴실: 다음날 정오…"}
 {"cid":"101830","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/buddhas-birthday1/224313498226","at":"2026-06-12","text":"방갈로","quote":"화성 기천캠핑장 방갈로. 화성 기천캠핑장을 와보니 물이 엄청 빠져있네요. 기천지를 15년 이상"}
@@ -22387,6 +22401,7 @@
 {"cid":"101845","attr":"SITE_TOTAL","value":14,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101845","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":6}
 {"cid":"101845","attr":"SITE_TYPE","value":"PITCH","grade":"CONFIRMED","src":"gocamping","count":8}
+{"cid":"101845","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/223891147668","at":"2025-06-07","quote":"야영장 캠핑장 (데크,파쇄석,타프,카라반,관리동 등) 배치도 제작시 ..... 야영장 배치도 , 캠핑장 배치도,"}
 {"cid":"101845","attr":"STAY_GENERAL_SITES","value":8,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101845","attr":"STAY_GLAMPING_SITES","value":6,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101846","attr":"INNER_AMENITY","value":"AIRCON","grade":"CONFIRMED","src":"gocamping","label":"GLAMPING","text":"침대,TV,에어컨,냉장고,유무선인터넷,난방기구,취사도구,내부화장실,내부샤워실"}
@@ -23318,6 +23333,8 @@
 {"cid":"102038","attr":"SITE_TOTAL","value":13,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102038","attr":"SITE_TYPE","value":"AUTO","grade":"CONFIRMED","src":"gocamping","count":13}
 {"cid":"102038","attr":"SITE_TYPE","value":"RV","grade":"CONFIRMED","src":"gocamping","quote":"트레일러 입장 가능"}
+{"cid":"102038","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/leopard_studio/224513131370","at":"2026-12-12","quote":"​ 온천 권역 고캠핑 등록 연계 캠핑장·카라반이동 거리 · 코스 특징 이동 거리 · 코스 특징 충주 수안보권 수안보동"}
+{"cid":"102038","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/leopard_studio/224508069618","at":"2026-12-08","quote":"충주 수안보·앙성 탄산온천 근처 겨울 캠핑장·글램핑 4곳 비교, 차..... 기준 출처: 수안보 동그라미 캠핑장 · 비내캠"}
 {"cid":"102038","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224163913075","at":"2026-01-29","quote":"천안시 북면 신생 천안양지캠핑장 개별화장실야영장 그랜드 오픈 ..... 지리산당근오토캠핑장 수안보동그라미캠핑장 평"}
 {"cid":"102038","attr":"STAY_AUTO_SITES","value":13,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102039","attr":"SITE_TOTAL","value":10,"grade":"CONFIRMED","src":"gocamping"}
@@ -23913,6 +23930,7 @@
 {"cid":"102221","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/tu_dan_dilion/224420051362","at":"2026-09-22","quote":"여행후기글 어때요? 끗임 ​ ​ 레전드 짧다 근데 나만 짧다고 생각했을수도 ​ 글램핑 조와하시는 분들은 가보셔요 물놀이도 할 수 있구 고기도 꾸워먹을 수 있"}
 {"cid":"102221","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/delosk888/224410774571","at":"2026-09-14","text":"펜션","quote":"포천 원더우드 글램핑 카라반 수영장 서울근교 글램핑장 펜션. 호텔 침구류 및 취사도구 완비 기준인원 2인 / 최대 4인 ​ 런드리"}
 {"cid":"102222","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"cafe_mention","url":"https://cafe.daum.net/andongb/MVqR/412","at":"2018-05-23","quote":"전국 야영장 오토 캠핑장 추천 야영장 1244곳. 홍천군 머무름오토캠핑장 210 강원 홍천군 모"}
+{"cid":"102222","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/dhal0077/224518881842","at":"2026-12-21","text":"펜션","quote":"kr & & 카카오톡 24시 오픈 채팅 인스타 그램 유튜브 찾아오시는 길 #캠핑장벽화 #가평캠핑장 #머무름캠핑장 #애견동반캠핑장 #가평애견동반캠핑장 #가평그래피티 #그래피티 #벽화 #펜션벽화..."}
 {"cid":"102225","attr":"SITE_TOTAL","value":7,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102225","attr":"SITE_TYPE","value":"CARAVAN","grade":"CONFIRMED","src":"gocamping","count":5}
 {"cid":"102225","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"gocamping","count":2}
@@ -24054,7 +24072,7 @@
 {"cid":"102263","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blogsailing.com/5776","at":"2026-11-08","quote":"주식회사 라하 글램핑 사이트와 예약 방법 | 강원 원주시 캠핑장 (1)"}
 {"cid":"102263","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ccomandog/224490970912","at":"2026-11-25","text":"방갈로","quote":"손양면 송전리 220-1 (송평길 58) 문의: 0507-1314-4815 유형: 일반야영장(자가텐트 구역·방갈로·데크·펜…"}
 {"cid":"102265","attr":"SITE_TYPE","value":"HOUSE","grade":"CONFIRMED","src":"naver_local","url":"https://blog.naver.com/cms4207","at":"2026-12-02T06:53:31.753Z","text":"펜션","quote":"숙박>펜션"}
-{"cid":"102265","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/golden2693/224424919229","at":"2026-09-29","quote":"오토캠핑장을 모두 예약 목록에서 확인할 수 있어요. 혼자 짐을 최소화해 숲속 데크"}
+{"cid":"102265","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/kcj1231/224495071298","at":"2026-11-27","quote":"인근 숲속 오토캠핑장. 사이트 수가 많지 않아 주말은 미리 예약하는 편이 안전. 요금·예약은"}
 {"cid":"102265","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/yuvdomgvonrsnh/224421915623","at":"2026-09-24","quote":"진안카라반 찾다가 알게 된 마이산 숲속 글램핑 솔직 후기. 원래 캠핑 가면 불편함"}
 {"cid":"102265","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/cozy_uzy/224516611212","at":"2026-12-15","quote":"서울 근교 당일치기 글램핑 천안 아산 충남 캠핑장 바베큐 숙소 추천. 방문했을 때는 연말을 맞아"}
 {"cid":"102268","attr":"SITE_TOTAL","value":20,"grade":"CONFIRMED","src":"gocamping"}
@@ -24087,7 +24105,7 @@
 {"cid":"102273","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ltaekon/224433917557","at":"2026-10-07","text":"펜션","quote":"​ 가을 야경, 별빛 구경하기 좋은 명소 그레이스톤 글램핑 최신 시설 리모델링한 글램핑, 고성 여행 중심지로 꿀잠 자면서 항구, 해변, 명산까지 다 즐겨봅니다 전에는 펜션이나 캠핑장 이용을 많이 했는데요 요즘에는 여"}
 {"cid":"102273","attr":"SITE_TYPE","value":"PRIVATE_BATH","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/joyjoy8283/224398598207","at":"2026-09-02","quote":"제가 글램핑을 좋아하는 이유 바로 화장실 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 맥주 좋아해서 화장실 엄청 가는데 고성 그레이스톤글램핑은 객실 내부에 개별 화장실과 샤워공간이 있어서 무척 편했답니다...."}
 {"cid":"102274","attr":"SITE_TYPE","value":"GLAMPING","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/1962272908","at":"2026-12-02T06:33:40.514Z","quote":"여행 > 숙박 > 야영,캠핑장 > 글램핑장"}
-{"cid":"102274","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/nicolky/224415320324","at":"2026-09-17","text":"펜션","quote":"안녕하세요 봄이눈나입니다 이번에는 아이와 함께 가평에 있는 카이프리미엄글램핑에 다녀왔습니다 출처 카이프리미엄글램핑 요즘 글램핑이라고 해도 정말 캠핑 느낌이 강한 곳부터 펜션이나 호텔에 가까운..."}
+{"cid":"102274","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/yeohaengpick/224505094876","at":"2026-12-05","text":"펜션","quote":"#가평숙소 #가평글램핑 #인피니티풀 #가평펜션 #서울근교여행 #카이프리미엄글램핑"}
 {"cid":"102275","attr":"SITE_TOTAL","value":24,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102275","attr":"SITE_TYPE","value":"CARAVAN","grade":"OPERATOR","src":"operator_homepage","url":"https://campingdogam.com/camp/102275/","at":"2026-11-27T22:24:42.293Z","quote":"유형별로는 글램핑 2곳, 카라반 2곳, 오토캠핑 6곳이고, 반려동물 동반은 7곳, 겨울 운영은 12곳입"}
 {"cid":"102275","attr":"SITE_TYPE","value":"GLAMPING","grade":"OPERATOR","src":"operator_homepage","url":"https://campingdogam.com/camp/102275/","at":"2026-11-27T22:24:42.293Z","quote":"유형별로는 글램핑 2곳, 카라반 2곳, 오토캠핑 6곳이고, 반려동물 동반은 7곳, 겨울"}
@@ -24103,8 +24121,8 @@
 {"cid":"102281","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 야영장 글램핑장 카라반 배치도 기반 홈페이지 제작 사례. 사토안카라반 태안오션뷰캠핑장"}
 {"cid":"102282","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 야영장 글램핑장 카라반 배치도 기반 홈페이지 제작 사례. 힐링 캠핑 관광농원 유토스테이 그레이"}
 {"cid":"102282","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 야영장 글램핑장 카라반 배치도 기반 홈페이지 제작 사례. 힐링 캠핑 관광농원 유토스테"}
-{"cid":"102283","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/diverduggy/224313060880","at":"2026-06-11","quote":"장성·담양 오토캠핑장, 여름 휴가 가볼만한 곳 6곳 총정리. 가을 단풍으로 이름난 백양사와"}
-{"cid":"102283","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/yum_lalla/223136940220","at":"2023-06-23","quote":"(카라반, 야영존, 펜션) 무료로 즐길 수 있는 광주물놀이 장소!... 카라반&"}
+{"cid":"102283","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/aahioy10/224517555867","at":"2026-12-16","quote":"전라도 캠핑장 추천 BEST 7｜아이랑 가기 좋은 가족 오토캠핑장. 장성 휴파크 홍길동테마파크 캠핑장 캠핑과 테마파크를 함께 즐기는 가족"}
+{"cid":"102283","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/xhsl1998/224464919477","at":"2026-11-04","quote":"자동차야영장·카라반 ❄️ 겨울 운영 : 사계절 운영 등록 장성 휴파크는 홍길동테마파크 안에"}
 {"cid":"102283","attr":"SITE_TYPE","value":"HOUSE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/yum_lalla/223136940220","at":"2023-06-23","text":"펜션","quote":"(카라반, 야영존, 펜션) 무료로 즐길 수 있는 광주물놀이 장소!... 카라반&텐트 입실 14:"}
 {"cid":"102284","attr":"SITE_TYPE","value":"AUTO","grade":"OPERATOR","src":"operator_homepage","url":"https://junkangworld.com/camping/52710/102284","at":"2026-11-27T22:24:44.906Z","quote":"5 km 대둔산캠핑펜션오토캠핑장 야영장 , 반려동물 동반 , 완주군"}
 {"cid":"102284","attr":"SITE_TYPE","value":"GLAMPING","grade":"OPERATOR","src":"operator_homepage","url":"https://junkangworld.com/camping/52710/102284","at":"2026-11-27T22:24:44.906Z","quote":"1 km 대둔산 캠핑랜드 글램핑 , 반려동물 동반 , 금산군"}
@@ -24119,6 +24137,7 @@
 {"cid":"102286","attr":"SITE_TYPE","value":"TARP_ZONE","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/bongbongstour/224466346252","at":"2026-11-05","quote":"포천 네이처숲 캠핑장 후기 | 전 구역 타프존에 역대급 개별화장실 & 개수대! 재방문하고 싶은 신상 캠핑장. 예약이"}
 {"cid":"102287","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/hnu06024/224481679070","at":"2026-11-18","quote":"전남신생캠핑장 - 광양 햇살숲오토캠핑장. 1748 0507-1388-6063 출처 : 네이버예약사이트 출처 :"}
 {"cid":"102289","attr":"SITE_TYPE","value":"AUTO","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 청주별마당캠핑장 캠핑 폴라리스 쉐이드하우스 초동골 주식회사 목계장터 동막리마을회 술박물관 오토캠핑장 곤지암 유정호숫길캠핑장 화진포 솔밭 야영장 글램인(GLAMIN) 어메이"}
+{"cid":"102289","attr":"SITE_TYPE","value":"CAR_CAMP","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/ming_0426/224489007401","at":"2026-11-23","quote":"★청주 차박캠핑★ #별마당캠핑장 #청주캠핑장. 나름 성공적인 캠핑을 다녀왔어여☆ 별마당"}
 {"cid":"102289","attr":"SITE_TYPE","value":"CARAVAN","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 야영장 글램핑장 카라반 배치도 기반 홈페이지 제작 사례. 캠핑장 청주별마당캠핑장 캠핑 폴라리스"}
 {"cid":"102289","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/smartme2/224441816123","at":"2026-10-15","quote":"캠핑장 야영장 글램핑장 카라반 배치도 기반 홈페이지 제작 사례. 캠핑장 청주별마당캠핑장 캠핑"}
 {"cid":"102290","attr":"SITE_TYPE","value":"GLAMPING","grade":"MENTION","src":"blog_mention","url":"https://blog.naver.com/dote9/224352899105","at":"2026-07-21","quote":"전북특별자치도 완주군 운주면 대둔산로 2298-140 ​ 천안시 광덕쉼터 야영장 31220 충청남도 천안시 동남구 광덕면 광풍로 246 0415215398 도마령캠핑장 29125 충청북도 영동군 상촌면 민주지산로 1"}
