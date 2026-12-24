@@ -182,7 +182,7 @@
     "by_grade": {
      "CONFIRMED": 6311,
      "OPERATOR": 2554,
-     "MENTION": 8741
+     "MENTION": 8743
     }
    }
   },
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4266,
     "by_grade": {
-     "MENTION": 23577
+     "MENTION": 23593
     }
    }
   },
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4148,
+    "campgrounds": 4149,
     "by_grade": {
-     "MENTION": 6055,
+     "MENTION": 6058,
      "CONFIRMED": 6,
      "OPERATOR": 926,
      "REFERENCE": 500
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4105,
+    "campgrounds": 4106,
     "by_grade": {
-     "MENTION": 6194,
+     "MENTION": 6197,
      "CONFIRMED": 3,
      "OPERATOR": 882,
      "REFERENCE": 494
@@ -632,9 +632,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3132,
+    "campgrounds": 3131,
     "by_grade": {
-     "MENTION": 4401,
+     "MENTION": 4400,
      "OPERATOR": 170,
      "CONFIRMED": 7,
      "REFERENCE": 512
@@ -769,7 +769,7 @@
     "campgrounds": 1744,
     "by_grade": {
      "CONFIRMED": 1991,
-     "MENTION": 907,
+     "MENTION": 908,
      "OPERATOR": 907,
      "VERIFIED": 45
     }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-24T01:54:14.139Z"
+ "generated_at": "2026-12-24T02:46:25.941Z"
 }
