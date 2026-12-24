@@ -2242,10 +2242,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:41:24.553Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:41:24.553Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:37.302Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:37.302Z",
         "priority_score": 105
       }
     },
@@ -2293,9 +2293,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T15:57:00.000Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -2446,10 +2446,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:19.494Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:19.494Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:17:46.612Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:17:46.612Z",
         "priority_score": 95
       }
     },
@@ -2548,10 +2548,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:48.099Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:48.099Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:19.364Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:19.364Z",
         "priority_score": 105
       }
     },
@@ -2599,10 +2599,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:41:00.467Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:41:00.467Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:30.930Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:30.930Z",
         "priority_score": 95
       }
     },
@@ -2650,10 +2650,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:53.105Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:53.105Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:27.928Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:27.928Z",
         "priority_score": 95
       }
     },
@@ -2956,61 +2956,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:48.768Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:48.768Z",
-        "priority_score": 105
-      }
-    },
-    {
-      "id": "102086",
-      "name": "더뷰캠핑",
-      "sido": "경기",
-      "sigungu": "화성시",
-      "kind": "campground",
-      "priority": 164,
-      "gaps": [
-        "thumbnail",
-        "price",
-        "checkin",
-        "checkout",
-        "manner",
-        "operator",
-        "contact"
-      ],
-      "missing": [
-        "카드 대표 썸네일",
-        "1박 요금",
-        "입실",
-        "퇴실",
-        "매너타임",
-        "운영자 링크",
-        "연락처"
-      ],
-      "sources": [
-        "공식 고캠핑·TourAPI 사진",
-        "운영자 홈페이지 허용 OG/대표 이미지",
-        "검증된 후기 후보(내용 판정 후)",
-        "공공 표준·인허가 데이터",
-        "운영자 홈페이지·공지(robots 허용 경로)",
-        "TourAPI 공식 상세",
-        "운영자 홈페이지·예약 안내",
-        "지자체 공개 안내",
-        "이용자 제보 후 원문 확인"
-      ],
-      "current": {
-        "iq": 1,
-        "has_photo": false,
-        "has_card_photo": false,
-        "has_booking": false,
-        "has_homepage": false
-      },
-      "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:04.288Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:04.288Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:49.604Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:49.604Z",
         "priority_score": 105
       }
     },
@@ -3157,9 +3106,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T15:57:00.000Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -3256,10 +3205,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T16:03:37.785Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T16:03:37.785Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T00:51:30.888Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T00:51:30.888Z",
         "priority_score": 95
       }
     },
@@ -3358,10 +3307,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:05.121Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:05.121Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:20.884Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:20.884Z",
         "priority_score": 105
       }
     },
@@ -3559,10 +3508,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:28.365Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:28.365Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:51.899Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:51.899Z",
         "priority_score": 105
       }
     },
@@ -3610,10 +3559,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:58.084Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:58.084Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:21.242Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:21.242Z",
         "priority_score": 105
       }
     },
@@ -3661,10 +3610,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:52.525Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:52.525Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:55.534Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:55.534Z",
         "priority_score": 95
       }
     },
@@ -3955,10 +3904,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:45.284Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:45.284Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:54:44.108Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:54:44.108Z",
         "priority_score": 105
       }
     },
@@ -4006,10 +3955,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:26.432Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:26.432Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:44.285Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:44.285Z",
         "priority_score": 105
       }
     },
@@ -4057,10 +4006,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:58.772Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:58.772Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:14.920Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:14.920Z",
         "priority_score": 105
       }
     },
@@ -4159,10 +4108,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:58:41.540Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:58:41.540Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:27:29.460Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:27:29.460Z",
         "priority_score": 95
       }
     },
@@ -4261,10 +4210,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:56:49.567Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:56:49.567Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:25:37.705Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:25:37.705Z",
         "priority_score": 95
       }
     },
@@ -4312,9 +4261,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -4363,10 +4312,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:14.101Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:14.101Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:14.027Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:14.027Z",
         "priority_score": 105
       }
     },
@@ -4414,10 +4363,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:57:24.492Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:57:24.492Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:26:14.655Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:26:14.655Z",
         "priority_score": 105
       }
     },
@@ -4465,10 +4414,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:48:19.157Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:48:19.157Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:29:02.165Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:29:02.165Z",
         "priority_score": 105
       }
     },
@@ -4618,10 +4567,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:47:50.607Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:47:50.607Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:08.165Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:08.165Z",
         "priority_score": 79
       }
     },
@@ -4669,10 +4618,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-21T18:01:10.974Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-04T18:01:10.974Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:34.514Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:34.514Z",
         "priority_score": 95
       }
     },
@@ -4819,9 +4768,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -4870,10 +4819,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-21T05:39:22.628Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-04T05:39:22.628Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:59.142Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:59.142Z",
         "priority_score": 95
       }
     },
@@ -4972,10 +4921,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:04.032Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:04.032Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:27.076Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:27.076Z",
         "priority_score": 105
       }
     },
@@ -5023,10 +4972,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:48:13.493Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:48:13.493Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:28:56.185Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:28:56.185Z",
         "priority_score": 95
       }
     },
@@ -5122,10 +5071,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:27.852Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:27.852Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:50.787Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:50.787Z",
         "priority_score": 95
       }
     },
@@ -5173,10 +5122,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:40.343Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:40.343Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:57.405Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:57.405Z",
         "priority_score": 89
       }
     },
@@ -5275,10 +5224,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:59.025Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:59.025Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:33.531Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:33.531Z",
         "priority_score": 105
       }
     },
@@ -5428,10 +5377,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:56.972Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:56.972Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:54:56.229Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:54:56.229Z",
         "priority_score": 105
       }
     },
@@ -5479,9 +5428,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -5581,62 +5530,62 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:16.586Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:16.586Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:53.577Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:53.577Z",
         "priority_score": 105
       }
     },
     {
-      "id": "102385",
-      "name": "캠프투나잇",
+      "id": "102413",
+      "name": "캠핑 라움",
       "sido": "경기",
-      "sigungu": "가평군",
+      "sigungu": "파주시",
       "kind": "campground",
       "priority": 164,
       "gaps": [
-        "thumbnail",
         "price",
         "checkin",
         "checkout",
         "manner",
         "operator",
-        "contact"
+        "contact",
+        "nearby"
       ],
       "missing": [
-        "카드 대표 썸네일",
         "1박 요금",
         "입실",
         "퇴실",
         "매너타임",
         "운영자 링크",
-        "연락처"
+        "연락처",
+        "주변 시설"
       ],
       "sources": [
-        "공식 고캠핑·TourAPI 사진",
-        "운영자 홈페이지 허용 OG/대표 이미지",
-        "검증된 후기 후보(내용 판정 후)",
         "공공 표준·인허가 데이터",
         "운영자 홈페이지·공지(robots 허용 경로)",
         "TourAPI 공식 상세",
         "운영자 홈페이지·예약 안내",
         "지자체 공개 안내",
-        "이용자 제보 후 원문 확인"
+        "이용자 제보 후 원문 확인",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
       ],
       "current": {
-        "iq": 4,
-        "has_photo": false,
-        "has_card_photo": false,
+        "iq": 3,
+        "has_photo": true,
+        "has_card_photo": true,
         "has_booking": false,
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:48:25.007Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:48:25.007Z",
-        "priority_score": 95
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": null,
+        "priority_score": 90
       }
     },
     {
@@ -5785,10 +5734,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:42:02.498Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:42:02.498Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:22.975Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:22.975Z",
         "priority_score": 105
       }
     },
@@ -5935,9 +5884,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T15:57:00.000Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
         "next_web_due": null,
         "priority_score": 145
       }
@@ -6037,10 +5986,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:17.853Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:17.853Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:19.700Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:19.700Z",
         "priority_score": 105
       }
     },
@@ -6139,10 +6088,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:41:00.153Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:41:00.153Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:13.398Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:13.398Z",
         "priority_score": 105
       }
     },
@@ -6190,10 +6139,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:23.406Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:23.406Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:56.316Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:56.316Z",
         "priority_score": 105
       }
     },
@@ -6289,10 +6238,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:57:18.762Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:57:18.762Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:26:08.549Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:26:08.549Z",
         "priority_score": 105
       }
     },
@@ -6340,10 +6289,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:23.438Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:23.438Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:38.318Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:38.318Z",
         "priority_score": 105
       }
     },
@@ -6391,9 +6340,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 135
       }
@@ -6442,10 +6391,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:53.915Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:53.915Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:25.514Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:25.514Z",
         "priority_score": 95
       }
     },
@@ -6634,10 +6583,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:22.473Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:22.473Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:46.055Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:46.055Z",
         "priority_score": 60
       }
     },
@@ -6680,10 +6629,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:51:23.444Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:51:23.444Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:56.512Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:56.512Z",
         "priority_score": 50
       }
     },
@@ -6726,10 +6675,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:37.151Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:37.151Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:05.155Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:05.155Z",
         "priority_score": 50
       }
     },
@@ -6870,10 +6819,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:21.626Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:21.626Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:25.385Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:25.385Z",
         "priority_score": 50
       }
     },
@@ -6916,10 +6865,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:41:06.283Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:41:06.283Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:19.388Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:19.388Z",
         "priority_score": 60
       }
     },
@@ -6962,10 +6911,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:12.226Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:12.226Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:13.874Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:13.874Z",
         "priority_score": 60
       }
     },
@@ -7008,10 +6957,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:29.425Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:29.425Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:44.100Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:44.100Z",
         "priority_score": 44
       }
     },
@@ -7100,10 +7049,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:44.451Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:44.451Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T16:00:02.856Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T16:00:02.856Z",
         "priority_score": 60
       }
     },
@@ -7146,9 +7095,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 62
       }
@@ -7192,10 +7141,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:57:01.438Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:57:01.438Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:25:50.206Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:25:50.206Z",
         "priority_score": 60
       }
     },
@@ -7241,10 +7190,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:52.599Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:52.599Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:08.970Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:08.970Z",
         "priority_score": 105
       }
     },
@@ -7290,10 +7239,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:46.476Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:46.476Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:03.199Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:03.199Z",
         "priority_score": 105
       }
     },
@@ -7336,10 +7285,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:31.810Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:31.810Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:37.924Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:37.924Z",
         "priority_score": 44
       }
     },
@@ -7480,11 +7429,11 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:04.239Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:04.239Z",
-        "priority_score": 50
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:07.442Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:07.442Z",
+        "priority_score": 34
       }
     },
     {
@@ -7577,6 +7526,52 @@
         "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 62
+      }
+    },
+    {
+      "id": "102086",
+      "name": "더뷰캠핑",
+      "sido": "경기",
+      "sigungu": "화성시",
+      "kind": "campground",
+      "priority": 157,
+      "gaps": [
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 1,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:41.969Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:41.969Z",
+        "priority_score": 60
       }
     },
     {
@@ -7710,10 +7705,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:54.315Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:54.315Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:25.346Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:25.346Z",
         "priority_score": 60
       }
     },
@@ -7805,10 +7800,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:31.080Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:31.080Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:17:58.689Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:17:58.689Z",
         "priority_score": 95
       }
     },
@@ -7900,10 +7895,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:09.905Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:09.905Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:13.296Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:13.296Z",
         "priority_score": 50
       }
     },
@@ -7998,10 +7993,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:43.096Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:43.096Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:43.768Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:43.768Z",
         "priority_score": 97
       }
     },
@@ -8044,10 +8039,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:18.605Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:18.605Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:48.580Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:48.580Z",
         "priority_score": 50
       }
     },
@@ -8090,10 +8085,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:56:31.968Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:56:31.968Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:25:19.204Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:25:19.204Z",
         "priority_score": 60
       }
     },
@@ -8136,10 +8131,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:51:11.419Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:51:11.419Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:43.947Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:43.947Z",
         "priority_score": 50
       }
     },
@@ -8277,10 +8272,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:10.966Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:10.966Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:44.758Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:44.758Z",
         "priority_score": 97
       }
     },
@@ -8323,10 +8318,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:49.177Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:49.177Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:17.850Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:17.850Z",
         "priority_score": 50
       }
     },
@@ -8415,10 +8410,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:51:52.866Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:51:52.866Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:20:27.518Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:20:27.518Z",
         "priority_score": 44
       }
     },
@@ -8605,10 +8600,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:47.989Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:47.989Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:01.711Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:01.711Z",
         "priority_score": 60
       }
     },
@@ -8893,10 +8888,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:51.144Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:51.144Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:54:50.178Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:54:50.178Z",
         "priority_score": 36
       }
     },
@@ -8985,10 +8980,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:33.461Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:33.461Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:38.082Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:38.082Z",
         "priority_score": 60
       }
     },
@@ -9031,10 +9026,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:10.650Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:10.650Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:48.024Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:48.024Z",
         "priority_score": 60
       }
     },
@@ -9077,10 +9072,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:13.910Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:13.910Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:17:40.774Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:17:40.774Z",
         "priority_score": 50
       }
     },
@@ -9169,10 +9164,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:25.619Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:25.619Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:25.757Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:25.757Z",
         "priority_score": 60
       }
     },
@@ -9261,10 +9256,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:00.724Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:00.724Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:01.985Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:01.985Z",
         "priority_score": 60
       }
     },
@@ -9353,10 +9348,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:24.232Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:24.232Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:54.516Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:54.516Z",
         "priority_score": 60
       }
     },
@@ -9494,10 +9489,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:34.142Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:34.142Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:51.277Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:51.277Z",
         "priority_score": 60
       }
     },
@@ -9638,10 +9633,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:35.887Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:35.887Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:08.013Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:08.013Z",
         "priority_score": 50
       }
     },
@@ -9730,10 +9725,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:29.694Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:29.694Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:02.270Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:02.270Z",
         "priority_score": 60
       }
     },
@@ -9776,10 +9771,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:52.447Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:52.447Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:15.620Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:15.620Z",
         "priority_score": 60
       }
     },
@@ -9868,10 +9863,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:59:11.050Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:59:11.050Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:28:00.421Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:28:00.421Z",
         "priority_score": 60
       }
     },
@@ -9914,10 +9909,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:47:56.820Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:47:56.820Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:14.430Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:14.430Z",
         "priority_score": 60
       }
     },
@@ -10006,10 +10001,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:22.111Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:22.111Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:45.030Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:45.030Z",
         "priority_score": 60
       }
     },
@@ -10052,10 +10047,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:16.885Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:16.885Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:40.391Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:40.391Z",
         "priority_score": 50
       }
     },
@@ -10098,10 +10093,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:50.735Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:50.735Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T16:00:09.032Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T16:00:09.032Z",
         "priority_score": 34
       }
     },
@@ -10144,10 +10139,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:15.174Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:15.174Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:33.288Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:33.288Z",
         "priority_score": 60
       }
     },
@@ -10239,10 +10234,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:02.873Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:02.873Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:21.406Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:21.406Z",
         "priority_score": 60
       }
     },
@@ -10331,10 +10326,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:46.667Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:46.667Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:49.386Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:49.386Z",
         "priority_score": 50
       }
     },
@@ -10377,10 +10372,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:54.904Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:54.904Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:23.792Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:23.792Z",
         "priority_score": 50
       }
     },
@@ -10423,10 +10418,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:57:13.122Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:57:13.122Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:26:02.530Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:26:02.530Z",
         "priority_score": 50
       }
     },
@@ -10564,10 +10559,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:29.441Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:29.441Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:31.798Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:31.798Z",
         "priority_score": 60
       }
     },
@@ -10610,10 +10605,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:40.774Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:40.774Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:43.409Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:43.409Z",
         "priority_score": 50
       }
     },
@@ -10656,10 +10651,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:51.062Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:51.062Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:56.075Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:56.075Z",
         "priority_score": 44
       }
     },
@@ -10849,9 +10844,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 72
       }
@@ -10895,10 +10890,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:41:25.746Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:41:25.746Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:54.506Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:54.506Z",
         "priority_score": 34
       }
     },
@@ -11085,10 +11080,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:02.536Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:02.536Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:02.115Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:02.115Z",
         "priority_score": 95
       }
     },
@@ -11131,10 +11126,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:34.929Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:34.929Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:10.761Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:10.761Z",
         "priority_score": 44
       }
     },
@@ -11177,10 +11172,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:09.075Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:09.075Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:27.336Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:27.336Z",
         "priority_score": 50
       }
     },
@@ -11269,10 +11264,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:14.388Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:14.388Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:19.961Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:19.961Z",
         "priority_score": 44
       }
     },
@@ -11364,10 +11359,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:40.211Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:40.211Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:03.726Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:03.726Z",
         "priority_score": 60
       }
     },
@@ -11410,10 +11405,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:08.112Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:08.112Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:17:34.458Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:17:34.458Z",
         "priority_score": 50
       }
     },
@@ -11456,10 +11451,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:41.791Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:41.791Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:55.737Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:55.737Z",
         "priority_score": 60
       }
     },
@@ -11502,10 +11497,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:41:37.447Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:41:37.447Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:49.491Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:49.491Z",
         "priority_score": 60
       }
     },
@@ -11548,10 +11543,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-21T18:03:54.852Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-04T18:03:54.852Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:55.788Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:55.788Z",
         "priority_score": 60
       }
     },
@@ -11643,10 +11638,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:02.715Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:02.715Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:20.414Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:20.414Z",
         "priority_score": 60
       }
     },
@@ -11689,10 +11684,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:33.609Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:33.609Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:56.324Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:56.324Z",
         "priority_score": 44
       }
     },
@@ -11735,10 +11730,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:25.864Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:25.864Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:31.792Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:31.792Z",
         "priority_score": 60
       }
     },
@@ -11830,9 +11825,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 72
       }
@@ -12015,10 +12010,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:30:23.941Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:30:23.941Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T00:52:58.105Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T00:52:58.105Z",
         "priority_score": 60
       }
     },
@@ -12502,10 +12497,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-20T19:26:32.756Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-03T19:26:32.756Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:06.900Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:06.900Z",
         "priority_score": 42
       }
     },
@@ -12634,10 +12629,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:08.468Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:08.468Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:13.911Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:13.911Z",
         "priority_score": 52
       }
     },
@@ -12939,10 +12934,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:51:14.404Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:51:14.404Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T00:44:32.847Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T00:44:32.847Z",
         "priority_score": 52
       }
     },
@@ -13649,10 +13644,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:11.438Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:11.438Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:26.848Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:26.848Z",
         "priority_score": 42
       }
     },
@@ -13869,10 +13864,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:41:13.146Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:41:13.146Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:42.708Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:42.708Z",
         "priority_score": 50
       }
     },
@@ -14227,10 +14222,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-20T19:27:02.775Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-03T19:27:02.775Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:30.332Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:30.332Z",
         "priority_score": 32
       }
     },
@@ -14359,10 +14354,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:43.151Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:43.151Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:11.529Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:11.529Z",
         "priority_score": 42
       }
     },
@@ -14447,10 +14442,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:47:44.598Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:47:44.598Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:02.105Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:02.105Z",
         "priority_score": 60
       }
     },
@@ -14667,10 +14662,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:47:38.521Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:47:38.521Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:55.861Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:55.861Z",
         "priority_score": 60
       }
     },
@@ -15198,9 +15193,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 72
       }
@@ -15515,6 +15510,57 @@
         "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": "2026-12-09T21:05:12.489Z",
         "priority_score": 62
+      }
+    },
+    {
+      "id": "102417",
+      "name": "달너머캠핑장",
+      "sido": "강원",
+      "sigungu": "강릉시",
+      "kind": "campground",
+      "priority": 149,
+      "gaps": [
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact",
+        "nearby"
+      ],
+      "missing": [
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처",
+        "주변 시설"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
+      ],
+      "current": {
+        "iq": null,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": null,
+        "priority_score": 90
       }
     },
     {
@@ -15894,10 +15940,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:20.182Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:20.182Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:25.901Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:25.901Z",
         "priority_score": 42
       }
     },
@@ -16104,10 +16150,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:14.608Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:14.608Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:32.239Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:32.239Z",
         "priority_score": 42
       }
     },
@@ -16227,10 +16273,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:47:32.883Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:47:32.883Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:49.993Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:49.993Z",
         "priority_score": 42
       }
     },
@@ -16269,10 +16315,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:41:19.350Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:41:19.350Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:48.513Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:48.513Z",
         "priority_score": 42
       }
     },
@@ -16437,10 +16483,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:49:25.423Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:49:25.423Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:17:52.737Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:17:52.737Z",
         "priority_score": 42
       }
     },
@@ -16824,10 +16870,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:41.084Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:41.084Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:16.551Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:16.551Z",
         "priority_score": 87
       }
     },
@@ -16866,10 +16912,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:59.806Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:59.806Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:31.697Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:31.697Z",
         "priority_score": 42
       }
     },
@@ -17166,10 +17212,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:41:18.540Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:41:18.540Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:31.472Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:31.472Z",
         "priority_score": 50
       }
     },
@@ -17609,10 +17655,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:56:55.560Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:56:55.560Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:25:44.026Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:25:44.026Z",
         "priority_score": 87
       }
     },
@@ -17658,10 +17704,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:21.602Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:21.602Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:21:39.435Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:21:39.435Z",
         "priority_score": 87
       }
     },
@@ -17707,10 +17753,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:56:43.694Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:56:43.694Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:25:31.521Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:25:31.521Z",
         "priority_score": 87
       }
     },
@@ -18124,10 +18170,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:41:12.563Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:41:12.563Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:25.496Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:25.496Z",
         "priority_score": 50
       }
     },
@@ -18170,10 +18216,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:06:02.748Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:06:02.748Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:08.112Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:08.112Z",
         "priority_score": 50
       }
     },
@@ -19341,10 +19387,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:56.966Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:56.966Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:58:02.166Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:58:02.166Z",
         "priority_score": 60
       }
     },
@@ -19758,10 +19804,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:31.504Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:31.504Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:31.813Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:31.813Z",
         "priority_score": 87
       }
     },
@@ -20575,10 +20621,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:41:31.071Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:41:31.071Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:43.392Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:43.392Z",
         "priority_score": 42
       }
     },
@@ -21298,10 +21344,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:00.826Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:00.826Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:29.963Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:29.963Z",
         "priority_score": 42
       }
     },
@@ -21584,10 +21630,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:32.598Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:32.598Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:50.858Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:50.858Z",
         "priority_score": 26
       }
     },
@@ -23040,10 +23086,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:38.317Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:38.317Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:56.753Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:56.753Z",
         "priority_score": 42
       }
     },
@@ -25399,10 +25445,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T23:30:36.483Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T23:30:36.483Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T00:53:10.415Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T00:53:10.415Z",
         "priority_score": 26
       }
     },
@@ -25490,10 +25536,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:58.238Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:58.238Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:01.400Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:01.400Z",
         "priority_score": 42
       }
     },
@@ -25534,10 +25580,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:39.180Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:39.180Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:43.949Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:43.949Z",
         "priority_score": 42
       }
     },
@@ -25798,10 +25844,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:51:17.267Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:51:17.267Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:50.105Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:50.105Z",
         "priority_score": 60
       }
     },
@@ -27121,10 +27167,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:06.598Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:06.598Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:18:36.053Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:18:36.053Z",
         "priority_score": 42
       }
     },
@@ -27702,9 +27748,9 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-09T12:51:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": "2026-12-07T05:30:24.013Z",
-        "next_social_due": "2026-12-23T03:51:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": "2026-12-21T05:30:24.013Z",
         "priority_score": 66
       }
@@ -27963,9 +28009,9 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": null,
-        "next_social_due": "2027-01-05T00:37:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 127
       }
@@ -28227,10 +28273,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:17.210Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:17.210Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:50.535Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:50.535Z",
         "priority_score": 87
       }
     },
@@ -28447,10 +28493,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:15.774Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:15.774Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:19.329Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:19.329Z",
         "priority_score": 26
       }
     },
@@ -28913,10 +28959,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:53.982Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:53.982Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T02:23:07.490Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T02:23:07.490Z",
         "priority_score": 42
       }
     },
@@ -30281,7 +30327,7 @@
         "TourAPI 공식 상세"
       ],
       "current": {
-        "iq": 41,
+        "iq": 42,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
@@ -30289,7 +30335,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:25:33.131Z",
+        "last_web_at": "2026-12-24T02:25:01.256Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:25:33.131Z",
         "priority_score": 44
@@ -30950,7 +30996,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 26,
+        "iq": 29,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -31335,10 +31381,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:09.760Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:09.760Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:32.675Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:32.675Z",
         "priority_score": 42
       }
     },
@@ -32073,11 +32119,56 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:05:45.131Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:05:45.131Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:49.962Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:49.962Z",
         "priority_score": 52
+      }
+    },
+    {
+      "id": "102416",
+      "name": "다온",
+      "sido": "충남",
+      "sigungu": "예산군",
+      "kind": "campground",
+      "priority": 128,
+      "gaps": [
+        "manner",
+        "operator",
+        "contact",
+        "nearby"
+      ],
+      "missing": [
+        "매너타임",
+        "운영자 링크",
+        "연락처",
+        "주변 시설"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
+      ],
+      "current": {
+        "iq": null,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": null,
+        "priority_score": 36
       }
     },
     {
@@ -33696,10 +33787,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-21T05:40:04.941Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-04T05:40:04.941Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:39.150Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:39.150Z",
         "priority_score": 42
       }
     },
@@ -35786,45 +35877,6 @@
         "next_social_due": "2026-12-31T22:28:00.000Z",
         "next_web_due": "2026-11-07T20:54:23.216Z",
         "priority_score": 36
-      }
-    },
-    {
-      "id": "102341",
-      "name": "숲앤캠프",
-      "sido": "충남",
-      "sigungu": "천안시",
-      "kind": "campground",
-      "priority": 128,
-      "gaps": [
-        "price",
-        "checkin",
-        "checkout",
-        "manner"
-      ],
-      "missing": [
-        "1박 요금",
-        "입실",
-        "퇴실",
-        "매너타임"
-      ],
-      "sources": [
-        "공공 표준·인허가 데이터",
-        "운영자 홈페이지·공지(robots 허용 경로)",
-        "TourAPI 공식 상세"
-      ],
-      "current": {
-        "iq": 36,
-        "has_photo": true,
-        "has_card_photo": true,
-        "has_booking": true,
-        "has_homepage": true
-      },
-      "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:39:27.955Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:39:27.955Z",
-        "priority_score": 42
       }
     },
     {
@@ -38700,10 +38752,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:51:05.665Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:51:05.665Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:37.826Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:37.826Z",
         "priority_score": 42
       }
     },
@@ -39981,10 +40033,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:50:36.235Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:50:36.235Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T23:19:06.909Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T23:19:06.909Z",
         "priority_score": 42
       }
     },
@@ -40110,10 +40162,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-20T19:26:50.826Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-03T19:26:50.826Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:18.593Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:18.593Z",
         "priority_score": 24
       }
     },
@@ -43292,10 +43344,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:15.987Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:15.987Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:38.994Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:38.994Z",
         "priority_score": 18
       }
     },
@@ -45034,10 +45086,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:39:28.638Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:39:28.638Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:03:04.757Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:03:04.757Z",
         "priority_score": 42
       }
     },
@@ -45194,10 +45246,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:37.396Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:37.396Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:37.894Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:37.894Z",
         "priority_score": 34
       }
     },
@@ -46194,10 +46246,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:48:06.934Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:48:06.934Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:28:50.201Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:28:50.201Z",
         "priority_score": 42
       }
     },
@@ -50958,10 +51010,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:02:39.676Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:02:39.676Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:07:02.318Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:07:02.318Z",
         "priority_score": 42
       }
     },
@@ -52075,10 +52127,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:04:06.632Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:04:06.632Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:56:07.996Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:56:07.996Z",
         "priority_score": 18
       }
     },
@@ -53906,10 +53958,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T00:59:05.372Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T00:59:05.372Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-23T23:27:54.392Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-06T23:27:54.392Z",
         "priority_score": 34
       }
     },
@@ -58048,7 +58100,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 22,
+        "iq": 23,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -60145,10 +60197,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T23:40:35.479Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T23:40:35.479Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T02:22:49.828Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T02:22:49.828Z",
         "priority_score": 34
       }
     },
@@ -61259,10 +61311,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:48.321Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:48.321Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:19.755Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:19.755Z",
         "priority_score": 26
       }
     },
@@ -61459,10 +61511,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T00:48:20.505Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T00:48:20.505Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:59:38.252Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:59:38.252Z",
         "priority_score": 42
       }
     },
@@ -63827,7 +63879,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:24:44.352Z",
+        "last_web_at": "2026-12-24T02:24:13.517Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:24:44.352Z",
         "priority_score": 44
@@ -63866,10 +63918,10 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:38:57.594Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:38:57.594Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:02:35.926Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:02:35.926Z",
         "priority_score": 79
       }
     },
@@ -64921,10 +64973,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:46.479Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:46.479Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:06:09.862Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:06:09.862Z",
         "priority_score": 26
       }
     },
@@ -66432,10 +66484,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T05:40:42.158Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T05:40:42.158Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:04:13.943Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:04:13.943Z",
         "priority_score": 18
       }
     },
@@ -70102,6 +70154,44 @@
       }
     },
     {
+      "id": "101905",
+      "name": "달빛글램핑",
+      "sido": "경남",
+      "sigungu": "합천군",
+      "kind": "campground",
+      "priority": 114,
+      "gaps": [
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 38,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:57:31.503Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:57:31.503Z",
+        "priority_score": 8
+      }
+    },
+    {
       "id": "loc-b202055d",
       "name": "달빛야영장",
       "sido": "경기",
@@ -72610,10 +72700,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-23T00:57:00+09:00",
-        "last_web_at": "2026-12-22T06:50:25.737Z",
-        "next_social_due": "2027-01-05T15:57:00.000Z",
-        "next_web_due": "2027-01-05T06:50:25.737Z",
+        "last_social_at": "2026-12-23T15:00:00+09:00",
+        "last_web_at": "2026-12-24T00:43:42.196Z",
+        "next_social_due": "2027-01-06T06:00:00.000Z",
+        "next_web_due": "2027-01-07T00:43:42.196Z",
         "priority_score": 8
       }
     },
@@ -74837,10 +74927,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T06:50:01.621Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T06:50:01.621Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T00:43:17.094Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T00:43:17.094Z",
         "priority_score": 8
       }
     },
@@ -76349,7 +76439,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:26:10.226Z",
+        "last_web_at": "2026-12-24T02:25:37.840Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:26:10.226Z",
         "priority_score": 20
@@ -78993,10 +79083,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:19.935Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:19.935Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:19.984Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:19.984Z",
         "priority_score": 34
       }
     },
@@ -83121,7 +83211,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 29,
+        "iq": 35,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -85536,10 +85626,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:03:08.402Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:03:08.402Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T15:55:08.153Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T15:55:08.153Z",
         "priority_score": 18
       }
     },
@@ -86897,7 +86987,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 34,
+        "iq": 35,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
@@ -86905,7 +86995,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-17T02:46:00+09:00",
-        "last_web_at": "2026-10-19T05:26:41.036Z",
+        "last_web_at": "2026-12-24T02:26:08.108Z",
         "next_social_due": "2026-12-30T17:46:00.000Z",
         "next_web_due": "2026-11-02T05:26:41.036Z",
         "priority_score": 20
@@ -87016,7 +87106,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:24:32.095Z",
+        "last_web_at": "2026-12-24T02:24:01.471Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:24:32.095Z",
         "priority_score": 36
@@ -88510,7 +88600,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 29,
+        "iq": 32,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
@@ -89005,10 +89095,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-21T18:01:34.205Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-04T18:01:34.205Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-23T06:05:57.742Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-06T06:05:57.742Z",
         "priority_score": 42
       }
     },
@@ -94720,7 +94810,7 @@
         "이용자 제보 후 원문 확인"
       ],
       "current": {
-        "iq": 29,
+        "iq": 32,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": false,
@@ -95879,7 +95969,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:26:16.402Z",
+        "last_web_at": "2026-12-24T02:25:44.016Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:26:16.402Z",
         "priority_score": 38
@@ -98430,10 +98520,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T06:50:31.859Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T06:50:31.859Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T00:43:48.521Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T00:43:48.521Z",
         "priority_score": 0
       }
     },
@@ -98497,7 +98587,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-17T02:46:00+09:00",
-        "last_web_at": "2026-10-19T05:26:28.758Z",
+        "last_web_at": "2026-12-24T02:25:56.032Z",
         "next_social_due": "2026-12-30T17:46:00.000Z",
         "next_web_due": "2026-11-02T05:26:28.758Z",
         "priority_score": 20
@@ -101334,10 +101424,10 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": "2026-12-22T06:50:44.007Z",
-        "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": "2027-01-05T06:50:44.007Z",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-24T00:44:01.385Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-07T00:44:01.385Z",
         "priority_score": 0
       }
     },
@@ -101756,7 +101846,7 @@
         "TourAPI 공식 상세"
       ],
       "current": {
-        "iq": 40,
+        "iq": 41,
         "has_photo": true,
         "has_card_photo": true,
         "has_booking": true,
@@ -101764,7 +101854,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-17T02:46:00+09:00",
-        "last_web_at": "2026-10-19T05:25:02.457Z",
+        "last_web_at": "2026-12-24T02:24:31.442Z",
         "next_social_due": "2026-12-30T17:46:00.000Z",
         "next_web_due": "2026-11-02T05:25:02.457Z",
         "priority_score": 20
@@ -102985,7 +103075,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:24:26.142Z",
+        "last_web_at": "2026-12-24T02:23:55.565Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:24:26.142Z",
         "priority_score": 36
@@ -103611,9 +103701,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-09T12:51:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": "2026-12-07T05:30:17.859Z",
-        "next_social_due": "2026-12-23T03:51:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": "2026-12-21T05:30:17.859Z",
         "priority_score": 40
       }
@@ -105327,9 +105417,9 @@
         "has_homepage": false
       },
       "collection": {
-        "last_social_at": "2026-12-09T12:51:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": "2026-12-07T05:30:30.359Z",
-        "next_social_due": "2026-12-23T03:51:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": "2026-12-21T05:30:30.359Z",
         "priority_score": 24
       }
@@ -106251,9 +106341,9 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": "2026-12-09T12:51:00+09:00",
+        "last_social_at": "2026-12-24T08:00:00+09:00",
         "last_web_at": "2026-12-07T05:30:11.604Z",
-        "next_social_due": "2026-12-23T03:51:00.000Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": "2026-12-21T05:30:11.604Z",
         "priority_score": 24
       }
@@ -107572,7 +107662,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:26:34.800Z",
+        "last_web_at": "2026-12-24T02:26:01.975Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:26:34.800Z",
         "priority_score": 36
@@ -117010,7 +117100,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-16T17:56:00+09:00",
-        "last_web_at": "2026-10-19T05:26:59.067Z",
+        "last_web_at": "2026-12-24T02:26:25.960Z",
         "next_social_due": "2026-12-30T08:56:00.000Z",
         "next_web_due": "2026-11-02T05:26:59.067Z",
         "priority_score": 20
