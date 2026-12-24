@@ -714,9 +714,9 @@
     "with_no_tags": 2371,
     "with_notices": 224
   },
-  "updated_at": "2026-12-24T01:10:15.170Z",
+  "updated_at": "2026-12-24T01:51:08.805Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-24T01:10:16.018Z",
+    "generated_at": "2026-12-24T01:51:09.710Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 75,
@@ -729,7 +729,7 @@
     "sites_read": 1600
   },
   "spec_sheet": {
-    "generated_at": "2026-12-24T01:10:16.450Z",
+    "generated_at": "2026-12-24T01:51:10.213Z",
     "campgrounds_with_spec": 4725,
     "roundup_reviews_skipped": 17228,
     "fields": {
@@ -771,7 +771,7 @@
       },
       "PET_POLICY": {
         "official": 862,
-        "mention": 2296
+        "mention": 2298
       },
       "PARKING": {
         "official": 400,
@@ -779,7 +779,7 @@
       },
       "POWER_W": {
         "official": 596,
-        "mention": 497
+        "mention": 498
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -787,7 +787,7 @@
       },
       "SITE_SIZE": {
         "official": 289,
-        "mention": 669
+        "mention": 672
       },
       "REFUND_POLICY": {
         "official": 685,
@@ -828,7 +828,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-24T01:10:47.658Z",
+    "generated_at": "2026-12-24T01:51:50.133Z",
     "campgrounds": 5741,
     "with_pros": 5133,
     "with_cons": 1731,
@@ -836,12 +836,12 @@
     "sanity_dropped": 1749
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-24T01:10:53.774Z",
+    "generated_at": "2026-12-24T01:51:57.618Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-24T01:11:01.798Z",
+    "generated_at": "2026-12-24T01:52:07.573Z",
     "total": 7835,
     "fields": {
       "TYPE": {
@@ -869,7 +869,7 @@
         "facts": 291
       },
       "POWER": {
-        "any": 747,
+        "any": 748,
         "facts": 373
       },
       "PARKING": {
@@ -933,7 +933,7 @@
       "BEACH": 383,
       "FOREST": 2328,
       "CARAVAN": 489,
-      "HIGH_POWER": 79,
+      "HIGH_POWER": 80,
       "ISLAND": 87,
       "CITY": 185,
       "RIVER": 359,
@@ -955,7 +955,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-24T01:12:46.494Z",
+    "measured_at": "2026-12-24T01:54:13.219Z",
     "total": 7835,
     "goal": 2500,
     "fields": {
@@ -988,7 +988,7 @@
         "confirmed": 2257
       },
       "power_w": {
-        "any": 1021,
+        "any": 1022,
         "confirmed": 605
       },
       "site_types": {
