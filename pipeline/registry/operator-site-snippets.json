@@ -4498,7 +4498,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2026-12-18T19:53:13.594Z",
+    "at": "2026-12-18T22:43:51.376Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -129909,14 +129909,10 @@
   },
   "7431": {
    "name": "옥수골계곡펜션야영장",
-   "status": "NO_RELEVANT_TEXT",
+   "status": "FETCH_FAILED",
    "url": "http://kbs1.kr/h/mjogsu",
-   "checked_at": "2026-12-18T19:46:54.112Z",
-   "discovered": true,
-   "pages": [
-    "http://kbs1.kr/h/mjogsu"
-   ],
-   "snippets": []
+   "checked_at": "2026-12-18T22:37:06.739Z",
+   "error": "404"
   },
   "7435": {
    "name": "가마골계곡 핫캠핑장",
@@ -134695,6 +134691,74 @@
    "status": "OK",
    "url": "https://iddeul.kr/",
    "checked_at": "2026-12-24T23:42:24.207Z",
+   "pages": [
+    "https://iddeul.kr/",
+    "http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3397"
+   ],
+   "snippets": [
+    {
+     "text": "압화로 꾸민 초롱을 만들고, 밤에 불을 밝혀 봐요.",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "압화로 꾸민 초롱을 만들고, 밤에 불을 밝혀 봐요."
+     }
+    },
+    {
+     "text": "해가 지면 장작불을 피워요.",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "해가 지면 장작불을 피워요."
+     }
+    },
+    {
+     "text": "미끄럼틀이 있는 야외 수영장에서 시원하게 물놀이해요.",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "미끄럼틀이 있는 야외 수영장에서 시원하게 물놀이해요."
+     }
+    },
+    {
+     "text": "애완존 (반려동물 동반)",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "애완존 (반려동물 동반)"
+     }
+    },
+    {
+     "text": "요금과 빈 날짜는 예약 사이트에서 확인할 수 있어요.",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "요금과 빈 날짜는 예약 사이트에서 확인할 수 있어요."
+     }
+    },
+    {
+     "text": "여름 물놀이하기 좋은 계곡",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "여름 물놀이하기 좋은 계곡"
+     }
+    },
+    {
+     "text": "요금은 얼마인가요?",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "요금은 얼마인가요?"
+     }
+    },
+    {
+     "text": "프로그램 구성, 계절, 인원에 따라 달라서 정해진 요금표는 따로 없어요.",
+     "url": "https://iddeul.kr/",
+     "locator": {
+      "text": "프로그램 구성, 계절, 인원에 따라 달라서 정해진 요금표는 따로 없어요."
+     }
+    }
+   ]
+  },
+  "7535": {
+   "name": "아이뜰관광농원",
+   "status": "OK",
+   "url": "https://iddeul.kr/",
+   "checked_at": "2026-12-11T22:36:55.179Z",
    "pages": [
     "https://iddeul.kr/",
     "http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3397"
@@ -385114,7 +385178,7 @@
    "check": {
     "ok": false,
     "named": false,
-    "rules": 2
+    "rules": 1
    }
   },
   "102087": {
@@ -393855,7 +393919,7 @@
    "name": "봉아름 캠핑장",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://xn--jx2bj8dvsjwpcj1mxnk.com/",
-   "checked_at": "2026-12-04T23:19:25.270Z",
+   "checked_at": "2026-12-18T22:27:06.675Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -397252,7 +397316,7 @@
   },
   "102305": {
    "name": "꿀단지 캠핑장",
-   "status": "DISCOVERED_NOT_OPERATOR",
+   "status": "FETCH_FAILED",
    "url": "https://www.ansan.go.kr/tourinfo/common/bbs/selectPageListBbs.do?bbs_code=B0736",
    "checked_at": "2026-12-24T23:30:02.409Z",
    "discovered": true,
@@ -401578,7 +401642,7 @@
   },
   "102379": {
    "name": "보물섬 카라반",
-   "status": "DISCOVERED_NOT_OPERATOR",
+   "status": "FETCH_FAILED",
    "url": "https://www.ansan.go.kr/tourinfo/common/bbs/selectPageListBbs.do?bbs_code=B0736",
    "checked_at": "2026-12-24T23:30:14.319Z",
    "discovered": true,
@@ -405144,7 +405208,7 @@
   },
   "osm-w521955714": {
    "name": "석수체육공원",
-   "status": "FETCH_FAILED",
+   "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://www.auc.or.kr/sssports/main/view",
    "checked_at": "2026-12-24T23:36:27.379Z",
    "error": "timeout"
@@ -454666,7 +454730,7 @@
    "name": "상상글램핑",
    "status": "NO_RELEVANT_TEXT",
    "url": "http://iruma.kr/",
-   "checked_at": "2026-12-18T19:42:08.015Z",
+   "checked_at": "2026-12-18T22:30:18.150Z",
    "discovered": true,
    "pages": [
     "http://iruma.kr/"
@@ -458652,7 +458716,7 @@
    "name": "더설렘",
    "status": "NO_RELEVANT_TEXT",
    "url": "http://www.thesoulrem.com/",
-   "checked_at": "2026-12-18T19:43:14.237Z",
+   "checked_at": "2026-12-18T22:31:54.789Z",
    "discovered": true,
    "pages": [
     "http://www.thesoulrem.com/"
@@ -458670,7 +458734,7 @@
    "name": "고목정",
    "status": "ROBOTS_DISALLOWED",
    "url": "http://www.고목정.com",
-   "checked_at": "2026-12-18T19:43:27.844Z",
+   "checked_at": "2026-12-18T22:32:00.259Z",
    "error": "ROBOTS_DISALLOWED"
   },
   "loc-a5e8c997": {
