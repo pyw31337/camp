@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T06:41:53.133Z",
+ "generated_at": "2026-12-24T09:56:32.073Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 368,
+ "dropped": 371,
  "recoded": 236,
- "scoped": 993,
+ "scoped": 997,
  "items": [
   {
    "cid": "100868",
@@ -651,16 +651,6 @@
    "quote": "아니요, 안고 있거나 이동장을 이용하더라도 함허동천 계곡과 야영장 구역은 반려견 입장 자체가 금지되어 있습니다.",
    "action": "drop",
    "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
-  },
-  {
-   "cid": "102294",
-   "attr": "PET_POLICY",
-   "value": "NOT_ALLOWED",
-   "src": "review_search",
-   "url": "https://blog.naver.com/tnqls8664/224406953345",
-   "quote": "️김해 상동 숲속 야영장️ 주소: 김해시 상동면 장척로 462번 길 111 입실시간 14:00 퇴실 시간 11:00 기준 인원: 4인 (최대 4인) 매너 타임 21:00-07:00 반려동물 입장불가 매점❌ 1박 이용료: 40,000원 상동...",
-   "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "100338",
@@ -4902,6 +4892,16 @@
    "why": "홍보·목록 제목(규칙 아님)"
   },
   {
+   "cid": "rf-bi3phi",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://keep.keepgoing0106.com/184",
+   "quote": "도구와 식음료는 개별 지참해야 하며, 지정 시설 외 일반 객실·야영장은 반려동물 동반이 불가합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "rf-13vmkr6",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -5193,6 +5193,16 @@
    "quote": "맑은 계곡 바로 앞에 자리해 자연 친화적이며, 깨끗한 신축 시설과 반려견 동반 가능 구역까지 있어 친구 모임에도 추천합니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-9f624076",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/lotto_momdad/224515535938",
+   "quote": "안내에는 2022년 1월부터 애견·애묘 등 반려동물 동반을 금지하며, 동반 시 입실이 거부될 수 있다고 기재돼 있으므로 현재 적용 여부와 차량 추가 조건은 예약 시 함께 확인하는 것이 좋습니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
    "cid": "loc-19053e08",
@@ -5979,6 +5989,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "loc-ce87c00f",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://keep.keepgoing0106.com/184",
+   "quote": "도구와 식음료는 개별 지참해야 하며, 지정 시설 외 일반 객실·야영장은 반려동물 동반이 불가합니다.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "loc-ba72ff17",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -6280,6 +6300,16 @@
    "quote": "밀양 패밀리 오토캠핑장 (애견동반 가능)",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-681d677b",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ihhihh/224330913190",
+   "quote": "매점, 놀이터 매너타임 22:00 ~ 08:00 반려동물 전 사이트 불가 주변 관광지 합천영상테마파크 (차로 2분 거리) ✨ 합천라온오토캠핑장만의 특별한 점 용주면 캠핑장 중에서도 합천라온오토캠핑장이 특별한 이유는 딱 세 가지예요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   }
  ]
 }
