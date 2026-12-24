@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T22:40:09.959Z",
+ "generated_at": "2026-12-24T23:38:50.326Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 443,
+ "count": 444,
  "items": [
   {
    "cid": "100538",
@@ -10322,6 +10322,48 @@
    }
   },
   {
+   "cid": "loc-f5bf10ec",
+   "name": "코코로망스",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "ALLOWED",
+    "confidence": 0.93,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "localdata",
+      "url": "https://www.localdata.go.kr",
+      "at": "2026-11-10T00:41:54.870Z",
+      "quote": "확인필요"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/dahye7680/223552913242",
+      "at": "2024-08-19",
+      "quote": "8/12(월)~8/13(화) 1박2일로 인천 애견동반 캠핑장 코코로망스 갔다온 후기 들려드릴게요~ 인천 옹진군에 위치한 코코로망스는 애견동반이 가능해요^^ 예림이 태어나고나서 구름이를 집에 혼자두고 놀러가서 맘이..."
+     }
+    ]
+   },
+   "rival": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "http://cocoromance.co.kr/reserinfo.php",
+      "at": "2026-12-04T23:54:59.718Z",
+      "quote": "· 애견호텔 이용시 추가 요금 2만원이 있으며, 카라반 존은 애견 목줄을 필히 착용하여 주시기 바랍니다.(애견은 카라반 내 출입 금지)"
+     }
+    ]
+   }
+  },
+  {
    "cid": "osm-w670224291",
    "name": "기지제 수변공원",
    "attr": "PET_POLICY",
@@ -10994,7 +11036,7 @@
    "ui": true,
    "top": {
     "value": "14:00",
-    "confidence": 0.94,
+    "confidence": 0.945,
     "sources": 2,
     "evidence": [
      {
@@ -11007,9 +11049,9 @@
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/chalna_daily/224366816426",
-      "at": "2026-08-03",
-      "quote": "체크인은 2시부터로 입구에서 체크인을..."
+      "url": "https://blog.naver.com/sbsupply15/224499376322",
+      "at": "2026-12-01",
+      "quote": "이것만 챙기자 입실은 오후 2시, 퇴실은 다음 날 오전 11시다."
      }
     ]
    },
@@ -12445,48 +12487,6 @@
       "url": "https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php",
       "at": "2026-12-04T23:56:10.891Z",
       "quote": "*early check-in 당일 오전 11시 전에 신청해 주시면 오후 1시부터 이용가능 (요금 : 1시간 당 2만원, 인원관계없음)"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "loc-f5bf10ec",
-   "name": "코코로망스",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_discovered",
-      "url": "http://cocoromance.co.kr/reserinfo.php",
-      "at": "2026-12-04T23:54:59.718Z",
-      "quote": "· 애견호텔 이용시 추가 요금 2만원이 있으며, 카라반 존은 애견 목줄을 필히 착용하여 주시기 바랍니다.(애견은 카라반 내 출입 금지)"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.887,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "localdata",
-      "url": "https://www.localdata.go.kr",
-      "at": "2026-11-10T00:41:54.870Z",
-      "quote": "확인필요"
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/dahye7680/223552913242",
-      "at": "2024-08-19",
-      "quote": "8/12(월)~8/13(화) 1박2일로 인천 애견동반 캠핑장 코코로망스 갔다온 후기 들려드릴게요~ 인천 옹진군에 위치한 코코로망스는 애견동반이 가능해요^^ 예림이 태어나고나서 구름이를 집에 혼자두고 놀러가서 맘이..."
      }
     ]
    }
@@ -14991,6 +14991,55 @@
    }
   },
   {
+   "cid": "loc-f5bf10ec",
+   "name": "코코로망스",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "11:00",
+    "confidence": 0.964,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7474&res_dt=20261114",
+      "at": "2026-12-24",
+      "quote": ""
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://accommodations.sailing-blog.click/1350",
+      "at": "2026-03-03",
+      "quote": "- 퇴실시간 : 익일 11:00"
+     }
+    ]
+   },
+   "rival": {
+    "value": "10:00",
+    "confidence": 0.786,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/chorokxx/223938535064",
+      "at": "2025-07-18",
+      "quote": "코코로망스 인천 옹진군 영흥면 영흥로685번길 76 코코로망스 체크인 15 : 00 ~ 체크아웃 10 : 00 ☎ 0507-1319..."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=K0zf2jEvA5o",
+      "at": "2026-12-25",
+      "quote": "진군 영흥면 영흥로685번길 입실 15:00 퇴실 10:00 예약 문의 : 010-4366-2788 , 070-4193-2788 ◼︎ 본 영상은 아트리스트의 음원을 사용해 제작되었습니다. 아래 링크로 구독"
+     }
+    ]
+   }
+  },
+  {
    "cid": "100816",
    "name": "트리팜 관광농원",
    "attr": "PET_POLICY",
@@ -15012,7 +15061,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.754,
+    "confidence": 0.753,
     "sources": 2,
     "evidence": [
      {

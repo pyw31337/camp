@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T22:39:51.067Z",
+ "generated_at": "2026-12-24T23:38:33.713Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 371,
  "recoded": 236,
- "scoped": 997,
+ "scoped": 999,
  "items": [
   {
    "cid": "100868",
@@ -668,7 +668,7 @@
    "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://blog.naver.com/yunnnnjae0517/224429481895",
-   "quote": "무무씨 느티포레는 외부음식 반입이 안되고 매점에서 구매해야함 강아지는 매점 출입 불가 근데 엄청 귀여운 쪼꼬미...",
+   "quote": "무무씨 느티포레는 외부음식 반입이 안되고 매점에서 구매해야함 강아지는 매점 출입 불가 근데 엄청 귀여운 쪼꼬미 강아지가 둘 이나 있음.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
