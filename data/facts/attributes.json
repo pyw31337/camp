@@ -437,7 +437,7 @@
     "campgrounds": 4316,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3334,
+     "MENTION": 3319,
      "OPERATOR": 920,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4269,
     "by_grade": {
-     "MENTION": 23772
+     "MENTION": 23769
     }
    }
   },
@@ -496,10 +496,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 595,
+    "campgrounds": 597,
     "by_grade": {
      "OPERATOR": 261,
-     "MENTION": 450,
+     "MENTION": 452,
      "CONFIRMED": 2
     }
    }
@@ -541,9 +541,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 129,
+    "campgrounds": 130,
     "by_grade": {
-     "MENTION": 140,
+     "MENTION": 141,
      "CONFIRMED": 1,
      "OPERATOR": 15
     }
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4152,
+    "campgrounds": 4155,
     "by_grade": {
-     "MENTION": 6081,
+     "MENTION": 6082,
      "CONFIRMED": 6,
      "OPERATOR": 926,
      "REFERENCE": 500
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4107,
+    "campgrounds": 4110,
     "by_grade": {
-     "MENTION": 6215,
+     "MENTION": 6213,
      "CONFIRMED": 3,
      "OPERATOR": 882,
      "REFERENCE": 494
@@ -634,7 +634,7 @@
    "coverage": {
     "campgrounds": 3134,
     "by_grade": {
-     "MENTION": 4420,
+     "MENTION": 4419,
      "OPERATOR": 170,
      "CONFIRMED": 7,
      "REFERENCE": 512
@@ -666,7 +666,7 @@
     "campgrounds": 1041,
     "by_grade": {
      "OPERATOR": 925,
-     "MENTION": 121,
+     "MENTION": 123,
      "REFERENCE": 516
     }
    }
@@ -769,7 +769,7 @@
     "campgrounds": 1750,
     "by_grade": {
      "CONFIRMED": 1998,
-     "MENTION": 915,
+     "MENTION": 911,
      "OPERATOR": 907,
      "VERIFIED": 45
     }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-24T09:56:32.073Z"
+ "generated_at": "2026-12-24T10:34:32.833Z"
 }
