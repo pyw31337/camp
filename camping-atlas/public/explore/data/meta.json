@@ -680,7 +680,7 @@
   "stats": {
     "with_booking_url": 1421,
     "online_realtime": 1702,
-    "with_fee_text": 4013,
+    "with_fee_text": 4014,
     "with_nearby_toilet": 2174,
     "with_image": 2325,
     "with_intro": 1638,
@@ -714,9 +714,9 @@
     "with_no_tags": 2371,
     "with_notices": 224
   },
-  "updated_at": "2026-12-23T23:45:25.045Z",
+  "updated_at": "2026-12-24T01:10:15.170Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-23T23:45:25.696Z",
+    "generated_at": "2026-12-24T01:10:16.018Z",
     "campgrounds": 259,
     "w": 82,
     "pk": 75,
@@ -729,9 +729,9 @@
     "sites_read": 1600
   },
   "spec_sheet": {
-    "generated_at": "2026-12-23T23:45:26.016Z",
+    "generated_at": "2026-12-24T01:10:16.450Z",
     "campgrounds_with_spec": 4725,
-    "roundup_reviews_skipped": 17226,
+    "roundup_reviews_skipped": 17228,
     "fields": {
       "CHECKIN_TIME": {
         "official": 912,
@@ -739,7 +739,7 @@
       },
       "CHECKOUT_TIME": {
         "official": 898,
-        "mention": 3948
+        "mention": 3949
       },
       "EARLY_CHECKIN": {
         "official": 48,
@@ -802,7 +802,7 @@
         "mention": 112
       },
       "PROMOTION": {
-        "official": 1,
+        "official": 0,
         "mention": 0
       },
       "HOT_WATER_OPERATING": {
@@ -828,20 +828,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-23T23:45:50.680Z",
+    "generated_at": "2026-12-24T01:10:47.658Z",
     "campgrounds": 5741,
     "with_pros": 5133,
     "with_cons": 1731,
-    "reviews": 128971,
-    "sanity_dropped": 1750
+    "reviews": 128982,
+    "sanity_dropped": 1749
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-23T23:45:55.285Z",
+    "generated_at": "2026-12-24T01:10:53.774Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-23T23:46:01.138Z",
+    "generated_at": "2026-12-24T01:11:01.798Z",
     "total": 7835,
     "fields": {
       "TYPE": {
@@ -853,7 +853,7 @@
         "facts": 723
       },
       "CHECKOUT": {
-        "any": 3885,
+        "any": 3886,
         "facts": 715
       },
       "MANNER": {
@@ -861,7 +861,7 @@
         "facts": 440
       },
       "PRICE": {
-        "any": 4229,
+        "any": 4230,
         "facts": 736
       },
       "EXTRA_FEE": {
@@ -928,7 +928,7 @@
       "MOUNTAIN": 2545,
       "FAMILY": 2350,
       "WATER_PLAY": 1669,
-      "REVIEW_QUIET": 1807,
+      "REVIEW_QUIET": 1806,
       "REVIEW_VIEW": 290,
       "BEACH": 383,
       "FOREST": 2328,
@@ -949,18 +949,18 @@
       "14-18": 131
     },
     "price": {
-      "published": 4155,
+      "published": 4156,
       "operator": 736,
-      "mention": 3419
+      "mention": 3420
     }
   },
   "coverage": {
-    "measured_at": "2026-12-23T23:47:14.895Z",
+    "measured_at": "2026-12-24T01:12:46.494Z",
     "total": 7835,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4388,
+        "any": 4389,
         "confirmed": 794
       },
       "checkin": {
@@ -968,7 +968,7 @@
         "confirmed": 940
       },
       "checkout": {
-        "any": 4104,
+        "any": 4105,
         "confirmed": 930
       },
       "manner": {
@@ -1000,7 +1000,7 @@
         "confirmed": 0
       },
       "rich5": {
-        "any": 3369,
+        "any": 3370,
         "confirmed": 0
       }
     }
