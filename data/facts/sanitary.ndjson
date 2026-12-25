@@ -185,7 +185,6 @@
 {"cid":"383","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"383","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"385","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"387","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"389","attr":"HOT_WATER","value":true,"grade":"VERIFIED","src":"pilot_verified","url":"https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0243","at":"2026-10-16T09:00:00+09:00","text":"제공"}
 {"cid":"389","attr":"SHOWER_COUNT","value":1,"grade":"VERIFIED","src":"pilot_verified","url":"https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0243","at":"2026-10-16T09:00:00+09:00"}
 {"cid":"389","attr":"TOILET_COUNT","value":1,"grade":"VERIFIED","src":"pilot_verified","url":"https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0243","at":"2026-10-16T09:00:00+09:00"}
@@ -275,7 +274,7 @@
 {"cid":"543","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"543","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"548","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"549","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
+{"cid":"549","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
 {"cid":"549","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"549","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"550","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
@@ -903,6 +902,7 @@
 {"cid":"1803","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1803","attr":"TOILET_COUNT","value":3,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1807","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
+{"cid":"1829","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"1829","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1829","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1830","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
@@ -1180,7 +1180,7 @@
 {"cid":"2472","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2472","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2480","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"2480","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s8_c&wr_id=1","at":"2026-12-02T08:07:54.927Z","quote":"- 화장실,샤워실 : 인포메이션동 글램핑 전용 화장실,샤워실 이용"}
+{"cid":"2480","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s8_c&wr_id=1","at":"2026-12-25T21:10:41.491Z","quote":"- 화장실,샤워실 : 인포메이션동 글램핑 전용 화장실,샤워실 이용"}
 {"cid":"2480","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2480","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2480","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
@@ -2005,7 +2005,7 @@
 {"cid":"7120","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"7120","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7120","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"7124","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_introduction01&wr_id=1","at":"2026-12-04T23:41:35.576Z","quote":"각종 편의시설(전기, 온수, 샤워, 화장실, 매점 등)이 충분히 갖춰져 있습니다."}
+{"cid":"7124","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_introduction01&wr_id=1","at":"2026-12-25T21:21:39.359Z","quote":"각종 편의시설(전기, 온수, 샤워, 화장실, 매점 등)이 충분히 갖춰져 있습니다."}
 {"cid":"7124","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
 {"cid":"7124","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7124","attr":"TOILET_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
@@ -2260,7 +2260,7 @@
 {"cid":"7573","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"7581","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"7581","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"7583","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=5284","at":"2026-12-04T23:33:45.091Z","quote":"개별 화장실과 개별 개수대가 있기 때문에 프라이빗한 공간을 즐기실 수 있습니다."}
+{"cid":"7583","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=5284","at":"2026-12-25T21:12:58.216Z","quote":"개별 화장실과 개별 개수대가 있기 때문에 프라이빗한 공간을 즐기실 수 있습니다."}
 {"cid":"7583","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7583","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7583","attr":"TOILET_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
@@ -2784,7 +2784,7 @@
 {"cid":"8198","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8202","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"8202","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"8206","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.clovercamp.co.kr/","at":"2026-12-04T23:46:34.561Z","quote":"사계절 따뜻한 미온수가 제공되는 Pool 입니다."}
+{"cid":"8206","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.clovercamp.co.kr/","at":"2026-12-25T21:44:43.812Z","quote":"사계절 따뜻한 미온수가 제공되는 Pool 입니다."}
 {"cid":"8206","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"8209","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
 {"cid":"8210","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://toriglamping.com/page/pool","at":"2026-10-16T07:06:39.808Z","quote":"따뜻한 실내 공간과 미온수 풀을 무료로 즐기실 수 있습니다."}
@@ -3029,7 +3029,7 @@
 {"cid":"100255","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100255","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100255","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100256","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--oy2b21u7lav5aj9uwtebvh.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-04T23:45:33.799Z","quote":"온수 사용료"}
+{"cid":"100256","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--oy2b21u7lav5aj9uwtebvh.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-25T21:25:33.481Z","quote":"온수 사용료"}
 {"cid":"100256","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
 {"cid":"100257","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100258","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
@@ -3261,7 +3261,7 @@
 {"cid":"100363","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
 {"cid":"100363","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100363","attr":"TOILET_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100366","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--ok0b92m99epnnjpixnk.kr/bbs/board.php?bo_table=yb_reservation01&wr_id=1","at":"2026-12-04T23:44:13.572Z","quote":"3 개수대가잘되어있어요 온수가 잘 나와요"}
+{"cid":"100366","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--ok0b92m99epnnjpixnk.kr/bbs/board.php?bo_table=yb_reservation01&wr_id=1","at":"2026-12-25T21:24:00.628Z","quote":"3 개수대가잘되어있어요 온수가 잘 나와요"}
 {"cid":"100366","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100366","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100366","attr":"TOILET_COUNT","value":4,"grade":"CONFIRMED","src":"gocamping"}
@@ -3852,7 +3852,7 @@
 {"cid":"100696","attr":"SHOWER_COUNT","value":15,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100696","attr":"TOILET_COUNT","value":15,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100697","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"100699","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.cample336.com/bbs/board.php?bo_table=yb_notice01","at":"2026-12-04T23:29:39.774Z","quote":"이번주말 캠플336캠핑장 스케치 (미온수풀 가동) - 2023."}
+{"cid":"100699","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.cample336.com/bbs/board.php?bo_table=yb_notice01","at":"2026-12-25T21:09:24.102Z","quote":"이번주말 캠플336캠핑장 스케치 (미온수풀 가동) - 2023."}
 {"cid":"100699","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100699","attr":"SHOWER_COUNT","value":38,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100699","attr":"TOILET_COUNT","value":38,"grade":"CONFIRMED","src":"gocamping"}
@@ -3919,7 +3919,6 @@
 {"cid":"100735","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100735","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100735","attr":"TOILET_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100736","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://stay.yd.go.kr/wellbeing/pages/sub.htm?nav_code=wel1541600175","at":"2026-12-18T20:22:00.577Z","quote":"온수기, 냉장고, 전기밥솥, 전자레인지, 에어컨, TV, 이불, 베개, 침대커버, 밥그릇, 국그릇, 접시(대,중,소), 컵, 칼/국자/가위/뒤집개/도마 각1개, 수저, 수건"}
 {"cid":"100736","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100737","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100737","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
@@ -4188,8 +4187,7 @@
 {"cid":"100886","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100887","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.forestbada.com/theseaintheforest/introduction.html","at":"2026-12-18T20:13:35.335Z","quote":"사이드풀과 유아풀은 온수로 운영됩니다."}
 {"cid":"100887","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"100891","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://resome.kr/html/sub6_reser.html","at":"2026-12-04T23:36:48.723Z","quote":"야외 수영장 & 온수풀"}
-{"cid":"100891","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"24시간"}
+{"cid":"100891","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"100891","attr":"SHOWER_COUNT","value":17,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100891","attr":"TOILET_COUNT","value":17,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100892","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
@@ -5123,8 +5121,6 @@
 {"cid":"101358","attr":"TOILET_COUNT","value":17,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101359","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"101360","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"101360","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://lakehillcamp.com/reserve.html?id=guide","at":"2026-12-04T23:34:57.027Z","quote":"개별화장실/샤워실"}
-{"cid":"101360","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101360","attr":"SHOWER_COUNT","value":20,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101360","attr":"TOILET_COUNT","value":22,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101361","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
@@ -5285,7 +5281,6 @@
 {"cid":"101427","attr":"SHOWER_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101427","attr":"TOILET_COUNT","value":1,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101430","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
-{"cid":"101431","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://campian.co.kr/roompreview","at":"2026-10-20T01:27:57.925Z","quote":"더블 침대1+싱글 2층침대1+개별 화장실,욕실 카라반+텐트"}
 {"cid":"101431","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101433","attr":"SHOWER_COUNT","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101433","attr":"TOILET_COUNT","value":8,"grade":"CONFIRMED","src":"gocamping"}
@@ -5554,7 +5549,7 @@
 {"cid":"101591","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"101591","attr":"SHOWER_COUNT","value":14,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101591","attr":"TOILET_COUNT","value":14,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101593","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6445","at":"2026-12-04T23:41:13.114Z","quote":"온수보일러 용량 약 100L입니다"}
+{"cid":"101593","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6445","at":"2026-12-25T21:21:17.351Z","quote":"온수보일러 용량 약 100L입니다"}
 {"cid":"101593","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"gocamping","text":"제공"}
 {"cid":"101593","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101594","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://naturalvalley1.com/","at":"2026-10-20T01:13:06.120Z","quote":"사계절 프라이빗 온수풀"}
@@ -6360,9 +6355,9 @@
 {"cid":"102416","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"imjingak-peace-nuri","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://ggtour.or.kr/camping/","at":"2026-12-25","text":"제공"}
 {"cid":"loc-0a96a807","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z","text":"24시간"}
-{"cid":"loc-0ac24f43","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ok0bo7fm1e4tfmxotjat01c.com/?page_id=6950","at":"2026-12-05T00:00:06.333Z","quote":"온수풀 | 오늘여기카라반"}
+{"cid":"loc-0ac24f43","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ok0bo7fm1e4tfmxotjat01c.com/?page_id=6950","at":"2026-12-25T21:50:56.880Z","quote":"온수풀 | 오늘여기카라반"}
 {"cid":"loc-0ac24f43","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z","text":"24시간"}
-{"cid":"loc-0b5aad1d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-04T23:56:46.539Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
+{"cid":"loc-0b5aad1d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-25T21:47:30.194Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
 {"cid":"loc-0b5aad1d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z","text":"제공"}
 {"cid":"loc-0b9b608a","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z","text":"제공"}
 {"cid":"loc-0b76e0ac","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
@@ -6395,16 +6390,16 @@
 {"cid":"loc-2a507bd1","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z","text":"제공"}
 {"cid":"loc-2a9594b2","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.975Z","text":"제공"}
 {"cid":"loc-2a44202f","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z","text":"제공"}
-{"cid":"loc-2be2ac74","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b46pgkfg8j9tam95d.com/?page_id=6480","at":"2026-12-05T00:00:01.865Z","quote":"2020년 4월 14일 동절기 온수풀 공지"}
+{"cid":"loc-2be2ac74","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b46pgkfg8j9tam95d.com/?page_id=6480","at":"2026-12-25T21:50:53.000Z","quote":"2020년 4월 14일 동절기 온수풀 공지"}
 {"cid":"loc-2be2ac74","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z","text":"24시간"}
-{"cid":"loc-2ccdeca0","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/bbs/board.php?bo_table=table34","at":"2026-12-04T23:55:10.149Z","quote":"온수 워터슬라이드 운영시작!!"}
+{"cid":"loc-2ccdeca0","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/bbs/board.php?bo_table=table34","at":"2026-12-25T21:45:56.613Z","quote":"온수 워터슬라이드 운영시작!!"}
 {"cid":"loc-2ccdeca0","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"24시간"}
-{"cid":"loc-2ccdeca0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/","at":"2026-12-04T23:55:10.149Z","quote":"특히, 1면의 vip풀타프사이트는 개별화장실(샤워실)과 개별씽크대까지 설치된 더욱 럭셔리한 캠핑사이트입니다."}
+{"cid":"loc-2ccdeca0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/","at":"2026-12-25T21:45:56.613Z","quote":"특히, 1면의 vip풀타프사이트는 개별화장실(샤워실)과 개별씽크대까지 설치된 더욱 럭셔리한 캠핑사이트입니다."}
 {"cid":"loc-2ccdeca0","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-2d619570","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z","text":"제공"}
 {"cid":"loc-2eef9738","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.925Z"}
 {"cid":"loc-2f9d2707","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.944Z","text":"제공"}
-{"cid":"loc-2f151f68","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/reservation","at":"2026-12-04T23:56:54.053Z","quote":"4계절 온수수영장 및 하절기 수영장 보유"}
+{"cid":"loc-2f151f68","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/reservation","at":"2026-12-25T21:47:35.539Z","quote":"4계절 온수수영장 및 하절기 수영장 보유"}
 {"cid":"loc-2f151f68","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.886Z","text":"제공"}
 {"cid":"loc-2f5943ed","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z","text":"제공"}
 {"cid":"loc-2fb7d038","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.925Z","text":"24시간"}
@@ -6420,7 +6415,7 @@
 {"cid":"loc-3d5ee599","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.905Z"}
 {"cid":"loc-3e561dd8","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z","text":"제공"}
 {"cid":"loc-3fc87cfa","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"제공"}
-{"cid":"loc-3fdf872e","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-05T00:02:36.838Z","quote":"개별화장실(샤워실)"}
+{"cid":"loc-3fdf872e","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-25T21:53:06.314Z","quote":"개별화장실(샤워실)"}
 {"cid":"loc-3fdf872e","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z"}
 {"cid":"loc-4a1a0445","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z","text":"제공"}
 {"cid":"loc-4ac4edda","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z","text":"제공"}
@@ -6457,7 +6452,7 @@
 {"cid":"loc-6fdd4685","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.934Z","text":"제공"}
 {"cid":"loc-7a6d51c5","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
 {"cid":"loc-7ab767d6","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
-{"cid":"loc-7abfa19d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/bbs/board.php?bo_table=yb_camping01&wr_id=1","at":"2026-12-05T00:03:24.217Z","quote":"온수사용"}
+{"cid":"loc-7abfa19d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/bbs/board.php?bo_table=yb_camping01&wr_id=1","at":"2026-12-25T21:53:54.687Z","quote":"온수사용"}
 {"cid":"loc-7abfa19d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z","text":"제공"}
 {"cid":"loc-7abfa19d","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
 {"cid":"loc-7b02f1ce","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.977Z","text":"제공"}
@@ -6470,7 +6465,7 @@
 {"cid":"loc-7f34368d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.970Z","text":"제공"}
 {"cid":"loc-7f34368d","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.970Z"}
 {"cid":"loc-8a217ede","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z"}
-{"cid":"loc-8a537fad","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-04T23:58:04.016Z","quote":"- 전 객실 개별 화장실, 공용 사워장 보유"}
+{"cid":"loc-8a537fad","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-25T21:48:57.420Z","quote":"- 전 객실 개별 화장실, 공용 사워장 보유"}
 {"cid":"loc-8a537fad","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.910Z"}
 {"cid":"loc-08ae0b13","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.936Z","text":"24시간"}
 {"cid":"loc-8b0f48ec","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.947Z","text":"24시간"}
@@ -6529,7 +6524,7 @@
 {"cid":"loc-44ccd530","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--vv5bni8w88ozkj.xn--3e0b707e/","at":"2026-12-12T08:39:09.721Z","quote":"◆ 온수 YES"}
 {"cid":"loc-44ccd530","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.979Z","text":"24시간"}
 {"cid":"loc-47df1a98","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z"}
-{"cid":"loc-50e0ffba","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=182","at":"2026-12-05T00:01:09.088Z","quote":"온수수영장&필란드 사우나"}
+{"cid":"loc-50e0ffba","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=182","at":"2026-12-25T21:51:47.716Z","quote":"온수수영장&필란드 사우나"}
 {"cid":"loc-50e0ffba","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z","text":"제공"}
 {"cid":"loc-52a26741","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z","text":"제공"}
 {"cid":"loc-52dd5e46","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
@@ -6541,7 +6536,7 @@
 {"cid":"loc-57fa52af","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://bluemooncp.net/nf_brd/board.php?bo_table=notc","at":"2026-12-02T09:02:07.275Z","quote":"온수 이용에 대하여"}
 {"cid":"loc-57fa52af","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z","text":"24시간"}
 {"cid":"loc-58e36e00","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"제공"}
-{"cid":"loc-60b728c4","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/stay/information/","at":"2026-12-04T23:57:35.544Z","quote":"- 온수사용시간: 08:00~22:00"}
+{"cid":"loc-60b728c4","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/stay/information/","at":"2026-12-25T21:48:20.713Z","quote":"- 온수사용시간: 08:00~22:00"}
 {"cid":"loc-60b728c4","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z","text":"제공"}
 {"cid":"loc-60bad3ff","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z","text":"제공"}
 {"cid":"loc-60da9458","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.970Z","text":"제공"}
@@ -6591,7 +6586,7 @@
 {"cid":"loc-498e119d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.913Z","text":"제공"}
 {"cid":"loc-505f4aeb","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.958Z"}
 {"cid":"loc-511b7bf2","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z","text":"제공"}
-{"cid":"loc-525f5deb","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-04T23:59:04.792Z","quote":"텐트 내 개별 화장실, 침구, 싱크대, 주방시설들이 완비되어 있어, 일상과 같은 편리함을 느끼실 수 있습니다."}
+{"cid":"loc-525f5deb","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-25T21:49:49.923Z","quote":"텐트 내 개별 화장실, 침구, 싱크대, 주방시설들이 완비되어 있어, 일상과 같은 편리함을 느끼실 수 있습니다."}
 {"cid":"loc-525f5deb","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-546f5a00","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"24시간"}
 {"cid":"loc-602eabbc","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.890Z"}
@@ -6613,7 +6608,7 @@
 {"cid":"loc-886cf3ab","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
 {"cid":"loc-889e775a","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://whyc.co.kr/default/app/app_info.php","at":"2026-12-02T09:02:13.633Z","quote":"G카바나(3동) : 20,000원, N카바나(7동) : 20,000원, T풀빌라(4동) : 20,000원/미니 온수풀 이용 : 30,000원"}
 {"cid":"loc-889e775a","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"24시간"}
-{"cid":"loc-0893a17d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.mgatv.kr/page/auto-camp-intro.html?PHPSESSID=129e2e8a82b64ce994a5d9ea766ab5eb","at":"2026-12-05T00:00:58.685Z","quote":"▶ 이용시설 : 남여화장실, 온수샤워시설, 실내개수대, 운동장(족구/야구 가능), 낚시, 강돌수석체집, 다슬기잡기,"}
+{"cid":"loc-0893a17d","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.mgatv.kr/page/auto-camp-intro.html?PHPSESSID=3948252ac326fa64b95863d90857e897","at":"2026-12-25T21:51:36.019Z","quote":"▶ 이용시설 : 남여화장실, 온수샤워시설, 실내개수대, 운동장(족구/야구 가능), 낚시, 강돌수석체집, 다슬기잡기,"}
 {"cid":"loc-0893a17d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.938Z","text":"제공"}
 {"cid":"loc-927ae62f","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z"}
 {"cid":"loc-958ecf9a","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.873Z","text":"제공"}
@@ -6658,7 +6653,7 @@
 {"cid":"loc-14558b17","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.932Z"}
 {"cid":"loc-17442f58","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.968Z","text":"제공"}
 {"cid":"loc-19053e08","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"제공"}
-{"cid":"loc-19053e08","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/reserinfo.php","at":"2026-12-04T23:55:48.385Z","quote":"개인 샤워 시설은 객실별로 갖춰지어 있으며(샴푸, 비누, 바디워시(일회용)) 드라이 일체는 준비되어 있습니다."}
+{"cid":"loc-19053e08","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/reserinfo.php","at":"2026-12-25T21:46:37.269Z","quote":"개인 샤워 시설은 객실별로 갖춰지어 있으며(샴푸, 비누, 바디워시(일회용)) 드라이 일체는 준비되어 있습니다."}
 {"cid":"loc-19053e08","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
 {"cid":"loc-25613e93","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.921Z","text":"제공"}
 {"cid":"loc-27283beb","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.881Z","text":"제공"}
@@ -6704,14 +6699,14 @@
 {"cid":"loc-77703034","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z","text":"제공"}
 {"cid":"loc-a3c23741","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.951Z","text":"제공"}
 {"cid":"loc-a4b6506e","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
-{"cid":"loc-a4bb6ba5","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/theme/ocher/reserv.php","at":"2026-12-04T23:56:59.398Z","quote":"공용샤워장 온수 사용 시간(오전:08시~10시"}
+{"cid":"loc-a4bb6ba5","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/theme/ocher/reserv.php","at":"2026-12-25T21:47:47.829Z","quote":"공용샤워장 온수 사용 시간(오전:08시~10시"}
 {"cid":"loc-a4bb6ba5","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z","text":"제공"}
 {"cid":"loc-a4c16084","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"제공"}
 {"cid":"loc-a5e8c997","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z","text":"제공"}
 {"cid":"loc-a5ed0bbb","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z","text":"24시간"}
 {"cid":"loc-a6bbd210","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.945Z","text":"제공"}
 {"cid":"loc-a8c58237","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"제공"}
-{"cid":"loc-a8c58237","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/reserv","at":"2026-12-05T00:02:51.980Z","quote":"- 유형: 카라반/개별화장실"}
+{"cid":"loc-a8c58237","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/reserv","at":"2026-12-25T21:53:20.703Z","quote":"- 유형: 카라반/개별화장실"}
 {"cid":"loc-a8c58237","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-a8f099a9","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"제공"}
 {"cid":"loc-a18d73bd","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.968Z"}
@@ -6747,16 +6742,16 @@
 {"cid":"loc-b668fae1","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.974Z"}
 {"cid":"loc-b965bb82","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.977Z"}
 {"cid":"loc-b3465bf0","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.888Z","text":"제공"}
-{"cid":"loc-b3465bf0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-04T23:56:58.280Z","quote":"독립형 구조로 개별 바베큐, 개별 주방, 개별 화장실(샤워실), TV, WIFI, 바닥난방 완비!"}
+{"cid":"loc-b3465bf0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-25T21:47:43.765Z","quote":"독립형 구조로 개별 바베큐, 개별 주방, 개별 화장실(샤워실), TV, WIFI, 바닥난방 완비!"}
 {"cid":"loc-b3465bf0","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.888Z"}
 {"cid":"loc-b9699f4c","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z"}
 {"cid":"loc-b2041405","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
-{"cid":"loc-b2364801","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/?ckattempt=2","at":"2026-12-04T23:59:19.267Z","quote":"밤 10시 30분 ~ 아침 7시까지 온수 공급 중단 및 차량 입출입 불가"}
+{"cid":"loc-b2364801","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/?ckattempt=2","at":"2026-12-25T21:50:07.711Z","quote":"밤 10시 30분 ~ 아침 7시까지 온수 공급 중단 및 차량 입출입 불가"}
 {"cid":"loc-b2364801","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z","text":"제공"}
 {"cid":"loc-b2364801","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z"}
 {"cid":"loc-ba2ce430","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.948Z","text":"제공"}
 {"cid":"loc-badf4694","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z","text":"제공"}
-{"cid":"loc-bb0b95f7","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pchjcamp.webbit.kr/reser.html?id=4","at":"2026-12-04T23:57:37.693Z","quote":"관리동 내부에서는 온수 이용이 가능합니다."}
+{"cid":"loc-bb0b95f7","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pchjcamp.webbit.kr/reser.html?id=4","at":"2026-12-25T21:48:22.014Z","quote":"관리동 내부에서는 온수 이용이 가능합니다."}
 {"cid":"loc-bb0b95f7","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z","text":"제공"}
 {"cid":"loc-bb0b95f7","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
 {"cid":"loc-bb47e974","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"제공"}
@@ -6767,6 +6762,7 @@
 {"cid":"loc-bf29060c","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z","text":"제공"}
 {"cid":"loc-bfdf100c","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z","text":"제공"}
 {"cid":"loc-c0bf7b3c","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z"}
+{"cid":"loc-c0ef79c4","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.gosurfingpark.co.kr/","at":"2026-12-25T21:52:31.705Z","quote":"지금 SME 미온수가 아닙니다."}
 {"cid":"loc-c0ef79c4","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.950Z","text":"제공"}
 {"cid":"loc-c2a898c2","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.878Z"}
 {"cid":"loc-c3a17188","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z"}
@@ -6805,12 +6801,12 @@
 {"cid":"loc-cb8e8e2f","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z"}
 {"cid":"loc-cbe51552","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z","text":"제공"}
 {"cid":"loc-cbf4d2fb","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.907Z","text":"제공"}
-{"cid":"loc-cc7be9a4","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.coachmen.co.kr/bbs/board.php?bo_table=reservation_info","at":"2026-12-05T00:03:10.601Z","quote":"캠핑카 특성상 히터 , 온수"}
+{"cid":"loc-cc7be9a4","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.coachmen.co.kr/bbs/board.php?bo_table=reservation_info","at":"2026-12-25T21:53:41.493Z","quote":"캠핑카 특성상 히터 , 온수"}
 {"cid":"loc-cc7be9a4","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z","text":"제공"}
 {"cid":"loc-cc59f20d","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"제공"}
-{"cid":"loc-cc72e0a0","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/reservation/s01.php?topmenu=5&amp;submenu=1","at":"2026-12-04T23:57:49.479Z","quote":"원활한 온수공급을 위하여 온수 사용시간제를 실시합니다."}
+{"cid":"loc-cc72e0a0","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/reservation/s01.php?topmenu=5&amp;submenu=1","at":"2026-12-25T21:48:38.421Z","quote":"원활한 온수공급을 위하여 온수 사용시간제를 실시합니다."}
 {"cid":"loc-cc72e0a0","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z","text":"제공"}
-{"cid":"loc-cc72e0a0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/","at":"2026-12-04T23:57:49.479Z","quote":"“프라이빗 한 개별 샤워 공간”"}
+{"cid":"loc-cc72e0a0","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/","at":"2026-12-25T21:48:38.421Z","quote":"“프라이빗 한 개별 샤워 공간”"}
 {"cid":"loc-cd03cb9f","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z"}
 {"cid":"loc-ce520b9a","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z","text":"제공"}
 {"cid":"loc-cf986c6e","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"제공"}
@@ -6845,7 +6841,7 @@
 {"cid":"loc-dd116fed","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-de67bca0","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z"}
 {"cid":"loc-dec3d019","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.905Z"}
-{"cid":"loc-dec6f879","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=sandle_a","at":"2026-12-04T23:58:57.805Z","quote":"개별 화장실 및 샤워실"}
+{"cid":"loc-dec6f879","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=sandle_a","at":"2026-12-25T21:49:42.647Z","quote":"개별 화장실 및 샤워실"}
 {"cid":"loc-dec6f879","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z"}
 {"cid":"loc-df3a3d5a","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z"}
 {"cid":"loc-df4ea587","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.954Z","text":"제공"}
@@ -6874,7 +6870,7 @@
 {"cid":"loc-edef93e0","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.957Z","text":"제공"}
 {"cid":"loc-ef9d38f0","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z","text":"제공"}
 {"cid":"loc-ef3132b3","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.893Z"}
-{"cid":"loc-efc9e8a3","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-04T23:56:10.891Z","quote":"'전 객실은 독채로 개별 욕실, 단독 테라스 바비큐, 개별 주방시설을 갖추고 있어 불편함 없이 즐길 수 있습니다."}
+{"cid":"loc-efc9e8a3","attr":"PRIVATE_BATHROOM","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-25T21:46:51.856Z","quote":"'전 객실은 독채로 개별 욕실, 단독 테라스 바비큐, 개별 주방시설을 갖추고 있어 불편함 없이 즐길 수 있습니다."}
 {"cid":"loc-efc9e8a3","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
 {"cid":"loc-f03b75d1","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.929Z","text":"제공"}
 {"cid":"loc-f3c5dc93","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.921Z","text":"제공"}
@@ -6896,13 +6892,13 @@
 {"cid":"loc-f7275e36","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.958Z"}
 {"cid":"loc-f9037f11","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z","text":"제공"}
 {"cid":"loc-f14661d9","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
-{"cid":"loc-f074039a","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-05T00:03:19.167Z","quote":"실내 샤워장 샤워장 이용시설: 오전 7시 ~ 오후 9시 온수 이용 시간: 오전 7시 ~ 오전 10시"}
+{"cid":"loc-f074039a","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-25T21:53:48.553Z","quote":"실내 샤워장 샤워장 이용시설: 오전 7시 ~ 오후 9시 온수 이용 시간: 오전 7시 ~ 오전 10시"}
 {"cid":"loc-f074039a","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z","text":"24시간"}
 {"cid":"loc-f949473f","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.970Z","text":"24시간"}
 {"cid":"loc-f9158090","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z","text":"제공"}
 {"cid":"loc-f9234382","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.946Z","text":"제공"}
 {"cid":"loc-f9234382","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.946Z"}
-{"cid":"loc-fb2a880b","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/","at":"2026-12-05T00:02:17.784Z","quote":"카라반(온수풀빌라)"}
+{"cid":"loc-fb2a880b","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/","at":"2026-12-25T21:52:46.069Z","quote":"카라반(온수풀빌라)"}
 {"cid":"loc-fb2a880b","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z","text":"제공"}
 {"cid":"loc-fb2a880b","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
 {"cid":"loc-fd9cece8","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z","text":"제공"}
@@ -6931,6 +6927,7 @@
 {"cid":"osm-w474196879","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/474196879","at":"2026-12-25"}
 {"cid":"osm-w477417220","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/477417220","at":"2026-12-25","text":"24시간"}
 {"cid":"osm-w477417220","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/477417220","at":"2026-12-25"}
+{"cid":"osm-w481373134","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481373134","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w489293262","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/489293262","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w504443138","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/504443138","at":"2026-12-25"}
 {"cid":"osm-w510594453","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/510594453","at":"2026-12-25","text":"제공"}
@@ -6943,11 +6940,13 @@
 {"cid":"osm-w682668137","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/682668137","at":"2026-12-25"}
 {"cid":"osm-w692391492","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/692391492","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w734439882","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/734439882","at":"2026-12-25","text":"제공"}
+{"cid":"osm-w775333182","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/775333182","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w817548737","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/817548737","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w858869210","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/858869210","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w892201616","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/892201616","at":"2026-12-25","text":"24시간"}
 {"cid":"osm-w894062894","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/894062894","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w979805595","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/979805595","at":"2026-12-25","text":"제공"}
+{"cid":"osm-w1093816518","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1093816518","at":"2026-12-25","text":"24시간"}
 {"cid":"osm-w1103368287","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1103368287","at":"2026-12-25","text":"24시간"}
 {"cid":"osm-w1103368287","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1103368287","at":"2026-12-25"}
 {"cid":"osm-w1171495739","attr":"PRIVATE_BATHROOM","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1171495739","at":"2026-12-25"}
@@ -6960,7 +6959,7 @@
 {"cid":"osm-w1289814941","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1289814941","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w1298761448","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1298761448","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w1317056367","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1317056367","at":"2026-12-25","text":"제공"}
-{"cid":"osm-w1365121769","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--9m1bv9xp2ao82a8xal6r.kr/","at":"2026-12-04T23:51:35.936Z","quote":"105평 규모의 대형 온수 풀빌라 독채 펜션으로"}
+{"cid":"osm-w1365121769","attr":"HOT_WATER","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--9m1bv9xp2ao82a8xal6r.kr/","at":"2026-12-25T21:38:44.566Z","quote":"105평 규모의 대형 온수 풀빌라 독채 펜션으로"}
 {"cid":"osm-w1365121769","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1365121769","at":"2026-12-25","text":"24시간"}
 {"cid":"osm-w1428441822","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1428441822","at":"2026-12-25","text":"제공"}
 {"cid":"osm-w1447606327","attr":"HOT_WATER","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1447606327","at":"2026-12-25","text":"제공"}
