@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T15:41:47.470Z",
+ "generated_at": "2026-12-25T19:52:15.943Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -16105,6 +16105,70 @@
    },
    "candidates": [],
    "needs_homepage": false,
+   "homepage": null
+  },
+  "1829": {
+   "checked_at": "2026-12-25T19:52:15.492Z",
+   "place": {
+    "id": "24483362",
+    "name": "수봉야영장",
+    "category": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+    "phone": null,
+    "road_address": null,
+    "address": "강원특별자치도 양양군 서면 오색리 3",
+    "url": "http://place.map.kakao.com/24483362",
+    "x": 128.511418754497,
+    "y": 38.0781200367979,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 0
+    }
+   },
+   "candidates": [
+    {
+     "host": "camplink.co.kr",
+     "url": "https://camplink.co.kr:444/?cam=chool2015",
+     "score": 14,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "[양양]수봉야영장",
+       "url": "https://camplink.co.kr:444/?cam=chool2015"
+      }
+     ]
+    },
+    {
+     "host": "enjoeat.com",
+     "url": "https://enjoeat.com/camping/1829",
+     "score": 14,
+     "hits": 2,
+     "evidence": [
+      {
+       "title": "수봉야영장 – 양양군 자동차야영장 예약·시설·날씨",
+       "url": "https://enjoeat.com/camping/1829"
+      },
+      {
+       "title": "양양오색 휴랜드 야영장 – 양양군 일반야영장 예약·시설·날씨",
+       "url": "https://enjoeat.com/camping/7910"
+      }
+     ]
+    },
+    {
+     "host": "ojigo.kr",
+     "url": "https://ojigo.kr/camping/1829",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "수봉야영장",
+       "url": "https://ojigo.kr/camping/1829"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
    "homepage": null
   },
   "1830": {
@@ -150166,6 +150230,354 @@
      ]
     }
    ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102410": {
+   "checked_at": "2026-12-25T19:52:15.495Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102410/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "파주캠핑마을",
+       "url": "https://campingdogam.com/camp/102410/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102411": {
+   "checked_at": "2026-12-25T19:52:14.074Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102411/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠피언애견카라반캠핑장",
+       "url": "https://campingdogam.com/camp/102411/"
+      }
+     ]
+    },
+    {
+     "host": "ojigo.kr",
+     "url": "https://ojigo.kr/camping/101431",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠피언 카라반 글램핑 캠핑장",
+       "url": "https://ojigo.kr/camping/101431"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102412": {
+   "checked_at": "2026-12-25T19:52:14.075Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102412/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "우니메이카 파주점",
+       "url": "https://campingdogam.com/camp/102412/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102413": {
+   "checked_at": "2026-12-25T19:52:15.012Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "campingdogam.com",
+     "url": "https://campingdogam.com/camp/102413/",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠핑 라움",
+       "url": "https://campingdogam.com/camp/102413/"
+      }
+     ]
+    },
+    {
+     "host": "diningcode.com",
+     "url": "https://www.diningcode.com/profile.php?rid=Vf7ixKmZ1HpH",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "실미회 식당 - 무의도 횟집, 바지락칼국수 맛집 - 다이닝코드",
+       "url": "https://www.diningcode.com/profile.php?rid=Vf7ixKmZ1HpH"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102414": {
+   "checked_at": "2026-12-25T19:52:15.073Z",
+   "place": null,
+   "candidates": [],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102415": {
+   "checked_at": "2026-12-25T19:52:15.264Z",
+   "place": {
+    "id": "701780248",
+    "name": "닷돈재4색야영장",
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "phone": "043-653-3252",
+    "road_address": null,
+    "address": "충북 제천시 한수면 송계리 67",
+    "url": "http://place.map.kakao.com/701780248",
+    "x": 128.093788354676,
+    "y": 36.8431718657393,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 69
+    }
+   },
+   "candidates": [
+    {
+     "host": "camplink.co.kr",
+     "url": "https://camplink.co.kr:444/?cam=kukrip_12&app_id=%3C?=?%3E",
+     "score": 14,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "닷돈재 야영장",
+       "url": "https://camplink.co.kr:444/?cam=kukrip_12&app_id=%3C?=?%3E"
+      }
+     ]
+    },
+    {
+     "host": "camiut.com",
+     "url": "https://camiut.com/p/np-53/",
+     "score": 14,
+     "hits": 2,
+     "evidence": [
+      {
+       "title": "닷돈재야영장2",
+       "url": "https://camiut.com/p/np-53/"
+      },
+      {
+       "title": "덕주야영장1",
+       "url": "https://camiut.com/p/np-50/"
+      }
+     ]
+    },
+    {
+     "host": "ojigo.kr",
+     "url": "https://ojigo.kr/camping/2488",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "월악산국립공원 닷돈재 자동차야영장",
+       "url": "https://ojigo.kr/camping/2488"
+      }
+     ]
+    },
+    {
+     "host": "diningcode.com",
+     "url": "https://www.diningcode.com/profile.php?rid=sqcPXihNWHai",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "공원생삼겹살 - 충주 커피, 무화과 맛집 - 다이닝코드",
+       "url": "https://www.diningcode.com/profile.php?rid=sqcPXihNWHai"
+      }
+     ]
+    },
+    {
+     "host": "xn--ok0b236bp0a.com",
+     "url": "https://xn--ok0b236bp0a.com/place/12463",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "송계계곡",
+       "url": "https://xn--ok0b236bp0a.com/place/12463"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102416": {
+   "checked_at": "2026-12-25T19:52:15.413Z",
+   "place": {
+    "id": "2127284860",
+    "name": "다온팜캠핑장",
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "phone": "010-7557-2801",
+    "road_address": "충남 예산군 신양면 녹문박살미길 7-15",
+    "address": "충남 예산군 신양면 녹문리 170-2",
+    "url": "http://place.map.kakao.com/2127284860",
+    "x": 126.84873707620106,
+    "y": 36.60555150217802,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 0
+    }
+   },
+   "candidates": [
+    {
+     "host": "diningcode.com",
+     "url": "https://www.diningcode.com/profile.php?rid=dNeu3esPL2QB",
+     "score": 14,
+     "hits": 2,
+     "evidence": [
+      {
+       "title": "다온한식뷔페 - 수원 한식뷔페 맛집 - 다이닝코드",
+       "url": "https://www.diningcode.com/profile.php?rid=dNeu3esPL2QB"
+      },
+      {
+       "title": "바다밥상 - 목포 제육볶음, 굴비정식 맛집 - 다이닝코드",
+       "url": "https://www.diningcode.com/profile.php?rid=qXHBUBzPNAty"
+      }
+     ]
+    },
+    {
+     "host": "daonenergy.co.kr",
+     "url": "http://daonenergy.co.kr/bbs/board.php?bo_table=sub0402&wr_id=112",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "충남 예산군 고덕면 몽곡리 단독주택 신축공사(가정용 전기 부족분은 태양광 전력으로 충원함) 에코...",
+       "url": "http://daonenergy.co.kr/bbs/board.php?bo_table=sub0402&wr_id=112"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102417": {
+   "checked_at": "2026-12-25T19:52:14.072Z",
+   "place": {
+    "id": "1285369748",
+    "name": "달너머 캠핑장",
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "phone": null,
+    "road_address": "강원특별자치도 강릉시 연곡면 진고개로 1687",
+    "address": "강원특별자치도 강릉시 연곡면 퇴곡리 541",
+    "url": "http://place.map.kakao.com/1285369748",
+    "x": 128.724706523665,
+    "y": 37.8493534417842,
+    "match": {
+     "score": 95,
+     "name": 1,
+     "phone": false,
+     "distance_m": 0
+    }
+   },
+   "candidates": [
+    {
+     "host": "carmap.co.kr",
+     "url": "http://carmap.co.kr/web/mplus/nbiz/nview.php?nid=MA0101202409A0096464&NCODE=I10104&sigun=6420000&gugun=4200000",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "[N숙소] 달너머캠핑장 ( 강원특별자치도 강릉시 연곡면 )",
+       "url": "http://carmap.co.kr/web/mplus/nbiz/nview.php?nid=MA0101202409A0096464&NCODE=I10104&sigun=6420000&gugun=4200000"
+      }
+     ]
+    },
+    {
+     "host": "dokdokplace.kr",
+     "url": "https://dokdokplace.kr/stores/i1/i101/i10104/gangwonstate/gangneung-si/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "강원특별자치도 강릉시 캠핑 글램핑 상가 목록",
+       "url": "https://dokdokplace.kr/stores/i1/i101/i10104/gangwonstate/gangneung-si/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": null
+  },
+  "102418": {
+   "checked_at": "2026-12-25T19:52:15.090Z",
+   "place": null,
+   "candidates": [
+    {
+     "host": "atozsoft.co.kr",
+     "url": "https://www.atozsoft.co.kr/cases/project-03",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "홍성 솔바람 테마파크 — 글램핑·캠핑",
+       "url": "https://www.atozsoft.co.kr/cases/project-03"
+      }
+     ]
+    },
+    {
+     "host": "make.insureloanhub.com",
+     "url": "https://make.insureloanhub.com/chungnam-tourism-50million-2026/",
+     "score": 4,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "충남도 관광객 5000만 명 목표 바가지요금 근절 및 위생 관리 강화 대책",
+       "url": "https://make.insureloanhub.com/chungnam-tourism-50million-2026/"
+      }
+     ]
+    }
+   ],
+   "needs_homepage": true,
+   "homepage": {
+    "url": "https://www.atozsoft.co.kr/cases/project-03",
+    "host": "atozsoft.co.kr",
+    "score": 10,
+    "evidence": [
+     {
+      "title": "홍성 솔바람 테마파크 — 글램핑·캠핑",
+      "url": "https://www.atozsoft.co.kr/cases/project-03"
+     }
+    ]
+   }
+  },
+  "102419": {
+   "checked_at": "2026-12-25T19:52:14.038Z",
+   "place": null,
+   "candidates": [],
    "needs_homepage": true,
    "homepage": null
   },
