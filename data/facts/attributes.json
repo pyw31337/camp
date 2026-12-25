@@ -210,9 +210,9 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 153,
+    "campgrounds": 154,
     "by_grade": {
-     "MENTION": 74,
+     "MENTION": 75,
      "OPERATOR": 64,
      "VERIFIED": 24
     }
@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 86,
+    "campgrounds": 87,
     "by_grade": {
      "OPERATOR": 52,
-     "MENTION": 10,
+     "MENTION": 17,
      "VERIFIED": 24
     }
    }
@@ -438,7 +438,7 @@
     "by_grade": {
      "CONFIRMED": 4065,
      "OPERATOR": 942,
-     "MENTION": 3378,
+     "MENTION": 3404,
      "VERIFIED": 64
     }
    }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4276,
+    "campgrounds": 4278,
     "by_grade": {
-     "MENTION": 23921
+     "MENTION": 23931
     }
    }
   },
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4156,
+    "campgrounds": 4157,
     "by_grade": {
-     "MENTION": 6105,
+     "MENTION": 6115,
      "OPERATOR": 936,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -589,7 +589,7 @@
    "coverage": {
     "campgrounds": 4113,
     "by_grade": {
-     "MENTION": 6242,
+     "MENTION": 6246,
      "OPERATOR": 894,
      "REFERENCE": 493,
      "CONFIRMED": 2
@@ -750,11 +750,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1159,
+    "campgrounds": 1164,
     "by_grade": {
      "CONFIRMED": 1086,
      "OPERATOR": 195,
-     "MENTION": 304,
+     "MENTION": 320,
      "VERIFIED": 34
     }
    }
@@ -766,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1756,
+    "campgrounds": 1758,
     "by_grade": {
      "CONFIRMED": 2001,
-     "MENTION": 921,
+     "MENTION": 928,
      "OPERATOR": 910,
      "VERIFIED": 45
     }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-25T06:35:21.281Z"
+ "generated_at": "2026-12-25T12:03:06.386Z"
 }
