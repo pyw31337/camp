@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T22:43:28.956Z",
+ "generated_at": "2026-12-25T23:42:57.107Z",
  "date": "2026-12-26",
  "totals": {
   "campgrounds": 7840,
-  "facts": 316972,
-  "pairs": 245468,
+  "facts": 316980,
+  "pairs": 245474,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.4,
   "corroborated": 6534,
@@ -13,7 +13,7 @@
  },
  "attrs": {
   "AMENITY_PLAYGROUND": {
-   "coverage": 2370,
+   "coverage": 2371,
    "coverage_pct": 30.2,
    "mean_confidence": 0.856,
    "confirmed_pct": 100,
@@ -21,20 +21,20 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2266,
+    "CONFIRMED": 2267,
     "VERIFIED": 104
    }
   },
   "AMENITY_POOL": {
-   "coverage": 2809,
-   "coverage_pct": 35.8,
+   "coverage": 2811,
+   "coverage_pct": 35.9,
    "mean_confidence": 0.866,
    "confirmed_pct": 100,
    "corroborated": 331,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2477,
+    "CONFIRMED": 2479,
     "VERIFIED": 332
    }
   },
@@ -1009,10 +1009,10 @@
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2406,
+   "weak": 2405,
    "status": {
-    "WEAK": 2406,
-    "SINGLE": 184
+    "WEAK": 2405,
+    "SINGLE": 185
    }
   },
   "REVIEW_PRO_HEALING_NATURE": {
@@ -1035,10 +1035,10 @@
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1775,
+   "weak": 1774,
    "status": {
-    "SINGLE": 251,
-    "WEAK": 1775
+    "SINGLE": 252,
+    "WEAK": 1774
    }
   },
   "REVIEW_PRO_WIDE_SITE": {
@@ -1068,15 +1068,15 @@
    }
   },
   "REVIEW_PRO_FAMILY_HEALING": {
-   "coverage": 1529,
+   "coverage": 1530,
    "coverage_pct": 19.5,
    "mean_confidence": 0.36,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1500,
+   "weak": 1501,
    "status": {
-    "WEAK": 1500,
+    "WEAK": 1501,
     "SINGLE": 29
    }
   },
@@ -1107,15 +1107,15 @@
    }
   },
   "REVIEW_PRO_WATER": {
-   "coverage": 1327,
+   "coverage": 1328,
    "coverage_pct": 16.9,
    "mean_confidence": 0.36,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1284,
+   "weak": 1285,
    "status": {
-    "WEAK": 1284,
+    "WEAK": 1285,
     "SINGLE": 43
    }
   },
@@ -1646,7 +1646,7 @@
    }
   },
   "SITE_SIZE": {
-   "coverage": 1759,
+   "coverage": 1760,
    "coverage_pct": 22.4,
    "mean_confidence": 0.801,
    "confirmed_pct": 82.6,
@@ -1654,7 +1654,7 @@
    "conflicts": 0,
    "weak": 235,
    "status": {
-    "CONFIRMED": 1247,
+    "CONFIRMED": 1248,
     "VERIFIED": 206,
     "WEAK": 235,
     "CORROBORATED": 43,
