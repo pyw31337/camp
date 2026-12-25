@@ -3667,7 +3667,7 @@
 {"cid":"100843","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100843","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100844","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100844","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_discovered","url":"http://www.hthouse.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=1","at":"2026-12-04T23:23:08.833Z","quote":"※사이트 내 주차가능(1대)"}
+{"cid":"100844","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_discovered","url":"http://www.hthouse.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=1","at":"2026-12-24T23:47:06.484Z","quote":"※사이트 내 주차가능(1대)"}
 {"cid":"100844","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100845","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100845","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -4628,7 +4628,7 @@
 {"cid":"101382","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101382","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101383","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101383","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--2r5b1f27r1nh.com/contents/01_room/sub01.html","at":"2026-12-04T22:27:27.639Z","quote":"각 사이트 내 주차"}
+{"cid":"101383","attr":"PARKING_MODE","value":"SITE_SIDE","grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--2r5b1f27r1nh.com/contents/01_room/sub01.html","at":"2026-12-24T23:47:17.771Z","quote":"각 사이트 내 주차"}
 {"cid":"101383","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101384","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101384","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
@@ -4702,6 +4702,7 @@
 {"cid":"101418","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101418","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101419","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"101419","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"http://eanhealingland.com/","at":"2026-12-24T23:54:16.974Z","quote":"캠핑카, 트레일러, 차량진입불가"}
 {"cid":"101419","attr":"TRAILER_ALLOWED","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101420","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101420","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
@@ -5878,9 +5879,9 @@
 {"cid":"102083","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102084","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102084","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"102085","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.intheskyresort.com/c_reserinfo.php","at":"2026-12-04T23:32:25.714Z","quote":"캠핑장 사이트 내 차량 진입이 불가하므로차박 및 카라반 이용도 불가합니다."}
+{"cid":"102085","attr":"CAR_CAMPING","value":false,"grade":"OPERATOR","src":"operator_homepage","url":"https://intheskyresort.com/c_reserinfo.php","at":"2026-12-24T23:42:12.757Z","quote":"캠핑장 사이트 내 차량 진입이 불가하므로차박 및 카라반 이용도 불가합니다."}
 {"cid":"102085","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"102085","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_discovered","url":"https://www.intheskyresort.com/c_reserinfo.php","at":"2026-12-04T23:32:25.714Z","quote":"사이트 내 차량 진입 금지입니다."}
+{"cid":"102085","attr":"PARKING_MODE","value":"EXTERNAL","grade":"OPERATOR","src":"operator_homepage","url":"https://intheskyresort.com/c_reserinfo.php","at":"2026-12-24T23:42:12.757Z","quote":"사이트 내 차량 진입 금지입니다."}
 {"cid":"102085","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102086","attr":"CARAVAN_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102086","attr":"TRAILER_ALLOWED","value":false,"grade":"CONFIRMED","src":"gocamping"}
