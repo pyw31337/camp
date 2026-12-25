@@ -1896,6 +1896,7 @@
 {"cid":"1647","attr":"AMENITY_LIBRARY","value":true,"grade":"CONFIRMED","src":"gocamping","text":"북카페"}
 {"cid":"1647","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"1647","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"1647","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://sunsetjupo.com/","at":"2026-12-25T21:07:41.526Z","quote":"@ 주포권역 다목적센터(2층 숙박) (0 사위장및화장실 @ 어린이 풀장"}
 {"cid":"1647","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"1647","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1647","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동장"}
@@ -2043,7 +2044,7 @@
 {"cid":"1750","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"1770","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"1770","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"1770","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://sol-bat.com/wanee/index.php","at":"2026-12-04T23:33:59.566Z","quote":"수영장방가…"}
+{"cid":"1770","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://sol-bat.com/wanee/index.php?ckattempt=1","at":"2026-12-25T21:13:12.027Z","quote":"수영장방가…"}
 {"cid":"1770","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"1770","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1770","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
@@ -2083,6 +2084,7 @@
 {"cid":"1807","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"산책로"}
 {"cid":"1807","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1807","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
+{"cid":"1829","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1829","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
 {"cid":"1829","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1830","attr":"AMENITY_KIDS_ROOM","value":true,"grade":"CONFIRMED","src":"gocamping","text":"어린이도서관"}
@@ -2718,16 +2720,16 @@
 {"cid":"2472","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"2472","attr":"PROGRAM_EVENT","value":"영화상영,할로윈축제","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2472","attr":"PROGRAM_EXPERIENCE","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"2480","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-02T08:07:54.927Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
+{"cid":"2480","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-25T21:10:41.491Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
 {"cid":"2480","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"2480","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"2480","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-02T08:07:54.927Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
+{"cid":"2480","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-25T21:10:41.491Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
 {"cid":"2480","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"2480","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2480","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
-{"cid":"2480","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s4_c&wr_id=1","at":"2026-12-02T08:07:54.927Z","quote":"월드니스 매점 입니다."}
+{"cid":"2480","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s4_c&wr_id=1","at":"2026-12-25T21:10:41.491Z","quote":"월드니스 매점 입니다."}
 {"cid":"2480","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
-{"cid":"2480","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-02T08:07:54.927Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
+{"cid":"2480","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.wildernessresort.co.kr/VIS_bbs/board.php?bo_table=s6_c&wr_id=3","at":"2026-12-25T21:10:41.491Z","quote":"(공공화장실,샤워장, 수영장,탁구장,당구장,개수대, 방방이장)"}
 {"cid":"2480","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2480","attr":"PROGRAM_EXPERIENCE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2482","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
@@ -2924,6 +2926,7 @@
 {"cid":"2700","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2700","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"산책로"}
 {"cid":"2700","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"2703","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.jeongeup.go.kr/reserve/index.jeongeup?menuCd=DOM_000001207001002000","at":"2026-12-18T19:49:59.531Z","quote":"P 주차장 개수대 취사장 화장실 샤워실 관리동 실개천"}
 {"cid":"2703","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"2703","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2703","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동장"}
@@ -4547,14 +4550,14 @@
 {"cid":"7120","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동장"}
 {"cid":"7120","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"산책로"}
 {"cid":"7120","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"7124","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-04T23:41:35.576Z","quote":"10 공동시설(개수대, 샤워실, 화장실 등)은 깨끗이 이용해 주시기 바랍니다."}
+{"cid":"7124","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-25T21:21:39.359Z","quote":"10 공동시설(개수대, 샤워실, 화장실 등)은 깨끗이 이용해 주시기 바랍니다."}
 {"cid":"7124","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"7124","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"7124","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-04T23:41:35.576Z","quote":"수영장 운영안내"}
+{"cid":"7124","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-25T21:21:39.359Z","quote":"수영장 운영안내"}
 {"cid":"7124","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"7124","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7124","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
-{"cid":"7124","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_introduction01&wr_id=1","at":"2026-12-04T23:41:35.576Z","quote":"각종 편의시설(전기, 온수, 샤워, 화장실, 매점 등)이 충분히 갖춰져 있습니다."}
+{"cid":"7124","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://xn--or3bi6l41bh8kz2i.kr/bbs/board.php?bo_table=yp_introduction01&wr_id=1","at":"2026-12-25T21:21:39.359Z","quote":"각종 편의시설(전기, 온수, 샤워, 화장실, 매점 등)이 충분히 갖춰져 있습니다."}
 {"cid":"7124","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
 {"cid":"7124","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"7124","attr":"PROGRAM_EXPERIENCE","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -5258,9 +5261,9 @@
 {"cid":"7581","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://operaglamping.kr/reservation.html","at":"2026-10-20T01:07:13.252Z","quote":"[매점]"}
 {"cid":"7581","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://operaglamping.kr/reservation.html","at":"2026-10-20T01:07:13.252Z","quote":"- 와이파이 보유"}
 {"cid":"7581","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"7583","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=5284","at":"2026-12-04T23:33:45.091Z","quote":"개별 화장실과 개별 개수대가 있기 때문에 프라이빗한 공간을 즐기실 수 있습니다."}
+{"cid":"7583","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=5284","at":"2026-12-25T21:12:58.216Z","quote":"개별 화장실과 개별 개수대가 있기 때문에 프라이빗한 공간을 즐기실 수 있습니다."}
 {"cid":"7583","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"7583","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=6445","at":"2026-12-04T23:33:45.091Z","quote":"• 어린이를 동반한 분들을 계단 및 난간, 수영장 이용에 절대 주의 하시기 바랍니다."}
+{"cid":"7583","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--9t4b21glrhh0c79f.com/?page_id=6445","at":"2026-12-25T21:12:58.216Z","quote":"• 어린이를 동반한 분들을 계단 및 난간, 수영장 이용에 절대 주의 하시기 바랍니다."}
 {"cid":"7583","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"7583","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7583","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"트렘폴린"}
@@ -5961,7 +5964,6 @@
 {"cid":"7953","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"트렘폴린"}
 {"cid":"7953","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7953","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"7956","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--939ap9fowi7mi22il0kvxl.kr/?page_id=6951","at":"2026-12-04T23:33:46.706Z","quote":"놀이터 | 삼강나루캠핑장"}
 {"cid":"7956","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7956","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"7956","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -6504,7 +6506,7 @@
 {"cid":"8206","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"8206","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8206","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
-{"cid":"8206","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.clovercamp.co.kr/","at":"2026-12-04T23:46:34.561Z","quote":"트램폴린"}
+{"cid":"8206","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.clovercamp.co.kr/","at":"2026-12-25T21:44:43.812Z","quote":"트램폴린"}
 {"cid":"8206","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"트렘폴린"}
 {"cid":"8206","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"8206","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
@@ -6765,7 +6767,7 @@
 {"cid":"100128","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"100130","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"100133","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100133","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://hanbyul0042.page24.app/board/1510?mcode=1510","at":"2026-12-04T23:54:30.963Z","quote":"수영장 문의"}
+{"cid":"100133","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://hanbyul0042.page24.app/board/1510?mcode=1510","at":"2026-12-25T21:45:01.240Z","quote":"수영장 문의"}
 {"cid":"100133","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"100133","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100133","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
@@ -6888,7 +6890,6 @@
 {"cid":"100181","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"트렘폴린"}
 {"cid":"100181","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100181","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"100183","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.dangdangmap.net/pet/community/notice","at":"2026-10-19T02:49:58.631Z","quote":"[보도자료] 동해시 반려동물 놀이터·보호센터, 힐링 공간 자리매김"}
 {"cid":"100183","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"100183","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100183","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -7049,7 +7050,7 @@
 {"cid":"100255","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
 {"cid":"100255","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
 {"cid":"100255","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"100256","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--oy2b21u7lav5aj9uwtebvh.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-04T23:45:33.799Z","quote":"공동시설(개수대, 샤워실, 화장실 등)은 깨끗이 이용해 주시기 바랍니다."}
+{"cid":"100256","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--oy2b21u7lav5aj9uwtebvh.kr/bbs/board.php?bo_table=yp_guide01&wr_id=1","at":"2026-12-25T21:25:33.481Z","quote":"공동시설(개수대, 샤워실, 화장실 등)은 깨끗이 이용해 주시기 바랍니다."}
 {"cid":"100257","attr":"AMENITY_BBQ","value":true,"grade":"CONFIRMED","src":"gocamping","text":"바비큐장"}
 {"cid":"100257","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100257","attr":"AMENITY_RESTAURANT","value":true,"grade":"CONFIRMED","src":"gocamping","text":"정육점"}
@@ -7577,7 +7578,7 @@
 {"cid":"100363","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100363","attr":"PROGRAM_EXPERIENCE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100365","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"100366","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--ok0b92m99epnnjpixnk.kr/bbs/board.php?bo_table=yb_introduction01&wr_id=1","at":"2026-12-04T23:44:13.572Z","quote":"여자화장실/여자사워실/개수대/남자사워실/낭자"}
+{"cid":"100366","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://www.xn--ok0b92m99epnnjpixnk.kr/bbs/board.php?bo_table=yb_introduction01&wr_id=1","at":"2026-12-25T21:24:00.628Z","quote":"여자화장실/여자사워실/개수대/남자사워실/낭자"}
 {"cid":"100366","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"100366","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100366","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
@@ -9129,7 +9130,6 @@
 {"cid":"100735","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100735","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
 {"cid":"100735","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"100736","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://stay.yd.go.kr/wellbeing/pages/sub.htm?nav_code=wel1541603156","at":"2026-12-18T20:22:00.577Z","quote":"객실 내에는 TV, 소형 냉장고가 시스템 에어컨 및 바닥 난방 객실마다 배치되어있고 공동 주방에 전자레인지 2대 개수대,식탁,의자가 배치되어있습니다"}
 {"cid":"100736","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100737","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100737","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동장"}
@@ -9302,7 +9302,7 @@
 {"cid":"100780","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100780","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"100781","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"100784","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.gochang.go.kr/reserve/index.gochang?menuCd=DOM_000002402005000000","at":"2026-12-18T20:14:23.455Z","quote":"나들목물놀이장"}
+{"cid":"100784","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.gochang.go.kr/reserve/index.gochang?menuCd=DOM_000002402005000000","at":"2026-12-25T21:21:04.355Z","quote":"나들목물놀이장"}
 {"cid":"100784","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100784","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100785","attr":"AMENITY_CAFE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"카페"}
@@ -9702,10 +9702,8 @@
 {"cid":"100887","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://www.forestbada.com/theseaintheforest/introduction.html","at":"2026-12-18T20:13:35.335Z","quote":"이마트 24(매점)"}
 {"cid":"100888","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"100889","attr":"AMENITY_CAFE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"카페"}
-{"cid":"100891","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://resome.kr/html/sub6_reser.html","at":"2026-12-04T23:36:48.723Z","quote":"야외 수영장 & 온수풀"}
 {"cid":"100891","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100891","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
-{"cid":"100891","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"https://resome.kr/html/sub1_view.html","at":"2026-12-04T23:36:48.723Z","quote":"글램핑 장 내 매점은 이용객분들에게 다양한 편의를 제공할 것입니다."}
 {"cid":"100891","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
 {"cid":"100891","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"100892","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
@@ -11700,17 +11698,15 @@
 {"cid":"101359","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101359","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
 {"cid":"101359","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"101360","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://lakehillcamp.com/reserve.html?id=guide","at":"2026-12-04T23:34:57.027Z","quote":"우선 화장실과 개수대가 가까운 근처에 있어서 너무 좋았고, 냉장고도 있어서 쾌적하게 보관할 수 있었습니다."}
 {"cid":"101360","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"101360","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101360","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"101360","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101360","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"gocamping","text":"운동시설"}
-{"cid":"101360","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://lakehillcamp.com/reserve.html?id=guide","at":"2026-12-04T23:34:57.027Z","quote":"카페/매점"}
 {"cid":"101360","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
 {"cid":"101360","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"산책로"}
 {"cid":"101360","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101360","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://lakehillcamp.com/about.html?id=location","at":"2026-12-04T23:34:57.027Z","quote":"WIFI"}
+{"cid":"101360","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://lakehillcamp.com/about.html?id=location","at":"2026-12-25T21:14:05.521Z","quote":"WIFI"}
 {"cid":"101360","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"101360","attr":"PROGRAM_EVENT","value":"영화티켓, 로또 증정 이벤트","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101361","attr":"AMENITY_LAUNDRY","value":true,"grade":"CONFIRMED","src":"gocamping","text":"화장실 / 샤워실 / 식수대 / 냉장고 / 전자레인지 / 탈수기"}
@@ -12050,11 +12046,8 @@
 {"cid":"101427","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101427","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"101430","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101431","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://campian.co.kr/about","at":"2026-10-20T01:27:57.925Z","quote":"무더운 여름 , 피로를 잊을 수 있는 키즈존 , 어덜트존 야외 수영장이 준비되어 있습니다"}
 {"cid":"101431","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101431","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://campian.co.kr/reserve","at":"2026-10-20T01:27:57.925Z","quote":"야외수영장"}
 {"cid":"101431","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101431","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://campian.co.kr/reserve","at":"2026-10-20T01:27:57.925Z","quote":"매점 내 다양한 불멍구성품 판매 예정"}
 {"cid":"101433","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"101433","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101433","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"마트.편의점"}
@@ -12545,11 +12538,11 @@
 {"cid":"101591","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101591","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--oi2bl1gt7jm2i7xf1e.com/include/reservation.php?biz_code=P202311013&tab=1","at":"2026-12-18T20:04:29.346Z","quote":"Wi-Fi"}
 {"cid":"101591","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
-{"cid":"101593","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6480","at":"2026-12-04T23:41:13.114Z","quote":"2020년 4월 10일 어린이음악놀이터"}
+{"cid":"101593","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6480","at":"2026-12-25T21:21:17.351Z","quote":"2020년 4월 10일 어린이음악놀이터"}
 {"cid":"101593","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101593","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6445","at":"2026-12-04T23:41:13.114Z","quote":"수영장 주의사항(하절기 운영)"}
+{"cid":"101593","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6445","at":"2026-12-25T21:21:17.351Z","quote":"수영장 주의사항(하절기 운영)"}
 {"cid":"101593","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101593","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6758","at":"2026-12-04T23:41:13.114Z","quote":"편의점(입점예정)"}
+{"cid":"101593","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b14hh2dcfu72e5yb5v7b.com/?page_id=6758","at":"2026-12-25T21:21:17.351Z","quote":"편의점(입점예정)"}
 {"cid":"101594","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","text":"물놀이장"}
 {"cid":"101594","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101594","attr":"AMENITY_SAUNA","value":true,"grade":"CONFIRMED","src":"gocamping","text":"사우나"}
@@ -13484,7 +13477,7 @@
 {"cid":"101932","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","text":"놀이터"}
 {"cid":"101932","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101932","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101932","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--m01b77bd5fca25p510ashleka172c.com/","at":"2026-12-18T20:03:13.913Z","quote":"와이파이"}
+{"cid":"101932","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_homepage","url":"http://xn--m01b77bd5fca25p510ashleka172c.com/","at":"2026-12-25T21:13:23.148Z","quote":"와이파이"}
 {"cid":"101932","attr":"AMENITY_WIFI","value":true,"grade":"CONFIRMED","src":"gocamping","text":"무선인터넷"}
 {"cid":"101933","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101933","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -13509,7 +13502,7 @@
 {"cid":"101940","attr":"PROGRAM_EXPERIENCE","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101942","attr":"AMENITY_STORE","value":true,"grade":"CONFIRMED","src":"gocamping","text":"매점"}
 {"cid":"101943","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101944","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://haemarucamping.co.kr/bbs/board.php?bo_table=yb_facility01&wr_id=2","at":"2026-12-04T23:37:18.991Z","quote":"오토캠핑 사이트 이용시 공용화장실, 샤워실, 개수대 있습니다."}
+{"cid":"101944","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://haemarucamping.co.kr/bbs/board.php?bo_table=yb_facility01&wr_id=2","at":"2026-12-25T21:16:52.292Z","quote":"오토캠핑 사이트 이용시 공용화장실, 샤워실, 개수대 있습니다."}
 {"cid":"101944","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101944","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101944","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -14263,9 +14256,9 @@
 {"cid":"loc-0a0f4d5d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z","text":"개수대"}
 {"cid":"loc-0a4d6fb3","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z","text":"개수대"}
 {"cid":"loc-0a96a807","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z","text":"개수대"}
-{"cid":"loc-0a96a807","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/","at":"2026-12-05T00:03:30.382Z","quote":"수영장 운영 날짜"}
+{"cid":"loc-0a96a807","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/","at":"2026-12-25T21:54:04.468Z","quote":"수영장 및 진입로에 어린이는 돌던지지 마세요"}
 {"cid":"loc-0a96a807","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.976Z"}
-{"cid":"loc-0a96a807","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/","at":"2026-12-05T00:03:30.382Z","quote":"와이파이"}
+{"cid":"loc-0a96a807","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/","at":"2026-12-25T21:54:04.468Z","quote":"와이파이"}
 {"cid":"loc-0a2050dd","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.897Z","text":"개수대"}
 {"cid":"loc-0a2050dd","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.897Z"}
 {"cid":"loc-0a374149","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z","text":"개수대"}
@@ -14274,18 +14267,18 @@
 {"cid":"loc-0ac24f43","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z"}
 {"cid":"loc-0aea3be7","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.961Z","text":"개수대"}
 {"cid":"loc-0aea3be7","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.961Z"}
-{"cid":"loc-0af0667e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-04T23:55:11.442Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
+{"cid":"loc-0af0667e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-25T21:45:57.111Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
 {"cid":"loc-0af0667e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개수대"}
-{"cid":"loc-0af0667e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-04T23:55:11.442Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
+{"cid":"loc-0af0667e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-25T21:45:57.111Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
 {"cid":"loc-0af0667e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
-{"cid":"loc-0af0667e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-04T23:55:11.442Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
+{"cid":"loc-0af0667e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.cielcamp.co.kr/information/","at":"2026-12-25T21:45:57.111Z","quote":"저희 씨엘 글램핑&관광농원은 고객의 숙박편의를 위해 글램핑 13동으로 고객의 이용편의를 위해 개수대, 샤워장, 화장실, 편의점 시설과 다양한 놀이와 힐링을 위한 물놀이장, 풋살장, 동물농장, 산책로,양궁장(예정), 서바이벌장(예정) 등 설치하여 여러…"}
 {"cid":"loc-0af0667e","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
-{"cid":"loc-0b5aad1d","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/facility","at":"2026-12-04T23:56:46.539Z","quote":"실내에 마련된 개수대, 냉장고, 전자렌지, 탈수기"}
+{"cid":"loc-0b5aad1d","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/facility","at":"2026-12-25T21:47:30.194Z","quote":"실내에 마련된 개수대, 냉장고, 전자렌지, 탈수기"}
 {"cid":"loc-0b5aad1d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z","text":"개수대"}
-{"cid":"loc-0b5aad1d","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-04T23:56:46.539Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
+{"cid":"loc-0b5aad1d","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-25T21:47:30.194Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
 {"cid":"loc-0b5aad1d","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
 {"cid":"loc-0b5aad1d","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
-{"cid":"loc-0b5aad1d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-04T23:56:46.539Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
+{"cid":"loc-0b5aad1d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pradocamp.kr/","at":"2026-12-25T21:47:30.194Z","quote":"아이들은 야외 냉온수 수영장과 트램폴린에서,"}
 {"cid":"loc-0b5aad1d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.885Z"}
 {"cid":"loc-0b9b608a","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z","text":"개수대"}
 {"cid":"loc-0b9b608a","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z"}
@@ -14436,7 +14429,7 @@
 {"cid":"loc-02b532c8","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z"}
 {"cid":"loc-2bbc5275","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.962Z","text":"개수대"}
 {"cid":"loc-2be2ac74","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z","text":"개수대"}
-{"cid":"loc-2be2ac74","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b46pgkfg8j9tam95d.com/","at":"2026-12-05T00:00:01.865Z","quote":"웨이브글램핑 | 전객실 \"개별수영장\"이 있는 프라이빗글램핑"}
+{"cid":"loc-2be2ac74","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--bj0b46pgkfg8j9tam95d.com/","at":"2026-12-25T21:50:53.000Z","quote":"웨이브글램핑 | 전객실 \"개별수영장\"이 있는 프라이빗글램핑"}
 {"cid":"loc-2be2ac74","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z"}
 {"cid":"loc-2be2ac74","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.931Z"}
 {"cid":"loc-2c1f826f","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z","text":"개수대"}
@@ -14447,9 +14440,9 @@
 {"cid":"loc-2c9699b1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z","text":"개수대"}
 {"cid":"loc-02cb1131","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.890Z","text":"개수대"}
 {"cid":"loc-2ccdeca0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개수대"}
-{"cid":"loc-2ccdeca0","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/bbs/board.php?bo_table=table34","at":"2026-12-04T23:55:10.149Z","quote":"무료 4계절 온수수영장 오픈!!"}
+{"cid":"loc-2ccdeca0","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/bbs/board.php?bo_table=table34","at":"2026-12-25T21:45:56.613Z","quote":"무료 4계절 온수수영장 오픈!!"}
 {"cid":"loc-2ccdeca0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
-{"cid":"loc-2ccdeca0","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/sh_page/page38.php","at":"2026-12-04T23:55:10.149Z","quote":"매점에서도 주류는 판매하지 않습니다."}
+{"cid":"loc-2ccdeca0","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.campingcastle.com/sh_page/page38.php","at":"2026-12-25T21:45:56.613Z","quote":"매점에서도 주류는 판매하지 않습니다."}
 {"cid":"loc-2ccdeca0","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-2ccdeca0","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-2ceb0555","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"개수대"}
@@ -14474,9 +14467,9 @@
 {"cid":"loc-2f9d2707","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.944Z","text":"개수대"}
 {"cid":"loc-2f9d2707","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.944Z"}
 {"cid":"loc-2f151f68","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.886Z","text":"개수대"}
-{"cid":"loc-2f151f68","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/","at":"2026-12-04T23:56:54.053Z","quote":"하늘과 산이 어우러진 맑은 공기 가득한 자연속 수영장에서"}
+{"cid":"loc-2f151f68","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/","at":"2026-12-25T21:47:35.539Z","quote":"하늘과 산이 어우러진 맑은 공기 가득한 자연속 수영장에서"}
 {"cid":"loc-2f151f68","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.886Z"}
-{"cid":"loc-2f151f68","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/reservation","at":"2026-12-04T23:56:54.053Z","quote":"전 객실 무료 Wi-fi 제공"}
+{"cid":"loc-2f151f68","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nomadglamping.kr/reservation","at":"2026-12-25T21:47:35.539Z","quote":"전 객실 무료 Wi-fi 제공"}
 {"cid":"loc-2f5943ed","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z","text":"개수대"}
 {"cid":"loc-2f5943ed","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z"}
 {"cid":"loc-2f5943ed","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.928Z"}
@@ -14555,10 +14548,10 @@
 {"cid":"loc-3fd984eb","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z","text":"개수대"}
 {"cid":"loc-3fd984eb","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z"}
 {"cid":"loc-3fdf872e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z","text":"개수대"}
-{"cid":"loc-3fdf872e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/sub4.php?num=4_1","at":"2026-12-05T00:02:36.838Z","quote":"수영장 안전수칙"}
+{"cid":"loc-3fdf872e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/sub4.php?num=4_1","at":"2026-12-25T21:53:06.314Z","quote":"수영장 안전수칙"}
 {"cid":"loc-3fdf872e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z"}
-{"cid":"loc-3fdf872e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-05T00:02:36.838Z","quote":"카페&매점"}
-{"cid":"loc-3fdf872e","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-05T00:02:36.838Z","quote":"WIFI"}
+{"cid":"loc-3fdf872e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-25T21:53:06.314Z","quote":"카페&매점"}
+{"cid":"loc-3fdf872e","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://theochangho.com/?ckattempt=1","at":"2026-12-25T21:53:06.314Z","quote":"WIFI"}
 {"cid":"loc-4a1a0445","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z","text":"개수대"}
 {"cid":"loc-4a1a0445","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z"}
 {"cid":"loc-4a99ef78","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z","text":"개수대"}
@@ -14763,9 +14756,9 @@
 {"cid":"loc-7a300d57","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-7ab767d6","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z","text":"개수대"}
 {"cid":"loc-7abfa19d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z","text":"개수대"}
-{"cid":"loc-7abfa19d","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/","at":"2026-12-05T00:03:24.217Z","quote":"수영장갤러리"}
+{"cid":"loc-7abfa19d","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/","at":"2026-12-25T21:53:54.687Z","quote":"수영장갤러리"}
 {"cid":"loc-7abfa19d","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
-{"cid":"loc-7abfa19d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/bbs/board.php?bo_table=yb_camping01&wr_id=1","at":"2026-12-05T00:03:24.217Z","quote":"트램펄린"}
+{"cid":"loc-7abfa19d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--hy1ba52sf0cx8xekccunc8drwt.kr/bbs/board.php?bo_table=yb_camping01&wr_id=1","at":"2026-12-25T21:53:54.687Z","quote":"트램펄린"}
 {"cid":"loc-7abfa19d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
 {"cid":"loc-7adc90d8","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.961Z","text":"개수대"}
 {"cid":"loc-7b02f1ce","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.977Z","text":"개수대"}
@@ -14823,16 +14816,16 @@
 {"cid":"loc-8a1c294e","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
 {"cid":"loc-8a67b036","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.942Z","text":"개수대"}
 {"cid":"loc-8a67b036","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.942Z"}
-{"cid":"loc-8a217ede","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-04T23:59:32.704Z","quote":"- 공용 개수대"}
+{"cid":"loc-8a217ede","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-25T21:50:19.956Z","quote":"- 공용 개수대"}
 {"cid":"loc-8a217ede","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"개수대"}
-{"cid":"loc-8a217ede","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-04T23:59:32.704Z","quote":"※ 애견 놀이터(잔디밭) 보유"}
+{"cid":"loc-8a217ede","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-25T21:50:19.956Z","quote":"※ 애견 놀이터(잔디밭) 보유"}
 {"cid":"loc-8a217ede","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z"}
-{"cid":"loc-8a217ede","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/","at":"2026-12-04T23:59:32.704Z","quote":"공용수영장"}
+{"cid":"loc-8a217ede","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/","at":"2026-12-25T21:50:19.956Z","quote":"공용수영장"}
 {"cid":"loc-8a217ede","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z"}
-{"cid":"loc-8a217ede","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-04T23:59:32.704Z","quote":"- 와이파이 보유"}
+{"cid":"loc-8a217ede","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bibiart.kr/reservation.html","at":"2026-12-25T21:50:19.956Z","quote":"- 와이파이 보유"}
 {"cid":"loc-8a537fad","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.910Z","text":"개수대"}
-{"cid":"loc-8a537fad","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-04T23:58:04.016Z","quote":"- 펜션 내 매점 운영"}
-{"cid":"loc-8a537fad","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-04T23:58:04.016Z","quote":"- 와이파이 보유"}
+{"cid":"loc-8a537fad","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-25T21:48:57.420Z","quote":"- 펜션 내 매점 운영"}
+{"cid":"loc-8a537fad","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://happynadri.kr/reservation.html","at":"2026-12-25T21:48:57.420Z","quote":"- 와이파이 보유"}
 {"cid":"loc-8ab42680","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z","text":"개수대"}
 {"cid":"loc-8ab42680","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z"}
 {"cid":"loc-8ad1f732","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.946Z","text":"개수대"}
@@ -14853,7 +14846,7 @@
 {"cid":"loc-8bdc15b7","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.916Z","text":"개수대"}
 {"cid":"loc-8bdc15b7","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.916Z"}
 {"cid":"loc-8cbf8d5d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z","text":"개수대"}
-{"cid":"loc-8cbf8d5d","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://jadestarlight.com/theme/basic_slider/userguide/userguide.php","at":"2026-12-04T23:57:10.658Z","quote":"무료 wi-fi"}
+{"cid":"loc-8cbf8d5d","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://jadestarlight.com/theme/basic_slider/userguide/userguide.php","at":"2026-12-25T21:47:56.817Z","quote":"무료 wi-fi"}
 {"cid":"loc-8cc870e1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.932Z","text":"개수대"}
 {"cid":"loc-8cc870e1","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.932Z"}
 {"cid":"loc-8d065789","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.930Z","text":"개수대"}
@@ -15008,9 +15001,9 @@
 {"cid":"loc-16eff58b","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.913Z"}
 {"cid":"loc-16eff58b","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.913Z"}
 {"cid":"loc-17bb4658","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z","text":"개수대"}
-{"cid":"loc-17bb4658","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://nakjocaravan.co.kr/","at":"2026-12-04T23:54:52.536Z","quote":"개별바베큐불멍공용수영장데크편의 및 주변 시설"}
+{"cid":"loc-17bb4658","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://nakjocaravan.co.kr/","at":"2026-12-25T21:45:22.796Z","quote":"개별바베큐불멍공용수영장데크편의 및 주변 시설"}
 {"cid":"loc-17bb4658","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z"}
-{"cid":"loc-17bb4658","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://nakjocaravan.co.kr/reservation.html","at":"2026-12-04T23:54:52.536Z","quote":"※ 매점 운영: 주류,과자,라면,조미료,즉석식품,주방용품,세면용품,캠핑용품 등 판매"}
+{"cid":"loc-17bb4658","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://nakjocaravan.co.kr/reservation.html","at":"2026-12-25T21:45:22.796Z","quote":"※ 매점 운영: 주류,과자,라면,조미료,즉석식품,주방용품,세면용품,캠핑용품 등 판매"}
 {"cid":"loc-17bd4d65","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.876Z","text":"개수대"}
 {"cid":"loc-17c75dc0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z","text":"개수대"}
 {"cid":"loc-17f237a9","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://lovingnature.co.kr/bbs/board.php?bo_table=notice","at":"2026-12-12T08:35:34.807Z","quote":"[공지] 개수대 에어컨 설치 완료"}
@@ -15033,7 +15026,7 @@
 {"cid":"loc-20e68b60","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.953Z"}
 {"cid":"loc-21eb83d4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z","text":"개수대"}
 {"cid":"loc-22e32765","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z","text":"개수대"}
-{"cid":"loc-22e32765","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.yongchu-pine.com/","at":"2026-12-05T00:01:53.184Z","quote":"온가족이 함께 할 수 있는 수영장"}
+{"cid":"loc-22e32765","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.yongchu-pine.com/","at":"2026-12-25T21:52:28.505Z","quote":"온가족이 함께 할 수 있는 수영장"}
 {"cid":"loc-22e32765","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z"}
 {"cid":"loc-22e32765","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z"}
 {"cid":"loc-23daf880","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.965Z","text":"개수대"}
@@ -15054,7 +15047,7 @@
 {"cid":"loc-27cd5120","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.961Z","text":"개수대"}
 {"cid":"loc-29a9189e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.972Z","text":"개수대"}
 {"cid":"loc-29a9189e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.972Z"}
-{"cid":"loc-29c0ffec","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.saldun.co.kr/sh_page/page65.php","at":"2026-12-04T23:57:19.711Z","quote":"취사 및 식사는 산장 밖 실내 개수대 및 취식장 이용"}
+{"cid":"loc-29c0ffec","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.saldun.co.kr/sh_page/page65.php","at":"2026-12-25T21:48:05.634Z","quote":"취사 및 식사는 산장 밖 실내 개수대 및 취식장 이용"}
 {"cid":"loc-29c0ffec","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.895Z","text":"개수대"}
 {"cid":"loc-29f9042e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.906Z","text":"개수대"}
 {"cid":"loc-30a4f1d5","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.936Z","text":"개수대"}
@@ -15113,9 +15106,9 @@
 {"cid":"loc-47fffac8","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z"}
 {"cid":"loc-50a3ee73","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z","text":"개수대"}
 {"cid":"loc-50e0ffba","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z","text":"개수대"}
-{"cid":"loc-50e0ffba","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=182","at":"2026-12-05T00:01:09.088Z","quote":"온수수영장&필란드 사우나"}
+{"cid":"loc-50e0ffba","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=182","at":"2026-12-25T21:51:47.716Z","quote":"온수수영장&필란드 사우나"}
 {"cid":"loc-50e0ffba","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
-{"cid":"loc-50e0ffba","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=90","at":"2026-12-05T00:01:09.088Z","quote":"북카페 ,간이매점 , 바베큐 페키지"}
+{"cid":"loc-50e0ffba","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://hobbycaravan.co.kr/skin1/sub_page.php?page_idx=90","at":"2026-12-25T21:51:47.716Z","quote":"북카페 ,간이매점 , 바베큐 페키지"}
 {"cid":"loc-51c92695","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.942Z","text":"개수대"}
 {"cid":"loc-52a26741","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z","text":"개수대"}
 {"cid":"loc-52a26741","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z"}
@@ -15159,13 +15152,13 @@
 {"cid":"loc-59dfcaa5","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z","text":"개수대"}
 {"cid":"loc-59dfcaa5","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-59dfcaa5","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
-{"cid":"loc-60b728c4","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/stay/information/","at":"2026-12-04T23:57:35.544Z","quote":"- 화장실, 샤워장, 개수대, 분리수거대가 각각 2개소 설치되어 있어요"}
+{"cid":"loc-60b728c4","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/","at":"2026-12-25T21:48:20.713Z","quote":"개수대, 화장실"}
 {"cid":"loc-60b728c4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z","text":"개수대"}
-{"cid":"loc-60b728c4","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/","at":"2026-12-04T23:57:35.544Z","quote":"넓은 잔디밭&놀이터"}
+{"cid":"loc-60b728c4","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/","at":"2026-12-25T21:48:20.713Z","quote":"넓은 잔디밭&놀이터"}
 {"cid":"loc-60b728c4","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
-{"cid":"loc-60b728c4","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/stay_notice","at":"2026-12-04T23:57:35.544Z","quote":"2025년 수영장 운영 안내"}
+{"cid":"loc-60b728c4","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/stay_notice","at":"2026-12-25T21:48:20.713Z","quote":"2025년 수영장 운영 안내"}
 {"cid":"loc-60b728c4","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
-{"cid":"loc-60b728c4","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/","at":"2026-12-04T23:57:35.544Z","quote":"매점&정육"}
+{"cid":"loc-60b728c4","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://bluesky700.kr/bbs/board.php?bo_table=stay_special","at":"2026-12-25T21:48:20.713Z","quote":"매점&정육"}
 {"cid":"loc-60bad3ff","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z","text":"개수대"}
 {"cid":"loc-60bad3ff","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
 {"cid":"loc-60bad3ff","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
@@ -15264,9 +15257,9 @@
 {"cid":"loc-89dd94f0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.943Z"}
 {"cid":"loc-90a0d2d8","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z","text":"개수대"}
 {"cid":"loc-90a0d2d8","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
-{"cid":"loc-90a0d2d8","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--om2b27edze6xfd6clb465i.com:444/Reserve/camping_online_step_01.asp?introFlag=Y","at":"2026-12-05T00:03:14.478Z","quote":"매점 판매물품"}
+{"cid":"loc-90a0d2d8","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--om2b27edze6xfd6clb465i.com/Reserve/camping_online_step_01.asp?introFlag=Y","at":"2026-12-25T21:53:42.789Z","quote":"매점 판매물품"}
 {"cid":"loc-90a0d2d8","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
-{"cid":"loc-90a0d2d8","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--om2b27edze6xfd6clb465i.com:444/Reserve/camping_online_step_01.asp?introFlag=Y","at":"2026-12-05T00:03:14.478Z","quote":"- 전객실 와이파이(인터넷) 무료제공."}
+{"cid":"loc-90a0d2d8","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--om2b27edze6xfd6clb465i.com/Reserve/camping_online_step_01.asp?introFlag=Y","at":"2026-12-25T21:53:42.789Z","quote":"- 전객실 와이파이(인터넷) 무료제공."}
 {"cid":"loc-90d46e62","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z","text":"개수대"}
 {"cid":"loc-091a8650","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z","text":"개수대"}
 {"cid":"loc-091a8650","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z"}
@@ -15355,7 +15348,7 @@
 {"cid":"loc-420c0dca","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z","text":"개수대"}
 {"cid":"loc-423df165","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z","text":"개수대"}
 {"cid":"loc-438dbf83","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.873Z","text":"개수대"}
-{"cid":"loc-438dbf83","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://thedreamping.com/board/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/1/","at":"2026-12-04T23:55:23.306Z","quote":"공지 2026년 풀장 운영 일정을 안내드립니다."}
+{"cid":"loc-438dbf83","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://thedreamping.com/board/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/1/","at":"2026-12-25T21:46:08.267Z","quote":"공지 2026년 풀장 운영 일정을 안내드립니다."}
 {"cid":"loc-441c5b32","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z","text":"개수대"}
 {"cid":"loc-441c5b32","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
 {"cid":"loc-441c5b32","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
@@ -15399,9 +15392,9 @@
 {"cid":"loc-511b7bf2","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z"}
 {"cid":"loc-511b7bf2","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.922Z"}
 {"cid":"loc-525f5deb","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z","text":"개수대"}
-{"cid":"loc-525f5deb","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-04T23:59:04.792Z","quote":"야외놀이터 글램핑 이용하시는 고객님들은 무료로 이용가능합니다."}
+{"cid":"loc-525f5deb","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-25T21:49:49.923Z","quote":"야외놀이터 글램핑 이용하시는 고객님들은 무료로 이용가능합니다."}
 {"cid":"loc-525f5deb","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
-{"cid":"loc-525f5deb","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-04T23:59:04.792Z","quote":"2025년 수영장 5월 24일 오픈"}
+{"cid":"loc-525f5deb","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jeonganglamping.co.kr/","at":"2026-12-25T21:49:49.923Z","quote":"2025년 수영장 5월 24일 오픈"}
 {"cid":"loc-525f5deb","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-546f5a00","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"개수대"}
 {"cid":"loc-558d386e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z","text":"개수대"}
@@ -15453,13 +15446,13 @@
 {"cid":"loc-711bc265","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.897Z","text":"개수대"}
 {"cid":"loc-0725ce18","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.865Z","text":"개수대"}
 {"cid":"loc-0725ce18","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.865Z"}
-{"cid":"loc-0725ce18","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/sub/sub07_01.php","at":"2026-12-04T23:54:41.734Z","quote":"* 전객실 와이파이,야외테라스,카페, 매점,수영장,산책로,동물농장이 있습니다."}
+{"cid":"loc-0725ce18","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/sub/sub07_01.php","at":"2026-12-25T21:45:10.418Z","quote":"* 전객실 와이파이,야외테라스,카페, 매점,수영장,산책로,동물농장이 있습니다."}
 {"cid":"loc-0725ce18","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.865Z"}
-{"cid":"loc-0725ce18","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-04T23:54:41.734Z","quote":"매점&조식"}
+{"cid":"loc-0725ce18","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-25T21:45:10.418Z","quote":"매점&조식"}
 {"cid":"loc-0725ce18","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.865Z"}
-{"cid":"loc-0725ce18","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-04T23:54:41.734Z","quote":"방방이체험"}
+{"cid":"loc-0725ce18","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-25T21:45:10.418Z","quote":"방방이체험"}
 {"cid":"loc-0725ce18","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.865Z"}
-{"cid":"loc-0725ce18","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-04T23:54:41.734Z","quote":"와이파이"}
+{"cid":"loc-0725ce18","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46pc9h3sav8p5mkmso.com/","at":"2026-12-25T21:45:10.418Z","quote":"와이파이"}
 {"cid":"loc-737fa84a","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z","text":"개수대"}
 {"cid":"loc-737fa84a","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z"}
 {"cid":"loc-744eca03","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.857Z","text":"개수대"}
@@ -15506,18 +15499,18 @@
 {"cid":"loc-889e775a","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://whyc.co.kr/default/app/app_info.php","at":"2026-12-02T09:02:13.633Z","quote":"야외수영장 이용시 주의사항"}
 {"cid":"loc-889e775a","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
 {"cid":"loc-889e775a","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z"}
-{"cid":"loc-0893a17d","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.mgatv.kr/page/auto-camp-intro.html?PHPSESSID=129e2e8a82b64ce994a5d9ea766ab5eb","at":"2026-12-05T00:00:58.685Z","quote":"▶ 이용시설 : 남여화장실, 온수샤워시설, 실내개수대, 운동장(족구/야구 가능), 낚시, 강돌수석체집, 다슬기잡기,"}
+{"cid":"loc-0893a17d","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.mgatv.kr/page/auto-camp-intro.html?PHPSESSID=3948252ac326fa64b95863d90857e897","at":"2026-12-25T21:51:36.019Z","quote":"▶ 이용시설 : 남여화장실, 온수샤워시설, 실내개수대, 운동장(족구/야구 가능), 낚시, 강돌수석체집, 다슬기잡기,"}
 {"cid":"loc-0893a17d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.938Z","text":"개수대"}
 {"cid":"loc-898d6b60","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.951Z","text":"개수대"}
 {"cid":"loc-898d6b60","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.951Z"}
 {"cid":"loc-905b1268","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.868Z","text":"개수대"}
 {"cid":"loc-918aa71b","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.901Z","text":"개수대"}
 {"cid":"loc-918aa71b","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.901Z"}
-{"cid":"loc-920ec445","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-05T00:01:45.743Z","quote":"공용 취사·개수대"}
+{"cid":"loc-920ec445","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-25T21:52:18.826Z","quote":"공용 취사·개수대"}
 {"cid":"loc-920ec445","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.948Z","text":"개수대"}
-{"cid":"loc-920ec445","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-05T00:01:45.743Z","quote":"돌수영장과 텃밭"}
+{"cid":"loc-920ec445","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-25T21:52:18.826Z","quote":"돌수영장과 텃밭"}
 {"cid":"loc-920ec445","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.948Z"}
-{"cid":"loc-920ec445","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-05T00:01:45.743Z","quote":"인터넷 무료 WiFi 제공"}
+{"cid":"loc-920ec445","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://huljib.revrun.kr/","at":"2026-12-25T21:52:18.826Z","quote":"인터넷 무료 WiFi 제공"}
 {"cid":"loc-925f9359","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.913Z","text":"개수대"}
 {"cid":"loc-926e31e4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개수대"}
 {"cid":"loc-926e31e4","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
@@ -15588,7 +15581,7 @@
 {"cid":"loc-3463a470","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.947Z","text":"개수대"}
 {"cid":"loc-3463a470","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.947Z"}
 {"cid":"loc-03527cc3","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z","text":"개수대"}
-{"cid":"loc-03527cc3","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeyak.daegu.go.kr/camp/detail/DSS_INST_00000103","at":"2026-12-05T00:02:40.388Z","quote":"관리동, 샤워실, 화장실, 세척실, 분전함, 소화기, 방송시설, CCTV, 표지판, 파고라, 어린이놀이터, 포토존"}
+{"cid":"loc-03527cc3","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeyak.daegu.go.kr/camp/detail/DSS_INST_00000103","at":"2026-12-25T21:53:07.961Z","quote":"관리동, 샤워실, 화장실, 세척실, 분전함, 소화기, 방송시설, CCTV, 표지판, 파고라, 어린이놀이터, 포토존"}
 {"cid":"loc-03527cc3","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z"}
 {"cid":"loc-03527cc3","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z"}
 {"cid":"loc-03527cc3","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.960Z"}
@@ -15635,7 +15628,7 @@
 {"cid":"loc-5427e0fa","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.893Z","text":"개수대"}
 {"cid":"loc-5427e0fa","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.893Z"}
 {"cid":"loc-5451f197","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.912Z","text":"개수대"}
-{"cid":"loc-5451f197","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jcmo.kr/default/reservation/reservation_01.php?topmenu=6&amp;left=1","at":"2026-12-04T23:58:22.427Z","quote":"물가나 수영장에서 어린이 물놀이시 꼭 부모님이 지켜봐주세요."}
+{"cid":"loc-5451f197","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.jcmo.kr/default/reservation/reservation_01.php?topmenu=6&amp;left=1","at":"2026-12-25T21:49:12.903Z","quote":"물가나 수영장에서 어린이 물놀이시 꼭 부모님이 지켜봐주세요."}
 {"cid":"loc-5451f197","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.912Z"}
 {"cid":"loc-5451f197","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.912Z"}
 {"cid":"loc-5454edfd","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.864Z","text":"개수대"}
@@ -15647,19 +15640,19 @@
 {"cid":"loc-6436c95c","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z","text":"개수대"}
 {"cid":"loc-6436c95c","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z"}
 {"cid":"loc-6436c95c","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.903Z"}
-{"cid":"loc-7351b7ff","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://xn--hz2bq0wh7d88bxxkj8b.kr/%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4","at":"2026-12-05T00:02:07.807Z","quote":"☞ 음식물 쓰레기는 개수대에 비치 된 음식물 잔반통에 배출해 주세요."}
+{"cid":"loc-7351b7ff","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://xn--hz2bq0wh7d88bxxkj8b.kr/%EC%9D%B4%EC%9A%A9%EC%95%88%EB%82%B4","at":"2026-12-25T21:52:42.518Z","quote":"☞ 음식물 쓰레기는 개수대에 비치 된 음식물 잔반통에 배출해 주세요."}
 {"cid":"loc-7351b7ff","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.954Z","text":"개수대"}
 {"cid":"loc-7351b7ff","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.954Z"}
-{"cid":"loc-7351b7ff","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://xn--hz2bq0wh7d88bxxkj8b.kr/%EC%8B%9C%EC%84%A4%EC%95%88%EB%82%B4","at":"2026-12-05T00:02:07.807Z","quote":"샤워장, 화장실, 분리수거장, 매점, 전자레인지"}
+{"cid":"loc-7351b7ff","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://xn--hz2bq0wh7d88bxxkj8b.kr/%EC%8B%9C%EC%84%A4%EC%95%88%EB%82%B4","at":"2026-12-25T21:52:42.518Z","quote":"샤워장, 화장실, 분리수거장, 매점, 전자레인지"}
 {"cid":"loc-8215c29d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z","text":"개수대"}
 {"cid":"loc-8215c29d","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
 {"cid":"loc-8292ede6","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.941Z","text":"개수대"}
 {"cid":"loc-8342eceb","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.953Z","text":"개수대"}
-{"cid":"loc-8374d70e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/bbs/board.php?bo_table=g_sangju_camping01","at":"2026-12-05T00:00:58.677Z","quote":"- 개수대 및 세척장에서 물을 사용할 경우에는 최대한 절수하도록 바랍니다."}
+{"cid":"loc-8374d70e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/bbs/board.php?bo_table=g_sangju_camping01","at":"2026-12-25T21:51:35.232Z","quote":"- 개수대 및 세척장에서 물을 사용할 경우에는 최대한 절수하도록 바랍니다."}
 {"cid":"loc-8374d70e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z","text":"개수대"}
-{"cid":"loc-8374d70e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/bbs/board.php?bo_table=g_sangju_camping01","at":"2026-12-05T00:00:58.677Z","quote":"어린이 놀이터"}
+{"cid":"loc-8374d70e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/bbs/board.php?bo_table=g_sangju_camping01","at":"2026-12-25T21:51:35.232Z","quote":"어린이 놀이터"}
 {"cid":"loc-8374d70e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z"}
-{"cid":"loc-8374d70e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/index.php","at":"2026-12-05T00:00:58.677Z","quote":"물놀이장 안내"}
+{"cid":"loc-8374d70e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://seksj.co.kr/index.php","at":"2026-12-25T21:51:35.232Z","quote":"물놀이장 안내"}
 {"cid":"loc-8374d70e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z"}
 {"cid":"loc-8374d70e","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.937Z"}
 {"cid":"loc-8431dce0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z","text":"개수대"}
@@ -15712,9 +15705,9 @@
 {"cid":"loc-17442f58","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.968Z"}
 {"cid":"loc-19053e08","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개수대"}
 {"cid":"loc-19053e08","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
-{"cid":"loc-19053e08","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/reserinfo.php","at":"2026-12-04T23:55:48.385Z","quote":"BBQ(숯불)이용은 텐트 밖에서 사용해 주시고, 추가 숯불 구매 시 매점을 통해 사용해야하며"}
+{"cid":"loc-19053e08","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/reserinfo.php","at":"2026-12-25T21:46:37.269Z","quote":"BBQ(숯불)이용은 텐트 밖에서 사용해 주시고, 추가 숯불 구매 시 매점을 통해 사용해야하며"}
 {"cid":"loc-19053e08","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
-{"cid":"loc-19053e08","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/?ckattempt=1","at":"2026-12-04T23:55:48.385Z","quote":"Free wifi"}
+{"cid":"loc-19053e08","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://inhueglamping.com/?ckattempt=1","at":"2026-12-25T21:46:37.269Z","quote":"Free wifi"}
 {"cid":"loc-20009b43","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.897Z","text":"개수대"}
 {"cid":"loc-20451f34","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.974Z","text":"개수대"}
 {"cid":"loc-20451f34","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.974Z"}
@@ -15766,14 +15759,14 @@
 {"cid":"loc-58291bf0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.942Z","text":"개수대"}
 {"cid":"loc-64551d92","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z","text":"개수대"}
 {"cid":"loc-64551d92","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.924Z"}
-{"cid":"loc-64728b92","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-05T00:02:47.311Z","quote":"- 개수대, 화장실, 샤워장 등은 공공시설물입니다."}
+{"cid":"loc-64728b92","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-25T21:53:15.437Z","quote":"- 개수대, 화장실, 샤워장 등은 공공시설물입니다."}
 {"cid":"loc-64728b92","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z","text":"개수대"}
-{"cid":"loc-64728b92","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/main.html","at":"2026-12-05T00:02:47.311Z","quote":"어린이놀이터"}
+{"cid":"loc-64728b92","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/main.html","at":"2026-12-25T21:53:15.437Z","quote":"어린이놀이터"}
 {"cid":"loc-64728b92","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z"}
-{"cid":"loc-64728b92","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-05T00:02:47.311Z","quote":"- 부대시설 : 관리동(매점, 화장실, 샤워시설), 청정계곡, 어린이수영장(하계운영), 테라스(썬베드)"}
+{"cid":"loc-64728b92","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-25T21:53:15.437Z","quote":"- 부대시설 : 관리동(매점, 화장실, 샤워시설), 청정계곡, 어린이수영장(하계운영), 테라스(썬베드)"}
 {"cid":"loc-64728b92","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.963Z"}
-{"cid":"loc-64728b92","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/main.html","at":"2026-12-05T00:02:47.311Z","quote":"자체매점"}
-{"cid":"loc-64728b92","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-05T00:02:47.311Z","quote":"- 객실 내 냉난방 시설 완비, WIFI 사용 가능합니다."}
+{"cid":"loc-64728b92","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/main.html","at":"2026-12-25T21:53:15.437Z","quote":"자체매점"}
+{"cid":"loc-64728b92","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://stayinnature.co.kr/contents/reservation.html","at":"2026-12-25T21:53:15.437Z","quote":"- 객실 내 냉난방 시설 완비, WIFI 사용 가능합니다."}
 {"cid":"loc-64876a45","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z","text":"개수대"}
 {"cid":"loc-64876a45","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z"}
 {"cid":"loc-64876a45","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z"}
@@ -15803,9 +15796,9 @@
 {"cid":"loc-118557e3","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-118557e3","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-120856e9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.882Z","text":"개수대"}
-{"cid":"loc-182496c1","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191","at":"2026-12-04T23:55:18.472Z","quote":"· 캠핑장에는 샤워실, 화장실, 개수대가 깔끔하게 완비되어 있습니다."}
+{"cid":"loc-182496c1","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191","at":"2026-12-25T21:46:05.278Z","quote":"· 캠핑장에는 샤워실, 화장실, 개수대가 깔끔하게 완비되어 있습니다."}
 {"cid":"loc-182496c1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개수대"}
-{"cid":"loc-182496c1","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191","at":"2026-12-04T23:55:18.472Z","quote":"매점에는 물, 장작, 라면 등 간단한 물품이 준비 되어 있습니다."}
+{"cid":"loc-182496c1","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191","at":"2026-12-25T21:46:05.278Z","quote":"매점에는 물, 장작, 라면 등 간단한 물품이 준비 되어 있습니다."}
 {"cid":"loc-182496c1","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
 {"cid":"loc-194137d4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.959Z","text":"개수대"}
 {"cid":"loc-208793d5","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.901Z","text":"개수대"}
@@ -15839,7 +15832,7 @@
 {"cid":"loc-772298d0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-772298d0","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-791628c8","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z","text":"개수대"}
-{"cid":"loc-791628c8","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://yongsu.kr/?ckattempt=1","at":"2026-12-04T23:56:34.602Z","quote":"여름에는 시원한 그늘이 지며 객실앞 조종천은 자연 수영장으로 변하고,"}
+{"cid":"loc-791628c8","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://yongsu.kr/?ckattempt=1","at":"2026-12-25T21:47:17.894Z","quote":"여름에는 시원한 그늘이 지며 객실앞 조종천은 자연 수영장으로 변하고,"}
 {"cid":"loc-791628c8","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z"}
 {"cid":"loc-791628c8","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.884Z"}
 {"cid":"loc-831229db","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z","text":"개수대"}
@@ -15886,10 +15879,10 @@
 {"cid":"loc-3372014d","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-3372014d","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-3372014d","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
-{"cid":"loc-04236676","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ttglamping.com/page/reservation","at":"2026-12-05T00:00:45.141Z","quote":"- 음식물 쓰레기는 공용 개수대 쪽에 음식물 쓰레기통을 이용해 주시면 됩니다."}
+{"cid":"loc-04236676","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ttglamping.com/page/reservation","at":"2026-12-25T21:51:23.464Z","quote":"- 음식물 쓰레기는 공용 개수대 쪽에 음식물 쓰레기통을 이용해 주시면 됩니다."}
 {"cid":"loc-04236676","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.934Z","text":"개수대"}
 {"cid":"loc-04236676","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.934Z"}
-{"cid":"loc-04236676","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ttglamping.com/page/reservation","at":"2026-12-05T00:00:45.141Z","quote":"- 관리실 및 매점은 09:00 ~ 21:00까지 입니다.(시즌별, 평일, 주말 마감시간 변동 있습니다)"}
+{"cid":"loc-04236676","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ttglamping.com/page/reservation","at":"2026-12-25T21:51:23.464Z","quote":"- 관리실 및 매점은 09:00 ~ 21:00까지 입니다.(시즌별, 평일, 주말 마감시간 변동 있습니다)"}
 {"cid":"loc-04236676","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.934Z"}
 {"cid":"loc-4328937c","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.977Z","text":"개수대"}
 {"cid":"loc-4328937c","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.977Z"}
@@ -15980,9 +15973,9 @@
 {"cid":"loc-a4b6506e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
 {"cid":"loc-a4b6506e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.933Z"}
 {"cid":"loc-a4bb6ba5","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z","text":"개수대"}
-{"cid":"loc-a4bb6ba5","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/","at":"2026-12-04T23:56:59.398Z","quote":"오커놀이터에서 신나게 뛰어놀고"}
+{"cid":"loc-a4bb6ba5","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/","at":"2026-12-25T21:47:47.829Z","quote":"오커놀이터에서 신나게 뛰어놀고"}
 {"cid":"loc-a4bb6ba5","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z"}
-{"cid":"loc-a4bb6ba5","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/","at":"2026-12-04T23:56:59.398Z","quote":"야외수영장"}
+{"cid":"loc-a4bb6ba5","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.ocher.co.kr/","at":"2026-12-25T21:47:47.829Z","quote":"야외수영장"}
 {"cid":"loc-a4bb6ba5","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.889Z"}
 {"cid":"loc-a4c16084","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z","text":"개수대"}
 {"cid":"loc-a4c16084","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.872Z"}
@@ -16009,8 +16002,8 @@
 {"cid":"loc-a7b916a0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.902Z"}
 {"cid":"loc-a7b916a0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.902Z"}
 {"cid":"loc-a8c58237","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"개수대"}
-{"cid":"loc-a8c58237","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/intro?location=Y","at":"2026-12-05T00:02:51.980Z","quote":"캠핑장 매점은 방문객 편의를 위해,육류,꼬치류 각종 밀키트등을 시중 단가로 판매하고 있습니다."}
-{"cid":"loc-a8c58237","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/reserv","at":"2026-12-05T00:02:51.980Z","quote":"- 개별 와이파이 설치완료"}
+{"cid":"loc-a8c58237","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/intro?location=Y","at":"2026-12-25T21:53:20.703Z","quote":"캠핑장 매점은 방문객 편의를 위해,육류,꼬치류 각종 밀키트등을 시중 단가로 판매하고 있습니다."}
+{"cid":"loc-a8c58237","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://solcaravancamping.com/document/reserv","at":"2026-12-25T21:53:20.703Z","quote":"- 개별 와이파이 설치완료"}
 {"cid":"loc-a8ea8308","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.917Z","text":"개수대"}
 {"cid":"loc-a8f099a9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"개수대"}
 {"cid":"loc-a8f099a9","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z"}
@@ -16021,23 +16014,23 @@
 {"cid":"loc-a9f880b3","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.957Z"}
 {"cid":"loc-a14df5f9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.941Z","text":"개수대"}
 {"cid":"loc-a18d73bd","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.968Z","text":"개수대"}
-{"cid":"loc-a18fdd8e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/","at":"2026-12-05T00:03:22.967Z","quote":"[공지] 영주호오토캠핑장 A사이트 실내개수대 전면교체 및 배관공사 (11/30-12/10)"}
+{"cid":"loc-a18fdd8e","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/","at":"2026-12-25T21:53:53.235Z","quote":"[공지] 영주호오토캠핑장 A사이트 실내개수대 전면교체 및 배관공사 (11/30-12/10)"}
 {"cid":"loc-a18fdd8e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z","text":"개수대"}
-{"cid":"loc-a18fdd8e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/","at":"2026-12-05T00:03:22.967Z","quote":"풍경 좋은 캠핑장 내 산책로를 둔 고급 파쇄석 오토사이트는 대형 텐트나 대형 타프에 어울리는 곳으로 A동 오토사이트 출입구쪽 55동이며 B동 오토사이트는 25동으로 아이들 놀이터와 가깝습니다."}
+{"cid":"loc-a18fdd8e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/","at":"2026-12-25T21:53:53.235Z","quote":"풍경 좋은 캠핑장 내 산책로를 둔 고급 파쇄석 오토사이트는 대형 텐트나 대형 타프에 어울리는 곳으로 A동 오토사이트 출입구쪽 55동이며 B동 오토사이트는 25동으로 아이들 놀이터와 가깝습니다."}
 {"cid":"loc-a18fdd8e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
-{"cid":"loc-a18fdd8e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/contents/company_about.php","at":"2026-12-05T00:03:22.967Z","quote":"캠핑장 주변 관광지로 멋진 장관을 연출하는 용혈폭포와 무섬마을, 영주댐, 영주댐 물 문화관이 있으며 가족 캠핑을 위한 산책로와 어린이 놀이시설과, 수영장, 샤워장, 개수대를 갖추고 있습니다."}
+{"cid":"loc-a18fdd8e","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/contents/company_about.php","at":"2026-12-25T21:53:53.235Z","quote":"캠핑장 주변 관광지로 멋진 장관을 연출하는 용혈폭포와 무섬마을, 영주댐, 영주댐 물 문화관이 있으며 가족 캠핑을 위한 산책로와 어린이 놀이시설과, 수영장, 샤워장, 개수대를 갖추고 있습니다."}
 {"cid":"loc-a18fdd8e","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
-{"cid":"loc-a18fdd8e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/contents/guide_use.php","at":"2026-12-05T00:03:22.967Z","quote":"(매점에서 구입 가능)"}
+{"cid":"loc-a18fdd8e","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yeongjuhocamp.com/contents/guide_use.php","at":"2026-12-25T21:53:53.235Z","quote":"(매점에서 구입 가능)"}
 {"cid":"loc-a18fdd8e","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z"}
 {"cid":"loc-a30a2353","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"개수대"}
 {"cid":"loc-a32d90e0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.958Z","text":"개수대"}
 {"cid":"loc-a32d90e0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.958Z"}
 {"cid":"loc-a47ba820","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.906Z","text":"개수대"}
-{"cid":"loc-a47ba820","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-04T23:57:46.803Z","quote":"테마중심으로 천체투영관, 수영장, 방탈출까페, 트램플린, 송어낚시터, 카페,"}
+{"cid":"loc-a47ba820","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-25T21:48:32.066Z","quote":"테마중심으로 천체투영관, 수영장, 방탈출까페, 트램플린, 송어낚시터, 카페,"}
 {"cid":"loc-a47ba820","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.906Z"}
-{"cid":"loc-a47ba820","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-04T23:57:46.803Z","quote":"매점 및 카페"}
+{"cid":"loc-a47ba820","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-25T21:48:32.066Z","quote":"매점 및 카페"}
 {"cid":"loc-a47ba820","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.906Z"}
-{"cid":"loc-a47ba820","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-04T23:57:46.803Z","quote":"트램플린"}
+{"cid":"loc-a47ba820","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://happysyk.co.kr/","at":"2026-12-25T21:48:32.066Z","quote":"트램플린"}
 {"cid":"loc-a52a9201","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개수대"}
 {"cid":"loc-a57fe9e2","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"개수대"}
 {"cid":"loc-a57fe9e2","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z"}
@@ -16165,9 +16158,9 @@
 {"cid":"loc-b6dbcec1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.975Z","text":"개수대"}
 {"cid":"loc-b6dbcec1","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.975Z"}
 {"cid":"loc-b6e8b796","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z","text":"개수대"}
-{"cid":"loc-b6e8b796","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://starbridgecamp.kr/","at":"2026-12-04T23:56:26.853Z","quote":"야외 대형 수영장"}
+{"cid":"loc-b6e8b796","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://starbridgecamp.kr/","at":"2026-12-25T21:47:09.860Z","quote":"야외 대형 수영장"}
 {"cid":"loc-b6e8b796","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z"}
-{"cid":"loc-b6e8b796","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://starbridgecamp.kr/","at":"2026-12-04T23:56:26.853Z","quote":"트램폴린"}
+{"cid":"loc-b6e8b796","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://starbridgecamp.kr/","at":"2026-12-25T21:47:09.860Z","quote":"트램폴린"}
 {"cid":"loc-b6e8b796","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z"}
 {"cid":"loc-b7b72009","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z","text":"개수대"}
 {"cid":"loc-b7b72009","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.877Z"}
@@ -16186,11 +16179,11 @@
 {"cid":"loc-b9ff7fb2","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.941Z"}
 {"cid":"loc-b14b2ce2","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"개수대"}
 {"cid":"loc-b18d4095","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.894Z","text":"개수대"}
-{"cid":"loc-b030afc2","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-05T00:02:47.322Z","quote":"샤워실&개수대"}
+{"cid":"loc-b030afc2","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-25T21:53:17.745Z","quote":"샤워실&개수대"}
 {"cid":"loc-b030afc2","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"개수대"}
-{"cid":"loc-b030afc2","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-05T00:02:47.322Z","quote":"야외수영장"}
+{"cid":"loc-b030afc2","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-25T21:53:17.745Z","quote":"야외수영장"}
 {"cid":"loc-b030afc2","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
-{"cid":"loc-b030afc2","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-05T00:02:47.322Z","quote":"놀이시설(방방이&미끄럼틀)"}
+{"cid":"loc-b030afc2","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--vv5ba474c7wcbsh.kr/","at":"2026-12-25T21:53:17.745Z","quote":"놀이시설(방방이&미끄럼틀)"}
 {"cid":"loc-b030afc2","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z"}
 {"cid":"loc-b42d0246","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.878Z","text":"개수대"}
 {"cid":"loc-b42d0246","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.878Z"}
@@ -16222,12 +16215,12 @@
 {"cid":"loc-b977ebf3","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-b3306cf1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z","text":"개수대"}
 {"cid":"loc-b3306cf1","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z"}
-{"cid":"loc-b3465bf0","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-04T23:56:58.280Z","quote":"퇴실 시 설거지, 쓰레기 분류 등 기본적인 정리 부탁드립니다"}
+{"cid":"loc-b3465bf0","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-25T21:47:43.765Z","quote":"퇴실 시 설거지, 쓰레기 분류 등 기본적인 정리 부탁드립니다"}
 {"cid":"loc-b3465bf0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.888Z","text":"개수대"}
-{"cid":"loc-b3465bf0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-04T23:56:58.280Z","quote":"NO키즈존"}
+{"cid":"loc-b3465bf0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-25T21:47:43.765Z","quote":"NO키즈존"}
 {"cid":"loc-b3465bf0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.888Z"}
 {"cid":"loc-b3465bf0","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.888Z"}
-{"cid":"loc-b3465bf0","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-04T23:56:58.280Z","quote":"독립형 구조로 개별 바베큐, 개별 주방, 개별 화장실(샤워실), TV, WIFI, 바닥난방 완비!"}
+{"cid":"loc-b3465bf0","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://mindhome.co.kr/","at":"2026-12-25T21:47:43.765Z","quote":"독립형 구조로 개별 바베큐, 개별 주방, 개별 화장실(샤워실), TV, WIFI, 바닥난방 완비!"}
 {"cid":"loc-b8487e72","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z","text":"개수대"}
 {"cid":"loc-b8487e72","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
 {"cid":"loc-b9034c41","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.964Z","text":"개수대"}
@@ -16242,9 +16235,9 @@
 {"cid":"loc-b2041405","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
 {"cid":"loc-b2041405","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.940Z"}
 {"cid":"loc-b2364801","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z","text":"개수대"}
-{"cid":"loc-b2364801","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/?ckattempt=2","at":"2026-12-04T23:59:19.267Z","quote":"2026년 수영장 및 워터슬라이드 오픈일정 안내(종료)"}
+{"cid":"loc-b2364801","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/?ckattempt=2","at":"2026-12-25T21:50:07.711Z","quote":"2026년 수영장 및 워터슬라이드 오픈일정 안내(종료)"}
 {"cid":"loc-b2364801","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z"}
-{"cid":"loc-b2364801","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/100_intro/73","at":"2026-12-04T23:59:19.267Z","quote":"※ 방방 및 여름철 운영되는 야외 수영장 및 워터슬라이드는 캠핑장 이용객에 한하여 무료 개방됩니다."}
+{"cid":"loc-b2364801","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://yongcam.com/100_intro/73","at":"2026-12-25T21:50:07.711Z","quote":"※ 방방 및 여름철 운영되는 야외 수영장 및 워터슬라이드는 캠핑장 이용객에 한하여 무료 개방됩니다."}
 {"cid":"loc-b2364801","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z"}
 {"cid":"loc-ba2ce430","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.948Z","text":"개수대"}
 {"cid":"loc-ba2ce430","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.948Z"}
@@ -16260,12 +16253,12 @@
 {"cid":"loc-badf4694","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-badf4694","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-baef9459","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z","text":"개수대"}
-{"cid":"loc-bb0b95f7","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pchjcamp.webbit.kr/reser.html?id=4","at":"2026-12-04T23:57:37.693Z","quote":"+ 개수대 이용은 오후10시30분까지 가능합니다."}
+{"cid":"loc-bb0b95f7","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://pchjcamp.webbit.kr/reser.html?id=4","at":"2026-12-25T21:48:22.014Z","quote":"+ 개수대 이용은 오후10시30분까지 가능합니다."}
 {"cid":"loc-bb0b95f7","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z","text":"개수대"}
 {"cid":"loc-bb0b95f7","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
 {"cid":"loc-bb47e974","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"개수대"}
 {"cid":"loc-bb47e974","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z"}
-{"cid":"loc-bb47e974","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://sunyabong.co.kr/main","at":"2026-12-04T23:59:41.209Z","quote":"2025년도 수영장 오픈"}
+{"cid":"loc-bb47e974","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://sunyabong.co.kr/main","at":"2026-12-25T21:50:30.649Z","quote":"2025년도 수영장 오픈"}
 {"cid":"loc-bb47e974","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z"}
 {"cid":"loc-bb82f934","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.938Z","text":"개수대"}
 {"cid":"loc-bb82f934","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.938Z"}
@@ -16322,6 +16315,7 @@
 {"cid":"loc-c0bf7b3c","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z","text":"개수대"}
 {"cid":"loc-c0e51afd","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.883Z","text":"개수대"}
 {"cid":"loc-c0ef79c4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.950Z","text":"개수대"}
+{"cid":"loc-c0ef79c4","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.gosurfingpark.co.kr/index.php/Community/EventView/29","at":"2026-12-25T21:52:31.705Z","quote":"수영장이용시에도 마스크를 착용을 바랍니다."}
 {"cid":"loc-c0ef79c4","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.950Z"}
 {"cid":"loc-c1edc3c0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z","text":"개수대"}
 {"cid":"loc-c1edc3c0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.892Z"}
@@ -16349,20 +16343,20 @@
 {"cid":"loc-c4f342d8","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.866Z"}
 {"cid":"loc-c5ab11f7","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.881Z","text":"개수대"}
 {"cid":"loc-c5ab11f7","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.881Z"}
-{"cid":"loc-c5b8c09c","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-04T23:59:06.266Z","quote":"화장실, 샤워실, 개수대와 매점을 갖추고 쾌적하게 관리하고 있습니다."}
+{"cid":"loc-c5b8c09c","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-25T21:49:51.614Z","quote":"화장실, 샤워실, 개수대와 매점을 갖추고 쾌적하게 관리하고 있습니다."}
 {"cid":"loc-c5b8c09c","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z","text":"개수대"}
-{"cid":"loc-c5b8c09c","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-04T23:59:06.266Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
+{"cid":"loc-c5b8c09c","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-25T21:49:51.614Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
 {"cid":"loc-c5b8c09c","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
-{"cid":"loc-c5b8c09c","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-04T23:59:06.266Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
+{"cid":"loc-c5b8c09c","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-25T21:49:51.614Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
 {"cid":"loc-c5b8c09c","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
-{"cid":"loc-c5b8c09c","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-04T23:59:06.266Z","quote":"04 편의시설과 매점"}
-{"cid":"loc-c5b8c09c","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-04T23:59:06.266Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
+{"cid":"loc-c5b8c09c","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-25T21:49:51.614Z","quote":"04 편의시설과 매점"}
+{"cid":"loc-c5b8c09c","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://xn--ej5b84agtp3qzkj.shop/","at":"2026-12-25T21:49:51.614Z","quote":"방방(트램펄린), 실내 교실 놀이터, 연종 영화관과 여름철 주말 수영장을 운영합니다."}
 {"cid":"loc-c5b8c09c","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-c5dd86e0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.907Z","text":"개수대"}
 {"cid":"loc-c5dd86e0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.907Z"}
 {"cid":"loc-c5dd86e0","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.907Z"}
 {"cid":"loc-c5fdf681","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.902Z","text":"개수대"}
-{"cid":"loc-c5fdf681","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46p12leya634c.kr/bbs/board.php?bo_table=yb_introduction01&wr_id=1","at":"2026-12-04T23:57:32.913Z","quote":"출력 와01파이 및 트램즐린 (SSO!) 설치"}
+{"cid":"loc-c5fdf681","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--bj0b46p12leya634c.kr/bbs/board.php?bo_table=yb_introduction01&wr_id=1","at":"2026-12-25T21:48:17.030Z","quote":"출력 와01파이 및 트램즐린 (SSO!) 설치"}
 {"cid":"loc-c7a53a71","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.895Z","text":"개수대"}
 {"cid":"loc-c7a53a71","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.895Z"}
 {"cid":"loc-c7b64289","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z","text":"개수대"}
@@ -16465,7 +16459,7 @@
 {"cid":"loc-c174306b","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.899Z"}
 {"cid":"loc-c367058a","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.953Z","text":"개수대"}
 {"cid":"loc-c367058a","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.953Z"}
-{"cid":"loc-c591880b","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--pi2b34r3nehmiz2i.com/default/app/app_info.php?topmenu=4","at":"2026-12-04T23:55:04.818Z","quote":"© 개수대는 오후 10시까지 마감합니다."}
+{"cid":"loc-c591880b","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--pi2b34r3nehmiz2i.com/default/app/app_info.php?topmenu=4","at":"2026-12-25T21:45:52.046Z","quote":"© 개수대는 오후 10시까지 마감합니다."}
 {"cid":"loc-c591880b","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.871Z","text":"개수대"}
 {"cid":"loc-c0633400","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z","text":"개수대"}
 {"cid":"loc-c0633400","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.896Z"}
@@ -16508,9 +16502,9 @@
 {"cid":"loc-cb5ba314","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-cb5ba314","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.919Z"}
 {"cid":"loc-cb8e8e2f","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z","text":"개수대"}
-{"cid":"loc-cb8e8e2f","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://instarglam.kr/contents/reserve1.html","at":"2026-12-04T23:57:09.400Z","quote":"# 수영장 이용 및 안전 수칙 안내"}
+{"cid":"loc-cb8e8e2f","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://instarglam.kr/contents/reserve1.html","at":"2026-12-25T21:47:55.107Z","quote":"# 수영장 이용 및 안전 수칙 안내"}
 {"cid":"loc-cb8e8e2f","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.891Z"}
-{"cid":"loc-cb8e8e2f","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://instarglam.kr/contents/reserve1.html","at":"2026-12-04T23:57:09.400Z","quote":"라켓과 여러가지 보드게임이 매점에 구비되어 있습니다.(무료이용)"}
+{"cid":"loc-cb8e8e2f","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://instarglam.kr/contents/reserve1.html","at":"2026-12-25T21:47:55.107Z","quote":"라켓과 여러가지 보드게임이 매점에 구비되어 있습니다.(무료이용)"}
 {"cid":"loc-cb896b5f","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.911Z","text":"개수대"}
 {"cid":"loc-cb896b5f","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.911Z"}
 {"cid":"loc-cbac9f51","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z","text":"개수대"}
@@ -16523,7 +16517,7 @@
 {"cid":"loc-cc7be9a4","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z","text":"개수대"}
 {"cid":"loc-cc9abd4e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.923Z","text":"개수대"}
 {"cid":"loc-cc59f20d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.926Z","text":"개수대"}
-{"cid":"loc-cc72e0a0","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/reservation/s01.php?topmenu=5&amp;submenu=1","at":"2026-12-04T23:57:49.479Z","quote":"개수대 이용시 주방세제 지참"}
+{"cid":"loc-cc72e0a0","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.bandihouse.com/default/reservation/s01.php?topmenu=5&amp;submenu=1","at":"2026-12-25T21:48:38.421Z","quote":"개수대 이용시 주방세제 지참"}
 {"cid":"loc-cc72e0a0","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z","text":"개수대"}
 {"cid":"loc-cc72e0a0","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
 {"cid":"loc-cc72e0a0","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.908Z"}
@@ -16619,12 +16613,12 @@
 {"cid":"loc-d7ce1a23","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z","text":"개수대"}
 {"cid":"loc-d7ce1a23","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z"}
 {"cid":"loc-d7ce1a23","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.927Z"}
-{"cid":"loc-d8aab3ed","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=102","at":"2026-12-04T23:56:03.391Z","quote":"– 편의시설(화장실, 개수대, 샤워장 등) 이용시 마스크 착용 필수(방역수칙에 따라 변동 될 수 있습니다.)"}
+{"cid":"loc-d8aab3ed","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=102","at":"2026-12-25T21:46:44.931Z","quote":"– 편의시설(화장실, 개수대, 샤워장 등) 이용시 마스크 착용 필수(방역수칙에 따라 변동 될 수 있습니다.)"}
 {"cid":"loc-d8aab3ed","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z","text":"개수대"}
-{"cid":"loc-d8aab3ed","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-04T23:56:03.391Z","quote":"부대시설로는 야외수영장, 유아풀장, 잔듸구장,"}
+{"cid":"loc-d8aab3ed","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-25T21:46:44.931Z","quote":"부대시설로는 야외수영장, 유아풀장, 잔듸구장,"}
 {"cid":"loc-d8aab3ed","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z"}
-{"cid":"loc-d8aab3ed","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-04T23:56:03.391Z","quote":"체험농장, 방방이, 매점, 만들기 체험장등이 있습니다."}
-{"cid":"loc-d8aab3ed","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-04T23:56:03.391Z","quote":"체험농장, 방방이, 매점, 만들기 체험장등이 있습니다."}
+{"cid":"loc-d8aab3ed","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-25T21:46:44.931Z","quote":"체험농장, 방방이, 매점, 만들기 체험장등이 있습니다."}
+{"cid":"loc-d8aab3ed","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://nccamping.co.kr/?page_id=93","at":"2026-12-25T21:46:44.931Z","quote":"체험농장, 방방이, 매점, 만들기 체험장등이 있습니다."}
 {"cid":"loc-d8aab3ed","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z"}
 {"cid":"loc-d8bf2642","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.925Z","text":"개수대"}
 {"cid":"loc-d8dc09b9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.895Z","text":"개수대"}
@@ -16760,12 +16754,12 @@
 {"cid":"loc-dec3d019","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.905Z","text":"개수대"}
 {"cid":"loc-dec6f879","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z","text":"개수대"}
 {"cid":"loc-dec6f879","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z"}
-{"cid":"loc-dec6f879","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=notice","at":"2026-12-04T23:58:57.805Z","quote":"수영장 이용수칙"}
+{"cid":"loc-dec6f879","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=notice","at":"2026-12-25T21:49:42.647Z","quote":"수영장 이용수칙"}
 {"cid":"loc-dec6f879","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z"}
-{"cid":"loc-dec6f879","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/content.php?co_id=reservation","at":"2026-12-04T23:58:57.805Z","quote":"매점이용 오전 9시 ~ 오후 9시"}
-{"cid":"loc-dec6f879","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/content.php?co_id=reservation","at":"2026-12-04T23:58:57.805Z","quote":"트램펄린 오전 9시 ~ 오후 8시"}
+{"cid":"loc-dec6f879","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/content.php?co_id=reservation","at":"2026-12-25T21:49:42.647Z","quote":"매점이용 오전 9시 ~ 오후 9시"}
+{"cid":"loc-dec6f879","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/content.php?co_id=reservation","at":"2026-12-25T21:49:42.647Z","quote":"트램펄린 오전 9시 ~ 오후 8시"}
 {"cid":"loc-dec6f879","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.918Z"}
-{"cid":"loc-dec6f879","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=sandle_a","at":"2026-12-04T23:58:57.805Z","quote":"개별 무선WiFi"}
+{"cid":"loc-dec6f879","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://sandlebaram.kr/bbs/board.php?bo_table=sandle_a","at":"2026-12-25T21:49:42.647Z","quote":"개별 무선WiFi"}
 {"cid":"loc-dec76fac","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.954Z","text":"개수대"}
 {"cid":"loc-def16fea","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.878Z","text":"개수대"}
 {"cid":"loc-df3a3d5a","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.909Z","text":"개수대"}
@@ -16785,7 +16779,7 @@
 {"cid":"loc-dfd2f513","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.945Z","text":"개수대"}
 {"cid":"loc-dfd9a5f3","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.911Z","text":"개수대"}
 {"cid":"loc-dfd9a5f3","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.911Z"}
-{"cid":"loc-dfd9a5f3","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.clubmemphis.kr/%EC%8B%9C%EC%84%A4-%EC%95%88%EB%82%B4","at":"2026-12-04T23:58:17.276Z","quote":"- 매점 (주류 및 음료, 햇반, 라면 등)"}
+{"cid":"loc-dfd9a5f3","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.clubmemphis.kr/%EC%8B%9C%EC%84%A4-%EC%95%88%EB%82%B4","at":"2026-12-25T21:49:07.872Z","quote":"- 매점 (주류 및 음료, 햇반, 라면 등)"}
 {"cid":"loc-dfd4598d","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z","text":"개수대"}
 {"cid":"loc-dfd4598d","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.949Z"}
 {"cid":"loc-e0c70683","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.915Z","text":"개수대"}
@@ -16908,10 +16902,10 @@
 {"cid":"loc-e6495161","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.869Z"}
 {"cid":"loc-e8673135","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z","text":"개수대"}
 {"cid":"loc-e8673135","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
-{"cid":"loc-e8673135","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/?ckattempt=2","at":"2026-12-04T23:56:09.832Z","quote":"가평 이지캠핑장 2023년 수영장 개장안내"}
+{"cid":"loc-e8673135","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/?ckattempt=2","at":"2026-12-25T21:46:51.550Z","quote":"가평 이지캠핑장 2023년 수영장 개장안내"}
 {"cid":"loc-e8673135","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
-{"cid":"loc-e8673135","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/%ec%ba%a0%ed%95%91%ec%9e%a5-%ec%86%8c%ea%b0%9c/","at":"2026-12-04T23:56:09.832Z","quote":"기본 제공으로 식기류, 가스버너, 가스, 화로대 등을 제공해 드리고 있으며, 필요하신 물품은 캠핑장내 매점을 통해 구입하실 수 있습니다."}
-{"cid":"loc-e8673135","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/%ec%8b%9c%ec%84%a4-%ec%86%8c%ea%b0%9c/","at":"2026-12-04T23:56:09.832Z","quote":"귀여운 아이들이 맘껏 뛰어놀 수 있는 트렘폴린 시설, 추억의 오락들이 가득 들어있는 코인 오락기, 맑고 깨끗한 지하수로 운영되는 수영장까지!"}
+{"cid":"loc-e8673135","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/%ec%ba%a0%ed%95%91%ec%9e%a5-%ec%86%8c%ea%b0%9c/","at":"2026-12-25T21:46:51.550Z","quote":"기본 제공으로 식기류, 가스버너, 가스, 화로대 등을 제공해 드리고 있으며, 필요하신 물품은 캠핑장내 매점을 통해 구입하실 수 있습니다."}
+{"cid":"loc-e8673135","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://ezcamping.co.kr/%ec%8b%9c%ec%84%a4-%ec%86%8c%ea%b0%9c/","at":"2026-12-25T21:46:51.550Z","quote":"귀여운 아이들이 맘껏 뛰어놀 수 있는 트렘폴린 시설, 추억의 오락들이 가득 들어있는 코인 오락기, 맑고 깨끗한 지하수로 운영되는 수영장까지!"}
 {"cid":"loc-ea88136e","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z","text":"개수대"}
 {"cid":"loc-ea88136e","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z"}
 {"cid":"loc-ea88136e","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.966Z"}
@@ -16955,10 +16949,10 @@
 {"cid":"loc-efafaecb","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.958Z","text":"개수대"}
 {"cid":"loc-efb5ca9b","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.900Z","text":"개수대"}
 {"cid":"loc-efc9e8a3","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z","text":"개수대"}
-{"cid":"loc-efc9e8a3","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/","at":"2026-12-04T23:56:10.891Z","quote":"동물카라반펜션 수영장 오픈했습니다^^ 2019-06-19 10"}
+{"cid":"loc-efc9e8a3","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/","at":"2026-12-25T21:46:51.856Z","quote":"동물카라반펜션 수영장 오픈했습니다^^ 2019-06-19 10"}
 {"cid":"loc-efc9e8a3","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
-{"cid":"loc-efc9e8a3","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-04T23:56:10.891Z","quote":"매점&관리실 9:30 ~ 21:30 운영"}
-{"cid":"loc-efc9e8a3","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-04T23:56:10.891Z","quote":"트램폴린"}
+{"cid":"loc-efc9e8a3","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-25T21:46:51.856Z","quote":"매점&관리실 9:30 ~ 21:30 운영"}
+{"cid":"loc-efc9e8a3","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php","at":"2026-12-25T21:46:51.856Z","quote":"트램폴린"}
 {"cid":"loc-efc9e8a3","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.880Z"}
 {"cid":"loc-f1cb36e2","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.956Z","text":"개수대"}
 {"cid":"loc-f1cb36e2","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.956Z"}
@@ -16986,10 +16980,10 @@
 {"cid":"loc-f4e27861","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.921Z"}
 {"cid":"loc-f04f00b9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.973Z","text":"개수대"}
 {"cid":"loc-f5bf10ec","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z","text":"개수대"}
-{"cid":"loc-f5bf10ec","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://cocoromance.co.kr/prologue.php","at":"2026-12-04T23:54:59.718Z","quote":"자연 속에서 개성넘치는 카라반과 수영장, 보기만 해도 힐링이 되는 정원시설,"}
+{"cid":"loc-f5bf10ec","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://cocoromance.co.kr/prologue.php","at":"2026-12-25T21:45:40.675Z","quote":"자연 속에서 개성넘치는 카라반과 수영장, 보기만 해도 힐링이 되는 정원시설,"}
 {"cid":"loc-f5bf10ec","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z"}
 {"cid":"loc-f5bf10ec","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.870Z"}
-{"cid":"loc-f5bf10ec","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://cocoromance.co.kr/","at":"2026-12-04T23:54:59.718Z","quote":"Free wifi"}
+{"cid":"loc-f5bf10ec","attr":"AMENITY_WIFI","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://cocoromance.co.kr/","at":"2026-12-25T21:45:40.675Z","quote":"Free wifi"}
 {"cid":"loc-f6aa7334","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.930Z","text":"개수대"}
 {"cid":"loc-f6aa7334","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.930Z"}
 {"cid":"loc-f6aa7334","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.930Z"}
@@ -17064,14 +17058,14 @@
 {"cid":"loc-f9794fa1","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.904Z"}
 {"cid":"loc-f14661d9","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z","text":"개수대"}
 {"cid":"loc-f14661d9","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
-{"cid":"loc-f074039a","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/","at":"2026-12-05T00:03:19.167Z","quote":"실내개수대"}
+{"cid":"loc-f074039a","attr":"AMENITY_DISHWASH","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/","at":"2026-12-25T21:53:48.553Z","quote":"실내개수대"}
 {"cid":"loc-f074039a","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z","text":"개수대"}
-{"cid":"loc-f074039a","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-05T00:03:19.167Z","quote":"시설이용갯수 : 1개 + 미끄럼틀 +여름시즌(수영장) 이외 시즌 놀이터로 이용"}
+{"cid":"loc-f074039a","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-25T21:53:48.553Z","quote":"시설이용갯수 : 1개 + 미끄럼틀 +여름시즌(수영장) 이외 시즌 놀이터로 이용"}
 {"cid":"loc-f074039a","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
-{"cid":"loc-f074039a","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/","at":"2026-12-05T00:03:19.167Z","quote":"26년 수영장 운영 기간 변동 안.."}
+{"cid":"loc-f074039a","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/","at":"2026-12-25T21:53:48.553Z","quote":"26년 수영장 운영 기간 변동 안.."}
 {"cid":"loc-f074039a","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
-{"cid":"loc-f074039a","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-05T00:03:19.167Z","quote":"시설이용갯수 : 1개 + 관리실 및 매점"}
-{"cid":"loc-f074039a","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub3_1","at":"2026-12-05T00:03:19.167Z","quote":"( 특히 캠핑장 내 나무 , 울타리 , 미끄럼틀 , 트램폴린등에 올라타거나 기대는 위험한 행위로 인한 사고에는 책임지지 않습니다 ."}
+{"cid":"loc-f074039a","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub2_2","at":"2026-12-25T21:53:48.553Z","quote":"시설이용갯수 : 1개 + 관리실 및 매점"}
+{"cid":"loc-f074039a","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub3_1","at":"2026-12-25T21:53:48.553Z","quote":"( 특히 캠핑장 내 나무 , 울타리 , 미끄럼틀 , 트램폴린등에 올라타거나 기대는 위험한 행위로 인한 사고에는 책임지지 않습니다 ."}
 {"cid":"loc-f074039a","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.971Z"}
 {"cid":"loc-f80846c1","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.887Z","text":"개수대"}
 {"cid":"loc-f439812f","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.921Z","text":"개수대"}
@@ -17087,9 +17081,9 @@
 {"cid":"loc-fa852b19","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.956Z"}
 {"cid":"loc-faf42505","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.879Z","text":"개수대"}
 {"cid":"loc-fb2a880b","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z","text":"개수대"}
-{"cid":"loc-fb2a880b","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/","at":"2026-12-05T00:02:17.784Z","quote":"대형 야외수영장"}
+{"cid":"loc-fb2a880b","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/","at":"2026-12-25T21:52:46.069Z","quote":"대형 야외수영장"}
 {"cid":"loc-fb2a880b","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
-{"cid":"loc-fb2a880b","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/?page_id=564","at":"2026-12-05T00:02:17.784Z","quote":"트램폴린 이용안내"}
+{"cid":"loc-fb2a880b","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"http://aquamarineglamping.com/?page_id=564","at":"2026-12-25T21:52:46.069Z","quote":"트램폴린 이용안내"}
 {"cid":"loc-fb2a880b","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.955Z"}
 {"cid":"loc-fc16da8c","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.935Z","text":"개수대"}
 {"cid":"loc-fc955793","attr":"AMENITY_DISHWASH","value":true,"grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.874Z","text":"개수대"}
@@ -17239,6 +17233,7 @@
 {"cid":"osm-w205093228","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/205093228","at":"2026-12-25"}
 {"cid":"osm-w228951570","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/228951570","at":"2026-12-25"}
 {"cid":"osm-w228951570","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/228951570","at":"2026-12-25"}
+{"cid":"osm-w229027411","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/229027411","at":"2026-12-25"}
 {"cid":"osm-w230855162","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/230855162","at":"2026-12-25"}
 {"cid":"osm-w253472727","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/253472727","at":"2026-12-25"}
 {"cid":"osm-w256957045","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/256957045","at":"2026-12-25"}
@@ -17359,6 +17354,7 @@
 {"cid":"osm-w481321095","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481321095","at":"2026-12-25"}
 {"cid":"osm-w481321095","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481321095","at":"2026-12-25"}
 {"cid":"osm-w481373134","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481373134","at":"2026-12-25"}
+{"cid":"osm-w481373134","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481373134","at":"2026-12-25"}
 {"cid":"osm-w481553970","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/481553970","at":"2026-12-25"}
 {"cid":"osm-w484230343","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/484230343","at":"2026-12-25"}
 {"cid":"osm-w485047329","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/485047329","at":"2026-12-25"}
@@ -17503,6 +17499,10 @@
 {"cid":"osm-w899193999","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/899193999","at":"2026-12-25"}
 {"cid":"osm-w899193999","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/899193999","at":"2026-12-25"}
 {"cid":"osm-w902894153","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/902894153","at":"2026-12-25"}
+{"cid":"osm-w919220799","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://d9suk.com/store/view/20209","at":"2026-12-25T21:43:23.385Z","quote":"양화 반려견 놀이터 2.4km"}
+{"cid":"osm-w919220799","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/919220799","at":"2026-12-25"}
+{"cid":"osm-w919220799","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://d9suk.com/store/view/20209","at":"2026-12-25T21:43:23.385Z","quote":"서울 애견수영장"}
+{"cid":"osm-w919220799","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/919220799","at":"2026-12-25"}
 {"cid":"osm-w922330292","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/922330292","at":"2026-12-25","text":"물놀이장"}
 {"cid":"osm-w922330292","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/922330292","at":"2026-12-25"}
 {"cid":"osm-w925460066","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/925460066","at":"2026-12-25"}
@@ -17649,7 +17649,7 @@
 {"cid":"osm-w1360561797","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1360561797","at":"2026-12-25"}
 {"cid":"osm-w1360561797","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1360561797","at":"2026-12-25"}
 {"cid":"osm-w1365121769","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1365121769","at":"2026-12-25"}
-{"cid":"osm-w1365121769","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--9m1bv9xp2ao82a8xal6r.kr/","at":"2026-12-04T23:51:35.936Z","quote":"대부도 더스케치 펜션 바다향기수목원점 수영장은"}
+{"cid":"osm-w1365121769","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://www.xn--9m1bv9xp2ao82a8xal6r.kr/","at":"2026-12-25T21:38:44.566Z","quote":"대부도 더스케치 펜션 바다향기수목원점 수영장은"}
 {"cid":"osm-w1365121769","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1365121769","at":"2026-12-25"}
 {"cid":"osm-w1365121769","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1365121769","at":"2026-12-25"}
 {"cid":"osm-w1365121769","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1365121769","at":"2026-12-25"}
@@ -17681,12 +17681,14 @@
 {"cid":"osm-w1530993054","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1530993054","at":"2026-12-25"}
 {"cid":"osm-w1543106843","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1543106843","at":"2026-12-25"}
 {"cid":"osm-w1543106843","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1543106843","at":"2026-12-25"}
+{"cid":"osm-w1548007521","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://everyinfocenter.com/%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC-%EC%A4%91%EC%95%99%EA%B3%B5%EC%9B%90-%EA%B8%80%EB%9E%A8%ED%95%91-%EC%98%88%EC%95%BD-%EB%B0%A9%EB%B2%95%EA%B3%BC-%EA%B0%80%EA%B2%A9-%EC%A3%BC%EC%B0%A8%EC%9E%A5/","at":"2026-12-25T21:38:12.353Z","quote":"이곳의 장점은 글램핑뿐만 아니라 넓은 공원에서 아이들이 놀 수 있는 숲놀이터와 강아지와 함께할 수 있는 멍멍파크도 있다는 점이에요."}
 {"cid":"osm-w1548007521","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1548007521","at":"2026-12-25"}
 {"cid":"osm-w1548091041","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1548091041","at":"2026-12-25","text":"물놀이장"}
 {"cid":"osm-w1548091041","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1548091041","at":"2026-12-25"}
 {"cid":"osm-w1555031329","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1555031329","at":"2026-12-25"}
 {"cid":"osm-w1555031329","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1555031329","at":"2026-12-25"}
 {"cid":"osm-w1555031329","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1555031329","at":"2026-12-25"}
+{"cid":"osm-w1562454530","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1562454530","at":"2026-12-25"}
 {"cid":"osm-w1562524233","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1562524233","at":"2026-12-25"}
 {"cid":"osm-w1562524233","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1562524233","at":"2026-12-25","text":"물놀이장"}
 {"cid":"osm-w1562524233","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.openstreetmap.org/way/1562524233","at":"2026-12-25"}
@@ -18279,6 +18281,7 @@
 {"cid":"park-41113-00020-odpii","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41113-00020-odpii","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
 {"cid":"park-41113-00026-1us9q","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
+{"cid":"park-41113-00040-1jsnw","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41115-00002-g4fvb","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"물놀이 시설"}
 {"cid":"park-41115-00002-g4fvb","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41115-00004-69vvs","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
@@ -18530,6 +18533,9 @@
 {"cid":"park-41220-00428-11zs4","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
 {"cid":"park-41220-00429-mrq4f","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
 {"cid":"park-41271-00026-rxt7f","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
+{"cid":"park-41273-00013-omm0g","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
+{"cid":"park-41273-00013-omm0g","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
+{"cid":"park-41273-00013-omm0g","attr":"AMENITY_TRAMPOLINE","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41273-00023-pv7sr","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41273-00026-q2gvf","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41273-00026-q2gvf","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
@@ -18542,7 +18548,6 @@
 {"cid":"park-41281-00003-zg3v","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"놀이터"}
 {"cid":"park-41281-00003-zg3v","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41281-00003-zg3v","attr":"AMENITY_SPORTS","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"운동시설"}
-{"cid":"park-41281-00004-rvt4g","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://emfls.github.io/kor/report/camp/goyang.html","at":"2026-10-24T22:51:53.113Z","quote":"편의점도보"}
 {"cid":"park-41281-00004-rvt4g","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
 {"cid":"park-41281-00005-umt4","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25","text":"놀이터"}
 {"cid":"park-41281-00005-umt4","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.data.go.kr/data/15012890/standard.do","at":"2026-12-25"}
@@ -19650,11 +19655,8 @@
 {"cid":"rf-1053f1y","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
 {"cid":"rf-1053f1y","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
 {"cid":"rf-adiipu","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
-{"cid":"rf-akw60","attr":"AMENITY_PLAYGROUND","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://forest.3minhealth.com/ulsan/ulju-gun/r4d007c75/","at":"2026-12-24T23:35:35.471Z","quote":"간월자연휴양림(임시 미운영) 놀이터·물놀이장"}
 {"cid":"rf-akw60","attr":"AMENITY_PLAYGROUND","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
-{"cid":"rf-akw60","attr":"AMENITY_POOL","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://forest.3minhealth.com/ulsan/ulju-gun/r4d007c75/","at":"2026-12-24T23:35:35.471Z","quote":"수영장이 있어요."}
 {"cid":"rf-akw60","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
-{"cid":"rf-akw60","attr":"AMENITY_STORE","value":true,"grade":"OPERATOR","src":"operator_discovered","url":"https://forest.3minhealth.com/ulsan/ulju-gun/r4d007c75/","at":"2026-12-24T23:35:35.471Z","quote":"간월자연휴양림(임시 미운영) 바베큐·매점·식당"}
 {"cid":"rf-akw60","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
 {"cid":"rf-aws6r","attr":"AMENITY_POOL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}
 {"cid":"rf-aws6r","attr":"AMENITY_TRAIL","value":true,"grade":"CONFIRMED","src":"gocamping","url":"https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EC%A0%84%EA%B5%AD%ED%9C%B4%EC%96%91%EB%A6%BC%ED%91%9C%EC%A4%80%EB%8D%B0%EC%9D%B4%ED%84%B0","at":"2026-12-25"}

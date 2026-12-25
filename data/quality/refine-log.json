@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T18:23:45.677Z",
+ "generated_at": "2026-12-25T22:39:51.673Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 373,
+ "dropped": 388,
  "recoded": 238,
  "scoped": 999,
  "items": [
@@ -34,6 +34,16 @@
    "quote": "샤워실, 바베큐, 수영장, 놀이터 반려동물 불가 (반려동물 동반입실 불가) 캠핑카·트레일러 모두 불가 입실/퇴실 워터룸(당일이용) 안내 기준 입실 오후 3시, 퇴실 오후 10시 수영장 운영 23시까지 (동계철에는 20시까지 단축 운영 공지) 환불 규…",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "1829",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3007910&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "100582",
@@ -4449,7 +4459,7 @@
    "cid": "100183",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
-   "src": "operator_discovered",
+   "src": "operator_homepage",
    "url": "https://www.dangdangmap.net/pet/tour/sleep?contentSeq=464",
    "quote": "동물등록이 안된 반려견 동반은 입장, 입실, 이용이 불가합니다.",
    "action": "drop",
@@ -4831,6 +4841,76 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "osm-w775333182",
+   "attr": "SITE_TYPE",
+   "value": "AUTO",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "인근에 가볼만한 관광지는 다산초당, 백련사 동백림, 백련사가 있고, 주변에 다른 캠핑장으로 석문공원캠핑장, 큐브빌리지글램핑, 가우도카라반펜션, 림스 글램핑, 청자촌 오토캠핑장이 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "SITE_TYPE",
+   "value": "DECK",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "가우도카라반펜션은 전남 강진군 대구면에 위치하고 있으며 잔디, 데크 사이트가 총 5개로 구성되어 있고, 전기, 온수, Wi-Fi 등의 편의시설을",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "SITE_TYPE",
+   "value": "GLAMPING",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "인근에 가볼만한 관광지는 다산초당, 백련사 동백림, 백련사가 있고, 주변에 다른 캠핑장으로 석문공원캠핑장, 큐브빌리지글램핑, 가우도카라반펜션, 림스 글램핑, 청자촌 오토캠핑장이 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "SITE_TYPE",
+   "value": "CARAVAN",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "인근에 가볼만한 관광지는 다산초당, 백련사 동백림, 백련사가 있고, 주변에 다른 캠핑장으로 석문공원캠핑장, 큐브빌리지글램핑, 가우도카라반펜션, 림스 글램핑, 청자촌 오토캠핑장이 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "SITE_TYPE",
+   "value": "HOUSE",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "인근에 가볼만한 관광지는 다산초당, 백련사 동백림, 백련사가 있고, 주변에 다른 캠핑장으로 석문공원캠핑장, 큐브빌리지글램핑, 가우도카라반펜션, 림스 글램핑, 청자촌 오토캠핑장이 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=1001508",
+   "quote": "반려동물 출입 불가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w775333182",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3000160&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
    "cid": "osm-w998679734",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -4850,6 +4930,76 @@
    "quote": "반려동물은 대형견이나 소형견 구분 없이 동반 입장이 가능하지만 목줄 착용과 배변 봉투를 지참해야 하며, 대형견은 입마개가 필수다.",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "SITE_TYPE",
+   "value": "AUTO",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "상사호 오토 캠핑장 - 캠프위크",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "SITE_TYPE",
+   "value": "DECK",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "잔디, 데크 사이트가 총 59개로 구성되어 있고, 전기, 화장실, 샤워실, 취사장 등의 편",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "SITE_TYPE",
+   "value": "GLAMPING",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "인근에 가볼만한 관광지는 향림사, 순천만자연생태공원, 순천 용줄다리기마을이 있고, 주변에 다른 캠핑장으로 상사호 오토 캠핑장, 순천 승주CC 글램핑, 천지 글램핑, 순천만 갈대캠핑장, 순천만 캠핑장이 있습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "SITE_TYPE",
+   "value": "CARAVAN",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "카라반 팬션 방갈로 글램핑",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "SITE_TYPE",
+   "value": "HOUSE",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "카라반 팬션 방갈로 글램핑",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100687",
+   "quote": "반려동물 출입 불가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "osm-w481373134",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "https://campweek.co.kr/detail_info_1.php?detail_id=3100114&ptype=web",
+   "quote": "반려동물 출입 가능",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "osm-w800017934",

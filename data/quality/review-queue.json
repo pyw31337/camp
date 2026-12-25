@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T18:24:08.073Z",
+ "generated_at": "2026-12-25T22:40:16.361Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 450,
+ "count": 455,
  "items": [
   {
    "cid": "100538",
@@ -1390,7 +1390,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://bluesky700.kr/stay/information/",
-      "at": "2026-12-04T23:57:35.544Z",
+      "at": "2026-12-25T21:48:20.713Z",
       "quote": "- 입실 : 오후 1시부터 ~10시까지"
      },
      {
@@ -1411,7 +1411,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://bluesky700.kr/stay/information/",
-      "at": "2026-12-04T23:57:35.544Z",
+      "at": "2026-12-25T21:48:20.713Z",
       "quote": "* 입실시간: 오후 3시 퇴실시간: 오전 10시"
      },
      {
@@ -2400,6 +2400,55 @@
       "url": "https://blog.naver.com/eosk4865/224418573513",
       "at": "2026-09-21",
       "quote": "부산근교 키즈캠핑장 캠핑배내 양산 애견동반 가능한 캠핑장."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "7028",
+   "name": "연몽캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/2672",
+      "at": "2026-12-25T21:44:52.099Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.935,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/2672",
+      "at": "2026-12-25T21:44:52.099Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/y2soe1/223978312794",
+      "at": "2025-08-21",
+      "quote": "퇴실 11시 [애견동반 가능] 연박할인 만원되고 2박 3일 예약..."
      }
     ]
    }
@@ -3497,7 +3546,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191",
-      "at": "2026-12-04T23:55:18.472Z",
+      "at": "2026-12-25T21:46:05.278Z",
       "quote": "퇴실 익일 12시"
      },
      {
@@ -3518,7 +3567,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://narapension.co.kr/bbs/board.php?bo_table=yp_room02&wr_id=1",
-      "at": "2026-12-04T23:55:18.472Z",
+      "at": "2026-12-25T21:46:05.278Z",
       "quote": "퇴실시간 11:00"
      },
      {
@@ -3567,7 +3616,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://nccamping.co.kr/?page_id=102",
-      "at": "2026-12-04T23:56:03.391Z",
+      "at": "2026-12-25T21:46:44.931Z",
       "quote": "– 입실 : 14:00"
      },
      {
@@ -3595,7 +3644,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://nccamping.co.kr/?page_id=102",
-      "at": "2026-12-04T23:56:03.391Z",
+      "at": "2026-12-25T21:46:44.931Z",
       "quote": "– 퇴실 : 11:00"
      },
      {
@@ -3644,7 +3693,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://xn--6e0bn3zs5dlse9sao2cl6a.shop/theme/TYPE10/subpage/02.php",
-      "at": "2026-12-05T00:01:06.547Z",
+      "at": "2026-12-25T21:51:42.246Z",
       "quote": "입실 : 오후 2시"
      },
      {
@@ -3665,7 +3714,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://xn--6e0bn3zs5dlse9sao2cl6a.shop/theme/TYPE10/subpage/02.php",
-      "at": "2026-12-05T00:01:06.547Z",
+      "at": "2026-12-25T21:51:42.246Z",
       "quote": "입실 : 오후 1시"
      },
      {
@@ -3693,7 +3742,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://xn--6e0bn3zs5dlse9sao2cl6a.shop/theme/TYPE10/subpage/02.php",
-      "at": "2026-12-05T00:01:06.547Z",
+      "at": "2026-12-25T21:51:42.246Z",
       "quote": "퇴실 : 오후 1시"
      },
      {
@@ -3714,7 +3763,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://xn--6e0bn3zs5dlse9sao2cl6a.shop/theme/TYPE10/subpage/02.php",
-      "at": "2026-12-05T00:01:06.547Z",
+      "at": "2026-12-25T21:51:42.246Z",
       "quote": "퇴실 : 오전 11시"
      },
      {
@@ -3723,6 +3772,55 @@
       "url": "https://blog.naver.com/ayellowa02/223908075761",
       "at": "2025-06-28",
       "quote": "퇴실 :11시 별관..."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "osm-w298721515",
+   "name": "중앙탑사적공원",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "15:00",
+    "confidence": 0.94,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://kr.trip.com/hot/%EC%A4%91%EC%95%99%ED%83%91%EC%82%AC%EC%A0%81%EA%B3%B5%EC%9B%90+%EA%B7%BC%EC%B2%98+%ED%98%B8%ED%85%94/",
+      "at": "2026-12-25T21:02:05.281Z",
+      "quote": "충주 탄금호 조정 경기장 도보 13분,기본정보 : 입실 : 15:00 | 퇴실 : 11:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/youn23432/224065205888",
+      "at": "2025-11-05",
+      "quote": "위치 : 충북 충주시 대소원면 팔봉향산길 17 ⏰️입실 15:00"
+     }
+    ]
+   },
+   "rival": {
+    "value": "14:00",
+    "confidence": 0.935,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://kr.trip.com/hot/%EC%A4%91%EC%95%99%ED%83%91%EC%82%AC%EC%A0%81%EA%B3%B5%EC%9B%90+%EA%B7%BC%EC%B2%98+%ED%98%B8%ED%85%94/",
+      "at": "2026-12-25T21:02:05.281Z",
+      "quote": "충주호 차량 21분,기본정보 : 입실 : 14:00 | 퇴실 : 11:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/sjs0829/224416872669",
+      "at": "2026-09-19",
+      "quote": "안내 입실/퇴실: 당일 14:00 입실"
      }
     ]
    }
@@ -4183,7 +4281,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://bluesky700.kr/stay/information/",
-      "at": "2026-12-04T23:57:35.544Z",
+      "at": "2026-12-25T21:48:20.713Z",
       "quote": "* 퇴실은 마지막날 오전 11시까지입니다."
      },
      {
@@ -4204,7 +4302,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://bluesky700.kr/stay/information/",
-      "at": "2026-12-04T23:57:35.544Z",
+      "at": "2026-12-25T21:48:20.713Z",
       "quote": "* 입실시간: 오후 3시 퇴실시간: 오전 10시"
      },
      {
@@ -8173,6 +8271,48 @@
    }
   },
   {
+   "cid": "101261",
+   "name": "파주 옥돌캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.99,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/503",
+      "at": "2026-12-25T21:05:46.790Z",
+      "quote": "반려동물 동반은 불가능합니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://campingfriend.co.kr/listing-camp-detail/503",
+      "at": "2026-12-25T21:05:46.790Z",
+      "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
+     }
+    ]
+   }
+  },
+  {
    "cid": "101264",
    "name": "꿈을 드림 야영장",
    "attr": "PET_POLICY",
@@ -10441,6 +10581,48 @@
    }
   },
   {
+   "cid": "loc-a52a9201",
+   "name": "스테이 272",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "ALLOWED",
+    "confidence": 0.903,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "localdata",
+      "url": "https://www.localdata.go.kr",
+      "at": "2026-11-10T00:41:54.877Z",
+      "quote": "확인필요"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/sookcamp/224098545057",
+      "at": "2025-12-04",
+      "quote": "이천 스테이272 캠핑&글램핑 경기 이천시 마장면 이장로60번길 34-42 010-****-**** 인스타그램 @stay.272 예약 방법 : 네이버 예약 글램핑, 오토캠핑, 카라반 가능 반려견 동반가능 (메이플, 월넛) 오토캠핑 사이트..."
+     }
+    ]
+   },
+   "rival": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "https://nstaystay272.mycafe24.com/new/reserinfo.php",
+      "at": "2026-12-25T21:46:38.960Z",
+      "quote": "반려동물 동반 불가이며 동반 적발 시 환불 없이 전원 퇴실 조치합니다."
+     }
+    ]
+   }
+  },
+  {
    "cid": "loc-a78d908f",
    "name": "경상북도교육청김천오토캠핑장",
    "attr": "PET_POLICY",
@@ -10602,7 +10784,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://www.xn--pi2b34r3nehmiz2i.com/default/app/app_info.php?topmenu=4",
-      "at": "2026-12-04T23:55:04.818Z",
+      "at": "2026-12-25T21:45:52.046Z",
       "quote": "반려견 동반금지 캠핑장 입니다."
      }
     ]
@@ -10686,7 +10868,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://cocoromance.co.kr/reserinfo.php",
-      "at": "2026-12-04T23:54:59.718Z",
+      "at": "2026-12-25T21:45:40.675Z",
       "quote": "· 애견호텔 이용시 추가 요금 2만원이 있으며, 카라반 존은 애견 목줄을 필히 착용하여 주시기 바랍니다.(애견은 카라반 내 출입 금지)"
      }
     ]
@@ -11372,7 +11554,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "https://yeyak.hscity.go.kr/1096/3057/msNotice.do",
-      "at": "2026-12-04T23:54:31.320Z",
+      "at": "2026-12-25T21:42:33.056Z",
       "quote": "숙박 예약 : 입실 14시 , 퇴실 익일 11시"
      },
      {
@@ -11393,7 +11575,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "https://yeyak.hscity.go.kr/1096/3057/msNotice.do",
-      "at": "2026-12-04T23:54:31.320Z",
+      "at": "2026-12-25T21:42:33.056Z",
       "quote": "* 숙박 예약의 경우 입실 당일 21시 전까지만 취소처리가 가능하며 그 이후에는 취소가 불가합니다."
      }
     ]
@@ -12415,7 +12597,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:58.409Z",
+      "at": "2026-12-25T21:53:30.691Z",
       "quote": "입실: 오후 14시 부터"
      }
     ]
@@ -12429,7 +12611,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:58.409Z",
+      "at": "2026-12-25T21:53:30.691Z",
       "quote": "입실은 오후 3시부터, 퇴실은 다음날 오전 11시까지입니다.(20시 이후 체크인 시 사전 문의"
      }
     ]
@@ -12450,7 +12632,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://www.yongchu-pine.com/Contents/YCF/YCF030.aspx",
-      "at": "2026-12-05T00:01:53.184Z",
+      "at": "2026-12-25T21:52:28.505Z",
       "quote": "- 입실 시간은 오후 3시부터이며 퇴실시간은 익일 오전 11시까지입니다."
      },
      {
@@ -12562,7 +12744,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://narapension.co.kr/bbs/board.php?bo_table=yp_camping01&wr_id=191",
-      "at": "2026-12-04T23:55:18.472Z",
+      "at": "2026-12-25T21:46:05.278Z",
       "quote": "입실 오후 14시"
      }
     ]
@@ -12576,7 +12758,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://narapension.co.kr/bbs/board.php?bo_table=yp_room02&wr_id=1",
-      "at": "2026-12-04T23:55:18.472Z",
+      "at": "2026-12-25T21:46:05.278Z",
       "quote": "입실시간 15:00"
      }
     ]
@@ -12618,7 +12800,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://ttglamping.com/page/reservation",
-      "at": "2026-12-05T00:00:45.141Z",
+      "at": "2026-12-25T21:51:23.464Z",
       "quote": "- 입퇴실 시간 : 오후 3시 ~ 오전 11시 퇴실"
      }
     ]
@@ -12660,7 +12842,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://solcaravancamping.com/document/reserv",
-      "at": "2026-12-05T00:02:51.980Z",
+      "at": "2026-12-25T21:53:20.703Z",
       "quote": "- 입.퇴실 시간은 15시(PM3시)부터 익일 11시(AM 11시)까지 완료해 주셔야 합니다."
      }
     ]
@@ -12758,7 +12940,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:20.264Z",
+      "at": "2026-12-25T21:52:49.367Z",
       "quote": "입실: 오후 14시 부터"
      }
     ]
@@ -12772,7 +12954,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:20.264Z",
+      "at": "2026-12-25T21:52:49.367Z",
       "quote": "입실은 오후 3시부터, 퇴실은 다음날 오전 11시까지입니다.(20시 이후 체크인 시 사전 문의"
      }
     ]
@@ -12793,7 +12975,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php",
-      "at": "2026-12-04T23:56:10.891Z",
+      "at": "2026-12-25T21:46:51.856Z",
       "quote": "입실 15:00 ~21:00"
      },
      {
@@ -12814,8 +12996,43 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://www.xn--2q1b02ej2dgza95qi9ucii.com/default/app/app_info.php",
-      "at": "2026-12-04T23:56:10.891Z",
+      "at": "2026-12-25T21:46:51.856Z",
       "quote": "*early check-in 당일 오전 11시 전에 신청해 주시면 오후 1시부터 이용가능 (요금 : 1시간 당 2만원, 인원관계없음)"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "rf-1dtzhf1",
+   "name": "세심자연휴양림",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "11:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://forest.3minhealth.com/jeonbuk/imsil-gun/r0e275418/",
+      "at": "2026-12-25T21:43:34.676Z",
+      "quote": "입실은 보통 오후 3시, 퇴실은 오전 11시 전후예요."
+     }
+    ]
+   },
+   "rival": {
+    "value": "14:00",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "https://forest.3minhealth.com/jeonbuk/imsil-gun/r0e275418/",
+      "at": "2026-12-25T21:43:34.676Z",
+      "quote": "입실·퇴실 14:00"
      }
     ]
    }
@@ -12877,7 +13094,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://ttglamping.com/page/reservation",
-      "at": "2026-12-05T00:00:45.141Z",
+      "at": "2026-12-25T21:51:23.464Z",
       "quote": "- 반려견 동반이 불가합니다."
      }
     ]
@@ -13241,7 +13458,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "https://www.roava.co.kr/saintcaravan",
-      "at": "2026-12-04T23:36:44.196Z",
+      "at": "2026-12-25T21:16:10.321Z",
       "quote": "애견동반가능"
      },
      {
@@ -13906,41 +14123,6 @@
    }
   },
   {
-   "cid": "101360",
-   "name": "레이크힐 캠프",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://lakehillcamp.com/reserve.html?id=guide",
-      "at": "2026-12-04T23:34:57.027Z",
-      "quote": "-반려동물동반금지입니다."
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "가능"
-     }
-    ]
-   }
-  },
-  {
    "cid": "101431",
    "name": "캠피언 카라반 글램핑 캠핑장",
    "attr": "PET_POLICY",
@@ -14074,7 +14256,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://www.xn--6e0b3jw2e9se8plc8r9ocp2uqrgbkk1ka.com/page/page4",
-      "at": "2026-12-05T00:03:30.382Z",
+      "at": "2026-12-25T21:54:04.468Z",
       "quote": "6 반려동물의 출입은 금지합니다."
      }
     ]
@@ -14109,7 +14291,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://nomadglamping.kr/reservation",
-      "at": "2026-12-04T23:56:54.053Z",
+      "at": "2026-12-25T21:47:35.539Z",
       "quote": "애견 동반이 불가합니다."
      }
     ]
@@ -14179,7 +14361,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:58.409Z",
+      "at": "2026-12-25T21:53:30.691Z",
       "quote": "반려동물 동반 시 입실이 불가하며, 해당 사유로 환불받을 수 없습니다."
      }
     ]
@@ -14249,7 +14431,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://jadestarlight.com/theme/basic_slider/userguide/userguide.php",
-      "at": "2026-12-04T23:57:10.658Z",
+      "at": "2026-12-25T21:47:56.817Z",
       "quote": "반려동물 동반 및 입실 불가"
      },
      {
@@ -14326,7 +14508,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://www.jeonganglamping.co.kr/page/page9",
-      "at": "2026-12-04T23:59:04.792Z",
+      "at": "2026-12-25T21:49:49.923Z",
       "quote": "6 반려동물 동반 시 입실이 불가능합니다.(환불불가)"
      }
     ]
@@ -14361,7 +14543,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://seksj.co.kr/bbs/board.php?bo_table=g_sangju_camping01",
-      "at": "2026-12-05T00:00:58.677Z",
+      "at": "2026-12-25T21:51:35.232Z",
       "quote": "캠핑장내에서는 낚시, 흡연, 반려견이 금지입니다."
      }
     ]
@@ -14396,7 +14578,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://inhueglamping.com/reserinfo.php",
-      "at": "2026-12-04T23:55:48.385Z",
+      "at": "2026-12-25T21:46:37.269Z",
       "quote": "반려견의 동반 입장은 불가합니다."
      }
     ]
@@ -14431,7 +14613,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://stayinnature.co.kr/contents/reservation.html",
-      "at": "2026-12-05T00:02:47.311Z",
+      "at": "2026-12-25T21:53:15.437Z",
       "quote": "- 반려동물 동반 입장을 금지합니다."
      }
     ]
@@ -14466,7 +14648,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://yeongjuhocamp.com/contents/community_faq.php",
-      "at": "2026-12-05T00:03:22.967Z",
+      "at": "2026-12-25T21:53:53.235Z",
       "quote": "영주호오토캠핑장은 모든 반려동물 출입이 불가합니다."
      }
     ]
@@ -14501,7 +14683,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://mindhome.co.kr/",
-      "at": "2026-12-04T23:56:58.280Z",
+      "at": "2026-12-25T21:47:43.765Z",
       "quote": "아쉽게도 반려동물 출입은 절대 금지입니다."
      }
     ]
@@ -14536,7 +14718,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://sunyabong.co.kr/board/2/271",
-      "at": "2026-12-04T23:59:41.209Z",
+      "at": "2026-12-25T21:50:30.649Z",
       "quote": "반려동물 동반 금지 입니다"
      }
     ]
@@ -14551,6 +14733,41 @@
       "src": "localdata",
       "url": "https://www.localdata.go.kr",
       "at": "2026-11-10T00:41:54.927Z",
+      "quote": "확인필요"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "loc-c0ef79c4",
+   "name": "거창서핑파크",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.9,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_discovered",
+      "url": "https://www.gosurfingpark.co.kr/index.php/Community/Faq?renew=y",
+      "at": "2026-12-25T21:52:31.705Z",
+      "quote": "반려동물과의 동반 입장은 불가능합니다."
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "localdata",
+      "url": "https://www.localdata.go.kr",
+      "at": "2026-11-10T00:41:54.950Z",
       "quote": "확인필요"
      }
     ]
@@ -14683,7 +14900,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://instarglam.kr/contents/reserve1.html",
-      "at": "2026-12-04T23:57:09.400Z",
+      "at": "2026-12-25T21:47:55.107Z",
       "quote": "반려동물 동반 시 입실이 불가하며, 해당 사유로 환불받을 수 없습니다."
      },
      {
@@ -14725,7 +14942,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://nccamping.co.kr/?page_id=102",
-      "at": "2026-12-04T23:56:03.391Z",
+      "at": "2026-12-25T21:46:44.931Z",
       "quote": "– 반려견 동반 입실 절대 불가"
      }
     ]
@@ -14802,7 +15019,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "https://sandlebaram.kr/bbs/content.php?co_id=reservation",
-      "at": "2026-12-04T23:58:57.805Z",
+      "at": "2026-12-25T21:49:42.647Z",
       "quote": "※ 반려동물 동반 이용은 불가능합니다."
      }
     ]
@@ -14837,7 +15054,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://astellarforest.co.kr/guide",
-      "at": "2026-12-04T23:55:04.226Z",
+      "at": "2026-12-25T21:45:47.872Z",
       "quote": "반려동물 동반 출입은 불가하며, 동반 입실 시 환불 없이 퇴실 조치합니다."
      }
     ]
@@ -14872,7 +15089,7 @@
       "grade": "OPERATOR",
       "src": "operator_homepage",
       "url": "http://haeoreumglam.com/contents/reserve.html",
-      "at": "2026-12-05T00:02:20.264Z",
+      "at": "2026-12-25T21:52:49.367Z",
       "quote": "반려동물 동반 시 입실이 불가하며, 해당 사유로 환불받을 수 없습니다."
      }
     ]
@@ -14942,7 +15159,7 @@
       "grade": "OPERATOR",
       "src": "operator_discovered",
       "url": "http://www.xn--289aw0wfoc36ebzkl0kvxlmle.com/page/sub3_1",
-      "at": "2026-12-05T00:03:19.167Z",
+      "at": "2026-12-25T21:53:48.553Z",
       "quote": "캠핑장 내 반려동물 입장 불가능합니다 ."
      },
      {
