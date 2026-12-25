@@ -178,9 +178,9 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 5003,
+    "campgrounds": 5004,
     "by_grade": {
-     "MENTION": 8850,
+     "MENTION": 8855,
      "CONFIRMED": 6297,
      "OPERATOR": 2595
     }
@@ -434,11 +434,11 @@
    "pref": "반려견과 함께 가나요? 크기는?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 4317,
+    "campgrounds": 4319,
     "by_grade": {
      "CONFIRMED": 4065,
      "OPERATOR": 942,
-     "MENTION": 3376,
+     "MENTION": 3378,
      "VERIFIED": 64
     }
    }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4275,
+    "campgrounds": 4276,
     "by_grade": {
-     "MENTION": 23920
+     "MENTION": 23921
     }
    }
   },
@@ -766,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1754,
+    "campgrounds": 1756,
     "by_grade": {
      "CONFIRMED": 2001,
-     "MENTION": 919,
+     "MENTION": 921,
      "OPERATOR": 910,
      "VERIFIED": 45
     }
@@ -1714,9 +1714,9 @@
    "review_label": "사이트 넓음",
    "pref": "‘사이트 넓음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2171,
+    "campgrounds": 2172,
     "by_grade": {
-     "MENTION": 2171
+     "MENTION": 2172
     }
    }
   },
@@ -1730,9 +1730,9 @@
    "review_label": "뷰·경치 좋음",
    "pref": "‘뷰·경치 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 920,
+    "campgrounds": 922,
     "by_grade": {
-     "MENTION": 920
+     "MENTION": 922
     }
    }
   },
@@ -1762,9 +1762,9 @@
    "review_label": "가족·모임 힐링",
    "pref": "‘가족·모임 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1528,
+    "campgrounds": 1529,
     "by_grade": {
-     "MENTION": 1528
+     "MENTION": 1529
     }
    }
   },
@@ -1794,9 +1794,9 @@
    "review_label": "사장님 친절",
    "pref": "‘사장님 친절’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 351,
+    "campgrounds": 352,
     "by_grade": {
-     "MENTION": 351
+     "MENTION": 352
     }
    }
   },
@@ -1810,9 +1810,9 @@
    "review_label": "아이들 놀기 좋음",
    "pref": "‘아이들 놀기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 846,
+    "campgrounds": 847,
     "by_grade": {
-     "MENTION": 846
+     "MENTION": 847
     }
    }
   },
@@ -1826,9 +1826,9 @@
    "review_label": "조용·한적",
    "pref": "‘조용·한적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2746,
+    "campgrounds": 2748,
     "by_grade": {
-     "MENTION": 2746
+     "MENTION": 2748
     }
    }
   },
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1324,
+    "campgrounds": 1327,
     "by_grade": {
-     "MENTION": 1324
+     "MENTION": 1327
     }
    }
   },
@@ -1890,9 +1890,9 @@
    "review_label": "주차 편함·옆 주차",
    "pref": "‘주차 편함·옆 주차’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 938,
+    "campgrounds": 940,
     "by_grade": {
-     "MENTION": 938
+     "MENTION": 940
     }
    }
   },
@@ -1970,9 +1970,9 @@
    "review_label": "소음·매너",
    "pref": "‘소음·매너’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 524,
+    "campgrounds": 525,
     "by_grade": {
-     "MENTION": 524
+     "MENTION": 525
     }
    }
   },
@@ -2146,9 +2146,9 @@
    "review_label": "시설 깔끔·쾌적",
    "pref": "‘시설 깔끔·쾌적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2588,
+    "campgrounds": 2590,
     "by_grade": {
-     "MENTION": 2588
+     "MENTION": 2590
     }
    }
   },
@@ -2194,9 +2194,9 @@
    "review_label": "힐링·자연 감성",
    "pref": "‘힐링·자연 감성’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1173,
+    "campgrounds": 1174,
     "by_grade": {
-     "MENTION": 1173
+     "MENTION": 1174
     }
    }
   },
@@ -2210,9 +2210,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2022,
+    "campgrounds": 2026,
     "by_grade": {
-     "MENTION": 2022
+     "MENTION": 2026
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-25T04:06:50.452Z"
+ "generated_at": "2026-12-25T06:35:21.281Z"
 }
