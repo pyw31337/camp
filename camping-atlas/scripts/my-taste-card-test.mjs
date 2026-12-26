@@ -14,9 +14,14 @@ for (const w of [1280, 375, 320]) {
   for (const [name, taste] of Object.entries(tastes)) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 } });
     await page.addInitScript((t) => localStorage.setItem("camp_my_taste", JSON.stringify(t)), taste);
-    await page.goto(base, { waitUntil: "networkidle" });
+    // networkidle은 기다리지 않는다: 홈 카드 사진(고캠핑 thumb_1000 등 외부 호스트)이 느려지거나
+    // 응답하지 않으면 영영 도달하지 못해 30초 타임아웃이 된다(2026-12-26 Web quality 10연속 실패).
+    // 다른 홈 회귀 테스트처럼 domcontentloaded 뒤 앱이 그려질 때까지, 목록 도착 뒤 한 번 더 그려질 때까지 기다린다.
+    await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
     await page.waitForSelector(".my-taste-setup-card", { timeout: 30000 });
-    await page.waitForTimeout(800);
+    await page.waitForFunction(() => !document.querySelector(".home-feed-wait"), null, { timeout: 90000 });
+    await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+    await page.waitForTimeout(400);
     const r = await page.evaluate(() => {
       const rail = document.querySelector(".my-taste-rail");
       const s = rail.querySelector(".my-taste-setup-card");
