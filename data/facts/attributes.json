@@ -438,7 +438,7 @@
     "by_grade": {
      "CONFIRMED": 4065,
      "OPERATOR": 958,
-     "MENTION": 3440,
+     "MENTION": 3457,
      "VERIFIED": 64
     }
    }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4282,
+    "campgrounds": 4284,
     "by_grade": {
-     "MENTION": 23951
+     "MENTION": 23957
     }
    }
   },
@@ -572,7 +572,7 @@
    "coverage": {
     "campgrounds": 4156,
     "by_grade": {
-     "MENTION": 6121,
+     "MENTION": 6123,
      "OPERATOR": 945,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -589,7 +589,7 @@
    "coverage": {
     "campgrounds": 4113,
     "by_grade": {
-     "MENTION": 6256,
+     "MENTION": 6258,
      "OPERATOR": 904,
      "REFERENCE": 491,
      "CONFIRMED": 2
@@ -750,11 +750,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1174,
+    "campgrounds": 1180,
     "by_grade": {
      "CONFIRMED": 1086,
      "OPERATOR": 195,
-     "MENTION": 338,
+     "MENTION": 348,
      "VERIFIED": 34
     }
    }
@@ -769,7 +769,7 @@
     "campgrounds": 1761,
     "by_grade": {
      "CONFIRMED": 2003,
-     "MENTION": 931,
+     "MENTION": 933,
      "OPERATOR": 910,
      "VERIFIED": 45
     }
@@ -882,9 +882,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2106,
+    "campgrounds": 2107,
     "by_grade": {
-     "CONFIRMED": 2893,
+     "CONFIRMED": 2894,
      "VERIFIED": 19
     }
    }
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1328,
+    "campgrounds": 1329,
     "by_grade": {
-     "MENTION": 1328
+     "MENTION": 1329
     }
    }
   },
@@ -2178,9 +2178,9 @@
    "review_label": "접근성 좋음",
    "pref": "‘접근성 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 980,
+    "campgrounds": 981,
     "by_grade": {
-     "MENTION": 980
+     "MENTION": 981
     }
    }
   },
@@ -2210,9 +2210,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2027,
+    "campgrounds": 2028,
     "by_grade": {
-     "MENTION": 2027
+     "MENTION": 2028
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-26T06:31:24.842Z"
+ "generated_at": "2026-12-26T14:03:50.760Z"
 }

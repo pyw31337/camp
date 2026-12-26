@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:31:42.013Z",
+ "generated_at": "2026-12-26T14:04:07.096Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 455,
  "items": [
@@ -3952,7 +3952,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.927,
+    "confidence": 0.926,
     "sources": 2,
     "evidence": [
      {
@@ -15565,7 +15565,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.753,
+    "confidence": 0.752,
     "sources": 2,
     "evidence": [
      {
@@ -16146,7 +16146,7 @@
    },
    "rival": {
     "value": "ZONE_ONLY",
-    "confidence": 0.716,
+    "confidence": 0.715,
     "sources": 1,
     "evidence": [
      {
@@ -16398,7 +16398,7 @@
    },
    "rival": {
     "value": "ALLOWED",
-    "confidence": 0.684,
+    "confidence": 0.683,
     "sources": 2,
     "evidence": [
      {

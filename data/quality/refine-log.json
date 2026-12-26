@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T06:31:24.842Z",
+ "generated_at": "2026-12-26T14:03:50.760Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 389,
- "recoded": 238,
+ "recoded": 239,
  "scoped": 1001,
  "items": [
   {
@@ -5592,6 +5592,17 @@
    "quote": "오토캠핑장 ⚽️ ▪️ 입실 13:00 퇴실 12:00 기준 인원 성인2 미성년2 매너 타임 11시~ 애견 동반 불가 0507-1404-8474 ☑️ 차로 5분 거리에 문앤스타 펜션 함께 운영 중 네이버 예약 양평 중원계곡 오토캠핑장...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-546f5a00",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=yVjksuBrhQE",
+   "quote": ". 대박이지 않나요?? 전 또 갈꼬에요 헤헷 애견동반(소형견)도 가능한 캠핑장이니 애견인들도 좋아하실듯^^ 오늘도 편하게 시청해주세요:-)♡ 장소 · 늘솔길캠핑촌 경북 포항시 북구 기계면 봉좌산길 114 촬",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "loc-5e31d10a",
