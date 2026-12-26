@@ -180,7 +180,7 @@
    "coverage": {
     "campgrounds": 5006,
     "by_grade": {
-     "MENTION": 8815,
+     "MENTION": 8817,
      "CONFIRMED": 6281,
      "OPERATOR": 2665
     }
@@ -766,9 +766,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1759,
+    "campgrounds": 1760,
     "by_grade": {
-     "CONFIRMED": 2002,
+     "CONFIRMED": 2003,
      "MENTION": 928,
      "OPERATOR": 910,
      "VERIFIED": 45
@@ -816,9 +816,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2809,
+    "campgrounds": 2811,
     "by_grade": {
-     "CONFIRMED": 4170,
+     "CONFIRMED": 4172,
      "OPERATOR": 330,
      "VERIFIED": 4
     }
@@ -833,9 +833,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2370,
+    "campgrounds": 2371,
     "by_grade": {
-     "CONFIRMED": 3572,
+     "CONFIRMED": 3573,
      "OPERATOR": 100,
      "VERIFIED": 7
     }
@@ -1762,9 +1762,9 @@
    "review_label": "가족·모임 힐링",
    "pref": "‘가족·모임 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1529,
+    "campgrounds": 1530,
     "by_grade": {
-     "MENTION": 1529
+     "MENTION": 1530
     }
    }
   },
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1327,
+    "campgrounds": 1328,
     "by_grade": {
-     "MENTION": 1327
+     "MENTION": 1328
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-25T22:43:10.524Z"
+ "generated_at": "2026-12-25T23:42:38.701Z"
 }

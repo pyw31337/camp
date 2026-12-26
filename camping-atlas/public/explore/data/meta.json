@@ -685,30 +685,30 @@
     "field_conditions": 7840,
     "electricity_registered": 3897,
     "shelter_setup_registered": 0,
-    "site_size_registered": 1272,
+    "site_size_registered": 1273,
     "ground_registered": 1628,
     "naver_booking_channel": 406,
     "camfit_booking_channel": 211,
     "official_notice_camps": 0,
     "official_notice_items": 0,
     "verified_condition_facts": 24,
-    "surveyed_condition_facts": 3051,
-    "confirmed_condition_facts": 4765,
+    "surveyed_condition_facts": 3054,
+    "confirmed_condition_facts": 4762,
     "parking_tent_side": 1370,
     "parking_cart_required": 221,
     "parking_shared": 28,
     "power_high_w": 90,
-    "firewood_allowed": 3959,
-    "firewood_prohibited": 319,
+    "firewood_allowed": 3961,
+    "firewood_prohibited": 317,
     "private_bathroom": 683,
     "kids_play_features": 5150,
     "with_house_rules": 1133,
-    "with_no_tags": 2381,
+    "with_no_tags": 2379,
     "with_notices": 228
   },
-  "updated_at": "2026-12-25T22:40:40.165Z",
+  "updated_at": "2026-12-25T23:40:07.641Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-25T22:40:40.993Z",
+    "generated_at": "2026-12-25T23:40:08.467Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,9 +721,9 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-25T22:40:41.398Z",
+    "generated_at": "2026-12-25T23:40:08.880Z",
     "campgrounds_with_spec": 4743,
-    "roundup_reviews_skipped": 17996,
+    "roundup_reviews_skipped": 18013,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
@@ -787,7 +787,7 @@
       },
       "RENTAL": {
         "official": 12,
-        "mention": 19
+        "mention": 20
       },
       "DISCOUNT": {
         "official": 13,
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-25T22:41:12.624Z",
+    "generated_at": "2026-12-25T23:40:40.462Z",
     "campgrounds": 5749,
     "with_pros": 5140,
     "with_cons": 1747,
-    "reviews": 131998,
+    "reviews": 132040,
     "sanity_dropped": 1755
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-25T22:41:18.577Z",
+    "generated_at": "2026-12-25T23:40:47.123Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-25T22:41:26.388Z",
+    "generated_at": "2026-12-25T23:40:54.945Z",
     "total": 7840,
     "fields": {
       "TYPE": {
@@ -881,8 +881,8 @@
         "facts": 4014
       },
       "SITE": {
-        "any": 1968,
-        "facts": 1968
+        "any": 1969,
+        "facts": 1969
       },
       "SANITARY": {
         "any": 1965,
@@ -901,8 +901,8 @@
         "facts": 826
       },
       "BOOKING": {
-        "any": 5641,
-        "facts": 5641
+        "any": 5643,
+        "facts": 5643
       },
       "REVIEW": {
         "any": 5749,
@@ -935,8 +935,8 @@
       "FIREWOOD": 32
     },
     "facts_distribution": {
-      "0-5": 4982,
-      "6-9": 2204,
+      "0-5": 4981,
+      "6-9": 2205,
       "10-13": 523,
       "14-18": 131
     },
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-25T22:43:09.739Z",
+    "measured_at": "2026-12-25T23:42:37.917Z",
     "total": 7840,
     "goal": 2500,
     "fields": {
