@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:17:34.148Z",
+  "generated_at": "2026-12-26T14:35:39.680Z",
   "catalog": {
     "total": 7840,
     "active": 7840
@@ -34,7 +34,7 @@
       "pct": 70.9
     },
     "web_body": {
-      "count": 2134,
+      "count": 2133,
       "pct": 27.2
     },
     "booking": {
@@ -42,15 +42,15 @@
       "pct": 37
     },
     "fee": {
-      "count": 4404,
+      "count": 4405,
       "pct": 56.2
     },
     "checkin": {
-      "count": 4164,
+      "count": 4163,
       "pct": 53.1
     },
     "checkout": {
-      "count": 4124,
+      "count": 4123,
       "pct": 52.6
     },
     "homepage": {
@@ -64,7 +64,7 @@
   },
   "quality": {
     "measured": 7840,
-    "average": 25.68,
+    "average": 25.69,
     "bands": {
       "under20": 3578,
       "under40": 5427,
@@ -72,22 +72,22 @@
     }
   },
   "gaps": {
-    "video": 4341,
     "checkin": 161,
-    "checkout": 3805,
+    "checkout": 3806,
     "booking": 4943,
     "photo": 2710,
-    "fee": 3449,
+    "video": 4340,
+    "fee": 3448,
     "reviews": 1886
   },
   "sparse_queue": {
-    "total": 4042,
+    "total": 4099,
     "top": [
       {
         "id": "park-51110-00124-6ytu0",
         "name": "송암체육공원",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -96,14 +96,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00031-1jy9d",
         "name": "판교제4호(판교)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -112,14 +112,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00009-1dvnn",
         "name": "위례(제10호)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -128,14 +128,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-48330-00090-1v7zs",
         "name": "부부총공원(북정9근린공원)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -144,14 +144,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00026-s9vis",
         "name": "맹산2",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -160,14 +160,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00006-10m0u",
         "name": "탑골",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -176,14 +176,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00009-z4f3",
         "name": "점골",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -192,14 +192,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00003-y384",
         "name": "삼평",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -208,14 +208,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00032-1kt8l",
         "name": "판교제6호(붓들)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -224,14 +224,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00034-1luyu",
         "name": "판교제8호(화랑)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -240,14 +240,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00011-wu1q",
         "name": "맹산",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -256,14 +256,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00028-1ii6q",
         "name": "판교제1호(청계)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -272,14 +272,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00010-5vlw",
         "name": "여수울(여수4)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -288,14 +288,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00005-z9hv",
         "name": "자혜",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -304,14 +304,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00011-1tfeb",
         "name": "섬말(도촌1)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -320,14 +320,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00027-y4mb",
         "name": "수내",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -336,14 +336,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00009-t2hcp",
         "name": "시청(여수3)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -352,14 +352,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00033-1lb18",
         "name": "판교제7호(송현)",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -368,14 +368,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00016-vh9m",
         "name": "능골",
         "score": 2,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -384,14 +384,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00001-vok7",
         "name": "대원",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -400,14 +400,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41133-00003-11odb",
         "name": "황송",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -416,14 +416,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41135-00017-z9sy",
         "name": "정자",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -432,14 +432,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00007-wkzbc",
         "name": "희망대",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -448,14 +448,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00012-ujiw",
         "name": "고등",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -464,14 +464,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00013-uluf",
         "name": "고산",
         "score": 3,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -480,14 +480,14 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
         "web_age_days": null
       },
       {
         "id": "park-41131-00008-y9kj",
         "name": "수진",
         "score": 4,
-        "gap_score": 152,
+        "gap_score": 153,
         "gaps": [
           "photo",
           "reviews",
@@ -496,7 +496,215 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 9.3,
+        "social_age_days": 9.9,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w748894928",
+        "name": "안양천 체육 생태공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1188029602",
+        "name": "갈곡수변생태공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w955985119",
+        "name": "새만금 환경생태지구",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1161848516",
+        "name": "산림문화생태근린공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-r13889627",
+        "name": "맥도자연생태공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w410521846",
+        "name": "관교공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w470125458",
+        "name": "삼송창릉천수변공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1209909400",
+        "name": "세계유교선비문화공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1571414338",
+        "name": "고창꽃정원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1570476625",
+        "name": "포동생활체육공원",
+        "score": 0,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "park-27230-00097-nith0",
+        "name": "도남공원",
+        "score": 2,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "park-43770-00115-1m316",
+        "name": "망가래근린공원",
+        "score": 2,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
+        "web_age_days": null
+      },
+      {
+        "id": "osm-w1577308241",
+        "name": "서생체육공원",
+        "score": 2,
+        "gap_score": 150,
+        "gaps": [
+          "photo",
+          "reviews",
+          "video",
+          "fee",
+          "checkout",
+          "booking"
+        ],
+        "social_age_days": 7.1,
         "web_age_days": null
       },
       {
@@ -513,7 +721,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 0.1,
+        "social_age_days": 0.7,
         "web_age_days": null
       },
       {
@@ -530,7 +738,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 0.1,
+        "social_age_days": 0.7,
         "web_age_days": null
       },
       {
@@ -547,7 +755,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 0.1,
+        "social_age_days": 0.7,
         "web_age_days": null
       },
       {
@@ -564,7 +772,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 0.1,
+        "social_age_days": 0.7,
         "web_age_days": null
       },
       {
@@ -580,7 +788,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -596,7 +804,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -612,7 +820,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -628,7 +836,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -644,7 +852,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -660,7 +868,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -676,7 +884,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -692,7 +900,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 4,
+        "social_age_days": 4.6,
         "web_age_days": null
       },
       {
@@ -708,7 +916,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 4,
+        "social_age_days": 4.6,
         "web_age_days": null
       },
       {
@@ -724,7 +932,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 4,
+        "social_age_days": 4.6,
         "web_age_days": null
       },
       {
@@ -740,7 +948,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -756,7 +964,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -772,7 +980,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -788,7 +996,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -804,7 +1012,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -820,7 +1028,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -836,7 +1044,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -852,7 +1060,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -868,7 +1076,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -884,7 +1092,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -900,7 +1108,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -916,7 +1124,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -932,7 +1140,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -948,7 +1156,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -964,7 +1172,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -980,7 +1188,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -996,7 +1204,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1012,7 +1220,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1028,7 +1236,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1044,7 +1252,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1060,7 +1268,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1076,7 +1284,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1092,7 +1300,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1108,7 +1316,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1124,7 +1332,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1140,7 +1348,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1156,7 +1364,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1172,7 +1380,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1188,7 +1396,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1204,7 +1412,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1220,7 +1428,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1236,7 +1444,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1252,7 +1460,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1268,7 +1476,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1284,7 +1492,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.1,
+        "social_age_days": 5.7,
         "web_age_days": null
       },
       {
@@ -1300,7 +1508,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1316,7 +1524,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1332,7 +1540,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1348,7 +1556,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1364,7 +1572,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1380,7 +1588,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1396,7 +1604,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1412,7 +1620,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1428,7 +1636,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1444,7 +1652,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1460,7 +1668,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1476,7 +1684,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1492,7 +1700,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1508,7 +1716,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1524,7 +1732,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1540,7 +1748,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1556,7 +1764,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1572,7 +1780,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1588,7 +1796,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1604,7 +1812,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1620,7 +1828,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1636,7 +1844,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1652,7 +1860,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1668,7 +1876,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1684,7 +1892,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1700,7 +1908,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1716,7 +1924,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1732,7 +1940,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1748,7 +1956,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1764,7 +1972,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1780,7 +1988,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 3,
+        "social_age_days": 3.6,
         "web_age_days": null
       },
       {
@@ -1796,7 +2004,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1812,7 +2020,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1828,7 +2036,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1844,7 +2052,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1860,7 +2068,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1876,7 +2084,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1892,7 +2100,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1908,7 +2116,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1924,7 +2132,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1940,7 +2148,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -1956,135 +2164,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 2.1,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w748894928",
-        "name": "안양천 체육 생태공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w1188029602",
-        "name": "갈곡수변생태공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w955985119",
-        "name": "새만금 환경생태지구",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w1161848516",
-        "name": "산림문화생태근린공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-r13889627",
-        "name": "맥도자연생태공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w410521846",
-        "name": "관교공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w470125458",
-        "name": "삼송창릉천수변공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w1209909400",
-        "name": "세계유교선비문화공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 6.5,
+        "social_age_days": 2.6,
         "web_age_days": null
       },
       {
@@ -2100,7 +2180,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2116,7 +2196,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2132,7 +2212,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2148,7 +2228,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2164,7 +2244,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2180,7 +2260,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2196,7 +2276,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2212,7 +2292,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2228,7 +2308,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2244,7 +2324,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2260,7 +2340,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2276,7 +2356,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2292,7 +2372,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2308,7 +2388,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2324,7 +2404,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2340,7 +2420,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2356,7 +2436,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2372,7 +2452,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2388,7 +2468,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2404,7 +2484,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2420,7 +2500,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2436,7 +2516,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2452,7 +2532,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2468,7 +2548,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2484,7 +2564,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2500,7 +2580,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2516,7 +2596,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2532,7 +2612,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2548,7 +2628,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2564,7 +2644,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2580,7 +2660,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2596,7 +2676,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2612,7 +2692,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2628,7 +2708,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2644,7 +2724,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2660,7 +2740,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2676,7 +2756,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2692,7 +2772,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2708,7 +2788,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2724,7 +2804,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2740,7 +2820,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2756,7 +2836,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2772,7 +2852,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2788,7 +2868,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2804,7 +2884,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2820,7 +2900,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2836,7 +2916,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2852,7 +2932,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2868,7 +2948,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2884,7 +2964,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2900,7 +2980,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2916,7 +2996,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2932,7 +3012,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2948,7 +3028,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2964,7 +3044,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2980,7 +3060,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -2996,7 +3076,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3012,7 +3092,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3028,7 +3108,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3044,7 +3124,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3060,7 +3140,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3076,7 +3156,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3092,7 +3172,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3108,7 +3188,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3124,7 +3204,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3140,7 +3220,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3156,7 +3236,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3172,7 +3252,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3188,7 +3268,7 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       },
       {
@@ -3204,116 +3284,26 @@
           "checkout",
           "booking"
         ],
-        "social_age_days": 5.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w975859601",
-        "name": "아산신도시 물환경센터 체육공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 5.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w605846535",
-        "name": "공치천 왼쪽 산책로",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 5.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w546230916",
-        "name": "천년숲",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 5.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w1164630506",
-        "name": "풍암생활체육공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 5.5,
-        "web_age_days": null
-      },
-      {
-        "id": "osm-w843187585",
-        "name": "창원 진동리 유적공원",
-        "score": 0,
-        "gap_score": 143,
-        "gaps": [
-          "photo",
-          "reviews",
-          "video",
-          "fee",
-          "checkout",
-          "booking"
-        ],
-        "social_age_days": 5.5,
+        "social_age_days": 6.1,
         "web_age_days": null
       }
     ]
   },
   "sources": {
     "social": {
-      "last_run_at": "2026-12-26T07:58:00+09:00",
-      "searched": 458,
+      "last_run_at": "2026-12-26T22:21:00+09:00",
+      "searched": 13,
       "failed": 0,
-      "calls": 4122,
+      "calls": 117,
       "max_calls": 18200,
       "tracked_camps": 6332,
-      "error_count": 40,
-      "latest_errors": []
-    },
-    "youtube": {
-      "last_run_at": "2026-12-25T20:39:00+09:00",
-      "searched": 0,
-      "failed": 23,
-      "calls": null,
-      "max_calls": 9000,
-      "tracked_camps": 7837,
-      "error_count": 52,
+      "error_count": 41,
       "latest_errors": [
         "The operation was aborted due to timeout",
         "The operation was aborted due to timeout",
         "The operation was aborted due to timeout",
         "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
+        "fetch failed",
         "The operation was aborted due to timeout",
         "The operation was aborted due to timeout",
         "The operation was aborted due to timeout",
@@ -3321,8 +3311,18 @@
         "The operation was aborted due to timeout"
       ]
     },
+    "youtube": {
+      "last_run_at": "2026-12-26T10:06:00+09:00",
+      "searched": 1840,
+      "failed": 0,
+      "calls": null,
+      "max_calls": 9000,
+      "tracked_camps": 7840,
+      "error_count": 52,
+      "latest_errors": []
+    },
     "youtube_facts": {
-      "last_run_at": "2026-12-25T20:40:00+09:00",
+      "last_run_at": "2026-12-26T19:42:00+09:00",
       "searched": null,
       "failed": null,
       "calls": null,
