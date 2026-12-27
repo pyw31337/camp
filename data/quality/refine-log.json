@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T17:26:00.062Z",
+ "generated_at": "2026-12-27T21:28:31.113Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 389,
- "recoded": 239,
- "scoped": 1001,
+ "dropped": 392,
+ "recoded": 240,
+ "scoped": 1000,
  "items": [
   {
    "cid": "100868",
@@ -856,6 +856,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "1672",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/mvgod/224520040105",
+   "quote": "근처 캠핑장 비교 섬뜰아래 2.9km, 무의도, 전기·온수·놀이터, 반려견 불가 락인뜰 캠핑장 9.8km, 을왕동...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "2044",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -895,6 +905,27 @@
    "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불받을 수 없습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "3279",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://www.yeogi.com/domestic-accommodations/90651",
+   "quote": "객실 선택 ; 글램핑2 (수영장쪽) ; 글램핑3 (중앙) ; 글램핑4 (개수대/샤워장쪽) ; 글램핑5 (개수대/샤워장쪽) ; 글램핑7 (애견가능)(수영장쪽) ; 글램핑9 (개수대/샤워장쪽) ; 글램핑 10(개수대/샤워장쪽) ; 수피야A(복층, 수영장…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "6786",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/mvgod/224520040105",
+   "quote": "근처 캠핑장 비교 섬뜰아래 2.9km, 무의도, 전기·온수·놀이터, 반려견 불가 락인뜰 캠핑장 9.8km, 을왕동, 전기·온수, 반려견 불가, 전화...",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
   },
   {
    "cid": "7058",
@@ -983,6 +1014,27 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "100114",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/whcjdgk77/223155342283",
+   "quote": "기준 최대 4인 ▷ 반려동물 동반 불가 ▷ 11pm이후부터 매너타임 ▷ 수영장 여름철 개장시 사용가능 #내돈내산 #순천숙소 #순천천지글램핑 #천지글램핑 #순천여행 #순천글램핑장 #전남글램핑장 #수영장있는글램핑",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100130",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/leedawon00/224042454642",
+   "quote": "12시(매너타임 22시~) 특이사항: 글램핑장 같이 운영, 글램핑·캠핑장 애견동반가능, 종량제봉투 지참, 사이트 전체 데크 여러 순천캠핑장을 가봤지만 처음 보는 개랭이오토캠핑장 !",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "100240",
    "attr": "SITE_TYPE",
    "value": "AUTO",
@@ -1044,6 +1096,17 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "100674",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/a994218/223406480547",
+   "quote": "반려동물은 캠핑장만 입장 가능하시니 참고 하세요.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "100687",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1075,17 +1138,6 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
-   "cid": "100974",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/j___hhhyun/224005384528",
-   "quote": "전남 ‘해남 고구마글램핑’ 내돈내산 솔직 후기(애견동반가능).",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
-  },
-  {
    "cid": "101057",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1115,17 +1167,6 @@
    "quote": "상이) 주요 시설 샤워실, 바베큐, 매점 매너타임 22시~08시 (조용히 해야 하는 시간) 반려동물 불가 ✨ 핵심 매력 3가지 충남 글램핑 추천 장소로 불리는 옥산호수정원(진달래관광농원)의 진짜 매력을 세 가지로 꼽아봤어요.",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
-  },
-  {
-   "cid": "101280",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/mlnzdiary/224224670050",
-   "quote": "퇴실 11:00 애견동반 가능, 미리 숙소 문의 인원 추가 시 20,000 '숙소 종류' 우주마을 - 카라반 엘사의 집",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "101734",
