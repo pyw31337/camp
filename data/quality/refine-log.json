@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T17:26:00.062Z",
+ "generated_at": "2026-12-27T06:11:29.398Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 389,
- "recoded": 239,
+ "dropped": 390,
+ "recoded": 240,
  "scoped": 1001,
  "items": [
   {
@@ -856,6 +856,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "1672",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/mvgod/224520040105",
+   "quote": "근처 캠핑장 비교 섬뜰아래 2.9km, 무의도, 전기·온수·놀이터, 반려견 불가 락인뜰 캠핑장 9.8km, 을왕동...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "2044",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -893,6 +903,17 @@
    "src": "operator_homepage",
    "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
    "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불받을 수 없습니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "3279",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://www.yeogi.com/domestic-accommodations/90651",
+   "quote": "객실 선택 ; 글램핑2 (수영장쪽) ; 글램핑3 (중앙) ; 글램핑4 (개수대/샤워장쪽) ; 글램핑5 (개수대/샤워장쪽) ; 글램핑7 (애견가능)(수영장쪽) ; 글램핑9 (개수대/샤워장쪽) ; 글램핑 10(개수대/샤워장쪽) ; 수피야A(복층, 수영장…",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
