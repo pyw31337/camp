@@ -22,7 +22,7 @@
       "pct": 68.2
     },
     "social_image": {
-      "count": 7352,
+      "count": 7353,
       "pct": 93.8
     },
     "social_video": {
@@ -42,8 +42,8 @@
       "pct": 37
     },
     "fee": {
-      "count": 4405,
-      "pct": 56.2
+      "count": 4410,
+      "pct": 56.3
     },
     "checkin": {
       "count": 4159,
@@ -77,7 +77,7 @@
     "booking": 4943,
     "photo": 2710,
     "video": 4340,
-    "fee": 3448,
+    "fee": 3443,
     "reviews": 1886
   },
   "sparse_queue": {
@@ -3294,18 +3294,7 @@
       "max_calls": 18200,
       "tracked_camps": 6332,
       "error_count": 41,
-      "latest_errors": [
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "fetch failed",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout",
-        "The operation was aborted due to timeout"
-      ]
+      "latest_errors": []
     },
     "youtube": {
       "last_run_at": "2026-12-26T10:06:00+09:00",
