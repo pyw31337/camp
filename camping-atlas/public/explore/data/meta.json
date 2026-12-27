@@ -672,7 +672,7 @@
   "stats": {
     "with_booking_url": 1421,
     "online_realtime": 1703,
-    "with_fee_text": 4027,
+    "with_fee_text": 4034,
     "with_nearby_toilet": 2354,
     "with_image": 2324,
     "with_intro": 1637,
@@ -706,9 +706,9 @@
     "with_no_tags": 2379,
     "with_notices": 228
   },
-  "updated_at": "2026-12-26T17:23:03.103Z",
+  "updated_at": "2026-12-27T21:57:41.712Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-26T17:23:04.045Z",
+    "generated_at": "2026-12-27T21:57:42.505Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,41 +721,41 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-26T17:23:04.533Z",
-    "campgrounds_with_spec": 4743,
-    "roundup_reviews_skipped": 18021,
+    "generated_at": "2026-12-27T21:57:42.872Z",
+    "campgrounds_with_spec": 4748,
+    "roundup_reviews_skipped": 18322,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
-        "mention": 4011
+        "mention": 4017
       },
       "CHECKOUT_TIME": {
         "official": 914,
-        "mention": 3962
+        "mention": 3971
       },
       "EARLY_CHECKIN": {
         "official": 48,
-        "mention": 288
+        "mention": 289
       },
       "LATE_CHECKOUT": {
         "official": 34,
-        "mention": 197
+        "mention": 198
       },
       "MANNER_TIME": {
         "official": 680,
-        "mention": 2805
+        "mention": 2812
       },
       "MIN_STAY": {
         "official": 32,
-        "mention": 141
+        "mention": 143
       },
       "EXTRA_PERSON_FEE": {
         "official": 237,
-        "mention": 404
+        "mention": 408
       },
       "EXTRA_CAR_FEE": {
         "official": 69,
-        "mention": 119
+        "mention": 118
       },
       "VISITOR_POLICY": {
         "official": 42,
@@ -763,15 +763,15 @@
       },
       "PET_POLICY": {
         "official": 895,
-        "mention": 2328
+        "mention": 2341
       },
       "PARKING": {
         "official": 407,
-        "mention": 880
+        "mention": 886
       },
       "POWER_W": {
         "official": 597,
-        "mention": 516
+        "mention": 519
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -779,7 +779,7 @@
       },
       "SITE_SIZE": {
         "official": 291,
-        "mention": 687
+        "mention": 692
       },
       "REFUND_POLICY": {
         "official": 688,
@@ -803,7 +803,7 @@
       },
       "WINTER_SAFETY_RENTALS": {
         "official": 40,
-        "mention": 95
+        "mention": 96
       },
       "MANNER_ENFORCEMENT": {
         "official": 136,
@@ -811,29 +811,29 @@
       },
       "CAR_DOCKING": {
         "official": 43,
-        "mention": 661
+        "mention": 664
       },
       "TRASH_BAG_POLICY": {
         "official": 37,
-        "mention": 112
+        "mention": 115
       }
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-26T17:23:41.577Z",
-    "campgrounds": 5749,
-    "with_pros": 5140,
-    "with_cons": 1745,
-    "reviews": 132058,
-    "sanity_dropped": 1756
+    "generated_at": "2026-12-27T21:58:09.776Z",
+    "campgrounds": 5755,
+    "with_pros": 5144,
+    "with_cons": 1755,
+    "reviews": 134091,
+    "sanity_dropped": 1764
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-26T17:23:47.997Z",
+    "generated_at": "2026-12-27T21:58:14.151Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-26T17:23:56.990Z",
+    "generated_at": "2026-12-27T21:58:20.776Z",
     "total": 7840,
     "fields": {
       "TYPE": {
@@ -841,43 +841,43 @@
         "facts": 2347
       },
       "CHECKIN": {
-        "any": 3935,
+        "any": 3942,
         "facts": 737
       },
       "CHECKOUT": {
-        "any": 3895,
-        "facts": 731
+        "any": 3903,
+        "facts": 730
       },
       "MANNER": {
-        "any": 2891,
+        "any": 2899,
         "facts": 446
       },
       "PRICE": {
-        "any": 4245,
+        "any": 4256,
         "facts": 751
       },
       "EXTRA_FEE": {
-        "any": 773,
+        "any": 777,
         "facts": 295
       },
       "POWER": {
-        "any": 763,
+        "any": 765,
         "facts": 374
       },
       "PARKING": {
-        "any": 2276,
-        "facts": 1490
+        "any": 2280,
+        "facts": 1488
       },
       "FIRE": {
         "any": 3772,
         "facts": 3772
       },
       "CAR_CAMPING": {
-        "any": 694,
+        "any": 697,
         "facts": 48
       },
       "PET": {
-        "any": 4344,
+        "any": 4346,
         "facts": 4014
       },
       "SITE": {
@@ -905,16 +905,16 @@
         "facts": 5643
       },
       "REVIEW": {
-        "any": 5749,
+        "any": 5755,
         "facts": 0
       }
     },
     "tags": {
-      "SITE_PARKING": 1415,
+      "SITE_PARKING": 1416,
       "MOUNTAIN": 2545,
       "GLAMPING": 664,
       "FAMILY": 2364,
-      "PET_OK": 2622,
+      "PET_OK": 2624,
       "WINTER": 3219,
       "WATER_PLAY": 1682,
       "VALLEY": 673,
@@ -923,52 +923,52 @@
       "AUTO": 859,
       "FOREST": 2328,
       "HIGH_POWER": 88,
-      "REVIEW_QUIET": 1832,
-      "REVIEW_VIEW": 290,
+      "REVIEW_QUIET": 1835,
+      "REVIEW_VIEW": 295,
       "BEACH": 383,
       "CARAVAN": 489,
       "ISLAND": 87,
       "RIVER": 359,
-      "REVIEW_CLEAN": 38,
+      "REVIEW_CLEAN": 37,
       "CAR_CAMPING": 16,
-      "REVIEW_HOST": 33,
+      "REVIEW_HOST": 34,
       "FIREWOOD": 32
     },
     "facts_distribution": {
       "0-5": 4981,
-      "6-9": 2205,
+      "6-9": 2206,
       "10-13": 523,
-      "14-18": 131
+      "14-18": 130
     },
     "price": {
-      "published": 4173,
+      "published": 4185,
       "operator": 751,
-      "mention": 3422
+      "mention": 3434
     }
   },
   "coverage": {
-    "measured_at": "2026-12-26T17:25:59.084Z",
+    "measured_at": "2026-12-27T21:59:49.593Z",
     "total": 7840,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4405,
+        "any": 4412,
         "confirmed": 804
       },
       "checkin": {
-        "any": 4156,
+        "any": 4163,
         "confirmed": 954
       },
       "checkout": {
-        "any": 4113,
-        "confirmed": 946
+        "any": 4121,
+        "confirmed": 945
       },
       "manner": {
-        "any": 3138,
+        "any": 3145,
         "confirmed": 681
       },
       "extra_fee": {
-        "any": 777,
+        "any": 781,
         "confirmed": 295
       },
       "refund": {
@@ -976,23 +976,23 @@
         "confirmed": 1023
       },
       "parking": {
-        "any": 2288,
-        "confirmed": 2276
+        "any": 2292,
+        "confirmed": 2280
       },
       "power_w": {
-        "any": 1042,
+        "any": 1044,
         "confirmed": 606
       },
       "site_types": {
-        "any": 5014,
+        "any": 5015,
         "confirmed": 3506
       },
       "reviews": {
-        "any": 5954,
+        "any": 5955,
         "confirmed": 0
       },
       "rich5": {
-        "any": 3385,
+        "any": 3395,
         "confirmed": 0
       }
     }
