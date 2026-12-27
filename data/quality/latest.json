@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T17:26:23.928Z",
- "date": "2026-12-27",
+ "generated_at": "2026-12-27T22:26:08.548Z",
+ "date": "2026-12-28",
  "totals": {
   "campgrounds": 7840,
-  "facts": 317113,
-  "pairs": 245501,
+  "facts": 317120,
+  "pairs": 245508,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.4,
   "corroborated": 6559,
@@ -842,18 +842,18 @@
    }
   },
   "PET_POLICY": {
-   "coverage": 4324,
+   "coverage": 4325,
    "coverage_pct": 55.2,
    "mean_confidence": 0.852,
    "confirmed_pct": 84.7,
    "corroborated": 1572,
    "conflicts": 342,
-   "weak": 262,
+   "weak": 263,
    "status": {
     "CONFLICT": 342,
     "CONFIRMED": 3139,
     "VERIFIED": 525,
-    "WEAK": 262,
+    "WEAK": 263,
     "CORROBORATED": 30,
     "SINGLE": 26
    }
@@ -992,7 +992,7 @@
   "REVIEW_PRO_BBQ_FIRE": {
    "coverage": 427,
    "coverage_pct": 5.4,
-   "mean_confidence": 0.355,
+   "mean_confidence": 0.354,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1259,7 +1259,7 @@
   "REVIEW_PRO_KIND_HOST": {
    "coverage": 352,
    "coverage_pct": 4.5,
-   "mean_confidence": 0.348,
+   "mean_confidence": 0.347,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1308,7 +1308,7 @@
   "REVIEW_CON_HARD_BOOKING": {
    "coverage": 212,
    "coverage_pct": 2.7,
-   "mean_confidence": 0.35,
+   "mean_confidence": 0.349,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1932,36 +1932,36 @@
    }
   },
   "CHECKIN_TIME": {
-   "coverage": 3977,
-   "coverage_pct": 50.7,
+   "coverage": 3980,
+   "coverage_pct": 50.8,
    "mean_confidence": 0.543,
    "confirmed_pct": 18.5,
    "corroborated": 873,
    "conflicts": 66,
-   "weak": 1833,
+   "weak": 1836,
    "status": {
     "VERIFIED": 333,
     "CORROBORATED": 267,
-    "WEAK": 1833,
+    "WEAK": 1836,
     "CONFIRMED": 404,
     "CONFLICT": 66,
     "SINGLE": 1074
    }
   },
   "CHECKOUT_TIME": {
-   "coverage": 4037,
+   "coverage": 4040,
    "coverage_pct": 51.5,
    "mean_confidence": 0.541,
    "confirmed_pct": 18.8,
    "corroborated": 1018,
    "conflicts": 41,
-   "weak": 1857,
+   "weak": 1861,
    "status": {
     "VERIFIED": 356,
     "CORROBORATED": 370,
-    "WEAK": 1857,
+    "WEAK": 1861,
     "CONFIRMED": 402,
-    "SINGLE": 1011,
+    "SINGLE": 1010,
     "CONFLICT": 41
    }
   },
