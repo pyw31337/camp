@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:26:23.928Z",
- "date": "2026-12-27",
+ "generated_at": "2026-12-27T21:19:21.921Z",
+ "date": "2026-12-28",
  "totals": {
   "campgrounds": 7840,
   "facts": 317113,
@@ -1259,7 +1259,7 @@
   "REVIEW_PRO_KIND_HOST": {
    "coverage": 352,
    "coverage_pct": 4.5,
-   "mean_confidence": 0.348,
+   "mean_confidence": 0.347,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1308,7 +1308,7 @@
   "REVIEW_CON_HARD_BOOKING": {
    "coverage": 212,
    "coverage_pct": 2.7,
-   "mean_confidence": 0.35,
+   "mean_confidence": 0.349,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1955,13 +1955,13 @@
    "confirmed_pct": 18.8,
    "corroborated": 1018,
    "conflicts": 41,
-   "weak": 1857,
+   "weak": 1858,
    "status": {
     "VERIFIED": 356,
     "CORROBORATED": 370,
-    "WEAK": 1857,
+    "WEAK": 1858,
     "CONFIRMED": 402,
-    "SINGLE": 1011,
+    "SINGLE": 1010,
     "CONFLICT": 41
    }
   },
