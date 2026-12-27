@@ -52159,22 +52159,6 @@
      "checkOut": "11:00"
     },
     {
-     "name": "노을존(애견동반가능)",
-     "price": 60000,
-     "size": [
-      7,
-      8
-     ],
-     "floor": null,
-     "kind": "오토캠핑",
-     "parking": "텐트옆주차",
-     "people": "성인2인, 미성년 2인",
-     "pet": true,
-     "carCamp": false,
-     "checkIn": "13:00",
-     "checkOut": "12:00"
-    },
-    {
      "name": "화이트 펜션 (커플)",
      "price": 180000,
      "size": null,
@@ -52188,20 +52172,30 @@
      "checkOut": "11:00"
     },
     {
-     "name": "배산임수 미니 데크",
-     "price": 60000,
-     "size": [
-      6.2,
-      4.2
-     ],
+     "name": "블랙 펜션 (커플,페밀리)",
+     "price": 230000,
+     "size": null,
      "floor": null,
-     "kind": "오토캠핑",
-     "parking": "텐트옆주차",
-     "people": "성인2인, 미성년 2인",
+     "kind": "펜션",
+     "parking": null,
+     "people": "성인2인, 미성년 0인",
      "pet": false,
      "carCamp": false,
-     "checkIn": "13:00",
-     "checkOut": "12:00"
+     "checkIn": "15:00",
+     "checkOut": "11:00"
+    },
+    {
+     "name": "그레이펜션 (커플,패밀리)",
+     "price": 230000,
+     "size": null,
+     "floor": null,
+     "kind": "펜션",
+     "parking": null,
+     "people": "성인2인, 미성년 0인",
+     "pet": false,
+     "carCamp": false,
+     "checkIn": "15:00",
+     "checkOut": "11:00"
     },
     {
      "name": "배산임수존(파쇄석스페셜)",
@@ -52252,30 +52246,36 @@
      "checkOut": "12:00"
     },
     {
-     "name": "블랙 펜션 (커플,페밀리)",
-     "price": 230000,
-     "size": null,
+     "name": "노을존(애견동반가능)",
+     "price": 60000,
+     "size": [
+      7,
+      8
+     ],
      "floor": null,
-     "kind": "펜션",
-     "parking": null,
-     "people": "성인2인, 미성년 0인",
-     "pet": false,
+     "kind": "오토캠핑",
+     "parking": "텐트옆주차",
+     "people": "성인2인, 미성년 2인",
+     "pet": true,
      "carCamp": false,
-     "checkIn": "15:00",
-     "checkOut": "11:00"
+     "checkIn": "13:00",
+     "checkOut": "12:00"
     },
     {
-     "name": "그레이펜션 (커플,패밀리)",
-     "price": 230000,
-     "size": null,
+     "name": "배산임수 미니 데크",
+     "price": 60000,
+     "size": [
+      6.2,
+      4.2
+     ],
      "floor": null,
-     "kind": "펜션",
-     "parking": null,
-     "people": "성인2인, 미성년 0인",
+     "kind": "오토캠핑",
+     "parking": "텐트옆주차",
+     "people": "성인2인, 미성년 2인",
      "pet": false,
      "carCamp": false,
-     "checkIn": "15:00",
-     "checkOut": "11:00"
+     "checkIn": "13:00",
+     "checkOut": "12:00"
     },
     {
      "name": "배산임수존(데크스페셜)",
