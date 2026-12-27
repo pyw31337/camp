@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T17:26:23.929Z",
+ "generated_at": "2026-12-27T00:30:50.759Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 455,
+ "count": 456,
  "items": [
   {
    "cid": "100538",
@@ -2400,6 +2400,55 @@
       "url": "https://blog.naver.com/eosk4865/224418573513",
       "at": "2026-09-21",
       "quote": "부산근교 키즈캠핑장 캠핑배내 양산 애견동반 가능한 캠핑장."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "3279",
+   "name": "수피야글램핑",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.985,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
+      "at": "2026-10-15T23:27:41.483Z",
+      "quote": "· 반려동물 동반 불가 시설입니다."
+     },
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ZONE_ONLY",
+    "confidence": 0.935,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
+      "at": "2026-10-15T23:27:41.483Z",
+      "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불받을 수 없습니다."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.yeogi.com/domestic-accommodations/90651",
+      "at": null,
+      "quote": "객실 선택 ; 글램핑2 (수영장쪽) ; 글램핑3 (중앙) ; 글램핑4 (개수대/샤워장쪽) ; 글램핑5 (개수대/샤워장쪽) ; 글램핑7 (애견가능)(수영장쪽) ; 글램핑9 (개수대/샤워장쪽) ; 글램핑 10(개수대/샤워장쪽) ; 수피야A(복층, 수영장…"
      }
     ]
    }
@@ -5452,48 +5501,6 @@
       "url": "https://campingfriend.co.kr/listing-camp-detail/21",
       "at": "2026-12-12T08:07:45.867Z",
       "quote": "반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다."
-     }
-    ]
-   }
-  },
-  {
-   "cid": "3279",
-   "name": "수피야글램핑",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.985,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
-      "at": "2026-10-15T23:27:41.483Z",
-      "quote": "· 반려동물 동반 불가 시설입니다."
-     },
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ZONE_ONLY",
-    "confidence": 0.9,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://xn--bj0b94tskpvgck0ivna.com/reserve",
-      "at": "2026-10-15T23:27:41.483Z",
-      "quote": "· 반려동물 입실 가능 펜션 외에 반려동물 동반 시 입실이 거부될 수 있으며, 해당 사유로 환불받을 수 없습니다."
      }
     ]
    }
@@ -16069,7 +16076,7 @@
    },
    "rival": {
     "value": "SMALL_ONLY",
-    "confidence": 0.733,
+    "confidence": 0.732,
     "sources": 1,
     "evidence": [
      {
@@ -16155,6 +16162,48 @@
       "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=648",
       "at": "2025-01-15T00:00:00+09:00",
       "quote": "오토캠핑장의 경우 반려견 동반이 가능하지만, 글램핑은 허용하지 않는다."
+     }
+    ]
+   }
+  },
+  {
+   "cid": "902",
+   "name": "아리솔캠핑장",
+   "attr": "PET_POLICY",
+   "label": "반려견 동반",
+   "ui": true,
+   "top": {
+    "value": "NOT_ALLOWED",
+    "confidence": 0.85,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "CONFIRMED",
+      "src": "gocamping",
+      "url": null,
+      "at": null,
+      "quote": "불가능"
+     }
+    ]
+   },
+   "rival": {
+    "value": "ALLOWED",
+    "confidence": 0.708,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/taeheeing_00/224078539606",
+      "at": "2025-11-17",
+      "quote": "가능 매너타임 : 23시~7시 애견 동반 : 가능 이번에는 회사 동료분이랑 같이 가는 캠핑 !"
+     },
+     {
+      "grade": "MENTION",
+      "src": "youtube_mention",
+      "url": "https://www.youtube.com/watch?v=Zvmzf_bqV_U",
+      "at": "2026-12-02T17:05:00+09:00",
+      "quote": "박 3일 🌿🐿 | 곡성 아리솔 캠핑장 | 애견동반🐶 | 퇴근박 오늘은 곡성에 위치한 아리솔캠핑장에 2박 3일 캠핑 다녀왔어요! 막걸리도 나눠주고 계곡도 바로 앞에 있는 아리솔캠핑장 추천합니다😆 이번에"
      }
     ]
    }
@@ -16673,48 +16722,6 @@
       "url": "https://www.youtube.com/watch?v=F6iEPIacnY0",
       "at": "2026-12-03T09:47:00+09:00",
       "quote": "반 숲속캠핑 숲속캠핑장 여자솔로캠핑 솔로캠핑 애견캠핑 애견동반캠핑 캠핑장추천 forest camping camping in the rain korea camping camping cook 카라반텐트 계곡캠핑"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "902",
-   "name": "아리솔캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.643,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/taeheeing_00/224078539606",
-      "at": "2025-11-17",
-      "quote": "애견 동반이 가능한 곳을 찾아야 해서 내가 찾아봤움 그러다 발견한 곡성 아리솔 캠핑장 !"
-     },
-     {
-      "grade": "MENTION",
-      "src": "youtube_mention",
-      "url": "https://www.youtube.com/watch?v=Zvmzf_bqV_U",
-      "at": "2026-12-02T17:05:00+09:00",
-      "quote": "박 3일 🌿🐿 | 곡성 아리솔 캠핑장 | 애견동반🐶 | 퇴근박 오늘은 곡성에 위치한 아리솔캠핑장에 2박 3일 캠핑 다녀왔어요! 막걸리도 나눠주고 계곡도 바로 앞에 있는 아리솔캠핑장 추천합니다😆 이번에"
      }
     ]
    }
@@ -18871,6 +18878,41 @@
       "url": "https://blog.naver.com/naehaseugem/224440241468",
       "at": "2026-10-13",
       "quote": "및 퇴실 캠핑 사이트 입실: 오후 1시 카라반 및 펜션동 입실: 오후 2시 퇴실: 오전 11시 관리실: 캠핑장 입구 앞 본관 건물"
+     }
+    ]
+   }
+  },
+  {
+   "cid": "102415",
+   "name": "닷돈재야영장",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
+   "ui": true,
+   "top": {
+    "value": "14:00",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/soyuroad/224399678713",
+      "at": "2026-09-03",
+      "quote": "입실 : 오후 14시"
+     }
+    ]
+   },
+   "rival": {
+    "value": "15:00",
+    "confidence": 0.6,
+    "sources": 1,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/kisunkoo/224342914908",
+      "at": "2026-07-10",
+      "quote": "특화는 입실 15시, 퇴실 11시) 나무 테이블, 전자레인지, 전기 1300W (특화는 아이스박스, 공용 냉장고 있음) 캠핑장 내 매점 없음, 주변 매점 있음."
      }
     ]
    }
