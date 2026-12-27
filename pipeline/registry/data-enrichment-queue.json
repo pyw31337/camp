@@ -28992,6 +28992,44 @@
       }
     },
     {
+      "id": "102415",
+      "name": "닷돈재야영장",
+      "sido": "충북",
+      "sigungu": "충주시",
+      "kind": "campground",
+      "priority": 129,
+      "gaps": [
+        "operator",
+        "nearby"
+      ],
+      "missing": [
+        "운영자 링크",
+        "주변 시설"
+      ],
+      "sources": [
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
+      ],
+      "current": {
+        "iq": 17,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-24T08:00:00+09:00",
+        "last_web_at": "2026-12-26T22:31:56.765Z",
+        "next_social_due": "2027-01-06T23:00:00.000Z",
+        "next_web_due": "2027-01-09T22:31:56.765Z",
+        "priority_score": 8
+      }
+    },
+    {
       "id": "101806",
       "name": "라일락 관광농원",
       "sido": "경기",
