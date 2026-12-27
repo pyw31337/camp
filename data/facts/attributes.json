@@ -178,9 +178,9 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 5006,
+    "campgrounds": 5007,
     "by_grade": {
-     "MENTION": 8818,
+     "MENTION": 8833,
      "CONFIRMED": 6281,
      "OPERATOR": 2665
     }
@@ -438,7 +438,7 @@
     "by_grade": {
      "CONFIRMED": 4065,
      "OPERATOR": 958,
-     "MENTION": 3457,
+     "MENTION": 3459,
      "VERIFIED": 64
     }
    }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4284,
+    "campgrounds": 4288,
     "by_grade": {
-     "MENTION": 23962
+     "MENTION": 24052
     }
    }
   },
@@ -496,10 +496,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 602,
+    "campgrounds": 603,
     "by_grade": {
      "OPERATOR": 266,
-     "MENTION": 453,
+     "MENTION": 454,
      "CONFIRMED": 2
     }
    }
@@ -570,9 +570,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4156,
+    "campgrounds": 4157,
     "by_grade": {
-     "MENTION": 6123,
+     "MENTION": 6125,
      "OPERATOR": 945,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -587,9 +587,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4113,
+    "campgrounds": 4114,
     "by_grade": {
-     "MENTION": 6258,
+     "MENTION": 6261,
      "OPERATOR": 904,
      "REFERENCE": 491,
      "CONFIRMED": 2
@@ -618,10 +618,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 224,
+    "campgrounds": 225,
     "by_grade": {
      "OPERATOR": 37,
-     "MENTION": 222
+     "MENTION": 223
     }
    }
   },
@@ -632,9 +632,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3138,
+    "campgrounds": 3140,
     "by_grade": {
-     "MENTION": 4430,
+     "MENTION": 4434,
      "OPERATOR": 177,
      "CONFIRMED": 7,
      "REFERENCE": 512
@@ -650,7 +650,7 @@
    "coverage": {
     "campgrounds": 178,
     "by_grade": {
-     "MENTION": 150,
+     "MENTION": 151,
      "OPERATOR": 32,
      "CONFIRMED": 1
     }
@@ -766,10 +766,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1761,
+    "campgrounds": 1762,
     "by_grade": {
      "CONFIRMED": 2004,
-     "MENTION": 933,
+     "MENTION": 934,
      "OPERATOR": 909,
      "VERIFIED": 45
     }
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-26T17:26:00.062Z"
+ "generated_at": "2026-12-27T03:32:17.328Z"
 }
