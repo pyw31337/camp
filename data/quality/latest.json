@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T11:56:02.304Z",
- "date": "2026-12-28",
+ "generated_at": "2026-12-28T19:45:20.353Z",
+ "date": "2026-12-29",
  "totals": {
   "places": 7840,
   "campgrounds": 4603,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 310729,
-  "pairs": 238490,
-  "mean_confidence": 0.767,
-  "confirmed_pct": 80.8,
+  "facts": 312711,
+  "pairs": 240468,
+  "mean_confidence": 0.768,
+  "confirmed_pct": 81,
   "corroborated": 6611,
   "conflicts": 459,
   "decisions": 69
@@ -954,15 +954,15 @@
    }
   },
   "PRICE_MENTION": {
-   "coverage": 4294,
+   "coverage": 4295,
    "coverage_pct": 54.8,
    "mean_confidence": 0.377,
    "confirmed_pct": 0,
    "corroborated": 819,
    "conflicts": 0,
-   "weak": 3475,
+   "weak": 3476,
    "status": {
-    "WEAK": 3475,
+    "WEAK": 3476,
     "CORROBORATED": 819
    }
   },
@@ -1541,15 +1541,15 @@
    }
   },
   "OPEN_AUTUMN": {
-   "coverage": 3799,
-   "coverage_pct": 48.5,
+   "coverage": 2524,
+   "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 3799
+    "CONFIRMED": 2524
    }
   },
   "OPEN_DAYS": {
@@ -1565,7 +1565,7 @@
    }
   },
   "OPEN_SPRING": {
-   "coverage": 2526,
+   "coverage": 2524,
    "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -1573,11 +1573,11 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2526
+    "CONFIRMED": 2524
    }
   },
   "OPEN_SUMMER": {
-   "coverage": 2526,
+   "coverage": 2524,
    "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -1585,11 +1585,11 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2526
+    "CONFIRMED": 2524
    }
   },
   "OPEN_WINTER": {
-   "coverage": 2526,
+   "coverage": 2524,
    "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
@@ -1597,19 +1597,19 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 2526
+    "CONFIRMED": 2524
    }
   },
   "OPERATING_STATUS": {
-   "coverage": 4582,
-   "coverage_pct": 58.4,
+   "coverage": 7840,
+   "coverage_pct": 100,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 4582
+    "CONFIRMED": 7840
    }
   },
   "SEASONAL_CLOSURE": {
@@ -1958,13 +1958,13 @@
    "confirmed_pct": 18.7,
    "corroborated": 1020,
    "conflicts": 41,
-   "weak": 1854,
+   "weak": 1855,
    "status": {
     "VERIFIED": 359,
     "CORROBORATED": 371,
-    "WEAK": 1854,
+    "WEAK": 1855,
     "CONFIRMED": 399,
-    "SINGLE": 1022,
+    "SINGLE": 1021,
     "CONFLICT": 41
    }
   },
@@ -2080,28 +2080,10 @@
  },
  "regressions": [
   {
-   "attr": "OPEN_SPRING",
+   "attr": "OPEN_AUTUMN",
    "kind": "coverage",
    "from": 3799,
-   "to": 2526
-  },
-  {
-   "attr": "OPEN_SUMMER",
-   "kind": "coverage",
-   "from": 3799,
-   "to": 2526
-  },
-  {
-   "attr": "OPEN_WINTER",
-   "kind": "coverage",
-   "from": 3799,
-   "to": 2526
-  },
-  {
-   "attr": "OPERATING_STATUS",
-   "kind": "coverage",
-   "from": 7840,
-   "to": 4582
+   "to": 2524
   }
  ]
 }
