@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { gocampingFacilityUrl, mapGoCampingCampground } from "../lib/postgres-gocamping.mjs";
+import { gocampingFacilityUrl, mapGoCampingCampground, pruneSourceAssertions } from "../lib/postgres-gocamping.mjs";
 
 const sample = {
   external_id: { provider: "gocamping", id: "7096" },
@@ -37,4 +37,16 @@ test("고캠핑 시설을 가격·재고 추정 없이 PostgreSQL 적재 행으�
 
 test("시설 상세 원문 URL은 고캠핑 contentId에서 결정적으로 생성한다", () => {
   assert.equal(gocampingFacilityUrl("a b"), "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=a%20b");
+});
+
+test("source_assertion은 엔티티·필드당 최신 3개만 남기고 superseded 행만 정리한다", async () => {
+  const calls = [];
+  const pool = { query: async (sql, params) => { calls.push([sql, params]); return { rowCount: 7 }; } };
+  assert.equal(await pruneSourceAssertions(pool), 7);
+  assert.equal(calls.length, 1);
+  assert.match(calls[0][0], /PARTITION BY entity_type, entity_id, field_name/);
+  assert.match(calls[0][0], /ORDER BY observed_at DESC, created_at DESC, id DESC/);
+  assert.match(calls[0][0], /rn > \$1 AND superseded_at IS NOT NULL/);
+  assert.deepEqual(calls[0][1], [3]);
+  await assert.rejects(() => pruneSourceAssertions(pool, 0), /1 이상의 정수/);
 });
