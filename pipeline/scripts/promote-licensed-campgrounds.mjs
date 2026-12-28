@@ -105,7 +105,7 @@ for (const r of toPromote) {
     floors: ["파쇄석"],
     amenities: ["전기", "화장실", "샤워실", "개수대"],
     env: ["숲", "산"],
-    themes: ["미확인"],
+    themes: [],
     pets: "확인필요",
     fire: "개별",
     seasons: [],
@@ -138,7 +138,7 @@ for (const r of toPromote) {
       profile: {
         fields: {
           TYPE: { value: kind, grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: r.licensed_at || "2026-01-01" } },
-          SEASON: { value: "봄·여름·가을·겨울 운영 (미확인)", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-11-10" } },
+          SEASON: { value: "미확인", grade: "UNKNOWN", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-11-10" } },
           PARKING: { value: "업장 내 주차", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } },
           POWER: { value: "전기 이용 가능", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } }
         }
