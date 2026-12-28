@@ -3,7 +3,7 @@ import crypto from 'node:crypto';
 const cnt=(a,f)=>{const m={};for(const x of a){const k=f(x);m[k]=(m[k]||0)+1}return m};
 const load=f=>{const raw=fs.readFileSync(f,'utf8');return f.endsWith('.ndjson')?raw.trim().split(/\n+/).filter(Boolean).map(l=>JSON.parse(l)):JSON.parse(raw)};
 const kind=r=>{const id=String(r.id||r.cid||'');if(id.startsWith('park-'))return 'park';if(id.startsWith('osm-'))return 'osm';if(r.du)return 'dayuse-other';return 'stay'};
-for(const f of ['design/renewal/data/catalog.json','camping-atlas/public/data/catalog.json']){
+for(const f of ['camping-atlas/public/data/catalog.json']){
  const j=load(f);const rows=j.campgrounds||[];
  console.log('CATALOG',f,'counts',JSON.stringify(j.counts),'rows',rows.length);
  console.log(' keys',rows[0]&&Object.keys(rows[0]).join(','));
