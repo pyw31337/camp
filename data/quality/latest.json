@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T03:53:24.728Z",
+ "generated_at": "2026-12-28T07:00:56.513Z",
  "date": "2026-12-28",
  "totals": {
   "campgrounds": 7840,
-  "facts": 317686,
-  "pairs": 245533,
+  "facts": 317716,
+  "pairs": 245557,
   "mean_confidence": 0.77,
   "confirmed_pct": 81.4,
   "corroborated": 6596,
@@ -842,18 +842,18 @@
    }
   },
   "PET_POLICY": {
-   "coverage": 4324,
+   "coverage": 4326,
    "coverage_pct": 55.2,
    "mean_confidence": 0.852,
    "confirmed_pct": 84.7,
    "corroborated": 1587,
    "conflicts": 343,
-   "weak": 261,
+   "weak": 263,
    "status": {
     "CONFLICT": 343,
     "CONFIRMED": 3130,
     "VERIFIED": 533,
-    "WEAK": 261,
+    "WEAK": 263,
     "CORROBORATED": 30,
     "SINGLE": 27
    }
@@ -1003,119 +1003,119 @@
    }
   },
   "REVIEW_PRO_CLEAN_FACILITY": {
-   "coverage": 2588,
+   "coverage": 2590,
    "coverage_pct": 33,
    "mean_confidence": 0.374,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2403,
+   "weak": 2405,
    "status": {
-    "WEAK": 2403,
+    "WEAK": 2405,
     "SINGLE": 185
    }
   },
   "REVIEW_PRO_HEALING_NATURE": {
-   "coverage": 1171,
+   "coverage": 1172,
    "coverage_pct": 14.9,
    "mean_confidence": 0.36,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1137,
+   "weak": 1138,
    "status": {
-    "WEAK": 1137,
+    "WEAK": 1138,
     "SINGLE": 34
    }
   },
   "REVIEW_PRO_PET_FRIENDLY": {
-   "coverage": 2023,
-   "coverage_pct": 25.8,
+   "coverage": 2027,
+   "coverage_pct": 25.9,
    "mean_confidence": 0.387,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1771,
+   "weak": 1775,
    "status": {
     "SINGLE": 252,
-    "WEAK": 1771
+    "WEAK": 1775
    }
   },
   "REVIEW_PRO_WIDE_SITE": {
-   "coverage": 2172,
+   "coverage": 2173,
    "coverage_pct": 27.7,
    "mean_confidence": 0.365,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2126,
+   "weak": 2127,
    "status": {
-    "WEAK": 2126,
+    "WEAK": 2127,
     "SINGLE": 46
    }
   },
   "REVIEW_PRO_EASY_PARKING": {
-   "coverage": 938,
+   "coverage": 940,
    "coverage_pct": 12,
    "mean_confidence": 0.35,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 935,
+   "weak": 937,
    "status": {
-    "WEAK": 935,
+    "WEAK": 937,
     "SINGLE": 3
    }
   },
   "REVIEW_PRO_FAMILY_HEALING": {
-   "coverage": 1529,
+   "coverage": 1530,
    "coverage_pct": 19.5,
    "mean_confidence": 0.36,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1500,
+   "weak": 1501,
    "status": {
-    "WEAK": 1500,
+    "WEAK": 1501,
     "SINGLE": 29
    }
   },
   "REVIEW_PRO_KIDS": {
-   "coverage": 845,
+   "coverage": 846,
    "coverage_pct": 10.8,
    "mean_confidence": 0.355,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 834,
+   "weak": 835,
    "status": {
-    "WEAK": 834,
+    "WEAK": 835,
     "SINGLE": 11
    }
   },
   "REVIEW_PRO_QUIET": {
-   "coverage": 2744,
+   "coverage": 2746,
    "coverage_pct": 35,
    "mean_confidence": 0.384,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 2526,
+   "weak": 2528,
    "status": {
-    "WEAK": 2526,
+    "WEAK": 2528,
     "SINGLE": 218
    }
   },
   "REVIEW_PRO_WATER": {
-   "coverage": 1326,
-   "coverage_pct": 16.9,
+   "coverage": 1329,
+   "coverage_pct": 17,
    "mean_confidence": 0.36,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1283,
+   "weak": 1286,
    "status": {
-    "WEAK": 1283,
+    "WEAK": 1286,
     "SINGLE": 43
    }
   },
@@ -1144,15 +1144,15 @@
    }
   },
   "REVIEW_PRO_VIEW": {
-   "coverage": 921,
-   "coverage_pct": 11.7,
+   "coverage": 923,
+   "coverage_pct": 11.8,
    "mean_confidence": 0.355,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 908,
+   "weak": 910,
    "status": {
-    "WEAK": 908,
+    "WEAK": 910,
     "SINGLE": 13
    }
   },
@@ -1194,15 +1194,15 @@
    }
   },
   "REVIEW_CON_NOISE": {
-   "coverage": 524,
+   "coverage": 525,
    "coverage_pct": 6.7,
    "mean_confidence": 0.349,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 523,
+   "weak": 524,
    "status": {
-    "WEAK": 523,
+    "WEAK": 524,
     "SINGLE": 1
    }
   },
@@ -1257,15 +1257,15 @@
    }
   },
   "REVIEW_PRO_KIND_HOST": {
-   "coverage": 351,
+   "coverage": 352,
    "coverage_pct": 4.5,
-   "mean_confidence": 0.348,
+   "mean_confidence": 0.347,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 350,
+   "weak": 351,
    "status": {
-    "WEAK": 350,
+    "WEAK": 351,
     "SINGLE": 1
    }
   },
@@ -1646,17 +1646,17 @@
    }
   },
   "SITE_SIZE": {
-   "coverage": 1766,
+   "coverage": 1767,
    "coverage_pct": 22.5,
    "mean_confidence": 0.8,
-   "confirmed_pct": 82.4,
+   "confirmed_pct": 82.3,
    "corroborated": 500,
    "conflicts": 0,
-   "weak": 236,
+   "weak": 237,
    "status": {
     "CONFIRMED": 1249,
     "VERIFIED": 206,
-    "WEAK": 236,
+    "WEAK": 237,
     "CORROBORATED": 47,
     "SINGLE": 28
    }
