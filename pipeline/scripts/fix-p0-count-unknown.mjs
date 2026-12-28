@@ -168,3 +168,25 @@ sub('pipeline/scripts/promote-licensed-campgrounds.mjs', /value: "봄·여름·�
   const after = before.replace(/전체 장소 \$\{totals\.places[^\n]*?당일 장소 \$\{totals\.dayuse_places[^}]*\}곳\)/, () => "전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳)");
   if (after !== before) { fs.writeFileSync(f, after); log('EDIT', f, '총계 중복 보정'); }
 }
+
+// --- 보정: 미확인 fact는 등급 enum에 없으므로 부재로 표현한다 ---
+{
+  const f = 'pipeline/scripts/promote-licensed-campgrounds.mjs';
+  const lines = fs.readFileSync(f, 'utf8').split('\n');
+  const kept = lines.filter((l) => !(l.includes('SEASON') && l.includes('미확인')));
+  if (kept.length !== lines.length) { fs.writeFileSync(f, kept.join('\n')); log('EDIT', f, '계절 fact 줄 제거', lines.length - kept.length); }
+}
+for (const f of walk('data')) {
+  if (!f.endsWith('season.ndjson')) continue;
+  const lines = fs.readFileSync(f, 'utf8').split('\n').filter((l) => l.trim());
+  const out = [];
+  let n = 0;
+  for (const line of lines) {
+    const r = JSON.parse(line);
+    const s = JSON.stringify(r);
+    if ((s.includes('SEASON') || s.includes('OPERATING_STATUS')) && (s.includes('"UNKNOWN"') || s.includes('미확인'))) { n++; continue; }
+    out.push(line);
+  }
+  fs.writeFileSync(f, out.join('\n') + '\n');
+  log('DATA', f, '미확인 fact 제거', n);
+}
