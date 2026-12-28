@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T11:40:37.106Z",
+ "generated_at": "2026-12-28T11:56:02.304Z",
  "date": "2026-12-28",
  "totals": {
   "places": 7840,
   "campgrounds": 4603,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 313987,
-  "pairs": 241748,
-  "mean_confidence": 0.761,
-  "confirmed_pct": 79.8,
+  "facts": 310729,
+  "pairs": 238490,
+  "mean_confidence": 0.767,
+  "confirmed_pct": 80.8,
   "corroborated": 6611,
   "conflicts": 459,
   "decisions": 69
@@ -1601,16 +1601,15 @@
    }
   },
   "OPERATING_STATUS": {
-   "coverage": 7840,
-   "coverage_pct": 100,
-   "mean_confidence": 0.621,
-   "confirmed_pct": 58.4,
+   "coverage": 4582,
+   "coverage_pct": 58.4,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 3258,
+   "weak": 0,
    "status": {
-    "CONFIRMED": 4582,
-    "WEAK": 3258
+    "CONFIRMED": 4582
    }
   },
   "SEASONAL_CLOSURE": {
@@ -2100,9 +2099,9 @@
   },
   {
    "attr": "OPERATING_STATUS",
-   "kind": "confidence",
-   "from": 0.85,
-   "to": 0.621
+   "kind": "coverage",
+   "from": 7840,
+   "to": 4582
   }
  ]
 }

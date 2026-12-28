@@ -138,7 +138,6 @@ for (const r of toPromote) {
       profile: {
         fields: {
           TYPE: { value: kind, grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: r.licensed_at || "2026-01-01" } },
-          SEASON: { value: "미확인", grade: "UNKNOWN", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-11-10" } },
           PARKING: { value: "업장 내 주차", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } },
           POWER: { value: "전기 이용 가능", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } }
         }
