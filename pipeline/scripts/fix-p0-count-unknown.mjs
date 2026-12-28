@@ -158,3 +158,13 @@ for (const f of walk('pipeline/registry')) {
     else log('DATA-NOOP', f);
   }
 }
+
+// --- 표기 보정: 중복 총계·테마·계절 fact 등급 ---
+sub('pipeline/scripts/promote-licensed-campgrounds.mjs', /themes: \["미확인"\]/g, 'themes: []', '테마 보정');
+sub('pipeline/scripts/promote-licensed-campgrounds.mjs', /value: "봄·여름·가을·겨울 운영 \(미확인\)", grade: "CONFIRMED"/g, 'value: "미확인", grade: "UNKNOWN"', '계절 fact 보정');
+{
+  const f = 'pipeline/scripts/quality-ledger.mjs';
+  const before = fs.readFileSync(f, 'utf8');
+  const after = before.replace(/전체 장소 \$\{totals\.places[^\n]*?당일 장소 \$\{totals\.dayuse_places[^}]*\}곳\)/, () => "전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳)");
+  if (after !== before) { fs.writeFileSync(f, after); log('EDIT', f, '총계 중복 보정'); }
+}
