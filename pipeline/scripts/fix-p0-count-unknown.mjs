@@ -148,3 +148,13 @@ for (const f of walk('data')) {
     log('DATA', f, n);
   }
 }
+
+for (const f of walk('pipeline/registry')) {
+  const base = f.split('/').pop();
+  if (/^dayuse-.*\.json$/.test(base)) {
+    const raw = fs.readFileSync(f, 'utf8');
+    const n = (raw.match(/"status":\s*"운영"/g) || []).length;
+    if (n) { fs.writeFileSync(f, raw.replace(/"status":(\s*)"운영"/g, '"status":$1"미확인"')); log('DATA', f, n); }
+    else log('DATA-NOOP', f);
+  }
+}
