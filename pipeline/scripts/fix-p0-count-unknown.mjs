@@ -109,3 +109,42 @@ const badStatus = rows.filter((r) => isDayuse(r) && r.status === '운영').lengt
 const badSeasons = rows.filter((r) => r.status === '영업' && JSON.stringify(r.seasons) === ALL_SEASONS).length;
 log('VERIFY badStatus', badStatus, 'badSeasons', badSeasons, 'changed', changed);
 if (badStatus || badSeasons) process.exit(1);
+
+// --- 보완: 실제 경로·필드명이 달라도 닿도록 탐색 변환 ---
+sub('pipeline/scripts/apply-dayuse-seed.mjs', /"운영[^"]*"/g, '"미확인"', '당일 상태 일반');
+sub('pipeline/scripts/promote-licensed-campgrounds.mjs', /사계절/g, '미확인', '인허가 계절 일반');
+sub('pipeline/scripts/quality-ledger.mjs', /캠핑장 \$\{[^}]*\}곳/, () => "전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳)", 'REPORT 총계 일반');
+const walk = (d, out = []) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = d + '/' + e.name; if (e.isDirectory()) walk(p, out); else out.push(p); } return out; };
+for (const f of walk('data')) {
+  const base = f.split('/').pop();
+  if (/^dayuse-.*\.json$/.test(base)) {
+    const raw = fs.readFileSync(f, 'utf8');
+    const n = (raw.match(/"status":\s*"운영"/g) || []).length;
+    if (n) { fs.writeFileSync(f, raw.replace(/"status":(\s*)"운영"/g, '"status":$1"미확인"')); log('DATA', f, n); }
+    else log('DATA-NOOP', f, raw.slice(0, 200));
+  }
+  if (base === 'season.ndjson' || base === 'campgrounds.ndjson') {
+    const lines = fs.readFileSync(f, 'utf8').split('\n').filter((l) => l.trim());
+    if (lines[0]) log('SAMPLE', f, lines[0].slice(0, 300));
+    const out = [];
+    let n = 0;
+    for (const line of lines) {
+      const r = JSON.parse(line);
+      const s = JSON.stringify(r);
+      if (base === 'season.ndjson') {
+        if (s.includes('localdata') && /OPEN_(SPRING|SUMMER|FALL|WINTER)/.test(s)) { n++; continue; }
+        if (s.includes('dayuse_seed') && s.includes('OPERATING_STATUS')) {
+          for (const k of Object.keys(r)) { if (r[k] === 'OPEN') { r[k] = 'UNKNOWN'; n++; } if (r[k] === 'CONFIRMED') { r[k] = 'UNKNOWN'; n++; } }
+        }
+        if (s.includes('localdata') && s.includes('SEASON')) {
+          for (const k of Object.keys(r)) { if (r[k] === '사계절') { r[k] = '미확인'; n++; } if (r[k] === 'CONFIRMED' && s.includes('사계절')) { r[k] = 'UNKNOWN'; n++; } }
+        }
+      } else if (isDayuse(r)) {
+        for (const k of Object.keys(r)) if (r[k] === '운영') { r[k] = '미확인'; n++; }
+      }
+      out.push(JSON.stringify(r));
+    }
+    fs.writeFileSync(f, out.join('\n') + '\n');
+    log('DATA', f, n);
+  }
+}
