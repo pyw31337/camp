@@ -706,9 +706,9 @@
     "with_no_tags": 2379,
     "with_notices": 228
   },
-  "updated_at": "2026-12-28T07:15:03.256Z",
+  "updated_at": "2026-12-28T07:30:54.975Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-28T07:15:03.955Z",
+    "generated_at": "2026-12-28T07:30:55.896Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,9 +721,9 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-28T07:15:04.338Z",
-    "campgrounds_with_spec": 4746,
-    "roundup_reviews_skipped": 18331,
+    "generated_at": "2026-12-28T07:30:56.397Z",
+    "campgrounds_with_spec": 4748,
+    "roundup_reviews_skipped": 18332,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
@@ -735,7 +735,7 @@
       },
       "EARLY_CHECKIN": {
         "official": 48,
-        "mention": 289
+        "mention": 288
       },
       "LATE_CHECKOUT": {
         "official": 34,
@@ -763,11 +763,11 @@
       },
       "PET_POLICY": {
         "official": 895,
-        "mention": 2350
+        "mention": 2352
       },
       "PARKING": {
         "official": 407,
-        "mention": 887
+        "mention": 888
       },
       "POWER_W": {
         "official": 597,
@@ -779,7 +779,7 @@
       },
       "SITE_SIZE": {
         "official": 291,
-        "mention": 698
+        "mention": 699
       },
       "REFUND_POLICY": {
         "official": 688,
@@ -807,7 +807,7 @@
       },
       "MANNER_ENFORCEMENT": {
         "official": 136,
-        "mention": 115
+        "mention": 114
       },
       "CAR_DOCKING": {
         "official": 43,
@@ -820,7 +820,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-28T07:15:31.852Z",
+    "generated_at": "2026-12-28T07:31:33.435Z",
     "campgrounds": 5755,
     "with_pros": 5144,
     "with_cons": 1756,
@@ -828,12 +828,12 @@
     "sanity_dropped": 1764
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-28T07:15:36.357Z",
+    "generated_at": "2026-12-28T07:31:39.861Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-28T07:15:43.138Z",
+    "generated_at": "2026-12-28T07:31:48.852Z",
     "total": 7840,
     "fields": {
       "TYPE": {
@@ -865,7 +865,7 @@
         "facts": 374
       },
       "PARKING": {
-        "any": 2281,
+        "any": 2282,
         "facts": 1488
       },
       "FIRE": {
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-28T07:17:13.911Z",
+    "measured_at": "2026-12-28T07:33:51.871Z",
     "total": 7840,
     "goal": 2500,
     "fields": {
