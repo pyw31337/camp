@@ -20,13 +20,11 @@ jobs:
           node-version: 20
       - run: node pipeline/scripts/fix-p0-count-unknown.mjs
       - run: node pipeline/scripts/quality-ledger.mjs
-      - run: node pipeline/scripts/build-collect-stats.mjs || true
       - run: |
           git diff --stat
           head -20 data/quality/REPORT.md
           cmp design/renewal/app.js camping-atlas/public/app.js && echo TWIN-app.js-IDENTICAL
           cmp design/renewal/style.css camping-atlas/public/style.css && echo TWIN-style.css-IDENTICAL
-          cmp design/renewal/shell.js camping-atlas/public/shell.js && echo TWIN-shell.js-IDENTICAL
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
