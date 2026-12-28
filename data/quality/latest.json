@@ -1,12 +1,15 @@
 {
- "generated_at": "2026-12-28T07:34:16.862Z",
+ "generated_at": "2026-12-28T11:56:02.304Z",
  "date": "2026-12-28",
  "totals": {
-  "campgrounds": 7840,
-  "facts": 317806,
-  "pairs": 245567,
-  "mean_confidence": 0.77,
-  "confirmed_pct": 81.4,
+  "places": 7840,
+  "campgrounds": 4603,
+  "park_osm_places": 3237,
+  "dayuse_places": 3237,
+  "facts": 310729,
+  "pairs": 238490,
+  "mean_confidence": 0.767,
+  "confirmed_pct": 80.8,
   "corroborated": 6611,
   "conflicts": 459,
   "decisions": 69
@@ -844,7 +847,7 @@
   "PET_POLICY": {
    "coverage": 4326,
    "coverage_pct": 55.2,
-   "mean_confidence": 0.853,
+   "mean_confidence": 0.852,
    "confirmed_pct": 84.7,
    "corroborated": 1595,
    "conflicts": 343,
@@ -1562,51 +1565,51 @@
    }
   },
   "OPEN_SPRING": {
-   "coverage": 3799,
-   "coverage_pct": 48.5,
+   "coverage": 2526,
+   "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 3799
+    "CONFIRMED": 2526
    }
   },
   "OPEN_SUMMER": {
-   "coverage": 3799,
-   "coverage_pct": 48.5,
+   "coverage": 2526,
+   "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 3799
+    "CONFIRMED": 2526
    }
   },
   "OPEN_WINTER": {
-   "coverage": 3799,
-   "coverage_pct": 48.5,
+   "coverage": 2526,
+   "coverage_pct": 32.2,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 3799
+    "CONFIRMED": 2526
    }
   },
   "OPERATING_STATUS": {
-   "coverage": 7840,
-   "coverage_pct": 100,
+   "coverage": 4582,
+   "coverage_pct": 58.4,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7840
+    "CONFIRMED": 4582
    }
   },
   "SEASONAL_CLOSURE": {
@@ -2075,5 +2078,30 @@
    }
   }
  },
- "regressions": []
+ "regressions": [
+  {
+   "attr": "OPEN_SPRING",
+   "kind": "coverage",
+   "from": 3799,
+   "to": 2526
+  },
+  {
+   "attr": "OPEN_SUMMER",
+   "kind": "coverage",
+   "from": 3799,
+   "to": 2526
+  },
+  {
+   "attr": "OPEN_WINTER",
+   "kind": "coverage",
+   "from": 3799,
+   "to": 2526
+  },
+  {
+   "attr": "OPERATING_STATUS",
+   "kind": "coverage",
+   "from": 7840,
+   "to": 4582
+  }
+ ]
 }

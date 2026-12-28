@@ -52,7 +52,7 @@ function rec(p, du) {
   return {
     id: `osm-${String(p.id)}`, name: p.name, sido: p.t["addr:province"] || ref?.sido || "", sigungu: p.t["addr:city"] || p.t["addr:district"] || ref?.sigungu || "",
     lat: +c[0].toFixed(5), lng: +c[1].toFixed(5), types: du === "park" ? ["공원"] : ["물놀이터"], op: "LOCAL_GOVERNMENT", amenities: du === "water" ? ["물놀이장"] : [],
-    ...(p.t.fee === "no" ? { fee: { min: 0, g: "FREE" } } : {}), homepage: p.t.website || "", status: "운영", du, osm: osmUrl,
+    ...(p.t.fee === "no" ? { fee: { min: 0, g: "FREE" } } : {}), homepage: p.t.website || "", status: "미확인", du, osm: osmUrl,
     ...(ts.length ? { nearby_toilets: { within_2km: ts.length, within_500m: ts.filter((x) => x.m <= 500).length, nearest: ts.slice(0, 3).map((x) => ({ ...x, src: "osm" })) } } : {}),
     pf: { s: du === "park" ? `공원 · 면적 약 ${Math.round(p.a / 1000) / 10}만㎡ · 취사·그늘막 규정은 관리기관에 확인` : "공공 물놀이 시설 · 운영 기간·시간은 관리기관에 확인", t: ["PARK"] },
     src: { ...src, url: osmUrl },

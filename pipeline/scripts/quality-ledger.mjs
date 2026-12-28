@@ -53,7 +53,7 @@ for (const [k, fs] of groups) {
 const attrs = summarize(byAttr, camps.length || 1);
 const all = Object.values(byAttr).flat();
 const totals = {
-  campgrounds: camps.length, facts: [...groups.values()].reduce((n, x) => n + x.length, 0), pairs: all.length,
+  places: camps.length, campgrounds: camps.filter((c) => !/^(park|osm)-/.test(c.cid) && !c.du).length, park_osm_places: camps.filter((c) => /^(park|osm)-/.test(c.cid)).length, dayuse_places: camps.filter((c) => /^(park|osm)-/.test(c.cid) || c.du).length, facts: [...groups.values()].reduce((n, x) => n + x.length, 0), pairs: all.length,
   mean_confidence: Math.round((all.reduce((s, a) => s + a.confidence, 0) / Math.max(1, all.length)) * 1000) / 1000,
   confirmed_pct: Math.round((all.filter((a) => a.status === "VERIFIED" || a.status === "CONFIRMED").length / Math.max(1, all.length)) * 1000) / 10,
   corroborated: all.filter((a) => a.sources >= 2).length, conflicts: conflicts.length, decisions: decided.size,
@@ -82,7 +82,7 @@ const md = [
   "",
   "자동 생성(pipeline/scripts/quality-ledger.mjs). 기준·절차는 [docs/DATA_QUALITY_PROCESS.md](../../docs/DATA_QUALITY_PROCESS.md).",
   "",
-  `- 사실 ${totals.facts.toLocaleString()}건 · (캠핑장×속성) ${totals.pairs.toLocaleString()}쌍 · 캠핑장 ${totals.campgrounds.toLocaleString()}곳`,
+  `- 사실 ${totals.facts.toLocaleString()}건 · (캠핑장×속성) ${totals.pairs.toLocaleString()}쌍 · 전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳) · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳) · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳) · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳)`,
   `- 평균 신뢰도 **${totals.mean_confidence}**${fmtD(d("mean_confidence"))} · 확정 비율 **${totals.confirmed_pct}%**${fmtD(d("confirmed_pct"))}`,
   `- 독립 원천 2곳↑ 확증 ${totals.corroborated.toLocaleString()}쌍${fmtD(d("corroborated"))} · 충돌(검토 대기) **${totals.conflicts}**${fmtD(d("conflicts"))} · 검토 판정 누적 ${totals.decisions}`,
   "",

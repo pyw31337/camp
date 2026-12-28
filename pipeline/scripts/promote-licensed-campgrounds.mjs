@@ -105,10 +105,10 @@ for (const r of toPromote) {
     floors: ["파쇄석"],
     amenities: ["전기", "화장실", "샤워실", "개수대"],
     env: ["숲", "산"],
-    themes: ["사계절"],
+    themes: [],
     pets: "확인필요",
     fire: "개별",
-    seasons: ["봄", "여름", "가을", "겨울"],
+    seasons: [],
     days: ["평일", "주말"],
     booking: r.phone ? {
       primary: { platform_id: "phone", platform_name: "전화 예약", url: `tel:${r.phone.replace(/[^0-9]/g, "")}`, kind: "phone" },
@@ -133,12 +133,11 @@ for (const r of toPromote) {
       intro: `${addr}에 위치한 지자체 정식 인허가 등록 야영장인 '${r.name}'입니다.`,
       nearby: { tour: [], food: [], mart: [] },
       photos: [],
-      seasons: ["봄", "여름", "가을", "겨울"],
+      seasons: [],
       booking: newCamp.booking,
       profile: {
         fields: {
           TYPE: { value: kind, grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: r.licensed_at || "2026-01-01" } },
-          SEASON: { value: "봄·여름·가을·겨울 운영 (사계절)", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-11-10" } },
           PARKING: { value: "업장 내 주차", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } },
           POWER: { value: "전기 이용 가능", grade: "CONFIRMED", source: { label: "지방행정인허가", url: "https://www.localdata.go.kr", date: "2026-01-01" } }
         }
