@@ -1,25 +1,37 @@
 import fs from 'node:fs';
-import path from 'node:path';
-const dirs=['design/renewal/data','camping-atlas/public/data','data/facts','data/seeds','data/quality','explore/data'];
-for(const d of dirs){try{console.log('DIR',d,fs.readdirSync(d).map(f=>f+':'+fs.statSync(path.join(d,f)).size).join(' '))}catch(e){console.log('DIR',d,'ERR',e.code)}}
-const files=['design/renewal/data/catalog.json','camping-atlas/public/data/catalog.json','data/facts/campgrounds.ndjson'];
+import crypto from 'node:crypto';
 const cnt=(a,f)=>{const m={};for(const x of a){const k=f(x);m[k]=(m[k]||0)+1}return m};
-for(const file of files){
- if(!fs.existsSync(file)){console.log('MISS',file);continue}
- const raw=fs.readFileSync(file,'utf8');
- let rows;
- if(file.endsWith('.ndjson')) rows=raw.trim().split(/\n+/).map(l=>JSON.parse(l));
- else{const j=JSON.parse(raw);console.log(file,'topKeys',Object.keys(j));rows=j.camps||j.places||j.items||j.data||[];if(!Array.isArray(rows))rows=[]}
- console.log('\nFILE',file,'rows',rows.length,'bytes',raw.length);
- if(rows[0])console.log('keys',Object.keys(rows[0]).join(','));
- const id=r=>String(r.id||r.cid||'');
- console.log('prefix',cnt(rows,r=>id(r).split('-')[0]||'(none)'));
- console.log('du',cnt(rows,r=>String(r.du)));
- console.log('cat',cnt(rows,r=>String(r.cat||r.category||r.type)));
- console.log('src',cnt(rows,r=>String(r.src||r.source||r.origin)));
- console.log('status',cnt(rows,r=>String(r.status)));
- console.log('seasons',cnt(rows,r=>JSON.stringify(r.seasons)));
- console.log('combo',cnt(rows,r=>[id(r).split('-')[0],r.du,r.status,Array.isArray(r.seasons)?r.seasons.length:'-'].join('|')));
- for(const p of ['park','osm']){const s=rows.find(r=>id(r).startsWith(p+'-'));if(s)console.log('sample',p,JSON.stringify(s).slice(0,1200))}
- const lic=rows.find(r=>JSON.stringify(r).includes('licensed')||JSON.stringify(r).includes('인허가'));if(lic)console.log('sample licensed-ish',JSON.stringify(lic).slice(0,1200));
+const load=f=>{const raw=fs.readFileSync(f,'utf8');return f.endsWith('.ndjson')?raw.trim().split(/\n+/).filter(Boolean).map(l=>JSON.parse(l)):JSON.parse(raw)};
+const kind=r=>{const id=String(r.id||r.cid||'');if(id.startsWith('park-'))return 'park';if(id.startsWith('osm-'))return 'osm';if(r.du)return 'dayuse-other';return 'stay'};
+for(const f of ['design/renewal/data/catalog.json','camping-atlas/public/data/catalog.json']){
+ const j=load(f);const rows=j.campgrounds||[];
+ console.log('CATALOG',f,'counts',JSON.stringify(j.counts),'rows',rows.length);
+ console.log(' keys',rows[0]&&Object.keys(rows[0]).join(','));
+ console.log(' kind',cnt(rows,kind));
+ console.log(' kind|status|seasons',cnt(rows,r=>[kind(r),r.status,JSON.stringify(r.seasons)].join('|')));
+ console.log(' kind|src',cnt(rows,r=>[kind(r),r.src||r.source||''].join('|')));
+ for(const k of ['park','osm','dayuse-other','stay']){const s=rows.find(r=>kind(r)===k);if(s)console.log(' sample',k,JSON.stringify(s).slice(0,900))}
+}
+for(const f of fs.readdirSync('data/facts').filter(x=>x.endsWith('.ndjson')).map(x=>'data/facts/'+x)){
+ const rows=load(f);console.log('FACTS',f,'rows',rows.length,'keys',rows[0]&&Object.keys(rows[0]).join(','));
+ console.log(' kind',cnt(rows,kind));
+ for(const key of ['status','seasons','season','operating_seasons','operating_status','src','source','cat','du']){
+  if(rows.some(r=>key in r))console.log(' ',key,cnt(rows,r=>kind(r)+'|'+JSON.stringify(r[key])));
+ }
+ for(const k of ['park','osm','stay']){const s=rows.find(r=>kind(r)===k);if(s)console.log(' sample',k,JSON.stringify(s).slice(0,700))}
+}
+const walk=(d,out=[])=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name==='.git'||e.name==='node_modules')continue;const p=d+'/'+e.name;if(e.isDirectory())walk(p,out);else if(/\.(mjs|js|json|md|html)$/.test(e.name)&&fs.statSync(p).size<8000000)out.push(p)}return out};
+const pats=['park-','osm-','seasons','사계절','운영중','status'];
+for(const f of walk('pipeline')){const t=fs.readFileSync(f,'utf8');const hits=pats.map(p=>[p,t.split(p).length-1]).filter(([,n])=>n);if(hits.length)console.log('PIPE',f,JSON.stringify(hits))}
+for(const name of fs.readdirSync('design/renewal')){
+ const a='design/renewal/'+name,b='camping-atlas/public/'+name;
+ if(fs.existsSync(b)&&fs.statSync(a).isFile()&&fs.statSync(b).isFile()){
+  const ha=crypto.createHash('sha256').update(fs.readFileSync(a)).digest('hex');
+  const hb=crypto.createHash('sha256').update(fs.readFileSync(b)).digest('hex');
+  console.log('TWIN',name,ha===hb?'IDENTICAL':'DIFF',fs.statSync(a).size,fs.statSync(b).size);
+ }
+}
+for(const name of fs.readdirSync('design/renewal/data')){
+ const a='design/renewal/data/'+name,b='camping-atlas/public/data/'+name;
+ if(fs.existsSync(b)){const ha=crypto.createHash('sha256').update(fs.readFileSync(a)).digest('hex');const hb=crypto.createHash('sha256').update(fs.readFileSync(b)).digest('hex');console.log('TWIN data/'+name,ha===hb?'IDENTICAL':'DIFF',fs.statSync(a).size,fs.statSync(b).size)}
 }
