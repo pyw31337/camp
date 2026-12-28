@@ -180,7 +180,7 @@
    "coverage": {
     "campgrounds": 5007,
     "by_grade": {
-     "MENTION": 8886,
+     "MENTION": 8887,
      "CONFIRMED": 6282,
      "OPERATOR": 2665
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4294,
+    "campgrounds": 4295,
     "by_grade": {
-     "MENTION": 24337
+     "MENTION": 24338
     }
    }
   },
@@ -589,7 +589,7 @@
    "coverage": {
     "campgrounds": 4122,
     "by_grade": {
-     "MENTION": 6283,
+     "MENTION": 6284,
      "OPERATOR": 904,
      "REFERENCE": 491,
      "CONFIRMED": 2
@@ -634,7 +634,7 @@
    "coverage": {
     "campgrounds": 3145,
     "by_grade": {
-     "MENTION": 4446,
+     "MENTION": 4447,
      "OPERATOR": 177,
      "CONFIRMED": 7,
      "REFERENCE": 512
@@ -769,7 +769,7 @@
     "campgrounds": 1770,
     "by_grade": {
      "CONFIRMED": 2004,
-     "MENTION": 957,
+     "MENTION": 958,
      "OPERATOR": 909,
      "VERIFIED": 45
     }
@@ -1477,9 +1477,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3799,
+    "campgrounds": 2524,
     "by_grade": {
-     "CONFIRMED": 3799
+     "CONFIRMED": 2524
     }
    }
   },
@@ -1490,9 +1490,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3799,
+    "campgrounds": 2524,
     "by_grade": {
-     "CONFIRMED": 3799
+     "CONFIRMED": 2524
     }
    }
   },
@@ -1503,9 +1503,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3799,
+    "campgrounds": 2524,
     "by_grade": {
-     "CONFIRMED": 3799
+     "CONFIRMED": 2524
     }
    }
   },
@@ -1516,9 +1516,9 @@
    "type": "bool",
    "filter": "eq",
    "coverage": {
-    "campgrounds": 3799,
+    "campgrounds": 2524,
     "by_grade": {
-     "CONFIRMED": 3799
+     "CONFIRMED": 2524
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-28T07:33:52.854Z"
+ "generated_at": "2026-12-28T19:45:00.918Z"
 }
