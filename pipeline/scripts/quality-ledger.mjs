@@ -82,7 +82,7 @@ const md = [
   "",
   "자동 생성(pipeline/scripts/quality-ledger.mjs). 기준·절차는 [docs/DATA_QUALITY_PROCESS.md](../../docs/DATA_QUALITY_PROCESS.md).",
   "",
-  `- 사실 ${totals.facts.toLocaleString()}건 · (캠핑장×속성) ${totals.pairs.toLocaleString()}쌍 · 전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳)`,
+  `- 사실 ${totals.facts.toLocaleString()}건 · (캠핑장×속성) ${totals.pairs.toLocaleString()}쌍 · 전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (전체 장소 ${totals.places.toLocaleString('ko-KR')}곳 (캠핑장 ${totals.campgrounds.toLocaleString('ko-KR')}곳 · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳) · 공원·OSM 장소 ${totals.park_osm_places.toLocaleString('ko-KR')}곳 · 당일 장소 ${totals.dayuse_places.toLocaleString('ko-KR')}곳)`,
   `- 평균 신뢰도 **${totals.mean_confidence}**${fmtD(d("mean_confidence"))} · 확정 비율 **${totals.confirmed_pct}%**${fmtD(d("confirmed_pct"))}`,
   `- 독립 원천 2곳↑ 확증 ${totals.corroborated.toLocaleString()}쌍${fmtD(d("corroborated"))} · 충돌(검토 대기) **${totals.conflicts}**${fmtD(d("conflicts"))} · 검토 판정 누적 ${totals.decisions}`,
   "",
