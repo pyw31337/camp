@@ -334,10 +334,37 @@ export async function importGoCampingSnapshot(pool, campgrounds, { batchSize = 5
   const workers = Math.max(1, Math.min(concurrency, starts.length));
   await Promise.all(Array.from({ length: workers }, worker));
   if (failed) throw failed;
+  counts.source_assertions_pruned = await pruneSourceAssertions(pool);
   return counts;
 }
 
 function defaultConcurrency() {
   const value = Number(process.env.DB_IMPORT_CONCURRENCY);
   return Number.isInteger(value) && value > 0 ? value : 6;
+}
+
+// source_assertion 스냅샷 보존 정책: (entity_type, entity_id, field_name)당 최신 3개만 남긴다.
+// 2026-12-28 수동 정리로 38,949행을 지워 DB가 301MiB에서 191MiB가 됐고, 같은 누적을 막으려
+// 매 동기화 후 오래된 superseded 행을 정리한다. 현재 행(superseded_at IS NULL)은 순위와
+// 무관하게 지우지 않으므로, 보존 개수를 넘는 현재 행이 있어도 안전하다.
+export const SOURCE_ASSERTION_RETENTION_PER_ENTITY_FIELD = 3;
+
+export async function pruneSourceAssertions(pool, retention = SOURCE_ASSERTION_RETENTION_PER_ENTITY_FIELD) {
+  if (!Number.isInteger(retention) || retention < 1) throw new Error("source_assertion 보존 개수는 1 이상의 정수여야 합니다.");
+  const result = await pool.query(
+    `DELETE FROM source_assertion
+      WHERE id IN (
+        SELECT id FROM (
+          SELECT id, superseded_at,
+                 ROW_NUMBER() OVER (
+                   PARTITION BY entity_type, entity_id, field_name
+                   ORDER BY observed_at DESC, created_at DESC, id DESC
+                 ) AS rn
+            FROM source_assertion
+        ) ranked
+        WHERE rn > $1 AND superseded_at IS NOT NULL
+      )`,
+    [retention],
+  );
+  return result.rowCount ?? 0;
 }
