@@ -706,9 +706,9 @@
     "with_no_tags": 2379,
     "with_notices": 228
   },
-  "updated_at": "2026-12-28T06:57:50.401Z",
+  "updated_at": "2026-12-28T07:15:03.256Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-28T06:57:51.286Z",
+    "generated_at": "2026-12-28T07:15:03.955Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,9 +721,9 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-28T06:57:51.715Z",
-    "campgrounds_with_spec": 4748,
-    "roundup_reviews_skipped": 18332,
+    "generated_at": "2026-12-28T07:15:04.338Z",
+    "campgrounds_with_spec": 4746,
+    "roundup_reviews_skipped": 18331,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
@@ -763,7 +763,7 @@
       },
       "PET_POLICY": {
         "official": 895,
-        "mention": 2347
+        "mention": 2350
       },
       "PARKING": {
         "official": 407,
@@ -779,7 +779,7 @@
       },
       "SITE_SIZE": {
         "official": 291,
-        "mention": 696
+        "mention": 698
       },
       "REFUND_POLICY": {
         "official": 688,
@@ -820,7 +820,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-28T06:58:29.095Z",
+    "generated_at": "2026-12-28T07:15:31.852Z",
     "campgrounds": 5755,
     "with_pros": 5144,
     "with_cons": 1756,
@@ -828,12 +828,12 @@
     "sanity_dropped": 1764
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-28T06:58:35.694Z",
+    "generated_at": "2026-12-28T07:15:36.357Z",
     "campgrounds": 7829,
     "details": 7829
   },
   "profiles": {
-    "generated_at": "2026-12-28T06:58:44.146Z",
+    "generated_at": "2026-12-28T07:15:43.138Z",
     "total": 7840,
     "fields": {
       "TYPE": {
@@ -865,8 +865,8 @@
         "facts": 374
       },
       "PARKING": {
-        "any": 2282,
-        "facts": 1489
+        "any": 2281,
+        "facts": 1488
       },
       "FIRE": {
         "any": 3772,
@@ -910,7 +910,7 @@
       }
     },
     "tags": {
-      "SITE_PARKING": 1416,
+      "SITE_PARKING": 1415,
       "MOUNTAIN": 2545,
       "GLAMPING": 664,
       "FAMILY": 2364,
@@ -935,8 +935,8 @@
       "FIREWOOD": 32
     },
     "facts_distribution": {
-      "0-5": 4980,
-      "6-9": 2207,
+      "0-5": 4981,
+      "6-9": 2206,
       "10-13": 523,
       "14-18": 130
     },
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-28T07:00:35.521Z",
+    "measured_at": "2026-12-28T07:17:13.911Z",
     "total": 7840,
     "goal": 2500,
     "fields": {

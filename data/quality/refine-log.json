@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T07:00:36.379Z",
+ "generated_at": "2026-12-28T07:17:14.647Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 392,
- "recoded": 245,
+ "recoded": 249,
  "scoped": 1002,
  "items": [
   {
@@ -5788,6 +5788,28 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "loc-a7b916a0",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=IWP1gq08QjE",
+   "quote": "[영월]애견동반가능 동물원::영월펫힐링달빛동물원(영월캠핑장) 애견동반데이트코스 추천 [영월]애견동반가능 동물원::영월펫힐링달빛동물원(영월캠핑장) 애견동반데이트코스 추천",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-a7b916a0",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=IWP1gq08QjE",
+   "quote": "[영월]애견동반가능 동물원::영월펫힐링달빛동물원(영월캠핑장) 애견동반데이트코스 추천 [영월]애견동반가능 동물원::영월펫힐링달빛동물원(영월캠핑장) 애견동반데이트코스 추천",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "loc-888039fc",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -5808,6 +5830,17 @@
    "quote": "20261003~05 | 에이미캠핑장 A7번 | 애견동반 가능 , 키즈가능 영월 에이.....",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-639bc0d9",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=zfYnz6BzGZk",
+   "quote": "요? 그리고 친절하신 사장님 내외분! 아! #애견동반캠핑장 ㆍ소형견 동반 가능하답니다^^♡ 새벽녘 새소리와 물소리에 바람 하늘거리는 소리^^ 여유를 만끽할 수 있는 곳이라 할 수 있습니다 저의 #마가리캠핑장",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "loc-b78ea8a2",
@@ -5840,6 +5873,17 @@
    "quote": "반려견 동반 가능 객실 펜션은 반려동물 동반이 안 되지만, 카라반 마동·바동과 글램핑 C·D동은...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-9b3b8181",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "SMALL_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=vI-gwoiGpyc",
+   "quote": "캠핑장 | 소형견캠핑장 | 애견전용캠핑장 | 애견캠핑 | 캠핑장추천 | 애견캠핑장 | 감성캠핑 | 캠핑장 | 미산분교캠핑장 | 강원도인제캠핑장 | 계곡캠핑장 | 대형견캠핑장 | 소형견캠핑장 | 애견전용캠핑장",
+   "action": "recode",
+   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "loc-89a34fd2",
