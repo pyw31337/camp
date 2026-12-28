@@ -1,37 +1,21 @@
 import fs from 'node:fs';
-import crypto from 'node:crypto';
 const cnt=(a,f)=>{const m={};for(const x of a){const k=f(x);m[k]=(m[k]||0)+1}return m};
-const load=f=>{const raw=fs.readFileSync(f,'utf8');return f.endsWith('.ndjson')?raw.trim().split(/\n+/).filter(Boolean).map(l=>JSON.parse(l)):JSON.parse(raw)};
 const kind=r=>{const id=String(r.id||r.cid||'');if(id.startsWith('park-'))return 'park';if(id.startsWith('osm-'))return 'osm';if(r.du)return 'dayuse-other';return 'stay'};
-for(const f of ['camping-atlas/public/data/catalog.json']){
- const j=load(f);const rows=j.campgrounds||[];
- console.log('CATALOG',f,'counts',JSON.stringify(j.counts),'rows',rows.length);
- console.log(' keys',rows[0]&&Object.keys(rows[0]).join(','));
- console.log(' kind',cnt(rows,kind));
- console.log(' kind|status|seasons',cnt(rows,r=>[kind(r),r.status,JSON.stringify(r.seasons)].join('|')));
- console.log(' kind|src',cnt(rows,r=>[kind(r),r.src||r.source||''].join('|')));
- for(const k of ['park','osm','dayuse-other','stay']){const s=rows.find(r=>kind(r)===k);if(s)console.log(' sample',k,JSON.stringify(s).slice(0,900))}
+const j=JSON.parse(fs.readFileSync('camping-atlas/public/data/catalog.json','utf8'));
+const rows=j.campgrounds||[];
+console.log('CATALOG counts',JSON.stringify(j.counts),'rows',rows.length,'keys',Object.keys(rows[0]).join(','));
+console.log('kind',cnt(rows,kind));
+console.log('kind|status|seasons',cnt(rows,r=>[kind(r),r.status,JSON.stringify(r.seasons)].join('|')));
+console.log('kind|cat',cnt(rows,r=>[kind(r),r.cat].join('|')));
+for(const k of ['park','osm','dayuse-other']){const s=rows.find(r=>kind(r)===k);console.log('sample',k,JSON.stringify(s))}
+const stayAll=rows.filter(r=>kind(r)==='stay'&&JSON.stringify(r.seasons)==='["봄","여름","가을","겨울"]');
+console.log('stay all-seasons',stayAll.length,'sample',JSON.stringify(stayAll[0]));
+const files=['pipeline/lib/web-catalog.mjs','pipeline/lib/campground-profile.mjs','pipeline/scripts/apply-dayuse-seed.mjs','pipeline/scripts/build-dayuse-osm.mjs','pipeline/scripts/build-public-leisure.mjs','pipeline/scripts/promote-licensed-campgrounds.mjs','pipeline/scripts/quality-ledger.mjs','pipeline/scripts/publish-explorer-pages.mjs','pipeline/scripts/build-collect-stats.mjs','pipeline/lib/fact-store.mjs','pipeline/lib/explore-data.mjs'];
+const re=/season|status|사계절|운영|영업|park-|osm-|campgrounds|counts|dayuse|du\b/i;
+for(const f of files){
+ if(!fs.existsSync(f)){console.log('MISS',f);continue}
+ console.log('\n==',f);
+ fs.readFileSync(f,'utf8').split('\n').forEach((l,i)=>{if(re.test(l))console.log((i+1)+': '+l.trim().slice(0,240))});
 }
-for(const f of fs.readdirSync('data/facts').filter(x=>x.endsWith('.ndjson')).map(x=>'data/facts/'+x)){
- const rows=load(f);console.log('FACTS',f,'rows',rows.length,'keys',rows[0]&&Object.keys(rows[0]).join(','));
- console.log(' kind',cnt(rows,kind));
- for(const key of ['status','seasons','season','operating_seasons','operating_status','src','source','cat','du']){
-  if(rows.some(r=>key in r))console.log(' ',key,cnt(rows,r=>kind(r)+'|'+JSON.stringify(r[key])));
- }
- for(const k of ['park','osm','stay']){const s=rows.find(r=>kind(r)===k);if(s)console.log(' sample',k,JSON.stringify(s).slice(0,700))}
-}
-const walk=(d,out=[])=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name==='.git'||e.name==='node_modules')continue;const p=d+'/'+e.name;if(e.isDirectory())walk(p,out);else if(/\.(mjs|js|json|md|html)$/.test(e.name)&&fs.statSync(p).size<8000000)out.push(p)}return out};
-const pats=['park-','osm-','seasons','사계절','운영중','status'];
-for(const f of walk('pipeline')){const t=fs.readFileSync(f,'utf8');const hits=pats.map(p=>[p,t.split(p).length-1]).filter(([,n])=>n);if(hits.length)console.log('PIPE',f,JSON.stringify(hits))}
-for(const name of fs.readdirSync('design/renewal')){
- const a='design/renewal/'+name,b='camping-atlas/public/'+name;
- if(fs.existsSync(b)&&fs.statSync(a).isFile()&&fs.statSync(b).isFile()){
-  const ha=crypto.createHash('sha256').update(fs.readFileSync(a)).digest('hex');
-  const hb=crypto.createHash('sha256').update(fs.readFileSync(b)).digest('hex');
-  console.log('TWIN',name,ha===hb?'IDENTICAL':'DIFF',fs.statSync(a).size,fs.statSync(b).size);
- }
-}
-for(const name of fs.readdirSync('design/renewal/data')){
- const a='design/renewal/data/'+name,b='camping-atlas/public/data/'+name;
- if(fs.existsSync(b)){const ha=crypto.createHash('sha256').update(fs.readFileSync(a)).digest('hex');const hb=crypto.createHash('sha256').update(fs.readFileSync(b)).digest('hex');console.log('TWIN data/'+name,ha===hb?'IDENTICAL':'DIFF',fs.statSync(a).size,fs.statSync(b).size)}
-}
+console.log('\nAPP status/seasons lines');
+fs.readFileSync('design/renewal/app.js','utf8').split('\n').forEach((l,i)=>{if(/\.status|\.seasons|status:|seasons:/.test(l))console.log((i+1)+': '+l.trim().slice(0,240))});
