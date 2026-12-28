@@ -17010,11 +17010,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-26T07:58:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-08T22:58:00.000Z",
         "next_web_due": null,
-        "priority_score": 117
+        "priority_score": 99
       }
     },
     {
@@ -17579,6 +17579,52 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-08T05:13:51.214Z",
         "priority_score": 28
+      }
+    },
+    {
+      "id": "100604",
+      "name": "메이드캠퍼스",
+      "sido": "경기",
+      "sigungu": "포천시",
+      "kind": "campground",
+      "priority": 142,
+      "gaps": [
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 20,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-18T07:28:00+09:00",
+        "last_web_at": "2026-10-25T23:24:26.488Z",
+        "next_social_due": "2026-12-31T22:28:00.000Z",
+        "next_web_due": "2026-11-08T23:24:26.488Z",
+        "priority_score": 56
       }
     },
     {
@@ -21636,11 +21682,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-19T21:27:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
-        "priority_score": 99
+        "priority_score": 89
       }
     },
     {
@@ -21680,11 +21726,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-26T07:58:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-08T22:58:00.000Z",
         "next_web_due": null,
-        "priority_score": 109
+        "priority_score": 91
       }
     },
     {
@@ -21724,11 +21770,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-19T21:27:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
-        "priority_score": 99
+        "priority_score": 89
       }
     },
     {
@@ -37721,6 +37767,48 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-08T21:29:23.678Z",
         "priority_score": 20
+      }
+    },
+    {
+      "id": "101543",
+      "name": "은하수별빛마을",
+      "sido": "강원",
+      "sigungu": "홍천군",
+      "kind": "campground",
+      "priority": 128,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner",
+        "operator"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 48,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-16T17:56:00+09:00",
+        "last_web_at": "2026-12-24T09:34:27.072Z",
+        "next_social_due": "2026-12-30T08:56:00.000Z",
+        "next_web_due": "2027-01-07T09:34:27.072Z",
+        "priority_score": 36
       }
     },
     {
@@ -60489,6 +60577,80 @@
       }
     },
     {
+      "id": "3175",
+      "name": "파라다이스 캐빈파크",
+      "sido": "충남",
+      "sigungu": "아산시",
+      "kind": "campground",
+      "priority": 121,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 47,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-17T02:46:00+09:00",
+        "last_web_at": "2026-10-22T21:08:03.464Z",
+        "next_social_due": "2026-12-30T17:46:00.000Z",
+        "next_web_due": "2026-11-05T21:08:03.464Z",
+        "priority_score": 31
+      }
+    },
+    {
+      "id": "3174",
+      "name": "파라다이스 캠핑장",
+      "sido": "경남",
+      "sigungu": "통영시",
+      "kind": "campground",
+      "priority": 121,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 51,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-19T21:27:00+09:00",
+        "last_web_at": "2026-10-24T16:03:18.250Z",
+        "next_social_due": "2027-01-02T12:27:00.000Z",
+        "next_web_due": "2026-11-07T16:03:18.250Z",
+        "priority_score": 28
+      }
+    },
+    {
       "id": "102167",
       "name": "파랑새 캠핑장",
       "sido": "충남",
@@ -63517,11 +63679,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-19T21:27:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
-        "priority_score": 91
+        "priority_score": 81
       }
     },
     {
@@ -63555,11 +63717,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-19T21:27:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
-        "priority_score": 91
+        "priority_score": 81
       }
     },
     {
@@ -63593,11 +63755,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-24T18:03:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": null,
-        "priority_score": 75
+        "priority_score": 57
       }
     },
     {
@@ -95904,11 +96066,11 @@
         "has_homepage": true
       },
       "collection": {
-        "last_social_at": null,
+        "last_social_at": "2026-12-24T18:03:00+09:00",
         "last_web_at": null,
-        "next_social_due": null,
+        "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": null,
-        "priority_score": 75
+        "priority_score": 57
       }
     },
     {
@@ -110524,9 +110686,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T22:56:20.215Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-21T22:56:20.215Z",
         "priority_score": 12
       }
     },
@@ -124879,9 +125041,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T22:51:19.764Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-21T22:51:19.764Z",
         "priority_score": 57
       }
     },
@@ -130422,7 +130584,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T06:51:08.553Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 106
@@ -131482,7 +131644,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-06T23:16:07.715Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 122
@@ -134506,7 +134668,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-04T00:26:14.881Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 122
@@ -141025,7 +141187,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-06T06:47:36.787Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 122
@@ -155441,7 +155603,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-04T17:21:33.587Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 122
@@ -172441,7 +172603,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T01:06:31.124Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 77
@@ -188440,7 +188602,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T13:05:35.287Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 61
@@ -206971,7 +207133,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T01:04:00.049Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 104
@@ -222403,7 +222565,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-04T17:21:52.165Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 88
@@ -225097,7 +225259,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T06:50:11.196Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 104
@@ -230182,7 +230344,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T19:36:03.875Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 77
@@ -237388,7 +237550,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-06T06:45:39.828Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 77
@@ -261833,9 +261995,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-30T23:28:36.497Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-13T23:28:36.497Z",
         "priority_score": 97
       }
     },
@@ -262020,7 +262182,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T00:37:44.761Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 59
@@ -262860,9 +263022,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T08:00:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-02T21:51:52.356Z",
         "next_social_due": "2027-01-06T23:00:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-16T21:51:52.356Z",
         "priority_score": 81
       }
     },
@@ -263694,9 +263856,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-01T13:27:54.838Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-15T13:27:54.838Z",
         "priority_score": 54
       }
     },
@@ -263786,7 +263948,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-07T01:01:22.500Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 43
@@ -264776,7 +264938,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-06T23:15:00.691Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 59
@@ -268280,9 +268442,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T08:00:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-01T23:02:55.118Z",
         "next_social_due": "2027-01-06T23:00:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-15T23:02:55.118Z",
         "priority_score": 97
       }
     },
@@ -268706,7 +268868,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-27T22:29:18.171Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 104
@@ -270944,7 +271106,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-04T00:31:27.962Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 59
@@ -271186,7 +271348,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-29T22:58:31.865Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 104
@@ -273086,9 +273248,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-02T00:50:43.503Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-16T00:50:43.503Z",
         "priority_score": 52
       }
     },
@@ -273400,7 +273562,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-27T22:31:48.507Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 43
@@ -276892,7 +277054,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T23:46:18.106Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 69
@@ -277796,9 +277958,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-24T18:03:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-30T22:25:26.556Z",
         "next_social_due": "2027-01-07T09:03:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-13T22:25:26.556Z",
         "priority_score": 52
       }
     },
@@ -278257,7 +278419,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-30T12:41:53.800Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 114
@@ -279229,7 +279391,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T00:42:10.671Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 51
@@ -280084,7 +280246,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T00:39:29.767Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 51
@@ -280850,6 +281012,48 @@
         "next_social_due": "2027-01-06T23:00:00.000Z",
         "next_web_due": null,
         "priority_score": 70
+      }
+    },
+    {
+      "id": "osm-w366966600",
+      "name": "부여 정림사지",
+      "sido": "충남",
+      "sigungu": "부여군",
+      "kind": "day-use",
+      "priority": 78,
+      "gaps": [
+        "checkout",
+        "booking",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "퇴실",
+        "예약 경로",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 19,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-21T06:41:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2027-01-03T21:41:00.000Z",
+        "next_web_due": null,
+        "priority_score": 43
       }
     },
     {
@@ -283926,9 +284130,9 @@
       },
       "collection": {
         "last_social_at": "2026-12-22T09:37:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-30T14:35:25.939Z",
         "next_social_due": "2027-01-05T00:37:00.000Z",
-        "next_web_due": null,
+        "next_web_due": "2026-11-13T14:35:25.939Z",
         "priority_score": 28
       }
     },
@@ -286181,7 +286385,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-26T22:43:48.169Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 51
@@ -286258,7 +286462,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-05T00:39:42.240Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 35
@@ -286581,7 +286785,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-19T21:27:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-03T02:18:44.541Z",
         "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
         "priority_score": 44
@@ -287145,7 +287349,7 @@
         "last_web_at": null,
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": null,
-        "priority_score": 52
+        "priority_score": 44
       }
     },
     {
@@ -287500,7 +287704,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-19T21:27:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-11-03T02:22:53.035Z",
         "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
         "priority_score": 52
@@ -287713,7 +287917,7 @@
         "last_web_at": null,
         "next_social_due": "2027-01-10T23:07:00.000Z",
         "next_web_due": null,
-        "priority_score": 28
+        "priority_score": 36
       }
     },
     {
@@ -289537,7 +289741,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-21T06:41:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-30T12:32:46.326Z",
         "next_social_due": "2027-01-03T21:41:00.000Z",
         "next_web_due": null,
         "priority_score": 35
@@ -291865,7 +292069,7 @@
       },
       "collection": {
         "last_social_at": "2026-12-19T21:27:00+09:00",
-        "last_web_at": null,
+        "last_web_at": "2026-10-26T20:41:46.930Z",
         "next_social_due": "2027-01-02T12:27:00.000Z",
         "next_web_due": null,
         "priority_score": 81

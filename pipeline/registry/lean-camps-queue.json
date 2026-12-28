@@ -2334,7 +2334,7 @@
       "hasFee": false,
       "hasReview": true,
       "missingScore": 5,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
     },
     {
       "id": "pilot-006-yeonin-valley",
@@ -2345,7 +2345,7 @@
       "hasFee": false,
       "hasReview": true,
       "missingScore": 5,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
     },
     {
       "id": "pdu-amazing-gimpo",
@@ -6254,6 +6254,17 @@
       "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
     },
     {
+      "id": "102290",
+      "name": "도마령캠핑장",
+      "sido": "충북",
+      "sigungu": "영동군",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
+    },
+    {
       "id": "1318",
       "name": "별고을오토캠핑장",
       "sido": "경북",
@@ -6414,6 +6425,17 @@
       "hasReview": true,
       "missingScore": 3,
       "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
+    },
+    {
+      "id": "102271",
+      "name": "화랑의 언덕 캠핑장",
+      "sido": "경북",
+      "sigungu": "경주시",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
     },
     {
       "id": "102258",
@@ -9215,6 +9237,18 @@
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
     },
     {
+      "id": "101578",
+      "name": "팜데이",
+      "sido": "충북",
+      "sigungu": "제천시",
+      "tel": "0507-1484-9770",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
+    },
+    {
       "id": "101879",
       "name": "임진강 햇살 글램핑",
       "sido": "경기",
@@ -9737,6 +9771,17 @@
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
     },
     {
+      "id": "101738",
+      "name": "휴파티",
+      "sido": "경남",
+      "sigungu": "김해시",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
+    },
+    {
       "id": "101740",
       "name": "캠퍼디",
       "sido": "경기",
@@ -9836,6 +9881,17 @@
       "hasReview": true,
       "missingScore": 3,
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
+    },
+    {
+      "id": "101706",
+      "name": "음성농촌관광농원(농업회사법인 하나주식회사)",
+      "sido": "충북",
+      "sigungu": "음성군",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
     },
     {
       "id": "101715",
@@ -11378,7 +11434,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
     },
     {
       "id": "pilot-003-duruwell",
@@ -11389,7 +11445,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
     },
     {
       "id": "pilot-007-soeggol",
@@ -11400,7 +11456,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
     },
     {
       "id": "pilot-009-ninehills",
@@ -11411,7 +11467,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
     },
     {
       "id": "pilot-010-yumyeongsan",
@@ -11422,7 +11478,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-24T18:03:00+09:00"
     },
     {
       "id": "pilot-014-dutasan",
@@ -11434,7 +11490,7 @@
       "hasFee": true,
       "hasReview": true,
       "missingScore": 3,
-      "lastEnrichedAt": null
+      "lastEnrichedAt": "2026-12-24T18:03:00+09:00"
     },
     {
       "id": "pdu-lagrills-yongin",
@@ -26191,18 +26247,6 @@
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
     },
     {
-      "id": "7637",
-      "name": "문경또또캠핑장",
-      "sido": "경북",
-      "sigungu": "문경시",
-      "tel": "010-4871-2024",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
       "id": "7936",
       "name": "이화만리 캠핑 체험마을",
       "sido": "경북",
@@ -26261,18 +26305,6 @@
       "hasReview": true,
       "missingScore": 2,
       "lastEnrichedAt": "2026-12-26T07:58:00+09:00"
-    },
-    {
-      "id": "1066",
-      "name": "명학산 캠핑장",
-      "sido": "경기",
-      "sigungu": "파주시",
-      "tel": "010-6649-2387",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
     },
     {
       "id": "8103",
@@ -26363,18 +26395,6 @@
       "sido": "경남",
       "sigungu": "합천군",
       "tel": "010-5438-4165",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
-    },
-    {
-      "id": "102034",
-      "name": "캠핑킹 관광농원",
-      "sido": "충남",
-      "sigungu": "예산군",
-      "tel": "0507-1427-7071",
       "hasPhoto": true,
       "hasFee": false,
       "hasReview": true,
@@ -26867,18 +26887,6 @@
       "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
     },
     {
-      "id": "6778",
-      "name": "더좋은 펜션 캠핑장",
-      "sido": "강원",
-      "sigungu": "영월군",
-      "tel": "033-375-1259",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
       "id": "100389",
       "name": "두더지CAMP",
       "sido": "충북",
@@ -26967,18 +26975,6 @@
       "sido": "경기",
       "sigungu": "포천시",
       "tel": "010-8909-7082",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
-      "id": "8113",
-      "name": "아미캠핑장",
-      "sido": "경기",
-      "sigungu": "연천군",
-      "tel": "010-7557-5483",
       "hasPhoto": true,
       "hasFee": false,
       "hasReview": true,
@@ -27269,18 +27265,6 @@
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
     },
     {
-      "id": "101512",
-      "name": "달산 글램핑",
-      "sido": "충남",
-      "sigungu": "태안군",
-      "tel": "010-9415-9388",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
       "id": "343",
       "name": "교래생태체험장",
       "sido": "제주",
@@ -27493,18 +27477,6 @@
       "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
     },
     {
-      "id": "100376",
-      "name": "Little 80",
-      "sido": "경북",
-      "sigungu": "경산시",
-      "tel": "010-3535-7938",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
       "id": "100585",
       "name": "에스원캠프",
       "sido": "경기",
@@ -27660,18 +27632,6 @@
       "sido": "강원",
       "sigungu": "홍천군",
       "tel": "010-9282-1778",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
-      "id": "2621",
-      "name": "자연속 캠핑장",
-      "sido": "경남",
-      "sigungu": "밀양시",
-      "tel": "010-2577-8161",
       "hasPhoto": true,
       "hasFee": false,
       "hasReview": true,
@@ -28002,18 +27962,6 @@
       "lastEnrichedAt": "2026-12-18T07:28:00+09:00"
     },
     {
-      "id": "7862",
-      "name": "하너미 캠핑장",
-      "sido": "충북",
-      "sigungu": "충주시",
-      "tel": "043-854-0054",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
-    },
-    {
       "id": "101389",
       "name": "보령교육가족체험장",
       "sido": "충남",
@@ -28071,18 +28019,6 @@
       "hasReview": true,
       "missingScore": 2,
       "lastEnrichedAt": "2026-12-18T07:28:00+09:00"
-    },
-    {
-      "id": "7726",
-      "name": "소나무 풍경 펜션 야영장",
-      "sido": "경남",
-      "sigungu": "창녕군",
-      "tel": "055-536-3889",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": true,
-      "missingScore": 2,
-      "lastEnrichedAt": "2026-12-19T21:27:00+09:00"
     },
     {
       "id": "8070",
