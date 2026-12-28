@@ -259,7 +259,7 @@ export function buildExploreRecords(camps, toilets, fees, seoul = new Map(), not
       tel: null,
       homepage: bookingUrl,
       op,
-      status: "운영",
+      status: "미확인",
       types: ["일반야영장", "자동차야영장"],
       kinds: [["AUTO_PITCH", totalSites]],
       sizes: (p.zones || []).map((z) => [z.size_w, z.size_h, z.site_count]),
@@ -277,7 +277,7 @@ export function buildExploreRecords(camps, toilets, fees, seoul = new Map(), not
       showers: p.sanitary?.showers_count ?? null,
       sinks: null,
       rental: (p.rental_offers ?? []).map((r) => r.item),
-      seasons: ["봄", "여름", "가을", "겨울"],
+      seasons: [],
       days: ["평일+주말"],
       booking: {
         methods: ["온라인실시간예약"],

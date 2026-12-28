@@ -46,7 +46,7 @@ for (const f of forests) {
   const rec = {
     id: f.id, name: f.name, sido: f.sido ? sidoStd({ sido: f.sido, addr: f.addr }) : null, sigungu: f.sigungu ?? null, area: areaOf(f.sido ?? f.addr),
     addr: f.addr ?? null, lat: f.lat, lng: f.lng, tel: f.tel ?? null, homepage: f.homepage ?? null,
-    op: CLS_OP, status: "운영", types: ["자연휴양림"], rf: f.cls ?? "휴양림",
+    op: CLS_OP, status: "미확인", types: ["자연휴양림"], rf: f.cls ?? "휴양림",
     src_url: reg.sources?.forest?.url ?? null, src_at: f.ref ?? reg.collected_at ?? null,
   };
   for (const k2 of Object.keys(rec)) if (rec[k2] == null) delete rec[k2];
