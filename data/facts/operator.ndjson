@@ -3168,8 +3168,8 @@
 {"cid":"2314","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2314","attr":"PHONE","value":"061-813-2222","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2314","attr":"TOURISM_BIZ_NO","value":"2016000005","grade":"CONFIRMED","src":"gocamping"}
-{"cid":"2327","attr":"HOMEPAGE","value":"http://www.gumihy.com/","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"HOMEPAGE","value":"https://gumiokseong.foresttrip.go.kr","grade":"CONFIRMED","src":"naver_local","url":"https://gumiokseong.foresttrip.go.kr","at":"2026-12-18T18:57:56.013Z","text":"자연명소>휴양림,산림욕장"}
+{"cid":"2327","attr":"HOMEPAGE","value":"https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030066","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/8018094","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/8018094","at":"2026-12-12T07:06:59.529Z","text":"여행 > 관광,명소 > 자연휴양림"}
 {"cid":"2327","attr":"LICENSE_DATE","value":"2015-07-31","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"OPERATOR_TYPE","value":"NATURAL_RECREATION_FOREST","grade":"CONFIRMED","src":"gocamping"}
@@ -21455,6 +21455,7 @@
 {"cid":"loc-909559df","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/1091594946","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/1091594946","at":"2026-12-02T06:31:32.824Z","text":"여행 > 숙박 > 펜션"}
 {"cid":"loc-909559df","attr":"PHONE","value":"0419329262","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.920Z"}
 {"cid":"loc-923884ff","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/800916600","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/800916600","at":"2026-12-02T06:32:38.570Z","text":"여행 > 숙박 > 야영,캠핑장 > 글램핑장"}
+{"cid":"loc-923884ff","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
 {"cid":"loc-923884ff","attr":"PHONE","value":"0417415060","grade":"CONFIRMED","src":"localdata","url":"https://www.localdata.go.kr","at":"2026-11-10T00:41:54.969Z"}
 {"cid":"loc-983828dd","attr":"HOMEPAGE","value":"https://naturelove.campingt.me","grade":"CONFIRMED","src":"naver_local","url":"https://naturelove.campingt.me","at":"2026-12-02T06:44:06.939Z","text":"숙박>캠핑,야영장"}
 {"cid":"loc-983828dd","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/24373027","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/24373027","at":"2026-12-02T06:29:24.938Z","text":"여행 > 숙박 > 야영,캠핑장"}
