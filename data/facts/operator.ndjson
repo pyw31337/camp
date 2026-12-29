@@ -1778,6 +1778,7 @@
 {"cid":"1190","attr":"HOMEPAGE","value":"http://www.mjcamping.co.kr/","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1190","attr":"HOMEPAGE","value":"https://m.cafe.naver.com/camping1616","grade":"CONFIRMED","src":"naver_local","url":"https://m.cafe.naver.com/camping1616","at":"2026-12-02T06:49:44.694Z","text":"숙박>캠핑,야영장"}
 {"cid":"1190","attr":"LICENSE_DATE","value":"2016-06-01","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"1190","attr":"OPERATOR_ORG","value":"이명자","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1190","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1190","attr":"PHONE","value":"010-5199-1426","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"1190","attr":"TOURISM_BIZ_NO","value":"2016000005","grade":"CONFIRMED","src":"gocamping"}
@@ -3167,8 +3168,8 @@
 {"cid":"2314","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2314","attr":"PHONE","value":"061-813-2222","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2314","attr":"TOURISM_BIZ_NO","value":"2016000005","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"2327","attr":"HOMEPAGE","value":"http://www.gumihy.com/","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"HOMEPAGE","value":"https://gumiokseong.foresttrip.go.kr","grade":"CONFIRMED","src":"naver_local","url":"https://gumiokseong.foresttrip.go.kr","at":"2026-12-18T18:57:56.013Z","text":"자연명소>휴양림,산림욕장"}
-{"cid":"2327","attr":"HOMEPAGE","value":"https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030066","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/8018094","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/8018094","at":"2026-12-12T07:06:59.529Z","text":"여행 > 관광,명소 > 자연휴양림"}
 {"cid":"2327","attr":"LICENSE_DATE","value":"2015-07-31","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"2327","attr":"OPERATOR_TYPE","value":"NATURAL_RECREATION_FOREST","grade":"CONFIRMED","src":"gocamping"}
@@ -4556,10 +4557,10 @@
 {"cid":"3354","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/754351805","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/754351805","at":"2026-12-02T06:35:31.336Z","text":"여행 > 숙박 > 야영,캠핑장 > 오토캠핑장"}
 {"cid":"3354","attr":"LICENSE_DATE","value":"2017-07-26","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3354","attr":"OPERATOR_ORG","value":"레포밸리","grade":"CONFIRMED","src":"gocamping"}
-{"cid":"3354","attr":"OPERATOR_TYPE","value":"LOCAL_GOVERNMENT","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"3354","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3354","attr":"PHONE","value":"033-673-2468","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3354","attr":"STAFF_ONSITE","value":2,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"3354","attr":"TOURISM_BIZ_NO","value":"2017-26","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"3354","attr":"TOURISM_BIZ_NO","value":"2017000026","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3357","attr":"HOMEPAGE","value":"http://tour.hadong.go.kr/02feel/03_05.asp","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"3357","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/24372890","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/24372890","at":"2026-12-02T06:35:45.887Z","text":"여행 > 숙박 > 야영,캠핑장 > 오토캠핑장"}
 {"cid":"3357","attr":"LICENSE_DATE","value":"2011-08-01","grade":"CONFIRMED","src":"gocamping"}
@@ -6111,6 +6112,11 @@
 {"cid":"7272","attr":"PHONE","value":"010-2709-4580","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7272","attr":"STAFF_ONSITE","value":2,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7272","attr":"TOURISM_BIZ_NO","value":"2024-3","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"LICENSE_DATE","value":"2018-07-04","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"OPERATOR_ORG","value":"김봉환","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"PHONE","value":"041-741-5060","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"TOURISM_BIZ_NO","value":"2018000001","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7274","attr":"HOMEPAGE","value":"http://www.huyang.go.kr/forest/contentIntro.action?dprtmId=0187","grade":"CONFIRMED","src":"naver_local","url":"http://www.huyang.go.kr/forest/contentIntro.action?dprtmId=0187","at":"2026-12-02T07:01:46.439Z","text":"숙박>캠핑,야영장"}
 {"cid":"7274","attr":"LICENSE_DATE","value":"2015-05-21","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7274","attr":"OPERATOR_TYPE","value":"NATURAL_RECREATION_FOREST","grade":"VERIFIED","src":"agent_review","url":"https://www.foresttrip.go.kr","at":"2026-10-22T15:07:15.845Z","quote":"업장 원문 “국립자연휴양림”이 gocamping 값(\"UNKNOWN\")보다 1차 원천","label":"Claude(원문 대조·규칙)"}
@@ -8791,6 +8797,13 @@
 {"cid":"100234","attr":"PHONE","value":"010-8832-9464","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100234","attr":"STAFF_ONSITE","value":4,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100234","attr":"TOURISM_BIZ_NO","value":"2021-17","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"HOMEPAGE","value":"https://yoonautocamping.modoo.at/","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"LICENSE_DATE","value":"2021-12-18","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPERATOR_ORG","value":"이호민","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"PHONE","value":"031-775-5229","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"STAFF_ONSITE","value":1,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"TOURISM_BIZ_NO","value":"2021000004","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"LICENSE_DATE","value":"2021-12-16","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"PHONE","value":"033-6727-4888","grade":"CONFIRMED","src":"gocamping"}
@@ -14648,14 +14661,14 @@
 {"cid":"101367","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101367","attr":"PHONE","value":"010-9571-6007","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101367","attr":"STAFF_ONSITE","value":1,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101368","attr":"HOMEPAGE","value":"https://blog.naver.com/stayout_jecheon","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"101368","attr":"HOMEPAGE","value":"https://blog.naver.com/stayoutjecheon","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"HOMEPAGE","value":"https://www.camfit.co.kr/camp/669f445312cd86001ecf113d","grade":"CONFIRMED","src":"naver_local","url":"https://www.camfit.co.kr/camp/669f445312cd86001ecf113d","at":"2026-12-02T07:04:15.365Z","text":"숙박>캠핑,야영장"}
 {"cid":"101368","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/1390389758","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/1390389758","at":"2026-12-02T06:35:21.047Z","text":"여행 > 숙박 > 야영,캠핑장"}
 {"cid":"101368","attr":"LICENSE_DATE","value":"2024-05-20","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"PHONE","value":"043-646-1623","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"STAFF_ONSITE","value":3,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101368","attr":"TOURISM_BIZ_NO","value":"2024-3","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"101368","attr":"TOURISM_BIZ_NO","value":"2024000003","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101369","attr":"HOMEPAGE","value":"http://xn--py1bs7t49k1pg.com/","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101369","attr":"HOMEPAGE","value":"https://www.camfit.co.kr/camp/66fecb59f7eda3001dc54b07","grade":"CONFIRMED","src":"naver_local","url":"https://www.camfit.co.kr/camp/66fecb59f7eda3001dc54b07","at":"2026-12-02T07:20:57.896Z","text":"숙박>캠핑,야영장"}
 {"cid":"101369","attr":"KAKAO_PLACE","value":"http://place.map.kakao.com/1918494501","grade":"CONFIRMED","src":"kakao_local","url":"http://place.map.kakao.com/1918494501","at":"2026-12-02T06:37:54.300Z","text":"여행 > 숙박 > 야영,캠핑장"}
@@ -19632,9 +19645,9 @@
 {"cid":"102375","attr":"LICENSE_DATE","value":"2026-10-16","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102375","at":"2026-10-19T00:00:00+09:00"}
 {"cid":"102375","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102375","at":"2026-10-19T00:00:00+09:00"}
 {"cid":"102375","attr":"TOURISM_BIZ_NO","value":"2026000004","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102375","at":"2026-10-19T00:00:00+09:00"}
-{"cid":"102376","attr":"LICENSE_DATE","value":"2026-10-15","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-10-19T00:00:00+09:00"}
-{"cid":"102376","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-10-19T00:00:00+09:00"}
-{"cid":"102376","attr":"TOURISM_BIZ_NO","value":"2026000002","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-10-19T00:00:00+09:00"}
+{"cid":"102376","attr":"LICENSE_DATE","value":"2026-10-15","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-12-28T00:00:00+09:00"}
+{"cid":"102376","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-12-28T00:00:00+09:00"}
+{"cid":"102376","attr":"TOURISM_BIZ_NO","value":"2026000002","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-12-28T00:00:00+09:00"}
 {"cid":"102377","attr":"LICENSE_DATE","value":"2026-10-21","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102377","attr":"OPERATOR_ORG","value":"김수연","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102377","attr":"OPERATOR_TYPE","value":"PRIVATE","grade":"CONFIRMED","src":"gocamping"}
@@ -19803,6 +19816,9 @@
 {"cid":"102419","attr":"LICENSE_DATE","value":"2026-12-22","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102419","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102419","attr":"TOURISM_BIZ_NO","value":"2026000001","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"102420","attr":"LICENSE_DATE","value":"2026-12-24","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"102420","attr":"OPERATOR_TYPE","value":"UNKNOWN","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"102420","attr":"TOURISM_BIZ_NO","value":"2026000003","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"hangang-banpo","attr":"HOMEPAGE","value":"http://hangang.seoul.go.kr/archives/46727","grade":"CONFIRMED","src":"naver_local","url":"http://hangang.seoul.go.kr/archives/46727","at":"2026-12-02T07:27:16.159Z","text":"여행,명소>시민공원"}
 {"cid":"hangang-banpo","attr":"HOMEPAGE","value":"https://hangang.seoul.go.kr/www/contents/646.do?mid=427","grade":"CONFIRMED","src":"dayuse_seed","url":"https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604","at":"2026-12-29"}
 {"cid":"hangang-banpo","attr":"OPERATOR_TYPE","value":"LOCAL_GOVERNMENT","grade":"CONFIRMED","src":"dayuse_seed","url":"https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604","at":"2026-12-29"}
