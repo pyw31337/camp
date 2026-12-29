@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:18:51.490Z",
+ "generated_at": "2026-12-29T18:59:15.640Z",
  "date": "2026-12-30",
  "totals": {
   "places": 7843,
@@ -10,7 +10,7 @@
   "pairs": 240650,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
-  "corroborated": 6624,
+  "corroborated": 6623,
   "conflicts": 459,
   "decisions": 69
  },
@@ -945,12 +945,12 @@
    "coverage_pct": 22.5,
    "mean_confidence": 0.906,
    "confirmed_pct": 100,
-   "corroborated": 121,
+   "corroborated": 120,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 1640,
-    "VERIFIED": 121
+    "CONFIRMED": 1641,
+    "VERIFIED": 120
    }
   },
   "PRICE_MENTION": {
