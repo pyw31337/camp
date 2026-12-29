@@ -663,10 +663,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1045,
+    "campgrounds": 1044,
     "by_grade": {
      "OPERATOR": 935,
-     "MENTION": 125,
+     "MENTION": 124,
      "REFERENCE": 516
     }
    }
@@ -2272,9 +2272,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "편의점이 가까워야 하나요?",
    "coverage": {
-    "campgrounds": 7777,
+    "campgrounds": 7786,
     "by_grade": {
-     "CONFIRMED": 7777
+     "CONFIRMED": 7786
     }
    }
   },
@@ -2288,9 +2288,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "아이 동반·밤에 상비약을 살 곳이 필요하나요?",
    "coverage": {
-    "campgrounds": 7776,
+    "campgrounds": 7785,
     "by_grade": {
-     "CONFIRMED": 7776
+     "CONFIRMED": 7785
     }
    }
   },
@@ -2304,9 +2304,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "현지에서 장을 볼 건가요?",
    "coverage": {
-    "campgrounds": 7779,
+    "campgrounds": 7788,
     "by_grade": {
-     "CONFIRMED": 7779
+     "CONFIRMED": 7788
     }
    }
   },
@@ -2320,9 +2320,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "고기를 현지에서 살 건가요?",
    "coverage": {
-    "campgrounds": 7776,
+    "campgrounds": 7785,
     "by_grade": {
-     "CONFIRMED": 7776
+     "CONFIRMED": 7785
     }
    }
   },
@@ -2335,9 +2335,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 7775,
+    "campgrounds": 7784,
     "by_grade": {
-     "CONFIRMED": 7775
+     "CONFIRMED": 7784
     }
    }
   },
@@ -2350,9 +2350,9 @@
    "filter": "max",
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "coverage": {
-    "campgrounds": 7767,
+    "campgrounds": 7776,
     "by_grade": {
-     "CONFIRMED": 7767
+     "CONFIRMED": 7776
     }
    }
   },
@@ -2366,9 +2366,9 @@
    "note": "직선거리. text에 상호·거리, count에 5km 안 개수. 20km 안에 없으면 행 없음",
    "pref": "반려견과 가나요(비상시 동물병원)?",
    "coverage": {
-    "campgrounds": 7630,
+    "campgrounds": 7639,
     "by_grade": {
-     "CONFIRMED": 7630
+     "CONFIRMED": 7639
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-28T21:49:57.043Z"
+ "generated_at": "2026-12-29T01:51:18.338Z"
 }
