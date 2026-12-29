@@ -4723,6 +4723,7 @@
 {"cid":"7272","attr":"OPEN_SUMMER","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7272","attr":"OPEN_WINTER","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7272","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"7273","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7274","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7279","attr":"OPEN_AUTUMN","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"7279","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
@@ -7020,6 +7021,12 @@
 {"cid":"100227","attr":"OPEN_WINTER","value":false,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100227","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100234","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPEN_AUTUMN","value":true,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPEN_SPRING","value":true,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPEN_SUMMER","value":true,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPEN_WINTER","value":false,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"100236","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"OPEN_AUTUMN","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"100239","attr":"OPEN_SPRING","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -12616,7 +12623,7 @@
 {"cid":"101368","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"OPEN_SPRING","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"OPEN_SUMMER","value":true,"grade":"CONFIRMED","src":"gocamping"}
-{"cid":"101368","attr":"OPEN_WINTER","value":false,"grade":"CONFIRMED","src":"gocamping"}
+{"cid":"101368","attr":"OPEN_WINTER","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101368","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101369","attr":"OPEN_AUTUMN","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"101369","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
@@ -15804,7 +15811,7 @@
 {"cid":"102373","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102373","at":"2026-10-19T00:00:00+09:00"}
 {"cid":"102374","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102374","at":"2026-10-19T00:00:00+09:00"}
 {"cid":"102375","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102375","at":"2026-10-19T00:00:00+09:00"}
-{"cid":"102376","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-10-19T00:00:00+09:00"}
+{"cid":"102376","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102376","at":"2026-12-28T00:00:00+09:00"}
 {"cid":"102377","attr":"OPEN_AUTUMN","value":true,"grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102377","attr":"OPEN_DAYS","value":"ALL","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102377","attr":"OPEN_SPRING","value":true,"grade":"CONFIRMED","src":"gocamping"}
@@ -15865,6 +15872,7 @@
 {"cid":"102417","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102418","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"102419","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
+{"cid":"102420","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"gocamping"}
 {"cid":"hangang-banpo","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604","at":"2026-12-29"}
 {"cid":"hangang-gangseo","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604","at":"2026-12-29"}
 {"cid":"hangang-gwangnaru","attr":"OPERATING_STATUS","value":"OPEN","grade":"CONFIRMED","src":"dayuse_seed","url":"https://hangang.seoul.go.kr/www/bbsPost/17/632/detail.do?mid=604","at":"2026-12-29"}
