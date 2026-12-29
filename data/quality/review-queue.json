@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:59:15.641Z",
+ "generated_at": "2026-12-29T23:24:50.540Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
  "count": 459,
  "items": [
@@ -13626,7 +13626,7 @@
    "ui": true,
    "top": {
     "value": "ALLOWED",
-    "confidence": 0.954,
+    "confidence": 0.953,
     "sources": 3,
     "evidence": [
      {
