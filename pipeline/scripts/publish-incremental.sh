@@ -77,6 +77,9 @@ node "$SRC/scripts/coverage-guard.mjs" "$BASE" "$DATA/meta.json"
 if [ -n "${PUBLISH_DRY_RUN:-}" ]; then { git status --short | head -5 || true; }; echo "(시험 실행: 커밋하지 않음)"; exit 0; fi
 git config user.name "moyeora-camping-data-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+# 안전망: 내용은 그대로이고 generated_at만 다른 JSON(빌더가 새 시각으로 다시 쓴 파일)은 HEAD로 되돌려
+# 커밋·새 blob을 만들지 않는다. 그래야 내용 변화가 없을 때 아래 git diff --cached --quiet에서 "변경 없음"으로 끝난다.
+node "$SRC/scripts/revert-timestamp-only.mjs" . camping-atlas/public/explore camping-atlas/public/data data pipeline/registry
 git add camping-atlas/public/explore data/facts data/quality; git add pipeline/registry/merge-review.ndjson camping-atlas/public/data/collect-stats.json camping-atlas/public/data/collect-history.json 2>/dev/null || true
 if git diff --cached --quiet; then echo "증분 발행: 변경 없음."; exit 0; fi
 git commit -q -m "chore(data): publish ${LABEL} now (incremental)"

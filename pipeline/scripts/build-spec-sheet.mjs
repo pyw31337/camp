@@ -9,9 +9,11 @@ import { buildSpecSheet, SPEC_FIELDS } from "../lib/spec-extractor.mjs";
 import { getPublicStandardDoc } from "../lib/public-standards.mjs";
 import { logReview } from "../lib/merge-policy.mjs";
 import { injectYoutubeSpecMentions } from "../lib/youtube-transcript.mjs";
+import { isDeepStrictEqual } from "node:util";
+import { keepGeneratedAtIfUnchanged } from "../lib/generated-at.mjs";
 
 const root = resolve(fileURLToPath(import.meta.url), "../../..");
-const dataDir = join(root, "camping-atlas/public/explore/data");
+const dataDir = process.env.EXPLORE_DIR ? resolve(process.env.EXPLORE_DIR) : join(root, "camping-atlas/public/explore/data");
 const camps = JSON.parse(readFileSync(join(dataDir, "campgrounds.json"), "utf8"));
 const noticesPath = join(root, "pipeline/registry/campground-notices.json");
 const notices = existsSync(noticesPath) ? JSON.parse(readFileSync(noticesPath, "utf8")).campgrounds ?? {} : {};
@@ -36,6 +38,7 @@ for (const c of camps) {
   const path = join(dataDir, "camps", `${c.id}.json`);
   if (!existsSync(path)) continue;
   const d = JSON.parse(readFileSync(path, "utf8"));
+  let dirty = false; // 이 캠프 파일을 다시 써야 하는가(내용이 실제로 바뀌었는가)
   const docs = [];
   for (const item of notices[c.id]?.items ?? []) {
     if (!item?.source?.url || !item?.source?.checked_at) continue; // 원문·확인일 없는 공지는 쓰지 않는다
@@ -66,7 +69,7 @@ for (const c of camps) {
       if (!seenYt.has(k)) { merged.push(f); seenYt.add(k); }
     }
     if (merged.length) {
-      d.youtube_facts = merged;
+      if (!isDeepStrictEqual(d.youtube_facts, merged)) { d.youtube_facts = merged; dirty = true; }
       if (!c.du) injectYoutubeSpecMentions(spec, merged);
     }
   }
@@ -77,13 +80,22 @@ for (const c of camps) {
     else for (const [k, f] of Object.entries(d.spec.fields)) if (!spec.fields[k] || (spec.fields[k].values?.length ?? 0) < (f.values?.length ?? 0)) logReview({ by: "build-spec-sheet", action: "removed", file: `${c.id}.json`, id: String(c.id), field: `spec.fields.${k}`, reason: R2 }); }
   if (c.du && d.spec?.fields) for (const k of Object.keys(d.spec.fields)) if (!spec.fields[k]) logReview({ by: "build-spec-sheet", action: "removed", file: `${c.id}.json`, id: String(c.id), field: `spec.fields.${k}`, reason: "당일 이용 공원·물놀이장에 캠핑장 조례 표준값이 잘못 붙음(QA R1)" });
   if (c.du && d.spec && !Object.keys(spec.fields).length) logReview({ by: "build-spec-sheet", action: "removed", file: `${c.id}.json`, id: String(c.id), field: "spec", reason: "당일 이용 공원·물놀이장에 캠핑장 조례 표준값이 잘못 붙음(QA R1)" });
-  if (Object.keys(spec.fields).length) { withAny++; d.spec = spec; } else delete d.spec;
+  // 내용이 그대로면(generated_at만 다르면) 이전 시각을 유지하고 camps/{id}.json을 다시 쓰지 않는다.
+  const prevSpec = d.spec ?? null;
+  const nextSpec = Object.keys(spec.fields).length ? spec : null;
+  const specUnchanged = nextSpec ? keepGeneratedAtIfUnchanged(prevSpec, nextSpec) : !prevSpec;
+  if (nextSpec) { withAny++; d.spec = nextSpec; } else delete d.spec;
+  if (!specUnchanged) dirty = true;
   for (const [code, f] of Object.entries(spec.fields)) { if (f.values.length) count[code].official++; if (f.mentions.length) count[code].mention++; }
-  writeFileSync(path, JSON.stringify(d));
+  if (dirty) writeFileSync(path, JSON.stringify(d));
 }
 const metaPath = join(dataDir, "meta.json");
-const meta = JSON.parse(readFileSync(metaPath, "utf8"));
-meta.spec_sheet = { generated_at: now, campgrounds_with_spec: withAny, roundup_reviews_skipped: roundups, fields: count };
-writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+const metaRaw = readFileSync(metaPath, "utf8");
+const meta = JSON.parse(metaRaw);
+const metaSpec = { generated_at: now, campgrounds_with_spec: withAny, roundup_reviews_skipped: roundups, fields: count };
+keepGeneratedAtIfUnchanged(meta.spec_sheet, metaSpec);
+meta.spec_sheet = metaSpec;
+const metaNext = JSON.stringify(meta, null, 2);
+if (metaNext !== metaRaw) writeFileSync(metaPath, metaNext);
 console.log(`스펙 시트: ${withAny}/${camps.length}곳 · 묶음 글 제외 ${roundups}건`);
 for (const [k, v] of Object.entries(count)) console.log(`  ${SPEC_FIELDS[k].label}: 공식 ${v.official} · 후기 언급 ${v.mention}`);
