@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:03:18.810Z",
+  "generated_at": "2026-12-29T07:05:29.310Z",
   "policy": "operator hosts only, robots respected, sentences and image urls",
   "campgrounds": {
     "10": {
@@ -633,7 +633,7 @@
       "status": "OK",
       "name": "글램비글램핑",
       "url": "http://www.glambcamp.com/",
-      "checked_at": "2026-12-28T19:04:14.248Z",
+      "checked_at": "2026-12-29T07:06:22.853Z",
       "pages": [
         "http://www.glambcamp.com/",
         "https://www.glambcamp.com/information",
@@ -1248,7 +1248,7 @@
       "status": "OK",
       "name": "느티나무 캠핑장",
       "url": "https://theneuti.imweb.me/",
-      "checked_at": "2026-12-28T19:03:41.381Z",
+      "checked_at": "2026-12-29T07:05:51.943Z",
       "pages": [
         "https://theneuti.imweb.me/",
         "https://theneuti.imweb.me/faq",
@@ -20278,7 +20278,7 @@
       "status": "OK",
       "name": "화성에코팜테마파크 오토캠핑장",
       "url": "https://hsecofarm.hscity.go.kr/",
-      "checked_at": "2026-12-28T19:03:49.745Z",
+      "checked_at": "2026-12-29T07:05:59.268Z",
       "pages": [
         "https://hsecofarm.hscity.go.kr/",
         "https://hsecofarm.hscity.go.kr/reservation/info/intro.do",
@@ -20300,6 +20300,10 @@
           "url": "https://hsecofarm.hscity.go.kr/"
         },
         {
+          "text": "[공지] 화성에코팜테마파크 캠핑장 27년 2월 일정 및 예약 안내",
+          "url": "https://hsecofarm.hscity.go.kr/"
+        },
+        {
           "text": "[공지] 화성에코팜테마파크 캠핑장 27년 1월 일정 및 예약 안내",
           "url": "https://hsecofarm.hscity.go.kr/"
         },
@@ -20313,10 +20317,6 @@
         },
         {
           "text": "[공지] 화성에코팜테마파크 캠핑장 예약 취소 오류 안내",
-          "url": "https://hsecofarm.hscity.go.kr/"
-        },
-        {
-          "text": "[필독] 화성에코팜테마파크 캠핑장 이용 안내 및 수칙",
           "url": "https://hsecofarm.hscity.go.kr/"
         },
         {
@@ -20586,10 +20586,6 @@
         {
           "text": "[공지] 화성에코팜테마파크 캠핑장 26년 10월 일정 및 예약 안내",
           "url": "https://hsecofarm.hscity.go.kr/reservation/board/list.do"
-        },
-        {
-          "text": "[공지] 캠핑장 예약 일정 안내",
-          "url": "https://hsecofarm.hscity.go.kr/reservation/board/list.do"
         }
       ],
       "images": [
@@ -20600,9 +20596,9 @@
           "layout": false
         },
         {
-          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_a9379257ca9747a",
+          "url": "https://hsecofarm.hscity.go.kr/reservation/common/getThumbImage.do?atchFileId=FILE_a46be5d27d9b468",
           "page": "https://hsecofarm.hscity.go.kr/reservation/",
-          "alt": "1월",
+          "alt": "2월",
           "layout": false
         },
         {
@@ -21080,7 +21076,7 @@
       "status": "OK",
       "name": "범바위포레스트",
       "url": "https://link.inpock.co.kr/bumbawi",
-      "checked_at": "2026-12-28T19:04:16.042Z",
+      "checked_at": "2026-12-29T07:06:24.395Z",
       "pages": [
         "https://link.inpock.co.kr/bumbawi"
       ],
