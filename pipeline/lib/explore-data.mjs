@@ -179,7 +179,7 @@ export function buildExploreRecords(camps, toilets, fees, seoul = new Map(), not
       kinds: (c.products ?? []).map((p) => [p.kind, p.site_count]),
       sizes: (c.site_sizes ?? []).map((s) => [s.width_m, s.depth_m, s.count]),
       floors: (c.floors ?? []).map((f) => [f.floor, f.count]),
-      amenities: [...(c.amenities ?? []), ...(c.amenities_etc ?? [])],
+      amenities: [...new Set([...(c.amenities ?? []), ...(c.amenities_etc ?? [])])],
       field_conditions: buildFieldConditions(c, pilotFact, campDetails?.[id], options),
       important_info: buildImportantInfo(notices, id),
       env: c.environment ?? [],
@@ -214,7 +214,7 @@ export function buildExploreRecords(camps, toilets, fees, seoul = new Map(), not
       th: themesOf(c),
       gc_url: c.gocamping_url ?? null,
       fee: fee?.fee_text ? { text: fee.fee_text, min: fee.fee_range?.min_krw ?? null, max: fee.fee_range?.max_krw ?? null, checked_at: fee.checked_at, url: fee.source_url } : null,
-      nearby_toilets: near ? { within_2km: near.count_2km, within_500m: near.count_500m ?? null, nearest: (near.nearest ?? []).slice(0, 3).map((t) => ({ name: t.name, m: t.distance_m, lat: t.lat ?? null, lng: t.lng ?? null, h24: t.open_24h ?? null, src: t.source ?? "mois" })) } : null,
+      nearby_toilets: near ? { within_2km: near.count_2km, within_500m: near.count_500m ?? null, nearest: (near.nearest ?? []).slice(0, 5).map((t) => ({ name: t.name, m: t.distance_m, lat: t.lat ?? null, lng: t.lng ?? null, h24: t.open_24h ?? null, src: t.source ?? "mois" })) } : null,
       // 서울시 공공예약 원문의 접수 상태(확인 시각·원문 링크 포함). 빈자리 확정값이 아니다.
       seoul: (seoul.get(id) ?? []).slice(0, 8).map((s) => ({
         name: s.name, status: s.status,
