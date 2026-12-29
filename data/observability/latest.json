@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "camp-20261228T001631Z",
-  "observed_at": "2026-12-28T00:16:31.338361+00:00",
+  "run_id": "camp-20261229T031322Z",
+  "observed_at": "2026-12-29T03:13:22.409267+00:00",
   "service_id": "camp",
   "source": "persisted_campground_catalog",
   "stages": {
@@ -12,11 +12,11 @@
     },
     "analyze": {
       "status": "success",
-      "ok": 317113
+      "ok": 312783
     },
     "quality": {
       "status": "degraded",
-      "quality_issue_count": 455
+      "quality_issue_count": 459
     },
     "publish": {
       "status": "success",
@@ -25,19 +25,21 @@
   },
   "counts": {
     "records": 7840,
-    "facts": 317113,
+    "facts": 312783,
     "increment": null,
-    "video_camps": 2883,
-    "video_playable": 23790,
+    "video_camps": 2886,
+    "video_playable": 23803,
     "review_camps": 3030,
-    "youtube_facts_videos": 16317,
+    "youtube_facts_videos": 17158,
     "youtube_transcripts": 2088,
-    "youtube_facts_camps": 793
+    "youtube_facts_camps": 842
   },
-  "warnings": [],
+  "warnings": [
+    "youtube_facts: YouTube 429"
+  ],
   "artifacts": {
-    "catalog": "a9ba1c7149f6cf964a81c425de303e78a22f96a0c1ef464c0856df181d8356e8",
-    "quality": "aac8147e6316d310b325d9a1441a1e60aa6519d9bb37d0af1837b608f2e258f7"
+    "catalog": "f1af4cbca6fdc6cf892a503ac4d87e97629f4d62318f91993e9798fc8ff662d8",
+    "quality": "b959d6e05d0ca900fb31f441c2da225ed5fb7fe48ab0d60e963a997ae462acdc"
   },
   "note": "Persisted campground catalog, video transcripts, and quality snapshot; no daily increment inferred."
 }
