@@ -55,11 +55,13 @@ export function buildKakaoKeywordUrl(query, page = 1) {
 }
 
 /**
- * 네이버 지역 검색 URL 생성
+ * 네이버 지역 검색 URL 생성.
+ * 2027-01-25 16:00 KST 부터 검색 API 는 display<=20·start<=181·sort=date 미제공(400 SE02/SE03/SE04)이지만
+ * 지역 검색은 기존 한도 그대로 — display 최대 5, start 1 고정. start>1 은 400(SE03) 이므로 보내지 않는다.
  */
-export function buildNaverSearchUrl(query, start = 1) {
+export function buildNaverSearchUrl(query) {
   const enc = encodeURIComponent(query);
-  return `https://openapi.naver.com/v1/search/local.json?query=${enc}&display=5&start=${start}&sort=comment`;
+  return `https://openapi.naver.com/v1/search/local.json?query=${enc}&display=5&sort=comment`;
 }
 
 /**
