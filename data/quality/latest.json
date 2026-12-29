@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T07:44:31.331Z",
- "date": "2026-12-29",
+ "generated_at": "2026-12-29T17:18:51.490Z",
+ "date": "2026-12-30",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 312981,
-  "pairs": 240649,
+  "facts": 312982,
+  "pairs": 240650,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
   "corroborated": 6624,
@@ -1717,16 +1717,16 @@
    }
   },
   "SITE_TYPE": {
-   "coverage": 5011,
+   "coverage": 5012,
    "coverage_pct": 63.9,
    "mean_confidence": 0.698,
    "confirmed_pct": 67.8,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1609,
+   "weak": 1610,
    "status": {
     "CONFIRMED": 3398,
-    "WEAK": 1609,
+    "WEAK": 1610,
     "SINGLE": 4
    }
   },
@@ -2078,12 +2078,5 @@
    }
   }
  },
- "regressions": [
-  {
-   "attr": "OPEN_AUTUMN",
-   "kind": "coverage",
-   "from": 3799,
-   "to": 2525
-  }
- ]
+ "regressions": []
 }
