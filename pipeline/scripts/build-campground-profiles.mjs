@@ -8,11 +8,13 @@ import { fileURLToPath } from "node:url";
 import { buildProfile, PROFILE_FIELDS, compactTimes, openMonthsOf, summaryOf, tagsOf } from "../lib/campground-profile.mjs";
 import { extractSiteDetails } from "../lib/operator-site.mjs";
 import { sentences } from "../lib/spec-extractor.mjs";
+import { keepGeneratedAtIfUnchanged } from "../lib/generated-at.mjs";
 
 const root = resolve(fileURLToPath(import.meta.url), "../../..");
-const dataDir = join(root, "camping-atlas/public/explore/data");
+const dataDir = process.env.EXPLORE_DIR ? resolve(process.env.EXPLORE_DIR) : join(root, "camping-atlas/public/explore/data");
 const campsPath = join(dataDir, "campgrounds.json");
-const camps = JSON.parse(readFileSync(campsPath, "utf8"));
+const campsRaw = readFileSync(campsPath, "utf8");
+const camps = JSON.parse(campsRaw);
 const sitesPath = join(root, "pipeline/registry/operator-site-snippets.json");
 const sites = existsSync(sitesPath) ? JSON.parse(readFileSync(sitesPath, "utf8")).campgrounds ?? {} : {};
 const hostOf = (u) => { try { return new URL(/^[a-z]+:\/\//i.test(u) ? u : `http://${u}`).hostname.replace(/^www\./, ""); } catch { return null; } };
@@ -67,7 +69,10 @@ for (const c of camps) {
   const facts = PROFILE_FIELDS.filter(([code]) => p.fields[code] && p.fields[code].grade !== "MENTION" && p.fields[code].grade !== "REFERENCE").length;
   p.score = { known, facts, total: PROFILE_FIELDS.length };
   p.generated_at = now;
-  const price = compactPrice(p.fields.PRICE, now);
+  // 내용이 그대로면(generated_at만 다르면) 이전 시각을 유지하고 camps/{id}.json을 다시 쓰지 않는다.
+  const profileUnchanged = keepGeneratedAtIfUnchanged(d?.profile, p);
+  // 목록의 가격 관측 시각(o)도 프로필 산출 시각을 따른다 — 매번 now로 바꾸면 campgrounds.json이 매번 달라진다.
+  const price = compactPrice(p.fields.PRICE, p.generated_at);
   c.pf = { s: p.summary, t: p.tags.map((t) => t.code), k: p.score.facts, ...(price ? { p: price } : {}) };
   // 목록 행(#/list)용: 운영 달·입퇴실 시각을 카탈로그에 압축해 둔다(상세 파일을 열지 않고 날짜 판단·표시).
   const om = openMonthsOf(p.fields.SEASON), ti = compactTimes(p.fields);
@@ -78,17 +83,22 @@ for (const c of camps) {
     if (price.g === "OPERATOR") priceCoverage.operator++;
     if (price.g === "MENTION") priceCoverage.mention++;
   }
-  if (d) { d.profile = p; writeFileSync(path, JSON.stringify(d)); }
+  if (d && !profileUnchanged) { d.profile = p; writeFileSync(path, JSON.stringify(d)); }
   for (const [k, f] of Object.entries(p.fields)) { if (f.statutory || f.grade === "REFERENCE") continue; cov[k].any++; if (f.grade !== "MENTION") cov[k].facts++; }
   for (const t of p.tags) tagCount[t.code] = (tagCount[t.code] ?? 0) + 1;
   const k = p.score.facts;
   dist[k <= 5 ? "0-5" : k <= 9 ? "6-9" : k <= 13 ? "10-13" : "14-18"]++;
 }
-writeFileSync(campsPath, JSON.stringify(camps));
+const campsNext = JSON.stringify(camps);
+if (campsNext !== campsRaw) writeFileSync(campsPath, campsNext);
 const metaPath = join(dataDir, "meta.json");
-const meta = JSON.parse(readFileSync(metaPath, "utf8"));
-meta.profiles = { generated_at: now, total: camps.length, fields: cov, tags: tagCount, facts_distribution: dist, price: priceCoverage };
-writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+const metaRaw = readFileSync(metaPath, "utf8");
+const meta = JSON.parse(metaRaw);
+const metaProfiles = { generated_at: now, total: camps.length, fields: cov, tags: tagCount, facts_distribution: dist, price: priceCoverage };
+keepGeneratedAtIfUnchanged(meta.profiles, metaProfiles);
+meta.profiles = metaProfiles;
+const metaNext = JSON.stringify(meta, null, 2);
+if (metaNext !== metaRaw) writeFileSync(metaPath, metaNext);
 console.log(`프로필 ${camps.length}곳`);
 for (const [k, l] of PROFILE_FIELDS) console.log(`  ${l.padEnd(10)} 확인 ${String(cov[k].facts).padStart(4)} · 후기 포함 ${cov[k].any}`);
 console.log("  확인 항목 수 분포", JSON.stringify(dist));
