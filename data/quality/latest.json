@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T21:50:13.545Z",
+ "generated_at": "2026-12-29T01:51:41.982Z",
  "date": "2026-12-29",
  "totals": {
   "places": 7840,
   "campgrounds": 4603,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 312713,
-  "pairs": 240468,
+  "facts": 312775,
+  "pairs": 240530,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
   "corroborated": 6611,
@@ -647,54 +647,66 @@
    }
   },
   "NEARBY_BUTCHER_M": {
-   "coverage": 7776,
-   "coverage_pct": 99.2,
+   "coverage": 7785,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7776
+    "CONFIRMED": 7785
    }
   },
   "NEARBY_CONVENIENCE_M": {
-   "coverage": 7777,
-   "coverage_pct": 99.2,
+   "coverage": 7786,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7777
+    "CONFIRMED": 7786
    }
   },
   "NEARBY_FUEL_M": {
-   "coverage": 7775,
-   "coverage_pct": 99.2,
+   "coverage": 7784,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7775
+    "CONFIRMED": 7784
    }
   },
   "NEARBY_MART_M": {
-   "coverage": 7779,
-   "coverage_pct": 99.2,
+   "coverage": 7788,
+   "coverage_pct": 99.3,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7779
+    "CONFIRMED": 7788
    }
   },
   "NEARBY_OTC_MEDICINE_M": {
+   "coverage": 7785,
+   "coverage_pct": 99.3,
+   "mean_confidence": 0.85,
+   "confirmed_pct": 100,
+   "corroborated": 0,
+   "conflicts": 0,
+   "weak": 0,
+   "status": {
+    "CONFIRMED": 7785
+   }
+  },
+  "NEARBY_PHARMACY_M": {
    "coverage": 7776,
    "coverage_pct": 99.2,
    "mean_confidence": 0.85,
@@ -706,28 +718,16 @@
     "CONFIRMED": 7776
    }
   },
-  "NEARBY_PHARMACY_M": {
-   "coverage": 7767,
-   "coverage_pct": 99.1,
-   "mean_confidence": 0.85,
-   "confirmed_pct": 100,
-   "corroborated": 0,
-   "conflicts": 0,
-   "weak": 0,
-   "status": {
-    "CONFIRMED": 7767
-   }
-  },
   "NEARBY_VET_M": {
-   "coverage": 7630,
-   "coverage_pct": 97.3,
+   "coverage": 7639,
+   "coverage_pct": 97.4,
    "mean_confidence": 0.85,
    "confirmed_pct": 100,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 7630
+    "CONFIRMED": 7639
    }
   },
   "HOMEPAGE": {
@@ -874,16 +874,16 @@
    }
   },
   "REFUND_POLICY": {
-   "coverage": 1045,
+   "coverage": 1044,
    "coverage_pct": 13.3,
    "mean_confidence": 0.524,
-   "confirmed_pct": 47.8,
+   "confirmed_pct": 47.9,
    "corroborated": 7,
    "conflicts": 0,
-   "weak": 544,
+   "weak": 543,
    "status": {
     "CONFIRMED": 500,
-    "WEAK": 544,
+    "WEAK": 543,
     "CORROBORATED": 1
    }
   },
@@ -995,7 +995,7 @@
   "REVIEW_PRO_BBQ_FIRE": {
    "coverage": 426,
    "coverage_pct": 5.4,
-   "mean_confidence": 0.355,
+   "mean_confidence": 0.354,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
