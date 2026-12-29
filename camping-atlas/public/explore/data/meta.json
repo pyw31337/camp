@@ -672,7 +672,7 @@
   "stats": {
     "with_booking_url": 1421,
     "online_realtime": 1703,
-    "with_fee_text": 4035,
+    "with_fee_text": 4036,
     "with_nearby_toilet": 2445,
     "with_image": 2324,
     "with_intro": 1637,
@@ -706,9 +706,9 @@
     "with_no_tags": 2379,
     "with_notices": 228
   },
-  "updated_at": "2026-12-29T01:48:17.806Z",
+  "updated_at": "2026-12-29T02:45:22.321Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-29T01:48:18.724Z",
+    "generated_at": "2026-12-29T02:45:23.004Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,7 +721,7 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-29T01:48:19.210Z",
+    "generated_at": "2026-12-29T02:45:23.353Z",
     "campgrounds_with_spec": 4748,
     "roundup_reviews_skipped": 18333,
     "fields": {
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-29T01:48:56.480Z",
-    "campgrounds": 5755,
+    "generated_at": "2026-12-29T02:45:52.328Z",
+    "campgrounds": 5756,
     "with_pros": 5144,
     "with_cons": 1756,
-    "reviews": 134231,
+    "reviews": 134258,
     "sanity_dropped": 1764
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-29T01:49:03.059Z",
+    "generated_at": "2026-12-29T02:45:57.742Z",
     "campgrounds": 7838,
     "details": 7838
   },
   "profiles": {
-    "generated_at": "2026-12-29T01:49:12.098Z",
+    "generated_at": "2026-12-29T02:46:04.767Z",
     "total": 7840,
     "fields": {
       "TYPE": {
@@ -853,7 +853,7 @@
         "facts": 446
       },
       "PRICE": {
-        "any": 4257,
+        "any": 4258,
         "facts": 751
       },
       "EXTRA_FEE": {
@@ -905,7 +905,7 @@
         "facts": 5643
       },
       "REVIEW": {
-        "any": 5755,
+        "any": 5756,
         "facts": 0
       }
     },
@@ -941,18 +941,18 @@
       "14-18": 130
     },
     "price": {
-      "published": 4186,
+      "published": 4187,
       "operator": 751,
-      "mention": 3435
+      "mention": 3436
     }
   },
   "coverage": {
-    "measured_at": "2026-12-29T01:51:17.361Z",
+    "measured_at": "2026-12-29T02:47:33.301Z",
     "total": 7840,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4413,
+        "any": 4414,
         "confirmed": 804
       },
       "checkin": {
@@ -984,7 +984,7 @@
         "confirmed": 606
       },
       "site_types": {
-        "any": 5015,
+        "any": 5016,
         "confirmed": 3506
       },
       "reviews": {
@@ -992,7 +992,7 @@
         "confirmed": 0
       },
       "rich5": {
-        "any": 3397,
+        "any": 3398,
         "confirmed": 0
       }
     }
