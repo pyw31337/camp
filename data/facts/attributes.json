@@ -182,7 +182,7 @@
     "by_grade": {
      "OPERATOR": 2665,
      "CONFIRMED": 6292,
-     "MENTION": 8890
+     "MENTION": 8892
     }
    }
   },
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4300,
+    "campgrounds": 4301,
     "by_grade": {
-     "MENTION": 24356
+     "MENTION": 24360
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-29T18:59:00.551Z"
+ "generated_at": "2026-12-30T00:20:35.232Z"
 }
