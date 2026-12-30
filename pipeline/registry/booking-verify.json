@@ -910,12 +910,12 @@
   "7566|https://www.i815.or.kr/campsite/camp/site.do": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:29:33.855Z"
+   "at": "2026-12-30T06:47:35.497Z"
   },
   "7566|https://www.i815.or.kr/2018/tour/campsite.do": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:29:38.917Z"
+   "at": "2026-12-30T06:47:40.761Z"
   },
   "7903|https://naver.me/FKK35ZEO": {
    "v": "UNVERIFIED",
@@ -7027,8 +7027,8 @@
    "at": null
   },
   "100600|https://boeun.go.kr/samgacamp/bbs/board.php?bo_table=reservation": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "DEAD",
+   "why": "HTTP 404",
    "kind": "booking.url",
    "at": "2026-12-30T17:01:33.710Z"
   },
@@ -7040,12 +7040,12 @@
   "100601|https://boeun.go.kr/bukamcamp/bbs/board.php?bo_table=reservation": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:48.046Z"
+   "at": "2026-12-30T06:51:33.038Z"
   },
   "100601|https://boeun.go.kr/bukamcamp/main.php": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:49.184Z"
+   "at": "2026-12-30T06:51:34.230Z"
   },
   "100606|https://booking.naver.com/booking/3/bizes/769485": {
    "v": "UNVERIFIED",
@@ -7105,7 +7105,7 @@
   "2734|http://www.jchclub.co.kr/jccamp/": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:48.361Z"
+   "at": "2026-12-30T06:51:26.809Z"
   },
   "2933|http://kkaebivillage.co.kr/": {
    "v": "DEAD",
@@ -7983,7 +7983,7 @@
   },
   "7204|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
    "at": "2026-12-30T16:56:30.698Z"
   },
@@ -8012,7 +8012,7 @@
   },
   "7204|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
    "at": "2026-12-30T16:56:42.178Z"
   },
@@ -8057,7 +8057,7 @@
   },
   "3145|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
    "at": "2026-12-30T16:56:53.658Z"
   },
@@ -8092,7 +8092,7 @@
   },
   "3145|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
    "at": "2026-12-30T16:57:05.140Z"
   },
@@ -8112,7 +8112,7 @@
   },
   "3577|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
    "at": "2026-12-30T16:57:16.617Z"
   },
@@ -8155,7 +8155,7 @@
   },
   "3577|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
    "at": "2026-12-30T16:57:28.096Z"
   },
@@ -8181,7 +8181,7 @@
   },
   "7043|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
    "at": "2026-12-30T16:57:39.574Z"
   },
@@ -8723,8 +8723,10 @@
   },
   "100546|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=4021": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:55:39.230Z"
   },
@@ -9264,8 +9266,10 @@
   },
   "100329|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=1773": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:56:15.346Z"
   },
@@ -9337,7 +9341,7 @@
   },
   "8149|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030051&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
    "at": "2026-12-30T16:59:29.909Z"
   },
@@ -9401,8 +9405,10 @@
   },
   "100148|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3810": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:56:41.918Z"
   },
@@ -9609,8 +9615,10 @@
   },
   "100349|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3995": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:57:08.632Z"
   },
@@ -9699,7 +9707,7 @@
   },
   "100411|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030116&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
    "at": "2026-12-30T16:59:41.387Z"
   },
@@ -9776,15 +9784,17 @@
    "at": "2026-12-22T20:41:14.200Z"
   },
   "100432|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=2123": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
-   "title": "땡큐캠핑예약",
+   "v": "MATCH",
+   "why": "이름 “무지개”",
+   "title": "땡큐캠핑 | 무지개캠핑장 | 경북 | 오토캠핑",
+   "final": "https://m.thankqcamping.com/resv/view.hbb?cseq=2123&path=RP",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:57:35.505Z"
   },
   "100615|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030022&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
    "at": "2026-12-30T16:59:52.871Z"
   },
@@ -9919,8 +9929,10 @@
   },
   "7564|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=1756": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:58:02.052Z"
   },
@@ -9953,7 +9965,7 @@
   },
   "3209|http://singihan.goheung.go.kr/orderP.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "booking.url",
    "at": "2026-12-30T16:54:45.773Z"
   },
@@ -9974,7 +9986,7 @@
   },
   "3209|http://singihan.goheung.go.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "homepage",
    "at": "2026-12-30T16:54:57.258Z"
   },
@@ -10148,8 +10160,10 @@
   },
   "100680|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=4009": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
    "at": "2026-12-30T16:58:28.610Z"
   },
@@ -10266,8 +10280,10 @@
    "at": "2026-12-22T20:43:10.136Z"
   },
   "1357|http://www.auc.or.kr/": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "THIN",
+   "why": "그려도 글이 거의 없음",
+   "final": "https://www.auc.or.kr/template/cms/user/aysc/Mbuster_T.html",
+   "rendered": true,
    "kind": "homepage",
    "at": "2026-12-30T16:57:08.133Z"
   },
@@ -10790,7 +10806,7 @@
   },
   "101589|https://www.namwon.go.kr/reserve/index.do?menuUid=9be51b1391d6df5e01920d03041d4c2c&historyPage=1&beginDateStr=2025-10-29&endDateStr=2025-10-30": {
    "v": "ERROR",
-   "why": "EAI_AGAIN",
+   "why": "HTTP 400",
    "kind": "booking.url",
    "at": "2026-12-30T16:57:23.583Z"
   },
@@ -10833,7 +10849,7 @@
   },
   "6965|http://www.namwon.go.kr/reserve/facilitie/room/scheduleAll.do?facilitieSid=7&menuCd=DOM_000000502001004000&contentsSid=5455&cpath=%2Freserve": {
    "v": "ERROR",
-   "why": "EAI_AGAIN",
+   "why": "HTTP 400",
    "kind": "booking.url",
    "at": "2026-12-30T16:57:44.586Z"
   },
@@ -11867,8 +11883,11 @@
    "at": "2026-12-22T20:44:06.793Z"
   },
   "7469|http://songrimauto.co.kr/": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
+   "v": "MATCH",
+   "why": "이름 “송림”",
+   "title": "송림오토캠핑장",
+   "final": "http://songrimauto.co.kr/?ckattempt=1",
+   "rendered": true,
    "kind": "homepage",
    "at": "2026-12-30T17:02:32.517Z"
   },
@@ -12832,7 +12851,7 @@
   },
   "3471|http://www.hcmcamping.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
    "at": "2026-12-30T16:58:12.445Z"
   },
@@ -16115,9 +16134,11 @@
    "at": "2026-12-30T16:59:44.883Z"
   },
   "2538|https://www.elysian.co.kr/gangchon/restaurant/restaurant.asp?facility_id=FCT00000000000000201": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
+   "v": "MATCH",
+   "why": "이름 “엘리시안”",
    "title": "ELYSIAN",
+   "final": "https://www.elysian.co.kr/intro?facility_id=FCT00000000000000201",
+   "rendered": true,
    "kind": "homepage",
    "at": "2026-12-30T17:02:38.064Z"
   },
@@ -17888,7 +17909,7 @@
   },
   "100755|http://xn--bj0bw3p2d313dx8niqc4wb.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
    "at": "2026-12-30T17:00:40.726Z"
   },
@@ -18307,7 +18328,7 @@
   },
   "2282|http://ohdosan.hc.go.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UND_ERR_SOCKET",
    "kind": "homepage",
    "at": "2026-12-30T17:01:12.746Z"
   },
@@ -18911,7 +18932,7 @@
   },
   "100494|https://www.sangju.go.kr/tour/sights/detail.tc?mn=4105&pageSeq=2695&pageIndex=&idx=714&fromList=1&paramIdx=TOU0050005&skin=list&searchCondition=1&searchKeyword=": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "homepage",
    "at": "2026-12-30T17:01:24.225Z"
   },
@@ -19240,7 +19261,7 @@
   },
   "100635|http://www.poolbeachcaravan.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
    "at": "2026-12-30T17:01:14.170Z"
   },
@@ -19724,8 +19745,9 @@
    "at": "2026-12-30T16:55:42.210Z"
   },
   "8206|https://www.clovercamp.co.kr/": {
-   "v": "ERROR",
-   "why": "HTTP 403",
+   "v": "MATCH",
+   "why": "이름 “네잎클로버”",
+   "title": "가평네잎클로버카라반글램핑",
    "kind": "homepage",
    "at": "2026-12-30T17:02:03.561Z"
   },
@@ -19791,7 +19813,7 @@
   },
   "osm-w545987826|https://www.dh.go.kr/mubu/index.do": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
    "at": "2026-12-30T17:02:05.659Z"
   },
@@ -19943,8 +19965,10 @@
    "at": "2026-12-22T20:54:47.203Z"
   },
   "rf-kfbqip|https://gsforesttown.foresttrip.go.kr": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “산림문화타운”",
+   "title": "금산산림문화타운",
+   "final": "https://gsforesttown.foresttrip.go.kr/",
    "kind": "homepage",
    "at": "2026-12-30T17:02:25.125Z"
   },
@@ -19956,7 +19980,7 @@
   },
   "osm-w1181262295|https://www.cwg.go.kr/dmz_tracking/index.do": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
    "at": "2026-12-30T17:02:10.651Z"
   },
@@ -20059,8 +20083,9 @@
    "at": "2026-12-29T22:05:49.254Z"
   },
   "rf-18uzdpk|https://www.shinan.go.kr/home/tour/theme_tour/theme_tour_17/theme_tour_17_04/page.wscms": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “자연휴양관”",
+   "title": "신안자연휴양관  &lt;  1004뮤지엄파크   &lt;  체험관광   &lt; 신안군 문화관광",
    "kind": "homepage",
    "at": "2026-12-30T17:02:20.133Z"
   },
@@ -24100,8 +24125,9 @@
    "at": "2026-12-22T20:47:11.292Z"
   },
   "loc-fd8e9f04|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030050": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “축령산자연휴양림”",
+   "title": "축령산자연휴양림",
    "kind": "foresttrip",
    "at": "2026-12-30T17:00:04.357Z"
   },
@@ -25171,7 +25197,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:29.583Z"
+   "at": "2026-12-30T07:07:38.380Z"
   },
   "loc-8215c29d|https://m.thankqcamping.com/resv/view.hbb?cseq=3687": {
    "v": "MATCH",
@@ -25207,7 +25233,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:34.645Z"
+   "at": "2026-12-30T07:07:42.574Z"
   },
   "loc-cee02eb3|https://m.thankqcamping.com/resv/view.hbb?cseq=1874": {
    "v": "MATCH",
@@ -25229,7 +25255,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:38.317Z"
+   "at": "2026-12-30T07:07:46.467Z"
   },
   "loc-e81b78d3|https://m.thankqcamping.com/resv/view.hbb?cseq=3901": {
    "v": "MATCH",
@@ -25314,7 +25340,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:42.234Z"
+   "at": "2026-12-30T07:07:50.360Z"
   },
   "loc-14bab795|https://m.thankqcamping.com/resv/view.hbb?cseq=16573": {
    "v": "THIN",
@@ -25322,7 +25348,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:46.184Z"
+   "at": "2026-12-30T07:07:54.253Z"
   },
   "loc-c595ee4b|https://m.thankqcamping.com/resv/view.hbb?cseq=3296": {
    "v": "MATCH",
@@ -25337,7 +25363,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:49.839Z"
+   "at": "2026-12-30T07:07:58.127Z"
   },
   "loc-920ec445|https://m.thankqcamping.com/resv/view.hbb?cseq=9298": {
    "v": "THIN",
@@ -25345,7 +25371,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:53.809Z"
+   "at": "2026-12-30T07:08:02.016Z"
   },
   "loc-ba2ce430|https://m.thankqcamping.com/resv/view.hbb?cseq=3641": {
    "v": "MATCH",
@@ -25374,7 +25400,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:57.471Z"
+   "at": "2026-12-30T07:08:05.906Z"
   },
   "loc-22e32765|https://m.thankqcamping.com/resv/view.hbb?cseq=3328": {
    "v": "MATCH",
@@ -25410,7 +25436,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:06.776Z"
+   "at": "2026-12-30T07:08:10.099Z"
   },
   "loc-edef93e0|https://m.thankqcamping.com/resv/view.hbb?cseq=2078": {
    "v": "MATCH",
@@ -25425,7 +25451,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:11.878Z"
+   "at": "2026-12-30T07:08:14.284Z"
   },
   "loc-505f4aeb|https://m.thankqcamping.com/resv/view.hbb?cseq=7456": {
    "v": "THIN",
@@ -25433,7 +25459,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:15.541Z"
+   "at": "2026-12-30T07:08:18.471Z"
   },
   "loc-f7275e36|https://m.thankqcamping.com/resv/view.hbb?cseq=7357": {
    "v": "THIN",
@@ -25441,13 +25467,14 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:19.487Z"
+   "at": "2026-12-30T07:08:22.661Z"
   },
   "loc-25f0ac9b|https://m.thankqcamping.com/resv/view.hbb?cseq=1895": {
-   "v": "ERROR",
-   "why": "timeout",
+   "v": "MATCH",
+   "why": "이름 “영학”",
+   "title": "땡큐캠핑 | 영학관광농원캠핑장 | 경남 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-29T22:09:35.487Z"
+   "at": "2026-12-30T07:08:24.601Z"
   },
   "loc-35344f20|https://m.thankqcamping.com/resv/view.hbb?cseq=1862": {
    "v": "MATCH",
@@ -25483,7 +25510,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:46.905Z"
+   "at": "2026-12-30T07:08:28.430Z"
   },
   "loc-8e4018b2|https://m.thankqcamping.com/resv/view.hbb?cseq=11134": {
    "v": "THIN",
@@ -25491,7 +25518,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:50.603Z"
+   "at": "2026-12-30T07:08:32.253Z"
   },
   "loc-b9034c41|https://m.thankqcamping.com/resv/view.hbb?cseq=12547": {
    "v": "THIN",
@@ -25499,56 +25526,56 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:54.328Z"
+   "at": "2026-12-30T07:08:36.081Z"
   },
   "loc-b14b2ce2|https://m.thankqcamping.com/resv/view.hbb?cseq=3751": {
    "v": "MATCH",
    "why": "이름 “소노카페”",
    "title": "땡큐캠핑 | 소노카페 오토캠핑 | 강원 | 오토캠핑/기타",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:13.514Z"
+   "at": "2026-12-30T07:08:37.686Z"
   },
   "loc-05aa9a4c|https://m.thankqcamping.com/resv/view.hbb?cseq=17610": {
    "v": "MATCH",
    "why": "이름 “홍천와”",
    "title": "땡큐캠핑 | 홍천와캠핑 | 강원 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:15.680Z"
+   "at": "2026-12-30T07:08:39.119Z"
   },
   "loc-d2f04c60|https://m.thankqcamping.com/resv/view.hbb?cseq=5007": {
    "v": "MATCH",
    "why": "이름 “큐브존”",
    "title": "땡큐캠핑 | 영월 큐브존 | 강원 | 펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:17.768Z"
+   "at": "2026-12-30T07:08:40.808Z"
   },
   "loc-62e20968|https://m.thankqcamping.com/resv/view.hbb?cseq=1751": {
    "v": "MATCH",
    "why": "이름 “가산농원”",
    "title": "땡큐캠핑 | 철원가산농원 캠핑장 | 강원 | 오토캠핑/카라반",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:19.956Z"
+   "at": "2026-12-30T07:08:42.233Z"
   },
   "loc-cc7be9a4|https://m.thankqcamping.com/resv/view.hbb?cseq=4376": {
    "v": "MATCH",
    "why": "이름 “하조대캠핑카”",
    "title": "땡큐캠핑 | 양양 하조대캠핑카 | 강원 | 카라반",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:21.951Z"
+   "at": "2026-12-30T07:08:43.637Z"
   },
   "loc-f3d2eed9|https://m.thankqcamping.com/resv/view.hbb?cseq=3693": {
    "v": "MATCH",
    "why": "이름 “청풍호반”",
    "title": "땡큐캠핑 | 청풍호반 오토캠핑장 | 충북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:23.364Z"
+   "at": "2026-12-30T07:08:45.435Z"
   },
   "loc-90a0d2d8|https://m.thankqcamping.com/resv/view.hbb?cseq=4279": {
    "v": "MATCH",
    "why": "이름 “레일바이크”",
    "title": "땡큐캠핑 | 아산레일바이크 캠핑장 | 충남 | 글램핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:25.453Z"
+   "at": "2026-12-30T07:08:46.826Z"
   },
   "loc-923884ff|https://m.thankqcamping.com/resv/view.hbb?cseq=7532": {
    "v": "THIN",
@@ -25556,35 +25583,35 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-16T07:53:11.513Z"
+   "at": "2026-12-30T07:08:50.663Z"
   },
   "loc-181ac854|https://m.thankqcamping.com/resv/view.hbb?cseq=1899": {
    "v": "MATCH",
    "why": "이름 “깊은골”",
    "title": "땡큐캠핑 | 깊은골캠핑장 | 전북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:30.575Z"
+   "at": "2026-12-30T07:08:53.009Z"
   },
   "loc-441c5b32|https://m.thankqcamping.com/resv/view.hbb?cseq=1842": {
    "v": "MATCH",
    "why": "이름 “백경”",
    "title": "땡큐캠핑 | 백경오토캠핑장 | 경북 | 오토캠핑/펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:32.650Z"
+   "at": "2026-12-30T07:08:54.424Z"
   },
   "loc-7abfa19d|https://m.thankqcamping.com/resv/view.hbb?cseq=327": {
    "v": "MATCH",
    "why": "이름 “드림랜드”",
    "title": "땡큐캠핑 | 드림랜드 오토캠핑장 | 경북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:34.970Z"
+   "at": "2026-12-30T07:08:55.857Z"
   },
   "loc-dab246af|https://m.thankqcamping.com/resv/view.hbb?cseq=3439": {
    "v": "MATCH",
    "why": "이름 “도화지”",
    "title": "땡큐캠핑 | 도화지캠핑장 / 펜션 / 카페 | 경북 | 오토캠핑/카라반/펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:36.995Z"
+   "at": "2026-12-30T07:08:57.288Z"
   },
   "loc-3fad968b|https://m.thankqcamping.com/resv/view.hbb?cseq=1713": {
    "v": "MATCH",
