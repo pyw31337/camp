@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-22T22:43:27.860Z",
+  "generated_at": "2026-12-30T00:02:58.160Z",
   "summary": {
-    "total": 7831,
-    "official": 2431,
-    "fallback": 2443,
-    "pending": 2589,
-    "no_candidate": 368,
+    "total": 7843,
+    "official": 2433,
+    "fallback": 2470,
+    "pending": 2574,
+    "no_candidate": 366,
     "rejected": 0,
     "broken_media_refs": 0
   },
   "pending": [
+    {
+      "id": "102376",
+      "name": "라까시나 이태리 캠프닉",
+      "candidates": 3
+    },
+    {
+      "id": "102419",
+      "name": "대부도 더 오크 관광농원",
+      "candidates": 1
+    },
     {
       "id": "102364",
       "name": "파인브라운함안",
@@ -61,16 +71,6 @@
       "candidates": 3
     },
     {
-      "id": "102384",
-      "name": "왜목 석문산 야영장",
-      "candidates": 20
-    },
-    {
-      "id": "102385",
-      "name": "캠프투나잇",
-      "candidates": 7
-    },
-    {
       "id": "102373",
       "name": "펀앤펀 캠프",
       "candidates": 12
@@ -78,12 +78,7 @@
     {
       "id": "102374",
       "name": "삼상리마켓 캠프닉",
-      "candidates": 73
-    },
-    {
-      "id": "102376",
-      "name": "라까시나 이태리 캠프닉",
-      "candidates": 3
+      "candidates": 82
     },
     {
       "id": "102368",
@@ -103,7 +98,7 @@
     {
       "id": "102269",
       "name": "농업회사법인(주) 탑그린",
-      "candidates": 9
+      "candidates": 12
     },
     {
       "id": "102334",
@@ -148,7 +143,7 @@
     {
       "id": "102174",
       "name": "15.3(십오점삼)",
-      "candidates": 4
+      "candidates": 5
     },
     {
       "id": "102070",
@@ -179,11 +174,6 @@
       "id": "1270",
       "name": "백산금빛캠프장(백산두례영농조합법인)",
       "candidates": 6
-    },
-    {
-      "id": "7251",
-      "name": "함평자연생태글램핑앤오토캠핑장지점",
-      "candidates": 3
     },
     {
       "id": "100328",
@@ -273,7 +263,7 @@
     {
       "id": "101998",
       "name": "페트라 캠(PETRA.CAMP)",
-      "candidates": 2
+      "candidates": 3
     },
     {
       "id": "101488",
@@ -291,11 +281,6 @@
       "candidates": 4
     },
     {
-      "id": "101818",
-      "name": "농업회사법인 유한회사 여산보리수",
-      "candidates": 36
-    },
-    {
       "id": "101605",
       "name": "오크힐캠핑장",
       "candidates": 20
@@ -303,7 +288,7 @@
     {
       "id": "101765",
       "name": "산내들 관광농원",
-      "candidates": 6
+      "candidates": 7
     },
     {
       "id": "101662",
@@ -328,7 +313,7 @@
     {
       "id": "101444",
       "name": "월성 무지개 펜션 앤 캠핑",
-      "candidates": 14
+      "candidates": 15
     },
     {
       "id": "100723",
@@ -343,7 +328,7 @@
     {
       "id": "100444",
       "name": "불국사 한옥 글램핑",
-      "candidates": 59
+      "candidates": 60
     },
     {
       "id": "pilot-002-sureui",
@@ -373,12 +358,12 @@
     {
       "id": "pilot-010-yumyeongsan",
       "name": "[국립] 가평 유명산자연휴양림 야영장",
-      "candidates": 49
+      "candidates": 60
     },
     {
       "id": "pilot-014-dutasan",
       "name": "[국립] 두타산자연휴양림",
-      "candidates": 39
+      "candidates": 46
     },
     {
       "id": "hangang-gwangnaru",
@@ -509,6 +494,21 @@
       "id": "park-51190-00021-nkrix",
       "name": "태백도시자연공원",
       "candidates": 25
+    },
+    {
+      "id": "park-47190-00045-2jwde",
+      "name": "천생산공원(마제지)",
+      "candidates": 25
+    },
+    {
+      "id": "park-50110-00004-9stol",
+      "name": "남조봉공원",
+      "candidates": 26
+    },
+    {
+      "id": "park-52111-00006-p7wwg",
+      "name": "산성공원",
+      "candidates": 27
     }
   ],
   "no_candidate": [
@@ -914,11 +914,11 @@
     }
   ],
   "previous": {
-    "total": 7829,
-    "official": 2427,
-    "fallback": 2428,
-    "pending": 2596,
-    "no_candidate": 378,
+    "total": 7831,
+    "official": 2431,
+    "fallback": 2443,
+    "pending": 2589,
+    "no_candidate": 368,
     "rejected": 0,
     "broken_media_refs": 0
   }
