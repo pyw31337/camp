@@ -3,6 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <script defer src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=20261220a"></script>
+    <!-- 첫 화면 요약(home.json, 약 135KB gzip)은 app.js(약 228KB gzip)가 다 받은 뒤에야 요청됐다.
+         여기서 먼저 받아 두면 app.js·글꼴과 같은 시간에 내려와 첫 화면을 그만큼 앞당긴다.
+         app.js 부팅부가 이 응답(window.__campHomeFetch)을 그대로 쓴다. -->
+    <script>
+      window.__campHomeFetch = fetch('./explore/data/home.json').catch(function () { return null; });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
     <title>렛츠 캠핑 · 취향대로 찾아 떠나는 전국 캠핑장</title>
@@ -19,8 +25,6 @@
     <meta name="robots" content="index, follow, noai, noimageai" />
 
     <!-- Favicon & Touch Icons -->
-    <link rel="preload" as="image" href="./images/pwa-intro.webp" type="image/webp" />
-
     <!-- Fonts -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />

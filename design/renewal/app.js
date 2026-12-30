@@ -11585,7 +11585,16 @@ function loadCatalog() {
   // 홈으로 들어왔으면 요약(home.json)으로 히어로·오늘의 캠핑장·실시간 인기를 먼저 그린다. 다른 화면은 목록을 받은 뒤 한 번에 그린다.
   let previewed = false;
   if (isHomeHash(curHash())) {
-    const feed = await fetchJsonWithin(`${DATA}home.json`, 8000).catch(() => null);
+    // index.html <head> 에서 미리 시작해 둔 요청이 있으면 그 응답을 쓴다(같은 주소).
+    // 실패하거나 8초 안에 끝나지 않으면 아래 일반 경로로 다시 받는다.
+    let feed = null;
+    const earlyHome = (typeof window !== "undefined" && window.__campHomeFetch) ? window.__campHomeFetch : null;
+    if (earlyHome) window.__campHomeFetch = null;
+    if (earlyHome) {
+      const res = await Promise.race([earlyHome, new Promise((resolve) => setTimeout(() => resolve(null), 8000))]);
+      if (res && res.ok) { try { feed = await res.json(); } catch (_) { feed = null; } }
+    }
+    if (!feed) feed = await fetchJsonWithin(`${DATA}home.json`, 8000).catch(() => null);
     previewed = applyHomeFeed(feed);
     if (previewed) {
       $("#view").innerHTML = homePreview();
