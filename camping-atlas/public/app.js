@@ -47,20 +47,76 @@ function viewSkeleton(label = "캠핑장 정보를 불러오는 중") {
 }
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-// 원천의 가운뎃점·공백 엔티티만 읽기 쉬운 문자로 바꾼다. HTML 태그/기타 엔티티는
-// 해석하지 않아 원문을 화면에 넣을 때의 XSS 경계를 그대로 지킨다.
+// ── CAMP-FORMAT-BEGIN (표시 정규화 — 원본은 그대로, 화면에 내보내기 직전에만 변환) ──
+// 원천의 HTML 엔티티·위키/마크다운 꼬리표를 읽기 쉬운 문자로 바꾼다. HTML 태그는 해석하지 않고
+// esc()가 & < > " ' 를 다시 막으므로 XSS 경계는 그대로다. 조사·정규식은 pipeline/test/data-format-display.test.mjs 가 검사한다.
 function displayText(value) {
   let s = String(value ?? "");
-  for (let i = 0; i < 2; i++) {
+  for (let i = 0; i < 3; i++) {
     const next = s.replace(/&(?:amp;)?middot;?/gi, "·").replace(/&(?:amp;)?nbsp;?/gi, " ")
       .replace(/&(?:amp;)?#0*183;?/gi, "·").replace(/&(?:amp;)?#x0*b7;?/gi, "·")
-      .replace(/&(?:amp;)?#0*8226;?/gi, "·").replace(/&(?:amp;)?#x0*2022;?/gi, "·");
+      .replace(/&(?:amp;)?#0*8226;?/gi, "·").replace(/&(?:amp;)?#x0*2022;?/gi, "·")
+      .replace(/&(?:amp;)?amp;/gi, "&").replace(/&(?:amp;)?quot;/gi, '"').replace(/&(?:amp;)?#0*39;?/gi, "'")
+      .replace(/&(?:amp;)?lt;/gi, "<").replace(/&(?:amp;)?gt;/gi, ">");
     if (next === s) break;
     s = next;
   }
-  return s.replace(/\u00a0/g, " ").replace(/[∙⋅•]/g, "·");
+  return s.replace(/\u00a0/g, " ").replace(/[\u200b-\u200f\ufeff]/g, "")
+    .replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2").replace(/\[\[([^\]]+)\]\]/g, "$1")
+    .replace(/\*\*([^*\n]+)\*\*/g, "$1").replace(/__([^_\n]+)__/g, "$1").replace(/`([^`\n]+)`/g, "$1")
+    .replace(/[∙⋅•]/g, "·");
 }
 const esc = (s) => displayText(s).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m]);
+// site_products: 바닥 코드 → 한글 라벨, 규격 '8 X 10 : 2개 · 8 X 10 : 15개' → '8×10m 17면', 전기 라벨·W 단위 통일
+const CAMP_FLOOR_KO = { CRUSHED_STONE: "파쇄석", DECK: "데크", GRASS: "잔디", GRAVEL: "자갈", SOIL: "흙" };
+function campFloorText(floor) {
+  if (Array.isArray(floor)) {
+    const name = CAMP_FLOOR_KO[String(floor[0] ?? "").toUpperCase()] || displayText(floor[0]);
+    const count = Number(floor[1]) || 0;
+    return name ? (count ? `${name} ${fmt(count)}면` : name) : "";
+  }
+  const s = displayText(floor).trim();
+  return CAMP_FLOOR_KO[s.toUpperCase()] || s;
+}
+function campSizeText(size) {
+  const s = displayText(size).trim();
+  if (!s) return "";
+  const parts = s.split(/\s*·\s*/).map((part) => {
+    const m = part.match(/^\s*(\d+(?:\.\d+)?)\s*[xX×*]\s*(\d+(?:\.\d+)?)\s*(?:m)?\s*[:：]?\s*(\d+)?\s*(?:개|면)?\s*$/);
+    return m ? { key: `${Number(m[1])}×${Number(m[2])}`, n: m[3] ? Number(m[3]) : 0 } : null;
+  });
+  if (!parts.length || !parts.every(Boolean)) return s;
+  const merged = new Map();
+  for (const p of parts) merged.set(p.key, (merged.get(p.key) ?? 0) + p.n);
+  return [...merged].map(([k, n]) => `${k}m${n ? ` ${fmt(n)}면` : ""}`).join(" · ");
+}
+function campPowerText(power) {
+  const s = displayText(power).trim();
+  if (!s) return "";
+  if (/^전기\s*(?:이용\s*가능|제공|완비|가능)$/.test(s)) return "전기 있음";
+  return s.replace(/(\d{4,})(\s*W)/g, (_, n, w) => `${fmt(Number(n))}${w}`);
+}
+function campProductDesc(desc) {
+  return displayText(desc).replace(/^(?:시설\s*안내|(?:글램핑|카라반)\s*내부시설)\s*[:：]\s*/, "").trim();
+}
+// 편의시설 라벨 통일(같은 뜻 다른 표기) — lets-format.js canonical('facility')와 같은 규칙
+const CAMP_AMENITY_RULES = [
+  [/^(?:무선\s*인터넷|유무선\s*인터넷|와이파이|wi-?fi|wifi|무선랜)$/i, "와이파이"],
+  [/^(?:트램폴린|트렘폴린|트램펄린|트램플린|방방이)$/, "트램폴린"],
+  [/^물놀이\s*(?:시설|장|터)$/, "물놀이장"],
+  [/^(?:마트|매점|편의점)[.·]\s*(?:편의점|매점)$/, "매점·편의점"],
+  [/^(?:샤워장|샤워실)$/, "샤워실"],
+  [/^(?:개수대|취사장|공동\s*취사장)$/, "개수대"],
+  [/^장작\s*판매$/, "장작 판매"],
+  [/^주차장$/, "주차"]
+];
+function campAmenityLabel(label) {
+  const s = displayText(label).replace(".", "·").trim();
+  if (!s) return "";
+  const rule = CAMP_AMENITY_RULES.find(([re]) => re.test(s));
+  return rule ? rule[1] : s;
+}
+// ── CAMP-FORMAT-END ──
 const fmt = (n) => Number(n).toLocaleString("ko-KR");
 /* LDS §27 — 화면에 보이는 날짜·시각은 한국 표준시 `YYYY.MM.DD (요일) HH:MM` 로만 쓴다 */
 const KO_DOW = ["일", "월", "화", "수", "목", "금", "토"];
@@ -1528,7 +1584,7 @@ function uniqueDetailsHtml(c) {
   const f = facts(c);
   const fallback = [
     c.pf?.s,
-    Array.isArray(c.amenities) && c.amenities.length ? `시설 ${c.amenities.slice(0, 5).join(" · ")}` : "",
+    Array.isArray(c.amenities) && c.amenities.length ? `시설 ${[...new Set(c.amenities.map(campAmenityLabel).filter(Boolean))].slice(0, 5).join(" · ")}` : "",
     feeMain(c)?.text ? `요금 ${feeMain(c).text}` : "",
   ].filter(Boolean).slice(0, 3);
   const rows = fallback.length && !siteSizeShort(c) && !f.power?.v && !f.fire?.v && !f.park?.v && !nearLine(c, " · ")
@@ -7581,7 +7637,10 @@ function serviceText(value, limit = 44) {
     .replace(/공동취사장|취사장/g, "개수대")
     .replace(/샤워장/g, "샤워실")
     .replace(/가격\s*부담/g, "요금 부담")
-    .replace(/반려동물\s*동반/g, "반려견 동반");
+    .replace(/반려동물\s*동반/g, "반려견 동반")
+    .replace(/동반\s*가능\s*\(/g, "동반 가능 (")
+    .replace(/^연중\s*운영$/, "사계절 운영")
+    .replace(/(\d{1,3}(?:,\d{3})+|\d{4,})(\s*W)/g, (_, n, w) => `${fmt(Number(n.replace(/,/g, "")))}${w}`);
   // 상세 내용(limit 44 이상)은 중간에서 자르지 않고 전부 보인다. 아주 길면 화면에서 4줄 + 더보기(fitLongText). 짧은 이름표만 자른다(영우 님 2026-10-21).
   if (limit >= 44) return text.replace(/[\s,;:]+$/, "");
   const sentence = text.match(/^(.+?(?:[.!?]|다\.|요\.|함\.|됨\.))(?:\s|$)/)?.[1] ?? text;
@@ -7632,8 +7691,9 @@ function openProductModal(prod) {
   if (!prod) return;
   document.getElementById("sp-modal")?.remove();
   const photos = prod.photos || (prod.img ? [prod.img] : []);
+  const floor = campFloorText(prod.floor), size = campSizeText(prod.size), power = campPowerText(prod.power), desc = campProductDesc(prod.desc);
   const gallery = photos.map((u, i) => `<button type="button" class="sp-gallery-btn" data-sp-img-idx="${i}" aria-label="${esc(prod.name)} 사진 ${i + 1} 크게 보기"><img data-lds-blur src="${esc(u)}" alt="${esc(prod.name)}" loading="lazy" referrerpolicy="no-referrer"><span class="sp-gallery-zoom-badge">${ic("search")}</span></button>`).join("");
-  document.body.insertAdjacentHTML("beforeend", `<div class="sp-modal-backdrop" id="sp-modal"><div class="sp-modal-content"><button type="button" class="sp-modal-close" data-sp-close aria-label="닫기">✕</button><h3 class="sp-modal-title">${esc(prod.name)}</h3><div class="sp-badges">${prod.floor ? `<span class="sp-badge">${esc(prod.floor)}</span>` : ""}${prod.size ? `<span class="sp-badge">${esc(prod.size)}</span>` : ""}${prod.power ? `<span class="sp-badge accent">${esc(prod.power)}</span>` : ""}</div>${prod.price ? `<p class="sp-price" style="font-size:16px;margin:8px 0 10px;">1박 ${fmt(prod.price)}원~</p>` : ""}${prod.desc ? `<p class="sp-desc" style="white-space:normal;margin-bottom:12px;">${esc(prod.desc)}</p>` : ""}${photos.length ? `<div class="sp-modal-gallery">${gallery}</div>` : ""}</div></div>`);
+  document.body.insertAdjacentHTML("beforeend", `<div class="sp-modal-backdrop" id="sp-modal"><div class="sp-modal-content"><button type="button" class="sp-modal-close" data-sp-close aria-label="닫기">✕</button><h3 class="sp-modal-title">${esc(prod.name)}</h3><div class="sp-badges">${floor ? `<span class="sp-badge">${esc(floor)}</span>` : ""}${size ? `<span class="sp-badge">${esc(size)}</span>` : ""}${power ? `<span class="sp-badge accent">${esc(power)}</span>` : ""}</div>${prod.price ? `<p class="sp-price" style="font-size:16px;margin:8px 0 10px;">1박 ${fmt(prod.price)}원~</p>` : ""}${desc ? `<p class="sp-desc" style="white-space:normal;margin-bottom:12px;">${esc(desc)}</p>` : ""}${photos.length ? `<div class="sp-modal-gallery">${gallery}</div>` : ""}</div></div>`);
   const modal = document.getElementById("sp-modal");
   modal?.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-sp-img-idx]");
@@ -7650,13 +7710,18 @@ function openProductModal(prod) {
 function siteProductsHtml(c, d) {
   const prods = d?.site_products || [];
   if (!prods.length) return "";
-  const cards = prods.map((p, idx) => {
+  // 주차요금 안내·영업배상책임보험 같은 안내 행은 사이트 상품이 아니다(원본은 그대로, 카드만 제외)
+  const isNoticeRow = (p) => !p || /^(?:주차\s*요금\s*안내|영업배상책임보험|보험\s*안내)$/.test(String(p.name ?? "").trim());
+  const shown = prods.map((p, idx) => ({ p, idx })).filter(({ p }) => !isNoticeRow(p));
+  if (!shown.length) return "";
+  const cards = shown.map(({ p, idx }) => {
     const thumb = p.photos?.[0] || p.img || "";
     const cnt = p.photos?.length || 0;
     const priceStr = p.price ? `${fmt(p.price)}원~` : (p.fee_text || "");
-    return `<div class="sp-card" data-sp-idx="${idx}" role="button" tabindex="0" aria-label="${esc(p.name)} 사진"><div class="sp-thumb-wrap">${thumb ? `<img class="sp-thumb" data-lds-blur src="${esc(thumb)}" alt="${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.sp-thumb-wrap').innerHTML='<div class=\\\'sp-thumb\\\' style=\\\'display:flex;align-items:center;justify-content:center;color:#98a2b3;\\\'>${esc(ic("tent"))}</div>';">` : `<div class="sp-thumb" style="display:flex;align-items:center;justify-content:center;color:#98a2b3;">${ic("tent")}</div>`}${cnt > 1 ? `<span class="sp-photo-cnt">${cnt}장</span>` : ""}</div><div class="sp-body"><h4 class="sp-title">${esc(p.name)}</h4><div class="sp-badges">${p.floor ? `<span class="sp-badge">${esc(p.floor)}</span>` : ""}${p.size ? `<span class="sp-badge">${esc(p.size)}</span>` : ""}${p.power ? `<span class="sp-badge accent">${esc(p.power)}</span>` : ""}</div>${priceStr ? `<p class="sp-price">${esc(priceStr)}</p>` : ""}${p.desc ? `<p class="sp-desc">${esc(p.desc)}</p>` : ""}</div></div>`;
+    const floor = campFloorText(p.floor), size = campSizeText(p.size), power = campPowerText(p.power), desc = campProductDesc(p.desc);
+    return `<div class="sp-card" data-sp-idx="${idx}" role="button" tabindex="0" aria-label="${esc(p.name)} 사진"><div class="sp-thumb-wrap">${thumb ? `<img class="sp-thumb" data-lds-blur src="${esc(thumb)}" alt="${esc(p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('.sp-thumb-wrap').innerHTML='<div class=\\\'sp-thumb\\\' style=\\\'display:flex;align-items:center;justify-content:center;color:#98a2b3;\\\'>${esc(ic("tent"))}</div>';">` : `<div class="sp-thumb" style="display:flex;align-items:center;justify-content:center;color:#98a2b3;">${ic("tent")}</div>`}${cnt > 1 ? `<span class="sp-photo-cnt">${cnt}장</span>` : ""}</div><div class="sp-body"><h4 class="sp-title">${esc(p.name)}</h4><div class="sp-badges">${floor ? `<span class="sp-badge">${esc(floor)}</span>` : ""}${size ? `<span class="sp-badge">${esc(size)}</span>` : ""}${power ? `<span class="sp-badge accent">${esc(power)}</span>` : ""}</div>${priceStr ? `<p class="sp-price">${esc(priceStr)}</p>` : ""}${desc ? `<p class="sp-desc">${esc(desc)}</p>` : ""}</div></div>`;
   }).join("");
-  return `<section class="d-sec sp-sec"><div class="sec-head">${iconTitle("tent", "구역·객실별 실물 사진 & 세부 규격")}<span class="sec-side" style="font-size:12px;color:var(--ink-3);font-weight:700;">${prods.length}개 구역</span></div><div class="sp-rail rail">${cards}</div></section>`;
+  return `<section class="d-sec sp-sec"><div class="sec-head">${iconTitle("tent", "구역·객실별 실물 사진 & 세부 규격")}<span class="sec-side" style="font-size:12px;color:var(--ink-3);font-weight:700;">${shown.length}개 구역</span></div><div class="sp-rail rail">${cards}</div></section>`;
 }
 function siteTypesHtml(c, d) {
   const list = d?.site_types ?? (c.st ?? []).map(([code, count, g, sub]) => ({ code, count, sub, grade: g === "o" ? "OPERATOR" : "CONFIRMED" }));
@@ -7709,7 +7774,7 @@ function amenityIcon(x) {
   return ic("check");
 }
 function amenityHtml(c, d) {
-  const a = (c.amenities ?? []).map((x) => x.replace(".", "·")).filter((x) => !/캠핑장\s*문의|문의\s*바람/.test(x));
+  const a = [...new Set((c.amenities ?? []).map(campAmenityLabel).filter((x) => x && !/캠핑장\s*문의|문의\s*바람/.test(x)))];
   const cnt = [["화장실", c.toilets, "toilet"], ["샤워실", c.showers, "bath"], ["개수대", c.sinks, "fountain"]].filter(([, n]) => n > 0);
   const rent = (c.rental ?? []).filter((x) => !/캠핑장\s*문의|문의\s*바람/.test(x));
   const pt = c.nearby_toilets?.within_2km;
@@ -10872,7 +10937,7 @@ async function compareView() {
     ["현장", [["주차", (c) => facts(c).park, "car"], ["전기", (c) => facts(c).power, "bolt"], ["장작", (c) => facts(c).fire, "flame"], ["규격", (c) => facts(c).size, "size"], ["바닥", (c) => facts(c).ground, "layers"], ["위생", (c) => facts(c).sanitary, "bath"], ["동물", (c) => normNo(facts(c).pet), "paw"]]],
     ["사이트", [["타입", (c) => (c.st?.length ? { v: typeLine2(c), g: "c", src: { label: "고캠핑 등록 현황", url: c.gc_url } } : null), "tent"], ["면수", (c, d) => profFact(PF(d, "TYPE")), "layers"]]],
     ["정보", [["입실", (c, d) => usage(c, d)[0][1], "clock-in"], ["퇴실", (c, d) => usage(c, d)[1][1], "clock-out"], ["매너", (c, d) => usage(c, d)[2][1], "bed"], ["요금", (c) => { const fm = feeMain(c); return fm?.text ? { v: fm.text, g: GR(c.fee?.grade) || "c", src: { label: c.fee?.basis || "요금 근거", url: c.fee?.url, at: c.fee?.checked_at, quote: c.fee?.quote ?? c.fee?.text } } : null; }, "won"], ["환불", (c, d) => usage(c, d)[3][1], "calc"]]],
-    ["주변", [["시설", (c) => ((c.amenities ?? []).length ? { v: c.amenities.slice(0, 6).join(" · "), g: "c", src: { label: "고캠핑 편의시설", url: c.gc_url } } : null), "drop"], ["대여", (c) => ((c.rental ?? []).length ? { v: c.rental.join(" · "), g: "c", src: { label: "고캠핑 대여품목", url: c.gc_url } } : null), "cart"], ["편의", (c) => (c.nl?.c ? { v: km(c.nl.c), g: "c", src: { label: "카카오맵 검색", url: c.lat ? `https://map.kakao.com/link/search/${encodeURIComponent(nameOf(c).name)}+편의점` : null } } : null), "store"], ["마트", (c) => (c.nl?.m ? { v: km(c.nl.m), g: "c", src: { label: "카카오맵 검색", url: c.lat ? `https://map.kakao.com/link/search/${encodeURIComponent(nameOf(c).name)}+마트` : null } } : null), "cart"], ["후기", (c) => (c.rv?.p?.length ? { v: c.rv.p.slice(0, 2).map(([t]) => normTopic(t)).join(" · "), g: "m", src: { label: "방문자 후기 분석", url: c.gc_url } } : null), "thumb-up"]]],
+    ["주변", [["시설", (c) => ((c.amenities ?? []).length ? { v: [...new Set(c.amenities.map(campAmenityLabel).filter(Boolean))].slice(0, 6).join(" · "), g: "c", src: { label: "고캠핑 편의시설", url: c.gc_url } } : null), "drop"], ["대여", (c) => ((c.rental ?? []).length ? { v: c.rental.join(" · "), g: "c", src: { label: "고캠핑 대여품목", url: c.gc_url } } : null), "cart"], ["편의", (c) => (c.nl?.c ? { v: km(c.nl.c), g: "c", src: { label: "카카오맵 검색", url: c.lat ? `https://map.kakao.com/link/search/${encodeURIComponent(nameOf(c).name)}+편의점` : null } } : null), "store"], ["마트", (c) => (c.nl?.m ? { v: km(c.nl.m), g: "c", src: { label: "카카오맵 검색", url: c.lat ? `https://map.kakao.com/link/search/${encodeURIComponent(nameOf(c).name)}+마트` : null } } : null), "cart"], ["후기", (c) => (c.rv?.p?.length ? { v: c.rv.p.slice(0, 2).map(([t]) => normTopic(t)).join(" · "), g: "m", src: { label: "방문자 후기 분석", url: c.gc_url } } : null), "thumb-up"]]],
   ];
 
   const head = camps.map((c, i) => `<th scope="col" data-col-idx="${i}"><a class="ch" href="${APP_BASE}place/${encodeURIComponent(c.id)}">${campThumb(c, { sizes: "64px" })}<span><b>${esc(nameOf(c).name)}</b><i>${esc(region(c))}</i></span></a><span class="ch-acts"><button class="icon-btn ch-x" type="button" data-pick="${esc(c.id)}" aria-label="비교에서 빼기" title="비교에서 빼기(찜은 그대로)">${ic("close")}</button></span></th>`).join("");
