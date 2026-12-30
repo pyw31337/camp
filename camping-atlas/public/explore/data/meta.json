@@ -672,7 +672,7 @@
   "stats": {
     "with_booking_url": 1422,
     "online_realtime": 1702,
-    "with_fee_text": 4040,
+    "with_fee_text": 4041,
     "with_nearby_toilet": 2464,
     "with_image": 2325,
     "with_intro": 1636,
@@ -706,9 +706,9 @@
     "with_no_tags": 2381,
     "with_notices": 228
   },
-  "updated_at": "2026-12-30T00:26:14.316Z",
+  "updated_at": "2026-12-30T00:17:41.834Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-30T00:26:15.019Z",
+    "generated_at": "2026-12-30T00:17:42.771Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,9 +721,9 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-29T18:56:53.680Z",
+    "generated_at": "2026-12-30T00:17:43.273Z",
     "campgrounds_with_spec": 4750,
-    "roundup_reviews_skipped": 18334,
+    "roundup_reviews_skipped": 18339,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-30T00:26:42.434Z",
+    "generated_at": "2026-12-30T00:18:17.758Z",
     "campgrounds": 5758,
     "with_pros": 5146,
     "with_cons": 1756,
-    "reviews": 134286,
+    "reviews": 134309,
     "sanity_dropped": 1763
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-30T00:26:46.957Z",
+    "generated_at": "2026-12-30T00:18:24.414Z",
     "campgrounds": 7838,
     "details": 7838
   },
   "profiles": {
-    "generated_at": "2026-12-29T18:57:34.108Z",
+    "generated_at": "2026-12-30T00:18:33.634Z",
     "total": 7843,
     "fields": {
       "TYPE": {
@@ -853,7 +853,7 @@
         "facts": 447
       },
       "PRICE": {
-        "any": 4262,
+        "any": 4263,
         "facts": 751
       },
       "EXTRA_FEE": {
@@ -941,18 +941,18 @@
       "14-18": 130
     },
     "price": {
-      "published": 4191,
+      "published": 4192,
       "operator": 751,
-      "mention": 3440
+      "mention": 3441
     }
   },
   "coverage": {
-    "measured_at": "2026-12-30T00:28:25.066Z",
+    "measured_at": "2026-12-30T00:20:34.278Z",
     "total": 7843,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4418,
+        "any": 4419,
         "confirmed": 804
       },
       "checkin": {
@@ -992,7 +992,7 @@
         "confirmed": 0
       },
       "rich5": {
-        "any": 3400,
+        "any": 3401,
         "confirmed": 0
       }
     }

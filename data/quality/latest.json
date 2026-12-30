@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T23:24:50.540Z",
+ "generated_at": "2026-12-30T00:20:58.827Z",
  "date": "2026-12-30",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 312982,
-  "pairs": 240650,
+  "facts": 312988,
+  "pairs": 240651,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
   "corroborated": 6623,
@@ -851,14 +851,14 @@
    "confirmed_pct": 84.6,
    "corroborated": 1599,
    "conflicts": 343,
-   "weak": 265,
+   "weak": 266,
    "status": {
     "CONFLICT": 343,
     "CONFIRMED": 3125,
     "VERIFIED": 540,
-    "WEAK": 265,
+    "WEAK": 266,
     "CORROBORATED": 30,
-    "SINGLE": 27
+    "SINGLE": 26
    }
   },
   "PET_FEE": {
@@ -954,15 +954,15 @@
    }
   },
   "PRICE_MENTION": {
-   "coverage": 4300,
+   "coverage": 4301,
    "coverage_pct": 54.8,
    "mean_confidence": 0.377,
    "confirmed_pct": 0,
    "corroborated": 820,
    "conflicts": 0,
-   "weak": 3480,
+   "weak": 3481,
    "status": {
-    "WEAK": 3480,
+    "WEAK": 3481,
     "CORROBORATED": 820
    }
   },
