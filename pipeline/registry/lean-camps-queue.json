@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:22:06.463Z",
-  "total_lean": 2441,
+  "generated_at": "2026-12-30T01:03:35.444Z",
+  "total_lean": 2440,
   "queue": [
     {
       "id": "102341",
@@ -4721,6 +4721,30 @@
       "lastEnrichedAt": "2026-12-29T10:58:00+09:00"
     },
     {
+      "id": "100236",
+      "name": "양평네스트캠핑장",
+      "sido": "경기",
+      "sigungu": "양평군",
+      "tel": "010-3889-0443",
+      "hasPhoto": true,
+      "hasFee": false,
+      "hasReview": false,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-29T10:58:00+09:00"
+    },
+    {
+      "id": "102073",
+      "name": "코브 노마드",
+      "sido": "경기",
+      "sigungu": "김포시",
+      "tel": "010-3264-3115",
+      "hasPhoto": false,
+      "hasFee": true,
+      "hasReview": true,
+      "missingScore": 3,
+      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
+    },
+    {
       "id": "1190",
       "name": "밀양댐스쿨캠핑장",
       "sido": "경남",
@@ -4731,18 +4755,6 @@
       "hasReview": true,
       "missingScore": 3,
       "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
-    },
-    {
-      "id": "100236",
-      "name": "양평네스트캠핑장",
-      "sido": "경기",
-      "sigungu": "양평군",
-      "tel": "031-775-5229",
-      "hasPhoto": true,
-      "hasFee": false,
-      "hasReview": false,
-      "missingScore": 3,
-      "lastEnrichedAt": "2026-12-29T10:58:00+09:00"
     },
     {
       "id": "102376",
@@ -6935,17 +6947,6 @@
       "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
     },
     {
-      "id": "102169",
-      "name": "타임투스테이",
-      "sido": "충북",
-      "sigungu": "충주시",
-      "hasPhoto": false,
-      "hasFee": true,
-      "hasReview": true,
-      "missingScore": 3,
-      "lastEnrichedAt": "2026-12-16T17:56:00+09:00"
-    },
-    {
       "id": "102171",
       "name": "높은달캠핑장",
       "sido": "충북",
@@ -7880,18 +7881,6 @@
       "sido": "경기",
       "sigungu": "포천시",
       "tel": "031-536-5424",
-      "hasPhoto": false,
-      "hasFee": true,
-      "hasReview": true,
-      "missingScore": 3,
-      "lastEnrichedAt": "2026-12-17T02:46:00+09:00"
-    },
-    {
-      "id": "102073",
-      "name": "코브 노마드",
-      "sido": "경기",
-      "sigungu": "김포시",
-      "tel": "010-3264-3115",
       "hasPhoto": false,
       "hasFee": true,
       "hasReview": true,
