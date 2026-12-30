@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:09:54.328Z",
+ "updated_at": "2026-12-30T07:08:57.288Z",
  "policy": "robots.txt 준수·봇 이름 공개·호스트별 1초 간격. 자동 확인이 막힌 플랫폼은 열지 않음(UNVERIFIED). 판정: lib/booking-verify.mjs",
  "pairs": {
   "483|http://www.geumwonsan.or.kr/order/condition.html": {
@@ -106,7 +106,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:41.355Z"
+   "at": "2026-12-30T06:58:16.535Z"
   },
   "101934|https://pinetreecamp.co.kr/": {
    "v": "DEAD",
@@ -142,7 +142,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:47.381Z"
+   "at": "2026-12-30T06:58:20.091Z"
   },
   "227|http://www.cwpension.net/camping": {
    "v": "DEAD",
@@ -208,7 +208,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:06.714Z"
+   "at": "2026-12-30T06:57:30.554Z"
   },
   "1648|https://blog.naver.com/dmzgallery": {
    "v": "UNVERIFIED",
@@ -279,7 +279,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:59.625Z"
+   "at": "2026-12-30T06:58:22.606Z"
   },
   "1554|https://booking.naver.com/booking/3/bizes/650": {
    "v": "UNVERIFIED",
@@ -305,7 +305,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:48.382Z"
+   "at": "2026-12-30T06:58:21.098Z"
   },
   "102156|https://map.naver.com/p/entry/place/1595819162?placePath=%2Froom%3Fentry%3Dpll%26from%3Dmap%26fromNxList%3Dtrue%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202608301102%26locale%3Dko%26svcName%3Dmap_pcv5%26businessCategory%3Dcamping&placeSearchOption=entry%3Dpll%26fromNxList%3Dtrue&searchType=place&c=15.00,0,0,0,dh": {
    "v": "UNVERIFIED",
@@ -431,7 +431,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:41.717Z"
+   "at": "2026-12-30T06:57:18.365Z"
   },
   "51|http://blog.naver.com/PostList.nhn?blogId=najost&from=postList&categoryNo=1": {
    "v": "UNVERIFIED",
@@ -583,7 +583,7 @@
   "7693|https://www.yeongam.go.kr/home/ok/camping/info": {
    "v": "DEAD",
    "why": "없는 페이지 안내",
-   "at": "2026-12-16T07:06:10.298Z"
+   "at": "2026-12-30T06:47:22.178Z"
   },
   "100056|http://xn--bj0b46peqhb0eo2bp72b.com/": {
    "v": "DEAD",
@@ -724,7 +724,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:49.384Z"
+   "at": "2026-12-30T06:58:22.103Z"
   },
   "101354|https://naver.me/IFItKV4H": {
    "v": "UNVERIFIED",
@@ -742,11 +742,6 @@
    "at": "2026-12-29T21:24:29.729Z"
   },
   "444|https://m.booking.naver.com/booking/3/bizes/115592": {
-   "v": "UNVERIFIED",
-   "why": "자동 확인 차단 플랫폼",
-   "at": null
-  },
-  "444|https://blog.naver.com/glampingpan": {
    "v": "UNVERIFIED",
    "why": "자동 확인 차단 플랫폼",
    "at": null
@@ -914,12 +909,12 @@
   "7566|https://www.i815.or.kr/campsite/camp/site.do": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:29:33.855Z"
+   "at": "2026-12-30T06:47:35.497Z"
   },
   "7566|https://www.i815.or.kr/2018/tour/campsite.do": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:29:38.917Z"
+   "at": "2026-12-30T06:47:40.761Z"
   },
   "7903|https://naver.me/FKK35ZEO": {
    "v": "UNVERIFIED",
@@ -994,7 +989,7 @@
   "936|http://autocamp.haenam.go.kr/bbs/board.php?bo_table=reserv": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-16T07:06:36.050Z"
+   "at": "2026-12-30T06:47:28.795Z"
   },
   "21|http://www.saltvillage.co.kr/main/index.asp": {
    "v": "DEAD",
@@ -1115,7 +1110,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:17.000Z"
+   "at": "2026-12-30T06:59:16.972Z"
   },
   "1868|http://www.munberryfarm.com/": {
    "v": "DEAD",
@@ -1331,7 +1326,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:50.386Z"
+   "at": "2026-12-30T06:58:23.122Z"
   },
   "7899|https://map.naver.com/v5/entry/place/1414632879?c=14200685.4781541,4135556.9389744,13,0,0,0,dh&placePath=%2Fbooking%3FbookingRedirectUrl=https:%2F%2Fm.booking.naver.com%2Fbooking%2F3%2Fbizes%2F426361%26entry=plt": {
    "v": "UNVERIFIED",
@@ -1422,7 +1417,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:05.418Z"
+   "at": "2026-12-30T06:58:38.246Z"
   },
   "100251|https://map.naver.com/p/search/%EA%B1%B0%EA%B8%88%EB%8F%84%20%EC%B2%AD%EC%84%9D%20%EC%98%A4%ED%86%A0%EC%BA%A0%ED%95%91%EC%9E%A5/place/1513537347?c=15.00,0,0,0,dh&isCorrectAnswer=true": {
    "v": "UNVERIFIED",
@@ -1667,13 +1662,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:19.809Z"
+   "at": "2026-12-30T06:59:59.196Z"
   },
   "101642|http://xn--950bt9s8xi/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:51.387Z"
+   "at": "2026-12-30T06:58:24.135Z"
   },
   "101663|https://www.instagram.com/mulia_korea": {
    "v": "UNVERIFIED",
@@ -1749,7 +1744,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.707Z"
+   "at": "2026-12-30T06:57:15.566Z"
   },
   "102210|https://m.booking.naver.com/booking/3/bizes/1662458": {
    "v": "UNVERIFIED",
@@ -1775,7 +1770,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:23.685Z"
+   "at": "2026-12-30T07:00:07.827Z"
   },
   "102225|https://booking.naver.com/booking/3/bizes/1402399/items?area=bmp&map-search=1": {
    "v": "UNVERIFIED",
@@ -1876,7 +1871,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.707Z"
+   "at": "2026-12-30T06:57:15.566Z"
   },
   "1508|https://blog.naver.com/sanullim_camp": {
    "v": "UNVERIFIED",
@@ -2020,7 +2015,7 @@
    "v": "ERROR",
    "why": "Request cannot be constructed from a URL that includes crede",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:27.877Z"
+   "at": "2026-12-30T07:00:14.847Z"
   },
   "468|http://www.kumbanga.com/": {
    "v": "DEAD",
@@ -2091,7 +2086,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:28.880Z"
+   "at": "2026-12-30T07:00:15.874Z"
   },
   "6978|http://cafe.naver.com/doosancamp": {
    "v": "UNVERIFIED",
@@ -2142,7 +2137,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:05.710Z"
+   "at": "2026-12-30T06:57:29.546Z"
   },
   "102132|https://cafe.naver.com/tailstar114": {
    "v": "UNVERIFIED",
@@ -2248,7 +2243,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:00.626Z"
+   "at": "2026-12-30T06:58:23.612Z"
   },
   "100322|http://www.7block.net/page/sub0101": {
    "v": "DEAD",
@@ -2354,7 +2349,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.708Z"
+   "at": "2026-12-30T06:57:15.567Z"
   },
   "102107|https://camfit.co.kr/camp/6971bf8470bc97001dbdaf29?keyword=%EB%8D%94+%EC%BA%A0%ED%94%84+369&adultCnt=2&types=autoCamping": {
    "v": "UNVERIFIED",
@@ -2505,7 +2500,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:38.753Z"
+   "at": "2026-12-30T07:00:25.070Z"
   },
   "1085|https://cafe.naver.com/montebianco": {
    "v": "UNVERIFIED",
@@ -2526,7 +2521,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:52.392Z"
+   "at": "2026-12-30T06:58:25.181Z"
   },
   "2506|http://www.xn--9n3bn67a.com/": {
    "v": "DEAD",
@@ -2542,7 +2537,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:53.394Z"
+   "at": "2026-12-30T06:58:26.185Z"
   },
   "7046|https://cafe.naver.com/campingandgarden": {
    "v": "UNVERIFIED",
@@ -2553,13 +2548,13 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:54.396Z"
+   "at": "2026-12-30T06:58:27.190Z"
   },
   "7167|http://xn--911bu29b9fbp3j/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:42.357Z"
+   "at": "2026-12-30T06:58:17.552Z"
   },
   "7755|https://cafe.naver.com/skycp2004": {
    "v": "UNVERIFIED",
@@ -2570,7 +2565,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:43.359Z"
+   "at": "2026-12-30T06:58:18.557Z"
   },
   "7808|http://www.gp-valley.co.kr/": {
    "v": "DEAD",
@@ -2581,7 +2576,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:07.716Z"
+   "at": "2026-12-30T06:57:31.559Z"
   },
   "100022|http://www.toycamp.kr/": {
    "v": "DEAD",
@@ -2597,13 +2592,13 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:08.717Z"
+   "at": "2026-12-30T06:57:32.566Z"
   },
   "101297|http://xn--950bt9s8xi/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:55.398Z"
+   "at": "2026-12-30T06:58:28.195Z"
   },
   "101396|http://xn--,-bv7e2nf2m79jyvpxnb/": {
    "v": "DEAD",
@@ -2634,7 +2629,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:56.400Z"
+   "at": "2026-12-30T06:58:29.200Z"
   },
   "101625|https://map.naver.com/p/entry/place/1289359022?c=15.00,0,0,0,dh&placePath=/room?businessCategory=camping&from=map&fromPanelNum=1&additionalHeight=76&timestamp=202507231526&locale=ko&svcName=map_pcv5&fromPanelNum=1&additionalHeight=76&timestamp=202507231520&locale=ko&svcName=map_pcv5&businessCategory=camping": {
    "v": "UNVERIFIED",
@@ -2655,7 +2650,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:42.216Z"
+   "at": "2026-12-30T07:00:26.084Z"
   },
   "101791|https://naver.me/x67bTo2E": {
    "v": "UNVERIFIED",
@@ -2711,7 +2706,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:57.402Z"
+   "at": "2026-12-30T06:58:30.204Z"
   },
   "8181|https://map.naver.com/v5/entry/place/1873088598?c=14250657.3319048,4234922.7827912,13,0,0,0,dh&placePath=%2Froom%3Foquery=%25EC%25BA%25A0%25ED%2594%2584%25EB%258D%2594%25ED%258F%25AC%25EB%25A0%2588%26sm=tab_hty.top%26tqi=hFGJfdp0J1ZssmSY46Gssssstfd-360662": {
    "v": "UNVERIFIED",
@@ -2727,7 +2722,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:42.719Z"
+   "at": "2026-12-30T06:57:19.825Z"
   },
   "100357|https://www.camfit.co.kr/camp/6623bc7a76716a001e892007": {
    "v": "UNVERIFIED",
@@ -2738,7 +2733,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:44.361Z"
+   "at": "2026-12-30T06:58:19.568Z"
   },
   "100846|https://map.naver.com/p/entry/place/1268518680?c=15.00,0,0,0,dh": {
    "v": "UNVERIFIED",
@@ -2754,19 +2749,19 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:58.404Z"
+   "at": "2026-12-30T06:58:31.209Z"
   },
   "101448|http://xn--xc7b85j/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:09.719Z"
+   "at": "2026-12-30T06:57:33.578Z"
   },
   "101644|http://xn--950bt9s8xi/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:59.406Z"
+   "at": "2026-12-30T06:58:32.214Z"
   },
   "101646|https://map.naver.com/p/entry/place/1162550635?lng=127.3081183&lat=37.1189192&placePath=%2Froom%3F&entry=plt&searchType=place&c=15.00,0,0,0,dh": {
    "v": "UNVERIFIED",
@@ -3116,7 +3111,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:50.541Z"
+   "at": "2026-12-30T07:00:32.177Z"
   },
   "101313|https://map.naver.com/p/search/%EB%B3%84%EB%B9%9B%EA%B0%AF%EB%B2%8C%EC%BA%A0%ED%95%91%EC%9E%A5/place/1144705315?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dpll": {
    "v": "UNVERIFIED",
@@ -3142,7 +3137,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:10.721Z"
+   "at": "2026-12-30T06:57:34.584Z"
   },
   "101468|https://naver.me/FOZsgAOp": {
    "v": "UNVERIFIED",
@@ -3258,7 +3253,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:45.368Z"
+   "at": "2026-12-30T06:58:20.585Z"
   },
   "3205|https://naver.me/GgWlAJ7D": {
    "v": "UNVERIFIED",
@@ -3279,7 +3274,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:11.723Z"
+   "at": "2026-12-30T06:57:35.590Z"
   },
   "7930|https://naver.me/FkLrdatk": {
    "v": "UNVERIFIED",
@@ -3300,7 +3295,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:00.408Z"
+   "at": "2026-12-30T06:58:33.218Z"
   },
   "101455|https://camfit.co.kr/camp/66af466d0f1794001e019635": {
    "v": "UNVERIFIED",
@@ -3326,19 +3321,19 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.709Z"
+   "at": "2026-12-30T06:57:15.569Z"
   },
   "100340|http://xn--950bt9s8xi/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:01.409Z"
+   "at": "2026-12-30T06:58:34.223Z"
   },
   "101261|http://xn--950bt9s8xi/": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:02.411Z"
+   "at": "2026-12-30T06:58:35.228Z"
   },
   "101441|https://naver.me/G58H6dnA": {
    "v": "UNVERIFIED",
@@ -3354,7 +3349,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:03.412Z"
+   "at": "2026-12-30T06:58:36.237Z"
   },
   "101532|https://naver.me/GubQt7L6": {
    "v": "UNVERIFIED",
@@ -3365,7 +3360,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:04.413Z"
+   "at": "2026-12-30T06:58:37.242Z"
   },
   "1222|http://bandicamp.co.kr/03_01.htm": {
    "v": "NO_SIGNAL",
@@ -3550,7 +3545,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:01.489Z"
+   "at": "2026-12-30T07:00:40.129Z"
   },
   "1621|http://www.ydarakwon.or.kr/": {
    "v": "DEAD",
@@ -4086,7 +4081,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:46.370Z"
+   "at": "2026-12-30T06:58:21.591Z"
   },
   "3317|https://cafe.naver.com/yhprimecamping": {
    "v": "UNVERIFIED",
@@ -4553,7 +4548,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.711Z"
+   "at": "2026-12-30T06:57:15.571Z"
   },
   "7359|https://www.xn--bj0b46pttby1nltfutbt9t06nmwd21c.com/": {
    "v": "DEAD",
@@ -4784,7 +4779,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.711Z"
+   "at": "2026-12-30T06:57:15.572Z"
   },
   "101423|https://naver.me/5LHNdNYg": {
    "v": "UNVERIFIED",
@@ -4870,7 +4865,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.712Z"
+   "at": "2026-12-30T06:57:15.572Z"
   },
   "7628|https://m.place.naver.com/accommodation/1895133609/location?subtab=location": {
    "v": "UNVERIFIED",
@@ -5391,7 +5386,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.712Z"
+   "at": "2026-12-30T06:57:15.572Z"
   },
   "101093|https://cafe.naver.com/alice80": {
    "v": "UNVERIFIED",
@@ -5401,7 +5396,7 @@
   "101138|https://www.ok114.co.kr/ntnw/search/searchCompanyOfMainPh.crz?phone_number=01056976303": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-16T07:10:14.374Z"
+   "at": "2026-12-30T06:50:36.598Z"
   },
   "101139|http://cafe.naver.com/moonrivercamp": {
    "v": "UNVERIFIED",
@@ -5902,7 +5897,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.713Z"
+   "at": "2026-12-30T06:57:15.573Z"
   },
   "7653|https://naver.me/5eGZcszc": {
    "v": "UNVERIFIED",
@@ -5998,7 +5993,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:22.683Z"
+   "at": "2026-12-30T07:01:55.855Z"
   },
   "101330|https://map.naver.com/v5/entry/place/1793842605": {
    "v": "UNVERIFIED",
@@ -6351,7 +6346,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.713Z"
+   "at": "2026-12-30T06:57:15.574Z"
   },
   "101417|https://www.camfit.co.kr/camp/6646f274ed36b6001ec5665f": {
    "v": "UNVERIFIED",
@@ -7029,10 +7024,10 @@
    "at": null
   },
   "100600|https://boeun.go.kr/samgacamp/bbs/board.php?bo_table=reservation": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "DEAD",
+   "why": "HTTP 404",
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:13.106Z"
+   "at": "2026-12-30T07:02:25.071Z"
   },
   "100600|https://boeun.go.kr/samgacamp/main.php": {
    "v": "DEAD",
@@ -7042,12 +7037,12 @@
   "100601|https://boeun.go.kr/bukamcamp/bbs/board.php?bo_table=reservation": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:48.046Z"
+   "at": "2026-12-30T06:51:33.038Z"
   },
   "100601|https://boeun.go.kr/bukamcamp/main.php": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:49.184Z"
+   "at": "2026-12-30T06:51:34.230Z"
   },
   "100606|https://booking.naver.com/booking/3/bizes/769485": {
    "v": "UNVERIFIED",
@@ -7107,7 +7102,7 @@
   "2734|http://www.jchclub.co.kr/jccamp/": {
    "v": "DEAD",
    "why": "HTTP 404",
-   "at": "2026-12-22T20:32:48.361Z"
+   "at": "2026-12-30T06:51:26.809Z"
   },
   "2933|http://kkaebivillage.co.kr/": {
    "v": "DEAD",
@@ -7550,7 +7545,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.715Z"
+   "at": "2026-12-30T06:57:15.577Z"
   },
   "100719|https://camfit.co.kr/camp/65118dfa875975001e6f1631": {
    "v": "UNVERIFIED",
@@ -7776,19 +7771,19 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.715Z"
+   "at": "2026-12-30T06:57:15.578Z"
   },
   "pilot-007-soeggol|https://booking.naver.com/": {
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.715Z"
+   "at": "2026-12-30T06:57:15.578Z"
   },
   "pilot-009-ninehills|https://www.camfit.co.kr/": {
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.715Z"
+   "at": "2026-12-30T06:57:15.578Z"
   },
   "102373|https://booking.naver.com/booking/12/bizes/1085778": {
    "v": "UNVERIFIED",
@@ -7844,7 +7839,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:37.138Z"
+   "at": "2026-12-30T06:57:59.918Z"
   },
   "2230|http://www.orcamping.co.kr/": {
    "v": "UNVERIFIED",
@@ -7974,7 +7969,7 @@
    "v": "ERROR",
    "why": "fetch failed",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:28.972Z"
+   "at": "2026-12-30T06:58:03.547Z"
   },
   "2179|https://m.thankqcamping.com/resv/view.hbb?cseq=354": {
    "v": "MATCH",
@@ -7985,9 +7980,9 @@
   },
   "7204|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:58.123Z"
+   "at": "2026-12-30T06:58:03.226Z"
   },
   "462|http://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121300&amp;parkNavGb=park_facView&amp;vnewsId=172": {
    "v": "MATCH",
@@ -8003,7 +7998,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:12.105Z"
+   "at": "2026-12-30T06:57:50.137Z"
   },
   "810|https://reservation.knps.or.kr/": {
    "v": "PORTAL",
@@ -8014,9 +8009,9 @@
   },
   "7204|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:09.603Z"
+   "at": "2026-12-30T06:58:05.555Z"
   },
   "101058|https://m.thankqcamping.com/resv/view.hbb?cseq=14346": {
    "v": "MATCH",
@@ -8048,7 +8043,7 @@
    "v": "ERROR",
    "why": "fetch failed",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:32.764Z"
+   "at": "2026-12-30T06:58:08.723Z"
   },
   "3389|https://reservation.knps.or.kr/contents/C/serviceGuide.do?prdDvcd=C&parkId=B02&deptId=B021001": {
    "v": "MATCH",
@@ -8059,9 +8054,9 @@
   },
   "3145|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:21.084Z"
+   "at": "2026-12-30T06:58:07.736Z"
   },
   "1704|http://www.knps.or.kr/portal/main/contents.do?menuNo=7020043": {
    "v": "UNVERIFIED",
@@ -8075,7 +8070,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:18.378Z"
+   "at": "2026-12-30T06:57:54.307Z"
   },
   "1704|http://www.knps.or.kr/": {
    "v": "UNVERIFIED",
@@ -8094,9 +8089,9 @@
   },
   "3145|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:32.565Z"
+   "at": "2026-12-30T06:58:09.894Z"
   },
   "8217|https://reservation.knps.or.kr/reservation/searchSimpleCampReservation.do": {
    "v": "MATCH",
@@ -8114,9 +8109,9 @@
   },
   "3577|http://camping.junggu.ulsan.kr/05_menu/01.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:44.044Z"
+   "at": "2026-12-30T06:58:11.578Z"
   },
   "8145|http://bitoseom.co.kr/?m=B&s=B": {
    "v": "MATCH",
@@ -8139,7 +8134,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:22.112Z"
+   "at": "2026-12-30T06:57:58.184Z"
   },
   "8145|http://bitoseom.co.kr/": {
    "v": "MATCH",
@@ -8153,13 +8148,13 @@
    "v": "ERROR",
    "why": "fetch failed",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:36.566Z"
+   "at": "2026-12-30T06:58:13.898Z"
   },
   "3577|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:55.525Z"
+   "at": "2026-12-30T06:58:13.727Z"
   },
   "7060|https://reservation.knps.or.kr/contents/C/serviceGuide.do?parkId=B20": {
    "v": "MATCH",
@@ -8179,13 +8174,13 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.703Z"
+   "at": "2026-12-30T06:57:15.561Z"
   },
   "7043|http://camping.junggu.ulsan.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:07.009Z"
+   "at": "2026-12-30T06:58:15.521Z"
   },
   "100319|https://reservation.knps.or.kr/#": {
    "v": "PORTAL",
@@ -8231,7 +8226,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:25.773Z"
+   "at": "2026-12-30T06:58:02.390Z"
   },
   "102337|http://glamin.kr/": {
    "v": "MATCH",
@@ -8268,7 +8263,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:29.496Z"
+   "at": "2026-12-30T06:58:07.471Z"
   },
   "2034|http://almecsland.com/": {
    "v": "MATCH",
@@ -8371,7 +8366,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:33.458Z"
+   "at": "2026-12-30T06:58:11.742Z"
   },
   "1717|https://reservation.knps.or.kr/": {
    "v": "MATCH",
@@ -8412,7 +8407,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:58.622Z"
+   "at": "2026-12-30T06:58:41.983Z"
   },
   "7008|https://m.thankqcamping.com/resv/view.hbb?cseq=17305": {
    "v": "MATCH",
@@ -8454,7 +8449,7 @@
    "v": "ERROR",
    "why": "fetch failed",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:40.351Z"
+   "at": "2026-12-30T06:58:19.081Z"
   },
   "2765|http://www.knps.or.kr/knpshp/visit/reservation/camp.jsp?menuid=P10610&depth=3": {
    "v": "UNVERIFIED",
@@ -8502,7 +8497,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:37.187Z"
+   "at": "2026-12-30T06:58:16.174Z"
   },
   "101101|https://www.knps.or.kr/": {
    "v": "UNVERIFIED",
@@ -8516,7 +8511,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:40.858Z"
+   "at": "2026-12-30T06:58:20.066Z"
   },
   "101403|https://www.knps.or.kr/": {
    "v": "UNVERIFIED",
@@ -8542,7 +8537,7 @@
    "v": "ERROR",
    "why": "fetch failed",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:25.176Z"
+   "at": "2026-12-30T06:57:58.342Z"
   },
   "101689|https://m.thankqcamping.com/resv/view.hbb?cseq=20902": {
    "v": "THIN",
@@ -8550,7 +8545,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:44.593Z"
+   "at": "2026-12-30T06:58:24.737Z"
   },
   "2931|http://river.cheongyang.go.kr/": {
    "v": "MATCH",
@@ -8592,7 +8587,7 @@
    "why": "글이 거의 없음",
    "title": "땡큐캠핑예약",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:35.910Z"
+   "at": "2026-12-30T06:58:13.068Z"
   },
   "102166|https://xn--bj0b46pu8mgtar8oi6oiub.kr/": {
    "v": "MATCH",
@@ -8607,7 +8602,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:48.307Z"
+   "at": "2026-12-30T06:58:29.440Z"
   },
   "350|http://www.knps.or.kr/": {
    "v": "UNVERIFIED",
@@ -8692,7 +8687,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:51.965Z"
+   "at": "2026-12-30T06:58:33.338Z"
   },
   "1601|http://www.riverguide.go.kr/camp/saengrim/index.do": {
    "v": "UNVERIFIED",
@@ -8712,7 +8707,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:55.930Z"
+   "at": "2026-12-30T06:58:37.219Z"
   },
   "2990|https://m.thankqcamping.com/resv/view.hbb?cseq=199": {
    "v": "MATCH",
@@ -8725,14 +8720,16 @@
    "v": "ERROR",
    "why": "ECONNREFUSED",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:58.792Z"
+   "at": "2026-12-30T06:58:22.942Z"
   },
   "100546|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=4021": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:02.296Z"
+   "at": "2026-12-30T06:58:19.214Z"
   },
   "101327|https://m.thankqcamping.com/resv/view.hbb?cseq=16841": {
    "v": "THIN",
@@ -8740,7 +8737,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:59.637Z"
+   "at": "2026-12-30T06:58:41.106Z"
   },
   "6732|https://gccamp.kr/": {
    "v": "MATCH",
@@ -8770,7 +8767,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:03.583Z"
+   "at": "2026-12-30T06:58:44.932Z"
   },
   "100938|https://r.camperstory.com/?4425": {
    "v": "MATCH",
@@ -8793,7 +8790,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:07.337Z"
+   "at": "2026-12-30T06:58:48.776Z"
   },
   "2809|https://m.thankqcamping.com/resv/view.hbb?cseq=7373": {
    "v": "THIN",
@@ -8801,7 +8798,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:11.290Z"
+   "at": "2026-12-30T06:58:52.615Z"
   },
   "1051|http://camplink.co.kr/?camp=whlee1962": {
    "v": "NO_SIGNAL",
@@ -8816,7 +8813,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:04.706Z"
+   "at": "2026-12-30T06:57:36.583Z"
   },
   "3279|https://m.thankqcamping.com/resv/view.hbb?cseq=20246": {
    "v": "THIN",
@@ -8824,7 +8821,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:15.030Z"
+   "at": "2026-12-30T06:58:56.811Z"
   },
   "100342|https://www.goldbbqcamp.net/": {
    "v": "MATCH",
@@ -8846,13 +8843,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:20.872Z"
+   "at": "2026-12-30T06:59:00.982Z"
   },
   "141|http://igangdong.or.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:14.097Z"
+   "at": "2026-12-30T06:58:41.484Z"
   },
   "7886|https://m.thankqcamping.com/resv/view.hbb?cseq=20786": {
    "v": "THIN",
@@ -8860,7 +8857,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:24.582Z"
+   "at": "2026-12-30T06:59:04.886Z"
   },
   "387|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -8875,7 +8872,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:28.539Z"
+   "at": "2026-12-30T06:59:08.804Z"
   },
   "8121|https://www.campingtalk.me/partner/siteGroupList?campid=3523": {
    "v": "MATCH",
@@ -8928,7 +8925,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:32.208Z"
+   "at": "2026-12-30T06:59:12.637Z"
   },
   "123|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030045#": {
    "v": "MATCH",
@@ -8942,7 +8939,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:00.329Z"
+   "at": "2026-12-30T06:58:24.228Z"
   },
   "101124|https://m.thankqcamping.com/resv/view.hbb?cseq=15128": {
    "v": "MATCH",
@@ -8980,7 +8977,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:36.158Z"
+   "at": "2026-12-30T06:59:16.838Z"
   },
   "102229|https://hsecofarm.hscity.go.kr/": {
    "v": "MATCH",
@@ -9011,7 +9008,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:40.105Z"
+   "at": "2026-12-30T06:59:20.724Z"
   },
   "101058|http://www.yyhscamp.co.kr/": {
    "v": "MATCH",
@@ -9036,7 +9033,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:43.779Z"
+   "at": "2026-12-30T06:59:24.622Z"
   },
   "2940|http://www.hwayangdong.co.kr/camp/": {
    "v": "MATCH",
@@ -9079,7 +9076,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:47.484Z"
+   "at": "2026-12-30T06:59:28.461Z"
   },
   "1554|http://samwonleisure.com/": {
    "v": "MATCH",
@@ -9110,7 +9107,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:04.649Z"
+   "at": "2026-12-30T06:57:40.795Z"
   },
   "101520|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -9125,7 +9122,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:51.143Z"
+   "at": "2026-12-30T06:59:32.291Z"
   },
   "3206|https://www.hongcheon.go.kr/palbong": {
    "v": "MATCH",
@@ -9151,7 +9148,7 @@
    "final": "http://www.hwayangdong.co.kr/#2",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:00:06.813Z"
+   "at": "2026-12-30T06:58:31.546Z"
   },
   "101955|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030070": {
    "v": "MATCH",
@@ -9244,7 +9241,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:08.701Z"
+   "at": "2026-12-30T06:58:26.332Z"
   },
   "7207|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030090": {
    "v": "MATCH",
@@ -9259,7 +9256,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:54.824Z"
+   "at": "2026-12-30T06:59:36.179Z"
   },
   "101094|https://starluvdream.modoo.ro/": {
    "v": "MATCH",
@@ -9270,10 +9267,12 @@
   },
   "100329|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=1773": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:33.533Z"
+   "at": "2026-12-30T06:58:30.734Z"
   },
   "1043|https://m.thankqcamping.com/resv/view.hbb?cseq=17647": {
    "v": "MATCH",
@@ -9323,7 +9322,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:58:50.680Z"
+   "at": "2026-12-30T06:57:27.903Z"
   },
   "100422|https://www.campingtalk.me/booking/camp/3621": {
    "v": "MATCH",
@@ -9343,9 +9342,9 @@
   },
   "8149|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030051&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:56.326Z"
+   "at": "2026-12-30T07:00:23.848Z"
   },
   "7405|https://m.thankqcamping.com/resv/view.hbb?cseq=14420": {
    "v": "MATCH",
@@ -9375,7 +9374,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:00:58.788Z"
+   "at": "2026-12-30T06:59:40.014Z"
   },
   "100912|https://vivaldicamping.com/camping-park/": {
    "v": "MATCH",
@@ -9407,10 +9406,12 @@
   },
   "100148|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3810": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:59.905Z"
+   "at": "2026-12-30T06:58:37.030Z"
   },
   "6959|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -9491,7 +9492,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:02.707Z"
+   "at": "2026-12-30T06:59:44.205Z"
   },
   "6971|https://www.foresttrip.go.kr/main.do": {
    "v": "PORTAL",
@@ -9506,14 +9507,14 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:06.467Z"
+   "at": "2026-12-30T06:59:48.112Z"
   },
   "100588|https://gpartsalon.imweb.me/": {
    "v": "THIN",
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:00:17.961Z"
+   "at": "2026-12-30T06:58:35.563Z"
   },
   "2573|https://m.thankqcamping.com/resv/view.hbb?cseq=2601": {
    "v": "MATCH",
@@ -9544,7 +9545,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:10.431Z"
+   "at": "2026-12-30T06:59:51.947Z"
   },
   "100592|http://provenceglamping.com/": {
    "v": "MATCH",
@@ -9559,7 +9560,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:14.379Z"
+   "at": "2026-12-30T06:59:55.841Z"
   },
   "7895|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030014": {
    "v": "MATCH",
@@ -9615,10 +9616,12 @@
   },
   "100349|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3995": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:26.578Z"
+   "at": "2026-12-30T06:58:43.012Z"
   },
   "1528|https://m.thankqcamping.com/resv/view.hbb?cseq=7385": {
    "v": "THIN",
@@ -9626,13 +9629,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:18.050Z"
+   "at": "2026-12-30T06:59:59.728Z"
   },
   "833|http://dosa.jsimc.or.kr/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:16.269Z"
+   "at": "2026-12-30T06:58:37.966Z"
   },
   "6764|http://res.knps.or.kr/": {
    "v": "PORTAL",
@@ -9660,7 +9663,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:29.569Z"
+   "at": "2026-12-30T06:58:52.467Z"
   },
   "100878|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030033": {
    "v": "MATCH",
@@ -9695,7 +9698,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:17.995Z"
+   "at": "2026-12-30T06:58:39.731Z"
   },
   "101629|https://m.thankqcamping.com/resv/view.hbb?cseq=16124": {
    "v": "MATCH",
@@ -9706,9 +9709,9 @@
   },
   "100411|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030116&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:07.808Z"
+   "at": "2026-12-30T07:00:27.025Z"
   },
   "7359|https://pension.onda.me/bp/135207/calendar": {
    "v": "MATCH",
@@ -9733,13 +9736,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:21.715Z"
+   "at": "2026-12-30T07:00:03.932Z"
   },
   "722|http://dscamp.co.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:30.568Z"
+   "at": "2026-12-30T06:58:49.970Z"
   },
   "6967|http://ypcamp.modoo.at/": {
    "v": "CLOSED",
@@ -9783,17 +9786,19 @@
    "at": "2026-12-22T20:41:14.200Z"
   },
   "100432|https://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=2123": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
-   "title": "땡큐캠핑예약",
+   "v": "MATCH",
+   "why": "이름 “무지개”",
+   "title": "땡큐캠핑 | 무지개캠핑장 | 경북 | 오토캠핑",
+   "final": "https://m.thankqcamping.com/resv/view.hbb?cseq=2123&path=RP",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:53.104Z"
+   "at": "2026-12-30T06:58:59.371Z"
   },
   "100615|https://www.foresttrip.go.kr/rep/or/sssn/fcfsRsrvtPssblGoodsDetls.do?hmpgId=ID02030022&menuId=001001": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 401",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:19.292Z"
+   "at": "2026-12-30T07:00:29.881Z"
   },
   "101370|https://m.thankqcamping.com/resv/view.hbb?cseq=14011": {
    "v": "THIN",
@@ -9801,7 +9806,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:25.436Z"
+   "at": "2026-12-30T07:00:08.134Z"
   },
   "7125|https://m.thankqcamping.com/resv/view.hbb?cseq=20378": {
    "v": "MATCH",
@@ -9926,10 +9931,12 @@
   },
   "7564|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=1756": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:19.474Z"
+   "at": "2026-12-30T06:59:05.588Z"
   },
   "1698|https://www.sjfmc.or.kr/camping.do": {
    "v": "UNVERIFIED",
@@ -9956,13 +9963,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:29.402Z"
+   "at": "2026-12-30T07:00:12.342Z"
   },
   "3209|http://singihan.goheung.go.kr/orderP.php": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:07.201Z"
+   "at": "2026-12-30T06:57:20.186Z"
   },
   "101797|http://www.nookglamping.co.kr/": {
    "v": "MATCH",
@@ -9977,13 +9984,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:33.111Z"
+   "at": "2026-12-30T07:00:16.985Z"
   },
   "3209|http://singihan.goheung.go.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:18.686Z"
+   "at": "2026-12-30T06:57:21.371Z"
   },
   "rf-1x439ps|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0187": {
    "v": "MATCH",
@@ -10006,7 +10013,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:36.840Z"
+   "at": "2026-12-30T07:00:21.188Z"
   },
   "2490|http://worak.knps.or.kr/": {
    "v": "UNVERIFIED",
@@ -10144,7 +10151,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:20.209Z"
+   "at": "2026-12-30T06:58:41.849Z"
   },
   "101384|https://m.thankqcamping.com/resv/view.hbb?cseq=15752": {
    "v": "MATCH",
@@ -10155,10 +10162,12 @@
   },
   "100680|http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=4009": {
    "v": "THIN",
-   "why": "글이 거의 없음",
+   "why": "그려도 글이 거의 없음",
    "title": "땡큐캠핑예약",
+   "final": "about:blank",
+   "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:45.849Z"
+   "at": "2026-12-30T06:59:11.263Z"
   },
   "rf-1kjtgns|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030074": {
    "v": "MATCH",
@@ -10171,7 +10180,7 @@
    "v": "ERROR",
    "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:21.790Z"
+   "at": "2026-12-30T06:58:45.168Z"
   },
   "2491|http://worak.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121400&parkNavGb=park_facView&vnewsId=169": {
    "v": "MATCH",
@@ -10210,7 +10219,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:40.499Z"
+   "at": "2026-12-30T07:00:25.832Z"
   },
   "2563|https://camp.yeojuuc.or.kr/epoc/index.html": {
    "v": "MATCH",
@@ -10241,7 +10250,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:44.166Z"
+   "at": "2026-12-30T07:00:29.717Z"
   },
   "2564|https://camp.yeojuuc.or.kr/epoc/index.html": {
    "v": "MATCH",
@@ -10256,7 +10265,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:47.828Z"
+   "at": "2026-12-30T07:00:33.618Z"
   },
   "484|https://camp.yeojuuc.or.kr/gsmc": {
    "v": "MATCH",
@@ -10273,16 +10282,18 @@
    "at": "2026-12-22T20:43:10.136Z"
   },
   "1357|http://www.auc.or.kr/": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "THIN",
+   "why": "그려도 글이 거의 없음",
+   "final": "https://www.auc.or.kr/template/cms/user/aysc/Mbuster_T.html",
+   "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:00:39.553Z"
+   "at": "2026-12-30T06:58:52.356Z"
   },
   "1601|https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0047&shopcode=0001": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:15.839Z"
+   "at": "2026-12-30T06:57:43.456Z"
   },
   "101654|https://m.thankqcamping.com/resv/view.hbb?cseq=7193": {
    "v": "MATCH",
@@ -10329,7 +10340,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:51.776Z"
+   "at": "2026-12-30T07:00:37.492Z"
   },
   "2491|http://worak.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=121400&amp;parkNavGb=park_facView&amp;vnewsId=169": {
    "v": "MATCH",
@@ -10358,7 +10369,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:55.514Z"
+   "at": "2026-12-30T07:00:41.381Z"
   },
   "2031|https://tickets.interpark.com/goods/20004468": {
    "v": "UNVERIFIED",
@@ -10415,13 +10426,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:01:59.161Z"
+   "at": "2026-12-30T07:00:45.275Z"
   },
   "3423|http://www.hantan.co.kr/index.php?PageID=ht_a03_b01": {
    "v": "ERROR",
    "why": "HTTP 405",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:33.617Z"
+   "at": "2026-12-30T06:58:46.842Z"
   },
   "rf-2c2987|https://www.foresttrip.go.kr": {
    "v": "PORTAL",
@@ -10437,13 +10448,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:02.824Z"
+   "at": "2026-12-30T07:00:49.170Z"
   },
   "1208|https://strawberry.mainticket.co.kr/strawberry/strawberry.aspx?companycode=0048&shopcode=0001": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:04.831Z"
+   "at": "2026-12-30T06:57:32.455Z"
   },
   "2563|https://mirihae.com/epoc/camping/Z65332353?gateToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJFTlRFUklOR19UT0tFTiIsImV4cCI6MTc3MDM1MTI3MywiVE9LRU5fSUQiOiIxYjNmNDU0MzY4NTI0NzNlOGNiNThmODg5ZDMzMzMyZiIsIkdST1VQX0lEIjoiNjZkYWNmYWM2OThlNmMxZGZjNjQ1NTY2In0.7bx4csADUWvbHtHm5JCvocjBRhZfX4s_z9whjmdQpmI": {
    "v": "MATCH",
@@ -10553,7 +10564,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:43.545Z"
+   "at": "2026-12-30T06:59:03.449Z"
   },
   "101777|https://m.thankqcamping.com/resv/view.hbb?cseq=17651": {
    "v": "MATCH",
@@ -10622,7 +10633,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:06.796Z"
+   "at": "2026-12-30T07:00:53.070Z"
   },
   "rf-dduwm3|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030064": {
    "v": "MATCH",
@@ -10686,7 +10697,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:12.287Z"
+   "at": "2026-12-30T07:00:56.975Z"
   },
   "102011|https://m.thankqcamping.com/resv/view.hbb?cseq=20062": {
    "v": "THIN",
@@ -10694,7 +10705,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:15.937Z"
+   "at": "2026-12-30T07:01:00.802Z"
   },
   "7967|https://www.seoul.go.kr/storyw/campingjang/cheonwang.do": {
    "v": "MATCH",
@@ -10709,7 +10720,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:19.619Z"
+   "at": "2026-12-30T07:01:05.008Z"
   },
   "rf-ltxy5k|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030035": {
    "v": "MATCH",
@@ -10738,7 +10749,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:23.567Z"
+   "at": "2026-12-30T07:01:10.348Z"
   },
   "3287|https://yeyak.seoul.go.kr/web/main.do": {
    "v": "MATCH",
@@ -10772,7 +10783,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:35.629Z"
+   "at": "2026-12-30T06:58:47.629Z"
   },
   "3139|https://m.thankqcamping.com/resv/view.hbb?cseq=1537&go_main=Y&path=RP": {
    "v": "MATCH",
@@ -10797,9 +10808,9 @@
   },
   "101589|https://www.namwon.go.kr/reserve/index.do?menuUid=9be51b1391d6df5e01920d03041d4c2c&historyPage=1&beginDateStr=2025-10-29&endDateStr=2025-10-30": {
    "v": "ERROR",
-   "why": "EAI_AGAIN",
+   "why": "HTTP 400",
    "kind": "booking.url",
-   "at": "2026-12-29T22:00:56.654Z"
+   "at": "2026-12-30T06:58:49.781Z"
   },
   "1993|https://camping.asanfmc.or.kr/main/": {
    "v": "MATCH",
@@ -10840,15 +10851,15 @@
   },
   "6965|http://www.namwon.go.kr/reserve/facilitie/room/scheduleAll.do?facilitieSid=7&menuCd=DOM_000000502001004000&contentsSid=5455&cpath=%2Freserve": {
    "v": "ERROR",
-   "why": "EAI_AGAIN",
+   "why": "HTTP 400",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:17.012Z"
+   "at": "2026-12-30T06:58:52.263Z"
   },
   "101486|http://www.theariut.com/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:41.458Z"
+   "at": "2026-12-30T06:58:49.806Z"
   },
   "rf-vj0bcw|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030067": {
    "v": "MATCH",
@@ -10876,7 +10887,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:27.242Z"
+   "at": "2026-12-30T07:01:14.249Z"
   },
   "92|http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=14009928": {
    "v": "UNVERIFIED",
@@ -10953,7 +10964,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:30.962Z"
+   "at": "2026-12-30T07:01:18.509Z"
   },
   "rf-11mwq63|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030042": {
    "v": "MATCH",
@@ -10966,7 +10977,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:07.508Z"
+   "at": "2026-12-30T06:59:15.933Z"
   },
   "hangang-ttukseom|https://hangang.seoul.go.kr/www/contents/646.do?mid=427": {
    "v": "MATCH",
@@ -11026,7 +11037,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:58:56.741Z"
+   "at": "2026-12-30T06:57:32.183Z"
   },
   "rf-171ecj6|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030062": {
    "v": "MATCH",
@@ -11041,7 +11052,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:34.702Z"
+   "at": "2026-12-30T07:01:22.423Z"
   },
   "889|http://www.campingkorea.or.kr/": {
    "v": "MATCH",
@@ -11072,7 +11083,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:38.424Z"
+   "at": "2026-12-30T07:01:26.330Z"
   },
   "rf-6erh5d|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030007": {
    "v": "MATCH",
@@ -11143,7 +11154,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:42.089Z"
+   "at": "2026-12-30T07:01:30.576Z"
   },
   "2937|http://gjcamping.co/": {
    "v": "MATCH",
@@ -11156,7 +11167,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:04.511Z"
+   "at": "2026-12-30T06:59:11.938Z"
   },
   "rf-12jntoy|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030009": {
    "v": "MATCH",
@@ -11214,7 +11225,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:45.831Z"
+   "at": "2026-12-30T07:01:34.452Z"
   },
   "7096|https://yeyak.hscity.go.kr/1098/3058/hnNotice.do": {
    "v": "MATCH",
@@ -11288,7 +11299,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:15.996Z"
+   "at": "2026-12-30T06:59:23.423Z"
   },
   "1040|https://www.campingkorea.or.kr/": {
    "v": "MATCH",
@@ -11312,7 +11323,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:49.793Z"
+   "at": "2026-12-30T07:01:38.705Z"
   },
   "rf-1qtu3gf|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030099": {
    "v": "MATCH",
@@ -11336,7 +11347,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:53.454Z"
+   "at": "2026-12-30T07:01:42.606Z"
   },
   "101889|https://sarangbeach.cafe24.com/": {
    "v": "MATCH",
@@ -11365,7 +11376,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:08.380Z"
+   "at": "2026-12-30T06:57:45.090Z"
   },
   "101637|http://camp.yjcf.or.kr/": {
    "v": "MATCH",
@@ -11393,7 +11404,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:17.897Z"
+   "at": "2026-12-30T06:57:39.556Z"
   },
   "101031|https://m.thankqcamping.com/resv/view.hbb?cseq=8279": {
    "v": "MATCH",
@@ -11415,7 +11426,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:18.945Z"
+   "at": "2026-12-30T06:57:40.689Z"
   },
   "hangang-yeouido|https://hangang.seoul.go.kr/www/contents/646.do?mid=427": {
    "v": "MATCH",
@@ -11445,13 +11456,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:02:57.125Z"
+   "at": "2026-12-30T07:01:46.503Z"
   },
   "8054|https://booking.ddnayo.com/booking-calendar-status?accommodationId=104388": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:20.090Z"
+   "at": "2026-12-30T06:57:42.358Z"
   },
   "2014|https://m.thankqcamping.com/resv/view.hbb?cseq=1771&path=RP": {
    "v": "MATCH",
@@ -11464,13 +11475,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:21.124Z"
+   "at": "2026-12-30T06:57:43.396Z"
   },
   "101419|http://eanhealingland.com/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:00:45.360Z"
+   "at": "2026-12-30T06:58:55.077Z"
   },
   "rf-o51wj|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030036": {
    "v": "MATCH",
@@ -11483,7 +11494,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:22.164Z"
+   "at": "2026-12-30T06:57:44.428Z"
   },
   "101249|https://www.backhugcamp.com/": {
    "v": "BLOCKED",
@@ -11505,7 +11516,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:23.245Z"
+   "at": "2026-12-30T06:57:45.458Z"
   },
   "721|https://m.thankqcamping.com/resv/view.hbb?cseq=17660&go_main=Y&path=RP": {
    "v": "MATCH",
@@ -11519,7 +11530,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:00:49.127Z"
+   "at": "2026-12-30T06:58:56.653Z"
   },
   "102070|https://www.rockonglamping.co.kr/": {
    "v": "MATCH",
@@ -11547,7 +11558,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:24.284Z"
+   "at": "2026-12-30T06:57:46.586Z"
   },
   "2958|https://m.thankqcamping.com/resv/view.hbb?cseq=7513": {
    "v": "THIN",
@@ -11555,7 +11566,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:00.780Z"
+   "at": "2026-12-30T07:01:50.395Z"
   },
   "597|http://www.handure.net/": {
    "v": "MATCH",
@@ -11575,7 +11586,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:25.322Z"
+   "at": "2026-12-30T06:57:47.625Z"
   },
   "904|http://duricamp.modoo.at/": {
    "v": "CLOSED",
@@ -11602,7 +11613,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:26.354Z"
+   "at": "2026-12-30T06:57:48.655Z"
   },
   "1152|http://newpension.logosweb.or.kr/reservation/reservation2.php?id=mulnaechigi": {
    "v": "UNVERIFIED",
@@ -11621,7 +11632,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:27.389Z"
+   "at": "2026-12-30T06:57:49.700Z"
   },
   "rf-1ku10vi|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0189": {
    "v": "MATCH",
@@ -11634,7 +11645,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:28.424Z"
+   "at": "2026-12-30T06:57:50.733Z"
   },
   "526|https://m.thankqcamping.com/resv/view.hbb?cseq=9042": {
    "v": "THIN",
@@ -11642,13 +11653,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:04.717Z"
+   "at": "2026-12-30T07:01:54.280Z"
   },
   "100755|https://booking.ddnayo.com/booking-calendar-status?accommodationId=15613": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:29.462Z"
+   "at": "2026-12-30T06:57:51.766Z"
   },
   "2987|http://anitowncamp.nowr.net/m_member/?co_id=anitowncamp": {
    "v": "MATCH",
@@ -11675,7 +11686,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:30.521Z"
+   "at": "2026-12-30T06:57:52.797Z"
   },
   "rf-1r4889r|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030057": {
    "v": "MATCH",
@@ -11710,13 +11721,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:31.556Z"
+   "at": "2026-12-30T06:57:53.825Z"
   },
   "597|http://www.huiln.com/?r=home&m=camp&themacode=5&mode=view&campcode=12": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:11.004Z"
+   "at": "2026-12-30T06:59:14.436Z"
   },
   "8071|https://m.thankqcamping.com/resv/view.hbb?cseq=545": {
    "v": "MATCH",
@@ -11729,13 +11740,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:21.354Z"
+   "at": "2026-12-30T06:57:47.419Z"
   },
   "101012|https://booking.ddnayo.com/booking-calendar-status?accommodationId=100400": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:32.592Z"
+   "at": "2026-12-30T06:57:54.856Z"
   },
   "rf-1qroeie|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030102": {
    "v": "MATCH",
@@ -11750,19 +11761,19 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:08.983Z"
+   "at": "2026-12-30T07:01:58.178Z"
   },
   "6721|http://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=6178": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:22.402Z"
+   "at": "2026-12-30T06:57:48.476Z"
   },
   "101085|https://booking.ddnayo.com/booking-calendar-status?accommodationId=100394": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:33.626Z"
+   "at": "2026-12-30T06:57:55.880Z"
   },
   "7132|https://www.gscamping.com/": {
    "v": "MATCH",
@@ -11775,13 +11786,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:23.428Z"
+   "at": "2026-12-30T06:57:49.500Z"
   },
   "7916|https://booking.ddnayo.com/booking-calendar-status?accommodationId=12770&groupId=": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:34.663Z"
+   "at": "2026-12-30T06:57:56.911Z"
   },
   "7928|https://m.thankqcamping.com/resv/view.hbb?cseq=7481": {
    "v": "THIN",
@@ -11789,7 +11800,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:12.947Z"
+   "at": "2026-12-30T07:02:02.069Z"
   },
   "rf-f5i808|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030124": {
    "v": "MATCH",
@@ -11809,7 +11820,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:24.456Z"
+   "at": "2026-12-30T06:57:50.524Z"
   },
   "3459|https://m.thankqcamping.com/resv/view.hbb?cseq=11041": {
    "v": "THIN",
@@ -11817,13 +11828,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:17.158Z"
+   "at": "2026-12-30T07:02:05.950Z"
   },
   "1632|https://www.ddnayo.com/RsvSys/Calendar.aspx?id_hotel=8402&sslcvt=1": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:25.488Z"
+   "at": "2026-12-30T06:57:51.554Z"
   },
   "rf-1kcsvr8|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0104": {
    "v": "MATCH",
@@ -11857,7 +11868,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:20.314Z"
+   "at": "2026-12-30T06:57:46.392Z"
   },
   "rf-2btyj6|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -11874,10 +11885,13 @@
    "at": "2026-12-22T20:44:06.793Z"
   },
   "7469|http://songrimauto.co.kr/": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
+   "v": "MATCH",
+   "why": "이름 “송림”",
+   "title": "송림오토캠핑장",
+   "final": "http://songrimauto.co.kr/?ckattempt=1",
+   "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:06:32.671Z"
+   "at": "2026-12-30T07:03:15.924Z"
   },
   "100379|https://m.thankqcamping.com/resv/view.hbb?cseq=4005": {
    "v": "MATCH",
@@ -11927,7 +11941,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:01:11.811Z"
+   "at": "2026-12-30T06:59:00.881Z"
   },
   "rf-s7nsj6|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030088": {
    "v": "MATCH",
@@ -11942,7 +11956,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:22.412Z"
+   "at": "2026-12-30T07:02:09.824Z"
   },
   "936|http://autocamp.haenam.go.kr/": {
    "v": "MATCH",
@@ -12001,7 +12015,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:26.976Z"
+   "at": "2026-12-30T06:59:16.932Z"
   },
   "101424|https://m.thankqcamping.com/resv/view.hbb?cseq=14375": {
    "v": "MATCH",
@@ -12082,7 +12096,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:32.966Z"
+   "at": "2026-12-30T06:59:22.424Z"
   },
   "7803|https://m.thankqcamping.com/resv/view.hbb?cseq=19083": {
    "v": "THIN",
@@ -12090,7 +12104,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:26.080Z"
+   "at": "2026-12-30T07:02:13.715Z"
   },
   "420|http://goodtraeglamping.com/": {
    "v": "MATCH",
@@ -12112,7 +12126,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:29.998Z"
+   "at": "2026-12-30T07:02:17.598Z"
   },
   "829|http://dorimsacamping.com/main/": {
    "v": "MATCH",
@@ -12127,7 +12141,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:33.950Z"
+   "at": "2026-12-30T07:02:21.480Z"
   },
   "964|http://lapdogvill.xyz/": {
    "v": "MATCH",
@@ -12161,7 +12175,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:41.841Z"
+   "at": "2026-12-30T07:02:29.627Z"
   },
   "101106|https://m.thankqcamping.com/resv/view.hbb?cseq=12085": {
    "v": "THIN",
@@ -12169,7 +12183,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:59:00.694Z"
+   "at": "2026-12-30T06:57:36.870Z"
   },
   "rf-jp2ov6|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030048": {
    "v": "MATCH",
@@ -12196,7 +12210,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:44.444Z"
+   "at": "2026-12-30T06:59:33.903Z"
   },
   "rf-1nvmy5k|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030109": {
    "v": "MATCH",
@@ -12218,7 +12232,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:45.513Z"
+   "at": "2026-12-30T07:02:33.913Z"
   },
   "rf-1jhve91|https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=ID02030124&menuId=004002005&ruleId=205": {
    "v": "MATCH",
@@ -12233,7 +12247,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T21:58:46.951Z"
+   "at": "2026-12-30T06:57:23.220Z"
   },
   "1622|http://grandpark.seoul.go.kr/main/campingMain.do?headerId=412634": {
    "v": "MATCH",
@@ -12288,7 +12302,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:30.365Z"
+   "at": "2026-12-30T07:00:19.835Z"
   },
   "1676|http://seomji.modoo.at/": {
    "v": "CLOSED",
@@ -12345,7 +12359,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:49.273Z"
+   "at": "2026-12-30T07:02:37.808Z"
   },
   "477|https://ok.yumcorp.or.kr/index.php#": {
    "v": "MATCH",
@@ -12359,7 +12373,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:55.925Z"
+   "at": "2026-12-30T06:59:45.387Z"
   },
   "101832|https://m.thankqcamping.com/resv/view.hbb?cseq=17539": {
    "v": "MATCH",
@@ -12381,13 +12395,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:52.993Z"
+   "at": "2026-12-30T07:02:41.695Z"
   },
   "1107|http://getbol.muan.go.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:33.465Z"
+   "at": "2026-12-30T06:59:29.912Z"
   },
   "rf-enl4wf|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030013": {
    "v": "MATCH",
@@ -12402,13 +12416,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:56.916Z"
+   "at": "2026-12-30T07:02:45.958Z"
   },
   "1279|http://bwmt.gwangyang.go.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:34.962Z"
+   "at": "2026-12-30T06:59:36.399Z"
   },
   "1846|http://sjccglamping.co.kr/": {
    "v": "MATCH",
@@ -12429,7 +12443,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:52.133Z"
+   "at": "2026-12-30T06:58:21.017Z"
   },
   "2304|https://www.oceanoparapark.co.kr/camping_intro.php": {
    "v": "MATCH",
@@ -12442,7 +12456,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:07.406Z"
+   "at": "2026-12-30T06:59:56.864Z"
   },
   "632|https://m.thankqcamping.com/resv/view.hbb?cseq=2120&go_main=Y&path=%EA%BC%90": {
    "v": "MATCH",
@@ -12499,7 +12513,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:18.885Z"
+   "at": "2026-12-30T07:00:08.351Z"
   },
   "448|https://m.thankqcamping.com/resv/view.hbb?cseq=4284": {
    "v": "MATCH",
@@ -12521,13 +12535,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:00.581Z"
+   "at": "2026-12-30T07:02:50.572Z"
   },
   "1279|http://bwmt.gwangyang.go.kr/bmt/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:46.440Z"
+   "at": "2026-12-30T06:59:47.881Z"
   },
   "101675|https://m.thankqcamping.com/resv/view.hbb?cseq=16445": {
    "v": "MATCH",
@@ -12540,7 +12554,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:42.194Z"
+   "at": "2026-12-30T06:59:27.278Z"
   },
   "2750|http://joeunsesang.co.kr/": {
    "v": "MATCH",
@@ -12560,7 +12574,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:40.652Z"
+   "at": "2026-12-30T06:58:09.535Z"
   },
   "7375|https://m.thankqcamping.com/resv/view.hbb?cseq=2878": {
    "v": "MATCH",
@@ -12608,7 +12622,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:07.905Z"
+   "at": "2026-12-30T07:05:07.386Z"
   },
   "3045|http://campyegreena.com/": {
    "v": "MATCH",
@@ -12631,13 +12645,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:04.247Z"
+   "at": "2026-12-30T07:02:54.459Z"
   },
   "1849|http://yeyak.suncheon.go.kr/yeyak/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:38.954Z"
+   "at": "2026-12-30T06:59:37.896Z"
   },
   "3279|http://xn--bj0b94tskpvgck0ivna.com/": {
    "v": "MATCH",
@@ -12652,7 +12666,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:08.213Z"
+   "at": "2026-12-30T07:02:58.743Z"
   },
   "8086|https://m.thankqcamping.com/resv/view.hbb?cseq=3894": {
    "v": "MATCH",
@@ -12686,7 +12700,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:01:53.203Z"
+   "at": "2026-12-30T06:59:34.453Z"
   },
   "101008|https://m.thankqcamping.com/resv/view.hbb?cseq=13839": {
    "v": "MATCH",
@@ -12713,7 +12727,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:04.213Z"
+   "at": "2026-12-30T06:59:41.091Z"
   },
   "3602|http://www.hupark.com/": {
    "v": "MATCH",
@@ -12769,7 +12783,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:50.434Z"
+   "at": "2026-12-30T06:59:49.380Z"
   },
   "923|https://m.thankqcamping.com/resv/view.hbb?cseq=2156": {
    "v": "MATCH",
@@ -12830,7 +12844,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:48.936Z"
+   "at": "2026-12-30T06:59:43.390Z"
   },
   "101138|https://m.thankqcamping.com/resv/view.hbb?cseq=13579": {
    "v": "MATCH",
@@ -12841,9 +12855,9 @@
   },
   "3471|http://www.hcmcamping.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:01:41.113Z"
+   "at": "2026-12-30T06:59:45.387Z"
   },
   "7593|http://camp-sigonggan.com/": {
    "v": "MATCH",
@@ -12887,7 +12901,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:11.919Z"
+   "at": "2026-12-30T07:03:02.617Z"
   },
   "7762|https://bullsglampinghp.modoo.at/": {
    "v": "CLOSED",
@@ -12901,7 +12915,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:01:52.710Z"
+   "at": "2026-12-30T06:59:47.484Z"
   },
   "7603|https://familylandcamping.com/index.html": {
    "v": "BLOCKED",
@@ -12974,13 +12988,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:15.601Z"
+   "at": "2026-12-30T07:03:06.510Z"
   },
   "7109|http://gamamibeach.co.kr/book_caravan.php": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:02.913Z"
+   "at": "2026-12-30T06:59:51.874Z"
   },
   "7981|https://jhcamp.kr/": {
    "v": "MATCH",
@@ -13003,7 +13017,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:19.561Z"
+   "at": "2026-12-30T07:03:10.773Z"
   },
   "101195|https://m.thankqcamping.com/resv/view.hbb?cseq=14424": {
    "v": "MATCH",
@@ -13025,7 +13039,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:05.598Z"
+   "at": "2026-12-30T06:59:49.207Z"
   },
   "100137|https://m.thankqcamping.com/resv/view.hbb?cseq=3885": {
    "v": "MATCH",
@@ -13040,7 +13054,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:24.736Z"
+   "at": "2026-12-30T07:03:15.803Z"
   },
   "8074|http://gs.hupark.com/reserve/online_reg.html": {
    "v": "MATCH",
@@ -13055,7 +13069,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:28.667Z"
+   "at": "2026-12-30T07:03:20.784Z"
   },
   "8074|http://gs.hupark.com/company/intro.html": {
    "v": "MATCH",
@@ -13070,19 +13084,19 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:32.317Z"
+   "at": "2026-12-30T07:03:24.990Z"
   },
   "699|http://rev.yapen.co.kr/external?ypIdx=33587": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:06.669Z"
+   "at": "2026-12-30T06:59:50.308Z"
   },
   "7442|http://tour.muan.go.kr/lotus/camping": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:42.149Z"
+   "at": "2026-12-30T06:58:16.524Z"
   },
   "101607|https://m.thankqcamping.com/resv/view.hbb?cseq=19664": {
    "v": "THIN",
@@ -13090,7 +13104,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:35.964Z"
+   "at": "2026-12-30T07:03:29.687Z"
   },
   "8124|http://ggeutdeul.modoo.at/": {
    "v": "CLOSED",
@@ -13103,7 +13117,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:14.393Z"
+   "at": "2026-12-30T07:00:03.357Z"
   },
   "8213|http://www.xn--wk0bq5di5yhpam4czq.kr/default/reservation/02.php?top=5&sub=1": {
    "v": "MATCH",
@@ -13118,7 +13132,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:39.610Z"
+   "at": "2026-12-30T07:03:33.566Z"
   },
   "100008|http://limsglamping.modoo.at/": {
    "v": "CLOSED",
@@ -13152,7 +13166,7 @@
    "v": "ERROR",
    "why": "timeout",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:17.442Z"
+   "at": "2026-12-30T07:00:12.092Z"
   },
   "101581|https://m.thankqcamping.com/resv/view.hbb?cseq=4962": {
    "v": "MATCH",
@@ -13188,7 +13202,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:43.552Z"
+   "at": "2026-12-30T07:03:37.834Z"
   },
   "100196|https://saltcamping.modoo.at/": {
    "v": "CLOSED",
@@ -13225,7 +13239,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:47.212Z"
+   "at": "2026-12-30T07:03:42.513Z"
   },
   "100970|https://site.onda.me/137649": {
    "v": "MATCH",
@@ -13268,7 +13282,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:53.630Z"
+   "at": "2026-12-30T06:58:28.005Z"
   },
   "373|https://m.thankqcamping.com/resv/view.hbb?cseq=2262": {
    "v": "MATCH",
@@ -13282,7 +13296,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:02:10.785Z"
+   "at": "2026-12-30T06:59:53.575Z"
   },
   "101320|https://site.onda.me/136772": {
    "v": "MATCH",
@@ -13332,7 +13346,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:14.393Z"
+   "at": "2026-12-30T07:00:13.842Z"
   },
   "100648|https://masilcamping.modoo.at/": {
    "v": "CLOSED",
@@ -13380,13 +13394,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:15.802Z"
+   "at": "2026-12-30T06:59:51.571Z"
   },
   "7896|http://www.1004cam.modoo.at/": {
    "v": "ERROR",
    "why": "timeout",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:21.436Z"
+   "at": "2026-12-30T07:00:16.388Z"
   },
   "6951|https://site.onda.me/21122": {
    "v": "STALE_DEEP",
@@ -13410,7 +13424,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:50.865Z"
+   "at": "2026-12-30T07:03:46.416Z"
   },
   "100760|http://doorangicamping.com/list": {
    "v": "MATCH",
@@ -13559,7 +13573,7 @@
    "v": "ERROR",
    "why": "CERT_HAS_EXPIRED",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:18.069Z"
+   "at": "2026-12-30T06:59:56.614Z"
   },
   "101027|https://www.5454.kr/?channel=page9&rquid=2": {
    "v": "MATCH",
@@ -13601,7 +13615,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:15.689Z"
+   "at": "2026-12-30T06:57:51.562Z"
   },
   "101260|https://egcamp.campingt.me/": {
    "v": "MATCH",
@@ -13617,7 +13631,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:54.527Z"
+   "at": "2026-12-30T07:03:50.302Z"
   },
   "100538|https://m.thankqcamping.com/resv/view.hbb?cseq=4049": {
    "v": "MATCH",
@@ -13644,13 +13658,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:21.206Z"
+   "at": "2026-12-30T07:00:00.515Z"
   },
   "101737|http://www.narospacecamp.com/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:22.681Z"
+   "at": "2026-12-30T07:00:03.228Z"
   },
   "1042|https://m.thankqcamping.com/resv/view.hbb?cseq=1925": {
    "v": "MATCH",
@@ -13672,13 +13686,13 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:04:58.474Z"
+   "at": "2026-12-30T07:03:54.506Z"
   },
   "100295|https://m.thankqcamping.com/": {
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.716Z"
+   "at": "2026-12-30T06:57:15.580Z"
   },
   "100311|https://m.thankqcamping.com/resv/view.hbb?cseq=17604": {
    "v": "MATCH",
@@ -13713,7 +13727,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:36.358Z"
+   "at": "2026-12-30T07:00:13.343Z"
   },
   "101857|https://be4.wingsbooking.com/KYN1": {
    "v": "MATCH",
@@ -13742,7 +13756,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:02.429Z"
+   "at": "2026-12-30T07:03:58.998Z"
   },
   "101942|https://jscamp.three-four.co.kr/Reservation": {
    "v": "MATCH",
@@ -13856,7 +13870,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:24.103Z"
+   "at": "2026-12-30T07:00:06.814Z"
   },
   "102149|https://rsvt.co.kr/rsvt_web_jw/index.html?p_id=bomun": {
    "v": "MATCH",
@@ -13869,7 +13883,7 @@
    "v": "ERROR",
    "why": "CERT_HAS_EXPIRED",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:24.498Z"
+   "at": "2026-12-30T07:00:07.482Z"
   },
   "100526|https://m.thankqcamping.com/resv/view.hbb?cseq=3997": {
    "v": "MATCH",
@@ -13908,7 +13922,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:06.378Z"
+   "at": "2026-12-30T07:04:02.886Z"
   },
   "2216|https://rsvt.co.kr/rsvt_web_jw/index.html?p_id=kimpo": {
    "v": "MATCH",
@@ -13994,7 +14008,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:10.101Z"
+   "at": "2026-12-30T07:04:07.086Z"
   },
   "100550|https://hbasecamp.com/": {
    "v": "MATCH",
@@ -14018,7 +14032,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:13.755Z"
+   "at": "2026-12-30T07:04:10.982Z"
   },
   "1802|https://gwgs.pubcamping.kr/@song/index": {
    "v": "UNVERIFIED",
@@ -14046,7 +14060,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:17.396Z"
+   "at": "2026-12-30T07:04:14.863Z"
   },
   "100496|https://gwgs.pubcamping.kr/@oho/index": {
    "v": "UNVERIFIED",
@@ -14076,7 +14090,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:21.334Z"
+   "at": "2026-12-30T07:04:18.766Z"
   },
   "7594|https://gwgs.pubcamping.kr/@myeongpa/index": {
    "v": "UNVERIFIED",
@@ -14102,7 +14116,7 @@
    "why": "글이 거의 없음",
    "final": "https://map.naver.com/p/entry/place/1683482854?lng=126.772609&lat=37.4568069&placePath=%2Froom%3FbookingRedirectUrl%3Dhttps%253A%252F%252Fm.booking.naver.com%252Fbooking%252F12%252Fbizes%252F1089520%253Ftheme%253Dplace%2526lang%253Dko&entry=plt&searchType=place&area=plt",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:27.994Z"
+   "at": "2026-12-30T07:00:16.549Z"
   },
   "7542|https://ezerpark.letsnowgo.com/main": {
    "v": "MATCH",
@@ -14136,7 +14150,7 @@
    "v": "ERROR",
    "why": "CERT_HAS_EXPIRED",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:25.851Z"
+   "at": "2026-12-30T07:00:14.587Z"
   },
   "3147|http://turningpoint.modoo.at/": {
    "v": "CLOSED",
@@ -14171,7 +14185,7 @@
    "v": "ERROR",
    "why": "CERT_HAS_EXPIRED",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:26.874Z"
+   "at": "2026-12-30T07:00:15.760Z"
   },
   "3348|https://m.thankqcamping.com/resv/view.hbb?cseq=2912&chk=sns": {
    "v": "MATCH",
@@ -14250,7 +14264,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:24.997Z"
+   "at": "2026-12-30T07:04:22.967Z"
   },
   "8174|http://chrisworld.co.kr/": {
    "v": "NO_SIGNAL",
@@ -14265,7 +14279,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:45.344Z"
+   "at": "2026-12-30T07:00:29.324Z"
   },
   "2480|http://www.wildernessresort.co.kr/": {
    "v": "MATCH",
@@ -14299,7 +14313,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:45.844Z"
+   "at": "2026-12-30T07:00:29.324Z"
   },
   "100316|https://m.thankqcamping.com/resv/view.hbb?cseq=4030": {
    "v": "MATCH",
@@ -14334,7 +14348,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:28.667Z"
+   "at": "2026-12-30T07:04:26.854Z"
   },
   "100372|https://m.thankqcamping.com/resv/view.hbb?cseq=4079": {
    "v": "MATCH",
@@ -14401,7 +14415,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:32.392Z"
+   "at": "2026-12-30T07:04:30.686Z"
   },
   "100433|https://m.thankqcamping.com/resv/view.hbb?cseq=7553": {
    "v": "THIN",
@@ -14409,7 +14423,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:36.354Z"
+   "at": "2026-12-30T07:04:34.522Z"
   },
   "100682|http://healingvalley.campingt.me/": {
    "v": "MATCH",
@@ -14444,7 +14458,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:56.825Z"
+   "at": "2026-12-30T07:00:40.806Z"
   },
   "100471|http://www.saesolcamping.co.kr/": {
    "v": "MATCH",
@@ -14461,7 +14475,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:40.025Z"
+   "at": "2026-12-30T07:04:38.737Z"
   },
   "100267|https://www.gbe.kr/edushare/rum/selectRumList.do?mi=17614&rsSysId=&srchRsvValue=%EC%98%81%EB%8D%95%EC%98%A4%ED%86%A0%EC%BA%A0%ED%95%91%EC%9E%A5": {
    "v": "MATCH",
@@ -14481,13 +14495,13 @@
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:30.291Z"
+   "at": "2026-12-30T07:00:19.198Z"
   },
   "7607|http://www.satgatpension.com/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:30.752Z"
+   "at": "2026-12-30T07:00:18.310Z"
   },
   "102170|http://www.swimozicamp.com/": {
    "v": "MATCH",
@@ -14514,7 +14528,7 @@
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:31.771Z"
+   "at": "2026-12-30T07:00:21.444Z"
   },
   "100267|https://www.gbe.kr/ydcamping/main.do": {
    "v": "MATCH",
@@ -14527,7 +14541,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:31.980Z"
+   "at": "2026-12-30T07:00:18.177Z"
   },
   "818|http://valley.invil.org/index.html": {
    "v": "NO_SIGNAL",
@@ -14617,7 +14631,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:43.726Z"
+   "at": "2026-12-30T07:04:43.550Z"
   },
   "100361|https://search.naver.com/search.naver?where=nexearch&sm=top_sly.hst&fbm=0&acr=2&ie=utf8&query=%ED%8E%AB%EB%B0%80%EB%A6%AC%EC%95%A0%EA%B2%AC%ED%8C%8C%ED%81%AC%ED%83%80%EC%9A%B4": {
    "v": "UNVERIFIED",
@@ -14629,7 +14643,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:36.398Z"
+   "at": "2026-12-30T06:57:58.677Z"
   },
   "100703|https://m.thankqcamping.com/resv/view.hbb?cseq=4223": {
    "v": "MATCH",
@@ -14691,7 +14705,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:48.832Z"
+   "at": "2026-12-30T07:04:47.382Z"
   },
   "1528|http://sjglamping.com/main.htm": {
    "v": "MATCH",
@@ -14706,7 +14720,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:52.487Z"
+   "at": "2026-12-30T07:04:51.574Z"
   },
   "7851|http://www.pcamp.kr/": {
    "v": "MATCH",
@@ -14794,7 +14808,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:05:56.446Z"
+   "at": "2026-12-30T07:04:55.467Z"
   },
   "101055|https://yangjujamjam.com/": {
    "v": "MATCH",
@@ -14817,7 +14831,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:04.244Z"
+   "at": "2026-12-30T07:05:03.559Z"
   },
   "101902|https://usc.go.kr/reserve/page.do?mnu_uid=2797&": {
    "v": "MATCH",
@@ -14838,7 +14852,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:35.597Z"
+   "at": "2026-12-30T07:00:22.437Z"
   },
   "100938|https://arammal.modoo.at/": {
    "v": "CLOSED",
@@ -14920,7 +14934,7 @@
    "why": "글이 거의 없음",
    "final": "https://map.naver.com/p/search/%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5/place/31499158?lng=127.1958180&lat=37.0819874&placePath=/home?entry=pll&from=map&fromPanelNum=2&timestamp=202511071034&locale=ko&svcName=map_pcv5&searchText=%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5&businessCategory=camping&from=map&fromNxList=true&fromPanelNum=2&timestamp=202511071033&locale=ko&svcName=map_pcv5&searchText=%EC%82%B0%EC%9A%B0%EB%AC%BC%EC%BA%A0%ED%95%91%EC%9E%A5&businessCategory=camping&searchType=place&c=15.00,0,0,0,dh",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:34.591Z"
+   "at": "2026-12-30T07:00:22.504Z"
   },
   "6744|http://greenautocamp.co.kr/skin/ilc010/GreenYeyak/IlcYeyak.html": {
    "v": "BLOCKED",
@@ -14935,7 +14949,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:36.972Z"
+   "at": "2026-12-30T07:00:22.701Z"
   },
   "101739|https://cms.seantour.com/GK001/reservation-of-accommodation.do?mode=view&articleNo=1101&article.offset=0&articleLimit=10": {
    "v": "MATCH",
@@ -14954,7 +14968,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:52.332Z"
+   "at": "2026-12-30T07:00:38.311Z"
   },
   "101102|https://www.glampingbom.kr/bbs/board.php?bo_table=reservation": {
    "v": "MATCH",
@@ -14981,7 +14995,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:38.203Z"
+   "at": "2026-12-30T07:00:24.687Z"
   },
   "101795|http://sagiri134.com/reserinfo.php": {
    "v": "BLOCKED",
@@ -15097,13 +15111,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:40.080Z"
+   "at": "2026-12-30T07:00:24.977Z"
   },
   "7908|http://www.aramirresort.com/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:41.213Z"
+   "at": "2026-12-30T07:00:26.156Z"
   },
   "1876|https://www.swiripark.com/index.php": {
    "v": "MATCH",
@@ -15257,7 +15271,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:43.994Z"
+   "at": "2026-12-30T07:00:27.848Z"
   },
   "482|http://herbtown.alltheway.kr/?doc=sub_07": {
    "v": "MATCH",
@@ -15277,7 +15291,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:45.141Z"
+   "at": "2026-12-30T07:00:29.033Z"
   },
   "633|http://bjmul.kr/index.php": {
    "v": "DEAD",
@@ -15309,7 +15323,7 @@
    "v": "ERROR",
    "why": "ECONNREFUSED",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:46.556Z"
+   "at": "2026-12-30T07:00:28.813Z"
   },
   "100711|http://lucerneglamping.com/": {
    "v": "MATCH",
@@ -15371,7 +15385,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:46.958Z"
+   "at": "2026-12-30T07:00:29.896Z"
   },
   "101384|http://xn--bj0b14h95dtwuvlp59a.com/": {
    "v": "MATCH",
@@ -15421,7 +15435,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:48.109Z"
+   "at": "2026-12-30T07:00:30.781Z"
   },
   "101804|https://www.oneulbamn.com/service/list_detail?p_id=jejuincara&startdate=20260114&enddate=20260115&ppnum=2": {
    "v": "MATCH",
@@ -15545,7 +15559,7 @@
    "v": "ERROR",
    "why": "ERR_SSL_WRONG_SIGNATURE_TYPE",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:49.417Z"
+   "at": "2026-12-30T07:00:32.693Z"
   },
   "101978|https://www.snowpeak.co.kr/campfield/camps": {
    "v": "MATCH",
@@ -15588,7 +15602,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:49.538Z"
+   "at": "2026-12-30T07:00:31.165Z"
   },
   "3056|http://camp-1.com/": {
    "v": "MATCH",
@@ -15736,7 +15750,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:50.991Z"
+   "at": "2026-12-30T07:00:32.527Z"
   },
   "101777|https://mountainandcompanioncamping.co.kr/pages/history": {
    "v": "MATCH",
@@ -15768,12 +15782,10 @@
    "at": "2026-12-22T20:46:49.718Z"
   },
   "100211|https://stay.sosyge.net/bUEmHySAz6cAITNnDCoK/": {
-   "v": "THIN",
-   "why": "그려도 글이 거의 없음",
-   "title": "Document",
-   "rendered": true,
+   "v": "ERROR",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:36.023Z"
+   "at": "2026-12-30T06:58:15.526Z"
   },
   "101446|http://www.xn--dm2b95g82rrwb37jlsb.com/reservation.php?id=1": {
    "v": "MATCH",
@@ -15815,7 +15827,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:11.805Z"
+   "at": "2026-12-30T07:00:53.786Z"
   },
   "8050|http://mujuthesweet.com/include/reservation.php?biz_code=P202007003&tab=1": {
    "v": "MATCH",
@@ -15828,7 +15840,7 @@
    "v": "ERROR",
    "why": "DEPTH_ZERO_SELF_SIGNED_CERT",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:52.863Z"
+   "at": "2026-12-30T07:00:35.716Z"
   },
   "101360|http://lakehillcamp.com/reserve.html?id=reserve,%20%EB%84%A4%EC%9D%B4%EB%B2%84(https://naver.me/5b0GDEUm)": {
    "v": "MATCH",
@@ -15956,7 +15968,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:54.304Z"
+   "at": "2026-12-30T07:00:34.861Z"
   },
   "101491|https://songacaravan.imweb.me/": {
    "v": "MATCH",
@@ -16055,7 +16067,7 @@
    "title": "[재단법인 군산문화관광재단] 누리집 전면 개편 디자인 시안 - 시안 열람 인증",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:02:59.640Z"
+   "at": "2026-12-30T07:00:43.337Z"
   },
   "101559|https://www.makeus.net/66404": {
    "v": "THIN",
@@ -16064,7 +16076,7 @@
    "final": "https://www.makeus.net/view/notice/inactive/66404",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T21:58:52.060Z"
+   "at": "2026-12-30T06:57:28.536Z"
   },
   "2263|http://camping.yesan.go.kr/main.do": {
    "v": "MATCH",
@@ -16078,13 +16090,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:02:58.209Z"
+   "at": "2026-12-30T07:00:36.784Z"
   },
   "6948|http://www.fireflycamping.com/default/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:02:59.298Z"
+   "at": "2026-12-30T07:00:37.802Z"
   },
   "101274|http://www.xn--zb0b8a53c47h6od44hbnfu7z7ed6sc811e.com/": {
    "v": "MATCH",
@@ -16097,7 +16109,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:00.484Z"
+   "at": "2026-12-30T07:00:38.990Z"
   },
   "716|https://www.gngsctf.or.kr/danghangpo/index.goseong": {
    "v": "MATCH",
@@ -16123,14 +16135,16 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:14.800Z"
+   "at": "2026-12-30T07:00:54.289Z"
   },
   "2538|https://www.elysian.co.kr/gangchon/restaurant/restaurant.asp?facility_id=FCT00000000000000201": {
-   "v": "THIN",
-   "why": "글이 거의 없음",
+   "v": "MATCH",
+   "why": "이름 “엘리시안”",
    "title": "ELYSIAN",
+   "final": "https://www.elysian.co.kr/intro?facility_id=FCT00000000000000201",
+   "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:06:35.085Z"
+   "at": "2026-12-30T07:03:19.129Z"
   },
   "100989|http://www.marucamp.kr/": {
    "v": "MATCH",
@@ -16192,7 +16206,7 @@
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:02.562Z"
+   "at": "2026-12-30T07:00:41.231Z"
   },
   "1491|http://www.xn--9i2br6olaa779ch8o.com/": {
    "v": "DEAD",
@@ -16293,7 +16307,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:04.211Z"
+   "at": "2026-12-30T07:00:42.950Z"
   },
   "1473|https://www.geumsan.go.kr/cherrycamping/": {
    "v": "UNVERIFIED",
@@ -16335,13 +16349,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:06.290Z"
+   "at": "2026-12-30T07:00:44.172Z"
   },
   "101372|http://xn--bj0bw3p2dq74gd1h.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:21.289Z"
+   "at": "2026-12-30T07:01:00.279Z"
   },
   "6942|http://milmo.co.kr/reserve/step01.php?loc=%EC%98%A4%ED%86%A0%EC%BA%A0%ED%95%91": {
    "v": "MATCH",
@@ -16454,7 +16468,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:25.177Z"
+   "at": "2026-12-30T06:57:56.552Z"
   },
   "2958|http://xn--910bt4kf5azy1c.kr/": {
    "v": "MATCH",
@@ -16474,7 +16488,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:07.699Z"
+   "at": "2026-12-30T07:00:44.831Z"
   },
   "1139|https://munam.cheongju.go.kr/index.jsp": {
    "v": "MATCH",
@@ -16558,7 +16572,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:13.692Z"
+   "at": "2026-12-30T06:57:45.074Z"
   },
   "100042|https://camping4282.modoo.at/": {
    "v": "CLOSED",
@@ -16606,19 +16620,19 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:26.782Z"
+   "at": "2026-12-30T07:01:04.773Z"
   },
   "320|https://forest.maketicket.co.kr/ticket/GD129": {
    "v": "ERROR",
    "why": "HTTP 451",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:16.920Z"
+   "at": "2026-12-30T07:00:47.736Z"
   },
   "7200|http://r4.camperstory.com/?1651": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:36.660Z"
+   "at": "2026-12-30T06:58:08.034Z"
   },
   "100403|https://xn--o39az1b34ko3cgsydmqmlh.com/": {
    "v": "MATCH",
@@ -16632,7 +16646,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:19.730Z"
+   "at": "2026-12-30T07:00:51.954Z"
   },
   "3085|http://www.camkocaravan.com/": {
    "v": "MATCH",
@@ -16695,7 +16709,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:21.286Z"
+   "at": "2026-12-30T07:00:54.600Z"
   },
   "100414|https://ma539.com/": {
    "v": "MATCH",
@@ -16723,7 +16737,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:21.126Z"
+   "at": "2026-12-30T07:00:55.178Z"
   },
   "7878|https://bbalganjib.modoo.at/": {
    "v": "CLOSED",
@@ -16736,7 +16750,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:48.139Z"
+   "at": "2026-12-30T06:58:19.518Z"
   },
   "100644|https://garrijum.imweb.me/Reservation": {
    "v": "MATCH",
@@ -16749,7 +16763,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:22.989Z"
+   "at": "2026-12-30T07:00:56.784Z"
   },
   "2733|http://xn--9y5bi6fiyb8vl.com/": {
    "v": "MATCH",
@@ -16762,7 +16776,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:24.247Z"
+   "at": "2026-12-30T07:00:58.886Z"
   },
   "100644|https://garrijum.imweb.me/": {
    "v": "MATCH",
@@ -16775,13 +16789,13 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:43.255Z"
+   "at": "2026-12-30T07:01:16.256Z"
   },
   "2116|http://www.eoeundol.net/theme/sample06/html/reservation.php": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:33.768Z"
+   "at": "2026-12-30T07:01:05.772Z"
   },
   "7789|https://hanghwachon.modoo.at/": {
    "v": "CLOSED",
@@ -16880,7 +16894,7 @@
    "v": "ERROR",
    "why": "HTTP 520",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:23.275Z"
+   "at": "2026-12-30T07:00:56.842Z"
   },
   "2147|http://www.xn--bj0b46p12lnmldme.kr/": {
    "v": "MATCH",
@@ -16893,7 +16907,7 @@
    "v": "ERROR",
    "why": "HTTP 520",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:24.670Z"
+   "at": "2026-12-30T07:00:58.113Z"
   },
   "1330|https://starrynight2016.modoo.at/": {
    "v": "CLOSED",
@@ -16913,7 +16927,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:28.673Z"
+   "at": "2026-12-30T07:01:02.506Z"
   },
   "2992|http://cbnuo.chungbuk.ac.kr/cbnuo/": {
    "v": "MATCH",
@@ -16928,7 +16942,7 @@
    "final": "chrome-error://chromewebdata/",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:03:28.764Z"
+   "at": "2026-12-30T07:01:04.609Z"
   },
   "100539|https://antcamp.modoo.at/": {
    "v": "CLOSED",
@@ -16983,7 +16997,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:45.253Z"
+   "at": "2026-12-30T07:01:17.255Z"
   },
   "101206|http://xn--bn1bu2ffze55bt2gquibh63ie2vwma012d.com/": {
    "v": "MATCH",
@@ -17026,7 +17040,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:45.751Z"
+   "at": "2026-12-30T07:01:19.751Z"
   },
   "100150|https://myhealingcamp.modoo.at/": {
    "v": "CLOSED",
@@ -17045,7 +17059,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:32.554Z"
+   "at": "2026-12-30T07:01:08.160Z"
   },
   "6771|https://www.campfarm.kr/": {
    "v": "MATCH",
@@ -17058,7 +17072,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:56.730Z"
+   "at": "2026-12-30T07:01:28.733Z"
   },
   "7991|http://dotcampingcaravan.dothome.co.kr/": {
    "v": "MATCH",
@@ -17071,7 +17085,7 @@
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:49.696Z"
+   "at": "2026-12-30T07:01:12.313Z"
   },
   "100329|https://www.eoeundolhealing.com/": {
    "v": "BLOCKED",
@@ -17126,37 +17140,37 @@
    "final": "https://www.dropcatch.com/domain/illsangwhaglamp.com",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:03:49.285Z"
+   "at": "2026-12-30T07:01:22.357Z"
   },
   "100637|http://xn--vk1bv68awvau5dk8ix7k60b.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:50.242Z"
+   "at": "2026-12-30T07:01:26.239Z"
   },
   "100330|http://www.eoeundol.net/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:08.212Z"
+   "at": "2026-12-30T07:01:40.214Z"
   },
   "101025|https://kukmincamp.boeun.go.kr/bbs/board.php?bo_table=reservation&mode=info": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:49.169Z"
+   "at": "2026-12-30T07:01:23.699Z"
   },
   "101025|https://kukmincamp.boeun.go.kr/main.php": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:50.302Z"
+   "at": "2026-12-30T07:01:24.885Z"
   },
   "7091|http://haegeumgang.co.kr/sub02_04.php": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:00.708Z"
+   "at": "2026-12-30T07:01:18.550Z"
   },
   "101672|https://dalcam0421.modoo.at/": {
    "v": "CLOSED",
@@ -17184,7 +17198,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:54.235Z"
+   "at": "2026-12-30T07:01:29.731Z"
   },
   "100649|http://iolleinforest.com/": {
    "v": "MATCH",
@@ -17204,7 +17218,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:50.659Z"
+   "at": "2026-12-30T07:01:21.068Z"
   },
   "7670|http://tiger-camping2.com/?intro=ok": {
    "v": "MATCH",
@@ -17253,7 +17267,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:52.392Z"
+   "at": "2026-12-30T07:01:23.181Z"
   },
   "2232|http://www.xn--sk4b78fdsau01b.net/": {
    "v": "MATCH",
@@ -17338,7 +17352,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:05.715Z"
+   "at": "2026-12-30T07:01:41.212Z"
   },
   "101284|http://www.laforet130.com/": {
    "v": "MATCH",
@@ -17382,7 +17396,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:03:56.049Z"
+   "at": "2026-12-30T07:01:27.008Z"
   },
   "873|http://xn--989a5bx9vuzab11ae0htwlp5nruo17c.kr/": {
    "v": "MATCH",
@@ -17396,7 +17410,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:03:56.197Z"
+   "at": "2026-12-30T07:01:27.395Z"
   },
   "6972|http://daecheonbeach.kr/": {
    "v": "MATCH",
@@ -17422,7 +17436,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:17.696Z"
+   "at": "2026-12-30T07:01:48.200Z"
   },
   "7353|http://ganhyeon.wonju.go.kr/hb/ganhyeon": {
    "v": "MATCH",
@@ -17453,19 +17467,19 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.712Z"
+   "at": "2026-12-30T06:57:15.572Z"
   },
   "100935|http://www.glamhi.co.kr/html/index.html": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:01.912Z"
+   "at": "2026-12-30T07:01:28.880Z"
   },
   "648|http://www.xn--9d0b43h4yg0qv71iwjbnza.com/plugin/_ypension101/status.index.php?mode=step1": {
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "booking.url",
-   "at": "2026-12-29T22:03:58.719Z"
+   "at": "2026-12-30T07:01:30.864Z"
   },
   "548|http://www.nabomresort.com/": {
    "v": "MATCH",
@@ -17501,7 +17515,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:00.338Z"
+   "at": "2026-12-30T07:01:33.149Z"
   },
   "100915|http://www.sunsetcoast.kr/": {
    "v": "MATCH",
@@ -17515,7 +17529,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:07.091Z"
+   "at": "2026-12-30T07:01:41.532Z"
   },
   "100960|http://www.gimjeju.co.kr/": {
    "v": "MATCH",
@@ -17536,13 +17550,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:08.436Z"
+   "at": "2026-12-30T07:01:42.447Z"
   },
   "1703|http://pension.x-y.net/prs/skins/skin-ex/index.html?mode=window&pensionId=sogeumgang&menuId=": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:12.206Z"
+   "at": "2026-12-30T07:01:44.207Z"
   },
   "100977|https://seaseecamping.modoo.at/": {
    "v": "CLOSED",
@@ -17600,7 +17614,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:30.176Z"
+   "at": "2026-12-30T07:02:03.169Z"
   },
   "100940|http://hackberryville.com/": {
    "v": "MATCH",
@@ -17687,13 +17701,13 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:22.190Z"
+   "at": "2026-12-30T07:01:50.695Z"
   },
   "101223|http://eoeundol.net/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:23.686Z"
+   "at": "2026-12-30T07:01:54.686Z"
   },
   "100468|http://ourforest.co.kr/": {
    "v": "MATCH",
@@ -17731,7 +17745,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:04:13.685Z"
+   "at": "2026-12-30T07:01:48.216Z"
   },
   "616|http://www.xn--bj0bw9dz1gl4luwfumy.kr/": {
    "v": "MATCH",
@@ -17832,7 +17846,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:15.592Z"
+   "at": "2026-12-30T07:01:51.111Z"
   },
   "100931|http://www.xn--83-908ig92a9sz.com/": {
    "v": "MATCH",
@@ -17852,7 +17866,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:16.740Z"
+   "at": "2026-12-30T07:01:52.299Z"
   },
   "100967|http://xn--oi2b43du5aq9nba305er8m3kf3yd.com/": {
    "v": "MATCH",
@@ -17899,9 +17913,9 @@
   },
   "100755|http://xn--bj0bw3p2d313dx8niqc4wb.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:09.896Z"
+   "at": "2026-12-30T07:02:04.167Z"
   },
   "101100|https://www.ok114.co.kr/ntnw/search/searchCompanyOfMainPh.crz;jsessionid=5F398340713BC38CEE034B8EE094B8AE?phone_number=01095749268": {
    "v": "MATCH",
@@ -17928,7 +17942,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:19.083Z"
+   "at": "2026-12-30T07:01:53.772Z"
   },
   "100264|https://www.ok114.co.kr/ntnw/search/searchCompanyOfMainPh.crz?phone_number=0418811662": {
    "v": "MATCH",
@@ -17967,7 +17981,7 @@
    "final": "https://www.5th-season.co.kr/html/index.html",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:04:21.679Z"
+   "at": "2026-12-30T07:01:55.609Z"
   },
   "101192|https://breezehill.co.kr/?param=index": {
    "v": "MATCH",
@@ -17995,13 +18009,13 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:20.157Z"
+   "at": "2026-12-30T07:01:54.841Z"
   },
   "1184|https://ioms.foresttrip.go.kr/": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:34.170Z"
+   "at": "2026-12-30T07:02:10.155Z"
   },
   "101230|https://thebomnal2791.modoo.at/": {
    "v": "CLOSED",
@@ -18021,7 +18035,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:22.041Z"
+   "at": "2026-12-30T07:01:57.262Z"
   },
   "101231|http://www.camp301.co.kr/index.html": {
    "v": "DEAD",
@@ -18156,7 +18170,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:07.701Z"
+   "at": "2026-12-30T06:57:37.581Z"
   },
   "2464|https://wondongforest.modoo.at/": {
    "v": "CLOSED",
@@ -18253,7 +18267,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:24.832Z"
+   "at": "2026-12-30T07:01:58.375Z"
   },
   "1447|http://bitoresort.co.kr/": {
    "v": "MATCH",
@@ -18293,7 +18307,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:19.185Z"
+   "at": "2026-12-30T06:57:49.067Z"
   },
   "7075|https://m.tongtutu.kr/0_tutu/html/camp_page_01.html": {
    "v": "DEAD",
@@ -18318,9 +18332,9 @@
   },
   "2282|http://ohdosan.hc.go.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UND_ERR_SOCKET",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:44.154Z"
+   "at": "2026-12-30T07:02:05.980Z"
   },
   "3578|https://www.yssisul.or.kr/stms/hs": {
    "v": "MATCH",
@@ -18333,7 +18347,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:29.841Z"
+   "at": "2026-12-30T07:02:04.434Z"
   },
   "7499|http://wwww.happycamping.co.kr/": {
    "v": "MATCH",
@@ -18347,19 +18361,19 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:30.853Z"
+   "at": "2026-12-30T07:02:05.459Z"
   },
   "3627|http://dscamp.kr/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:32.189Z"
+   "at": "2026-12-30T07:02:05.390Z"
   },
   "1723|https://camp.dytc.or.kr:452/": {
    "v": "ERROR",
    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:32.089Z"
+   "at": "2026-12-30T07:02:07.061Z"
   },
   "101454|https://mwdpp.modoo.at/": {
    "v": "CLOSED",
@@ -18372,7 +18386,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:44.154Z"
+   "at": "2026-12-30T07:02:17.145Z"
   },
   "100248|https://www.sj-haelim.com/": {
    "v": "MATCH",
@@ -18544,7 +18558,7 @@
    "final": "about:blank#blocked",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:04:36.339Z"
+   "at": "2026-12-30T07:02:10.494Z"
   },
   "217|http://www.starcampingland.com/": {
    "v": "MATCH",
@@ -18623,9 +18637,9 @@
   },
   "2460|http://camping.iksan.go.kr/": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 502",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:55.637Z"
+   "at": "2026-12-30T07:02:08.104Z"
   },
   "101307|https://www.xn--939ak03az9hh4gz2i.com/": {
    "v": "MATCH",
@@ -18654,7 +18668,7 @@
    "v": "ERROR",
    "why": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:35.362Z"
+   "at": "2026-12-30T07:02:08.187Z"
   },
   "7318|https://xn--om2bi2o9qdy7a48exzk3vf68fzzd.kr/": {
    "v": "MATCH",
@@ -18667,13 +18681,13 @@
    "v": "ERROR",
    "why": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:36.420Z"
+   "at": "2026-12-30T07:02:09.208Z"
   },
   "7760|http://cmng.camperstory.com/?1779": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:54.138Z"
+   "at": "2026-12-30T07:02:27.135Z"
   },
   "100246|http://xn--oy2b97sqwkz1a.com/": {
    "v": "MATCH",
@@ -18922,9 +18936,9 @@
   },
   "100494|https://www.sangju.go.kr/tour/sights/detail.tc?mn=4105&pageSeq=2695&pageIndex=&idx=714&fromList=1&paramIdx=TOU0050005&skin=list&searchCondition=1&searchKeyword=": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "HTTP 500",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:06.118Z"
+   "at": "2026-12-30T07:02:11.949Z"
   },
   "100503|https://www.bookingplay.co.kr/partner/item/2818/calendar_main/": {
    "v": "UNVERIFIED",
@@ -19001,7 +19015,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:04:51.470Z"
+   "at": "2026-12-30T07:02:17.808Z"
   },
   "100526|http://campmap.co.kr/vr/raonvalley/": {
    "v": "MATCH",
@@ -19022,25 +19036,25 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:53.221Z"
+   "at": "2026-12-30T07:02:14.112Z"
   },
   "100561|http://xn--bj0b46p1mnckn6d.com/prolog_2.php": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:54.365Z"
+   "at": "2026-12-30T07:02:15.295Z"
   },
   "100457|http://www.munduri.co.kr/home/reservePage.do": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:58.132Z"
+   "at": "2026-12-30T07:02:29.630Z"
   },
   "100503|http://xn--bj0b46p1nc8ujd70a.com/main.html": {
    "v": "ERROR",
    "why": "EAI_AGAIN",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:45.234Z"
+   "at": "2026-12-30T07:02:21.506Z"
   },
   "100586|https://doldam-camp.imweb.me/Reservation": {
    "v": "MATCH",
@@ -19103,7 +19117,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:09.611Z"
+   "at": "2026-12-30T07:02:41.112Z"
   },
   "100627|https://subokcamping.modoo.at/": {
    "v": "CLOSED",
@@ -19137,7 +19151,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:04:56.983Z"
+   "at": "2026-12-30T07:02:22.539Z"
   },
   "2534|http://www.xn--9y2bn0k9ybo6gsoa784avxlmle.kr/": {
    "v": "UNVERIFIED",
@@ -19191,14 +19205,14 @@
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:59.088Z"
+   "at": "2026-12-30T07:02:27.627Z"
   },
   "100776|https://fleurglamping.imweb.me/reservation": {
    "v": "THIN",
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:00.453Z"
+   "at": "2026-12-30T07:02:26.496Z"
   },
   "719|https://mall.goryeong.go.kr/Accommodation": {
    "v": "MATCH",
@@ -19211,7 +19225,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:00.803Z"
+   "at": "2026-12-30T07:02:29.569Z"
   },
   "719|https://mall.goryeong.go.kr/PlaceIntro": {
    "v": "MATCH",
@@ -19225,7 +19239,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:05:03.991Z"
+   "at": "2026-12-30T07:02:30.098Z"
   },
   "7567|https://www.wooripension.com/woori_inside/singly_reserve/all_calendar.asp?pension_code=w0104041": {
    "v": "MATCH",
@@ -19251,9 +19265,9 @@
   },
   "100635|http://www.poolbeachcaravan.com/": {
    "v": "ERROR",
-   "why": "EHOSTUNREACH",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:04:55.619Z"
+   "at": "2026-12-30T07:02:39.114Z"
   },
   "100998|http://chunwangbong.kr/": {
    "v": "MATCH",
@@ -19268,7 +19282,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:22.590Z"
+   "at": "2026-12-30T07:02:49.099Z"
   },
   "101191|https://coolguys.kr/": {
    "v": "MATCH",
@@ -19281,13 +19295,13 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:17.100Z"
+   "at": "2026-12-30T07:02:39.614Z"
   },
   "101291|http://xn--9t4bi8e0skupa.kr/": {
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:07.455Z"
+   "at": "2026-12-30T07:02:31.373Z"
   },
   "101289|https://camp699inje.imweb.me/": {
    "v": "MATCH",
@@ -19309,7 +19323,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:11.256Z"
+   "at": "2026-12-30T07:02:40.858Z"
   },
   "101299|http://glamtamdao.co.kr/": {
    "v": "MATCH",
@@ -19324,7 +19338,7 @@
    "why": "그려도 글이 거의 없음",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:05:16.163Z"
+   "at": "2026-12-30T07:02:39.750Z"
   },
   "7907|https://www.haemicamping.com/%ED%95%B4%EB%AF%B8%EC%9D%8D%EC%84%B1%EC%97%AD%EC%82%AC%EC%BA%A0%ED%95%91%EC%9E%A5-%EC%98%88%EC%95%BD": {
    "v": "MATCH",
@@ -19374,7 +19388,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:28.578Z"
+   "at": "2026-12-30T07:02:51.098Z"
   },
   "100415|https://theoneglamping.modoo.at//": {
    "v": "CLOSED",
@@ -19436,7 +19450,7 @@
    "v": "ERROR",
    "why": "timeout",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:34.993Z"
+   "at": "2026-12-30T07:03:00.571Z"
   },
   "1141|http://www.mjdcamp.kr/": {
    "v": "UNVERIFIED",
@@ -19537,7 +19551,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:33.069Z"
+   "at": "2026-12-30T07:03:01.582Z"
   },
   "100661|https://riverwith.co.kr/": {
    "v": "MATCH",
@@ -19627,7 +19641,7 @@
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:17.560Z"
+   "at": "2026-12-30T07:02:42.874Z"
   },
   "101256|http://miramarcamp.modoo.at/": {
    "v": "CLOSED",
@@ -19659,7 +19673,7 @@
    "final": "chrome-error://chromewebdata/",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:04:34.132Z"
+   "at": "2026-12-30T07:02:04.137Z"
   },
   "1807|http://songhotour.yd21.go.kr/": {
    "v": "UNVERIFIED",
@@ -19712,7 +19726,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T22:05:55.144Z"
+   "at": "2026-12-30T07:03:04.464Z"
   },
   "3271|https://camp.pcfac.or.kr/": {
    "v": "MATCH",
@@ -19732,19 +19746,20 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T21:59:20.329Z"
+   "at": "2026-12-30T06:57:50.178Z"
   },
   "8206|https://www.clovercamp.co.kr/": {
-   "v": "ERROR",
-   "why": "HTTP 403",
+   "v": "MATCH",
+   "why": "이름 “네잎클로버”",
+   "title": "가평네잎클로버카라반글램핑",
    "kind": "homepage",
-   "at": "2026-12-29T22:06:02.363Z"
+   "at": "2026-12-30T07:03:06.907Z"
   },
   "100700|http://www.cyfarm.kr/index.php": {
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:38.059Z"
+   "at": "2026-12-30T07:03:02.580Z"
   },
   "8175|https://jindongri.zapza.me/": {
    "v": "UNVERIFIED",
@@ -19802,15 +19817,15 @@
   },
   "osm-w545987826|https://www.dh.go.kr/mubu/index.do": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:46.051Z"
+   "at": "2026-12-30T07:02:52.218Z"
   },
   "osm-w1562454530|https://www.bisco.or.kr/northportwaterfrontpark": {
    "v": "ERROR",
    "why": "ECONNRESET",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:30.526Z"
+   "at": "2026-12-30T07:02:53.564Z"
   },
   "100011|https://wavepark.co.kr/wave/caravanInfo": {
    "v": "MATCH",
@@ -19881,7 +19896,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:44.552Z"
+   "at": "2026-12-30T07:03:04.576Z"
   },
   "osm-r17862382|https://yongsanparkstory.kr/": {
    "v": "MATCH",
@@ -19910,7 +19925,7 @@
    "v": "ERROR",
    "why": "CERT_HAS_EXPIRED",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:37.435Z"
+   "at": "2026-12-30T07:03:03.336Z"
   },
   "pdu-lagrills-yongin|https://lagrills-bbq.blogspot.com": {
    "v": "MATCH",
@@ -19954,28 +19969,30 @@
    "at": "2026-12-22T20:54:47.203Z"
   },
   "rf-kfbqip|https://gsforesttown.foresttrip.go.kr": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “산림문화타운”",
+   "title": "금산산림문화타운",
+   "final": "https://gsforesttown.foresttrip.go.kr/",
    "kind": "homepage",
-   "at": "2026-12-29T22:06:23.991Z"
+   "at": "2026-12-30T07:03:07.545Z"
   },
   "rf-1ffgtai|https://hoengseong.fowi.or.kr/": {
    "v": "ERROR",
-   "why": "ECONNREFUSED",
+   "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:39.772Z"
+   "at": "2026-12-30T07:03:23.546Z"
   },
   "osm-w1181262295|https://www.cwg.go.kr/dmz_tracking/index.do": {
    "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:52.043Z"
+   "at": "2026-12-30T07:03:11.768Z"
   },
   "8137|https://www.the-village.co.kr/": {
    "v": "ERROR",
    "why": "ERR_TLS_CERT_ALTNAME_INVALID",
    "kind": "homepage",
-   "at": "2026-12-29T22:06:15.243Z"
+   "at": "2026-12-30T07:03:12.188Z"
   },
   "rf-cpx1a2|http://hwawon.dssiseol.or.kr/hwawon/html/main.html": {
    "v": "UNVERIFIED",
@@ -20044,7 +20061,7 @@
    "v": "ERROR",
    "why": "UND_ERR_CONNECT_TIMEOUT",
    "kind": "homepage",
-   "at": "2026-12-29T22:05:59.534Z"
+   "at": "2026-12-30T07:03:19.554Z"
   },
   "pdu-rooftopthesim-goyang|https://www.rooftopthesim.com": {
    "v": "MATCH",
@@ -20070,10 +20087,11 @@
    "at": "2026-12-29T22:05:49.254Z"
   },
   "rf-18uzdpk|https://www.shinan.go.kr/home/tour/theme_tour/theme_tour_17/theme_tour_17_04/page.wscms": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “자연휴양관”",
+   "title": "신안자연휴양관  &lt;  1004뮤지엄파크   &lt;  체험관광   &lt; 신안군 문화관광",
    "kind": "homepage",
-   "at": "2026-12-29T22:06:08.018Z"
+   "at": "2026-12-30T07:03:07.867Z"
   },
   "rf-1i3ht74|http://www.fes-artvalley.com/": {
    "v": "MATCH",
@@ -20476,7 +20494,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:02:50.071Z"
+   "at": "2026-12-30T06:59:16.375Z"
   },
   "101520|https://www.foresttrip.go.kr/0304": {
    "v": "MATCH",
@@ -20510,7 +20528,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "homepage",
-   "at": "2026-12-29T22:00:06.840Z"
+   "at": "2026-12-30T06:58:24.107Z"
   },
   "6959|https://www.foresttrip.go.kr/0116": {
    "v": "MATCH",
@@ -20639,7 +20657,7 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:40.704Z"
+   "at": "2026-12-30T06:57:15.562Z"
   },
   "929|https://cafe.naver.com/cheongdoigocamping": {
    "v": "UNVERIFIED",
@@ -20718,7 +20736,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:00.109Z"
+   "at": "2026-12-30T07:04:59.368Z"
   },
   "osm-w858869210|https://m.thankqcamping.com/resv/view.hbb?cseq=4785": {
    "v": "MATCH",
@@ -20921,13 +20939,13 @@
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.715Z"
+   "at": "2026-12-30T06:57:15.578Z"
   },
   "100100|https://camfit.co.kr": {
    "v": "PLATFORM_ROOT",
    "why": "예약 플랫폼 첫 화면(업장 페이지 아님)",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:40.717Z"
+   "at": "2026-12-30T06:57:15.580Z"
   },
   "loc-872363c1|https://booking.naver.com/booking/3/bizes/647895": {
    "v": "UNVERIFIED",
@@ -20938,7 +20956,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:44.792Z"
+   "at": "2026-12-30T06:57:19.964Z"
   },
   "3518|https://www.graega.com/rooms/7065": {
    "v": "MATCH",
@@ -21217,7 +21235,7 @@
    "final": "https://forsale.godaddy.com/forsale/jangseungpark2.staywith.net?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
    "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T21:58:54.130Z"
+   "at": "2026-12-30T06:57:25.447Z"
   },
   "1504|https://www.graega.com/rooms/7143": {
    "v": "NO_SIGNAL",
@@ -21702,7 +21720,7 @@
    "title": "CAMPBLOX",
    "rendered": true,
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:19.183Z"
+   "at": "2026-12-30T06:57:45.077Z"
   },
   "2822|https://www.graega.com/rooms/7039": {
    "v": "MATCH",
@@ -21764,7 +21782,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:16.859Z"
+   "at": "2026-12-30T06:57:37.826Z"
   },
   "100682|https://www.campingtalk.me/booking/camp/3624": {
    "v": "MATCH",
@@ -22223,7 +22241,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:31.501Z"
+   "at": "2026-12-30T06:57:53.921Z"
   },
   "101819|https://www.campingtalk.me/booking/camp/3900": {
    "v": "MATCH",
@@ -23808,7 +23826,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:03:37.910Z"
+   "at": "2026-12-30T07:02:25.742Z"
   },
   "rf-1kcsvr8|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -24120,10 +24138,11 @@
    "at": "2026-12-22T20:47:11.292Z"
   },
   "loc-fd8e9f04|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030050": {
-   "v": "ERROR",
-   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "v": "MATCH",
+   "why": "이름 “축령산자연휴양림”",
+   "title": "축령산자연휴양림",
    "kind": "foresttrip",
-   "at": "2026-12-29T22:03:30.774Z"
+   "at": "2026-12-30T07:00:32.653Z"
   },
   "loc-fd8e9f04|https://www.foresttrip.go.kr/": {
    "v": "PORTAL",
@@ -24392,7 +24411,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:11.561Z"
+   "at": "2026-12-30T07:05:11.282Z"
   },
   "loc-f0108f7f|https://m.thankqcamping.com/resv/view.hbb?cseq=19960": {
    "v": "THIN",
@@ -24400,7 +24419,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:15.225Z"
+   "at": "2026-12-30T07:05:15.152Z"
   },
   "loc-f5bf10ec|https://m.thankqcamping.com/resv/view.hbb?cseq=7474": {
    "v": "THIN",
@@ -24408,7 +24427,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:18.960Z"
+   "at": "2026-12-30T07:05:18.983Z"
   },
   "loc-ce87c00f|https://www.foresttrip.go.kr/0190": {
    "v": "MATCH",
@@ -24432,7 +24451,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:22.904Z"
+   "at": "2026-12-30T07:05:23.189Z"
   },
   "loc-ba72ff17|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030047": {
    "v": "MATCH",
@@ -24461,7 +24480,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:26.850Z"
+   "at": "2026-12-30T07:05:28.188Z"
   },
   "loc-fda834f2|https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030092": {
    "v": "MATCH",
@@ -24483,7 +24502,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:30.811Z"
+   "at": "2026-12-30T07:05:32.086Z"
   },
   "loc-7e0941d9|https://m.thankqcamping.com/resv/view.hbb?cseq=2188": {
    "v": "MATCH",
@@ -24505,7 +24524,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:34.727Z"
+   "at": "2026-12-30T07:05:35.977Z"
   },
   "loc-cd1c8acc|https://m.thankqcamping.com/resv/view.hbb?cseq=1587": {
    "v": "MATCH",
@@ -24571,7 +24590,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:38.480Z"
+   "at": "2026-12-30T07:05:39.866Z"
   },
   "loc-2513c535|https://m.thankqcamping.com/resv/view.hbb?cseq=7569": {
    "v": "THIN",
@@ -24579,7 +24598,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:42.183Z"
+   "at": "2026-12-30T07:05:43.759Z"
   },
   "loc-b1ceb9c0|https://m.thankqcamping.com/resv/view.hbb?cseq=7546": {
    "v": "THIN",
@@ -24587,7 +24606,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:45.840Z"
+   "at": "2026-12-30T07:05:47.656Z"
   },
   "loc-87f0aa38|https://m.thankqcamping.com/resv/view.hbb?cseq=15749": {
    "v": "MATCH",
@@ -24710,7 +24729,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:50.881Z"
+   "at": "2026-12-30T07:05:51.918Z"
   },
   "loc-c3ffed11|https://m.thankqcamping.com/resv/view.hbb?cseq=11752": {
    "v": "THIN",
@@ -24718,7 +24737,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:54.820Z"
+   "at": "2026-12-30T07:05:56.194Z"
   },
   "loc-d66fe191|https://m.thankqcamping.com/resv/view.hbb?cseq=76": {
    "v": "MATCH",
@@ -24740,7 +24759,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:06:58.556Z"
+   "at": "2026-12-30T07:06:00.847Z"
   },
   "loc-57fa52af|https://m.thankqcamping.com/resv/view.hbb?cseq=16874": {
    "v": "MATCH",
@@ -24769,7 +24788,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:02.295Z"
+   "at": "2026-12-30T07:06:04.682Z"
   },
   "loc-ad092cf2|https://m.thankqcamping.com/resv/view.hbb?cseq=20267": {
    "v": "THIN",
@@ -24777,7 +24796,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:06.203Z"
+   "at": "2026-12-30T07:06:08.568Z"
   },
   "loc-2f151f68|https://m.thankqcamping.com/resv/view.hbb?cseq=11848": {
    "v": "THIN",
@@ -24785,7 +24804,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:10.166Z"
+   "at": "2026-12-30T07:06:12.451Z"
   },
   "loc-5820857d|https://m.thankqcamping.com/resv/view.hbb?cseq=17295": {
    "v": "MATCH",
@@ -24807,7 +24826,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:13.827Z"
+   "at": "2026-12-30T07:06:16.324Z"
   },
   "loc-cb8e8e2f|https://m.thankqcamping.com/resv/view.hbb?cseq=16114": {
    "v": "MATCH",
@@ -24836,7 +24855,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:17.561Z"
+   "at": "2026-12-30T07:06:20.158Z"
   },
   "loc-5427e0fa|https://m.thankqcamping.com/resv/view.hbb?cseq=17510": {
    "v": "THIN",
@@ -24844,7 +24863,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:21.519Z"
+   "at": "2026-12-30T07:06:23.983Z"
   },
   "loc-703a9933|https://m.thankqcamping.com/resv/view.hbb?cseq=17105": {
    "v": "MATCH",
@@ -24866,7 +24885,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:25.175Z"
+   "at": "2026-12-30T07:06:27.864Z"
   },
   "loc-9ebdde0e|https://m.thankqcamping.com/resv/view.hbb?cseq=512": {
    "v": "MATCH",
@@ -24944,7 +24963,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:29.092Z"
+   "at": "2026-12-30T07:06:32.060Z"
   },
   "loc-8eb02697|https://m.thankqcamping.com/resv/view.hbb?cseq=3512": {
    "v": "MATCH",
@@ -24966,7 +24985,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:32.755Z"
+   "at": "2026-12-30T07:06:36.266Z"
   },
   "loc-d16a42d5|https://m.thankqcamping.com/resv/view.hbb?cseq=1578": {
    "v": "MATCH",
@@ -24988,7 +25007,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:36.422Z"
+   "at": "2026-12-30T07:06:40.756Z"
   },
   "loc-32f3ecb7|https://m.thankqcamping.com/resv/view.hbb?cseq=9176": {
    "v": "THIN",
@@ -24996,7 +25015,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:40.176Z"
+   "at": "2026-12-30T07:06:44.588Z"
   },
   "loc-af76579b|https://m.thankqcamping.com/resv/view.hbb?cseq=2060": {
    "v": "MATCH",
@@ -25011,7 +25030,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:44.118Z"
+   "at": "2026-12-30T07:06:48.782Z"
   },
   "loc-f146e31f|https://m.thankqcamping.com/resv/view.hbb?cseq=1469": {
    "v": "MATCH",
@@ -25026,7 +25045,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:47.782Z"
+   "at": "2026-12-30T07:06:52.984Z"
   },
   "loc-9d5fff41|https://m.thankqcamping.com/resv/view.hbb?cseq=2041": {
    "v": "MATCH",
@@ -25048,7 +25067,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:51.505Z"
+   "at": "2026-12-30T07:06:57.756Z"
   },
   "loc-091a8650|https://m.thankqcamping.com/resv/view.hbb?cseq=3628": {
    "v": "MATCH",
@@ -25084,7 +25103,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:55.237Z"
+   "at": "2026-12-30T07:07:01.958Z"
   },
   "loc-d9224805|https://m.thankqcamping.com/resv/view.hbb?cseq=1459": {
    "v": "MATCH",
@@ -25106,7 +25125,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:07:59.189Z"
+   "at": "2026-12-30T07:07:06.147Z"
   },
   "loc-d88f0139|https://m.thankqcamping.com/resv/view.hbb?cseq=7379": {
    "v": "THIN",
@@ -25114,7 +25133,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:02.911Z"
+   "at": "2026-12-30T07:07:10.334Z"
   },
   "loc-0b76e0ac|https://m.thankqcamping.com/resv/view.hbb?cseq=9465": {
    "v": "THIN",
@@ -25122,7 +25141,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:06.583Z"
+   "at": "2026-12-30T07:07:14.530Z"
   },
   "loc-e88dee9c|https://m.thankqcamping.com/resv/view.hbb?cseq=20898": {
    "v": "THIN",
@@ -25130,7 +25149,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:10.316Z"
+   "at": "2026-12-30T07:07:18.714Z"
   },
   "loc-a8f099a9|https://m.thankqcamping.com/resv/view.hbb?cseq=367": {
    "v": "MATCH",
@@ -25145,7 +25164,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:14.043Z"
+   "at": "2026-12-30T07:07:22.616Z"
   },
   "loc-4af6f4f7|https://m.thankqcamping.com/resv/view.hbb?cseq=3319": {
    "v": "MATCH",
@@ -25160,7 +25179,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:17.988Z"
+   "at": "2026-12-30T07:07:26.811Z"
   },
   "loc-39b9023a|https://m.thankqcamping.com/resv/view.hbb?cseq=3370": {
    "v": "MATCH",
@@ -25175,7 +25194,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:21.906Z"
+   "at": "2026-12-30T07:07:30.726Z"
   },
   "loc-ca467a6e|https://m.thankqcamping.com/resv/view.hbb?cseq=7495": {
    "v": "THIN",
@@ -25183,7 +25202,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:25.655Z"
+   "at": "2026-12-30T07:07:34.558Z"
   },
   "loc-ddeaa6f8|https://m.thankqcamping.com/resv/view.hbb?cseq=11342": {
    "v": "THIN",
@@ -25191,7 +25210,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:29.583Z"
+   "at": "2026-12-30T07:07:38.380Z"
   },
   "loc-8215c29d|https://m.thankqcamping.com/resv/view.hbb?cseq=3687": {
    "v": "MATCH",
@@ -25227,7 +25246,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:34.645Z"
+   "at": "2026-12-30T07:07:42.574Z"
   },
   "loc-cee02eb3|https://m.thankqcamping.com/resv/view.hbb?cseq=1874": {
    "v": "MATCH",
@@ -25249,7 +25268,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:38.317Z"
+   "at": "2026-12-30T07:07:46.467Z"
   },
   "loc-e81b78d3|https://m.thankqcamping.com/resv/view.hbb?cseq=3901": {
    "v": "MATCH",
@@ -25334,7 +25353,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:42.234Z"
+   "at": "2026-12-30T07:07:50.360Z"
   },
   "loc-14bab795|https://m.thankqcamping.com/resv/view.hbb?cseq=16573": {
    "v": "THIN",
@@ -25342,7 +25361,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:46.184Z"
+   "at": "2026-12-30T07:07:54.253Z"
   },
   "loc-c595ee4b|https://m.thankqcamping.com/resv/view.hbb?cseq=3296": {
    "v": "MATCH",
@@ -25357,7 +25376,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:49.839Z"
+   "at": "2026-12-30T07:07:58.127Z"
   },
   "loc-920ec445|https://m.thankqcamping.com/resv/view.hbb?cseq=9298": {
    "v": "THIN",
@@ -25365,7 +25384,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:53.809Z"
+   "at": "2026-12-30T07:08:02.016Z"
   },
   "loc-ba2ce430|https://m.thankqcamping.com/resv/view.hbb?cseq=3641": {
    "v": "MATCH",
@@ -25394,7 +25413,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:08:57.471Z"
+   "at": "2026-12-30T07:08:05.906Z"
   },
   "loc-22e32765|https://m.thankqcamping.com/resv/view.hbb?cseq=3328": {
    "v": "MATCH",
@@ -25430,7 +25449,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:06.776Z"
+   "at": "2026-12-30T07:08:10.099Z"
   },
   "loc-edef93e0|https://m.thankqcamping.com/resv/view.hbb?cseq=2078": {
    "v": "MATCH",
@@ -25445,7 +25464,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:11.878Z"
+   "at": "2026-12-30T07:08:14.284Z"
   },
   "loc-505f4aeb|https://m.thankqcamping.com/resv/view.hbb?cseq=7456": {
    "v": "THIN",
@@ -25453,7 +25472,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:15.541Z"
+   "at": "2026-12-30T07:08:18.471Z"
   },
   "loc-f7275e36|https://m.thankqcamping.com/resv/view.hbb?cseq=7357": {
    "v": "THIN",
@@ -25461,13 +25480,14 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:19.487Z"
+   "at": "2026-12-30T07:08:22.661Z"
   },
   "loc-25f0ac9b|https://m.thankqcamping.com/resv/view.hbb?cseq=1895": {
-   "v": "ERROR",
-   "why": "timeout",
+   "v": "MATCH",
+   "why": "이름 “영학”",
+   "title": "땡큐캠핑 | 영학관광농원캠핑장 | 경남 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-29T22:09:35.487Z"
+   "at": "2026-12-30T07:08:24.601Z"
   },
   "loc-35344f20|https://m.thankqcamping.com/resv/view.hbb?cseq=1862": {
    "v": "MATCH",
@@ -25503,7 +25523,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:46.905Z"
+   "at": "2026-12-30T07:08:28.430Z"
   },
   "loc-8e4018b2|https://m.thankqcamping.com/resv/view.hbb?cseq=11134": {
    "v": "THIN",
@@ -25511,7 +25531,7 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:50.603Z"
+   "at": "2026-12-30T07:08:32.253Z"
   },
   "loc-b9034c41|https://m.thankqcamping.com/resv/view.hbb?cseq=12547": {
    "v": "THIN",
@@ -25519,56 +25539,56 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-29T22:09:54.328Z"
+   "at": "2026-12-30T07:08:36.081Z"
   },
   "loc-b14b2ce2|https://m.thankqcamping.com/resv/view.hbb?cseq=3751": {
    "v": "MATCH",
    "why": "이름 “소노카페”",
    "title": "땡큐캠핑 | 소노카페 오토캠핑 | 강원 | 오토캠핑/기타",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:13.514Z"
+   "at": "2026-12-30T07:08:37.686Z"
   },
   "loc-05aa9a4c|https://m.thankqcamping.com/resv/view.hbb?cseq=17610": {
    "v": "MATCH",
    "why": "이름 “홍천와”",
    "title": "땡큐캠핑 | 홍천와캠핑 | 강원 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:15.680Z"
+   "at": "2026-12-30T07:08:39.119Z"
   },
   "loc-d2f04c60|https://m.thankqcamping.com/resv/view.hbb?cseq=5007": {
    "v": "MATCH",
    "why": "이름 “큐브존”",
    "title": "땡큐캠핑 | 영월 큐브존 | 강원 | 펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:17.768Z"
+   "at": "2026-12-30T07:08:40.808Z"
   },
   "loc-62e20968|https://m.thankqcamping.com/resv/view.hbb?cseq=1751": {
    "v": "MATCH",
    "why": "이름 “가산농원”",
    "title": "땡큐캠핑 | 철원가산농원 캠핑장 | 강원 | 오토캠핑/카라반",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:19.956Z"
+   "at": "2026-12-30T07:08:42.233Z"
   },
   "loc-cc7be9a4|https://m.thankqcamping.com/resv/view.hbb?cseq=4376": {
    "v": "MATCH",
    "why": "이름 “하조대캠핑카”",
    "title": "땡큐캠핑 | 양양 하조대캠핑카 | 강원 | 카라반",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:21.951Z"
+   "at": "2026-12-30T07:08:43.637Z"
   },
   "loc-f3d2eed9|https://m.thankqcamping.com/resv/view.hbb?cseq=3693": {
    "v": "MATCH",
    "why": "이름 “청풍호반”",
    "title": "땡큐캠핑 | 청풍호반 오토캠핑장 | 충북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:23.364Z"
+   "at": "2026-12-30T07:08:45.435Z"
   },
   "loc-90a0d2d8|https://m.thankqcamping.com/resv/view.hbb?cseq=4279": {
    "v": "MATCH",
    "why": "이름 “레일바이크”",
    "title": "땡큐캠핑 | 아산레일바이크 캠핑장 | 충남 | 글램핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:25.453Z"
+   "at": "2026-12-30T07:08:46.826Z"
   },
   "loc-923884ff|https://m.thankqcamping.com/resv/view.hbb?cseq=7532": {
    "v": "THIN",
@@ -25576,35 +25596,35 @@
    "final": "about:blank",
    "rendered": true,
    "kind": "thankq",
-   "at": "2026-12-16T07:53:11.513Z"
+   "at": "2026-12-30T07:08:50.663Z"
   },
   "loc-181ac854|https://m.thankqcamping.com/resv/view.hbb?cseq=1899": {
    "v": "MATCH",
    "why": "이름 “깊은골”",
    "title": "땡큐캠핑 | 깊은골캠핑장 | 전북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:30.575Z"
+   "at": "2026-12-30T07:08:53.009Z"
   },
   "loc-441c5b32|https://m.thankqcamping.com/resv/view.hbb?cseq=1842": {
    "v": "MATCH",
    "why": "이름 “백경”",
    "title": "땡큐캠핑 | 백경오토캠핑장 | 경북 | 오토캠핑/펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:32.650Z"
+   "at": "2026-12-30T07:08:54.424Z"
   },
   "loc-7abfa19d|https://m.thankqcamping.com/resv/view.hbb?cseq=327": {
    "v": "MATCH",
    "why": "이름 “드림랜드”",
    "title": "땡큐캠핑 | 드림랜드 오토캠핑장 | 경북 | 오토캠핑",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:34.970Z"
+   "at": "2026-12-30T07:08:55.857Z"
   },
   "loc-dab246af|https://m.thankqcamping.com/resv/view.hbb?cseq=3439": {
    "v": "MATCH",
    "why": "이름 “도화지”",
    "title": "땡큐캠핑 | 도화지캠핑장 / 펜션 / 카페 | 경북 | 오토캠핑/카라반/펜션",
    "kind": "thankq",
-   "at": "2026-12-02T08:00:36.995Z"
+   "at": "2026-12-30T07:08:57.288Z"
   },
   "loc-3fad968b|https://m.thankqcamping.com/resv/view.hbb?cseq=1713": {
    "v": "MATCH",
@@ -25821,7 +25841,7 @@
    "why": "글이 거의 없음",
    "title": "땡큐캠핑예약",
    "kind": "booking.url",
-   "at": "2026-12-29T21:59:08.808Z"
+   "at": "2026-12-30T06:57:45.277Z"
   },
   "loc-342411dc|https://m.thankqcamping.com/resv/view.hbb?cseq=20745": {
    "v": "NO_SIGNAL",
@@ -25988,7 +26008,7 @@
    "v": "ERROR",
    "why": "HTTP 403",
    "kind": "homepage",
-   "at": "2026-12-29T21:58:46.080Z"
+   "at": "2026-12-30T06:57:23.357Z"
   },
   "100096|https://m.thankqcamping.com/resv/view.hbb?cseq=7131": {
    "v": "MATCH",
@@ -26136,6 +26156,33 @@
    "title": "모짜르트 캠핑장",
    "kind": "homepage",
    "at": "2026-12-29T22:06:19.568Z"
+  },
+  "100236|http://m.cafe.naver.com/nestcamping23.cafe?": {
+   "v": "UNVERIFIED",
+   "why": "자동 확인 차단 플랫폼",
+   "at": null
+  },
+  "102073|https://booking.naver.com/booking/3/bizes/1567592": {
+   "v": "UNVERIFIED",
+   "why": "자동 확인 차단 플랫폼",
+   "at": null
+  },
+  "102169|https://camfit.co.kr/camp/6a013cbda32a2f001d856013": {
+   "v": "UNVERIFIED",
+   "why": "자동 확인 차단 플랫폼",
+   "at": null
+  },
+  "102169|https://naver.me/xCjPPIHI": {
+   "v": "UNVERIFIED",
+   "why": "자동 확인 차단 플랫폼",
+   "at": null
+  },
+  "444|https://www.glampingpan.co.kr/": {
+   "v": "MATCH",
+   "why": "이름 “판앤팜”",
+   "title": "판앤팜치유정원 | 충남 부여 호숫가 글램핑과 농촌 체험",
+   "kind": "homepage",
+   "at": "2026-12-30T06:57:15.928Z"
   }
  }
 }
