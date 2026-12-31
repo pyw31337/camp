@@ -10047,7 +10047,7 @@
    "name": "글램비글램핑",
    "status": "FETCH_FAILED",
    "url": "https://www.glambcamp.com",
-   "checked_at": "2026-12-30T16:03:28.416Z",
+   "checked_at": "2026-12-31T06:11:59.594Z",
    "error": "403"
   },
   "448": {
@@ -17486,7 +17486,7 @@
    "name": "느티나무 캠핑장",
    "status": "NO_RELEVANT_TEXT",
    "url": "https://campblox.co.kr/home",
-   "checked_at": "2026-12-30T16:03:25.747Z",
+   "checked_at": "2026-12-31T06:11:51.646Z",
    "pages": [
     "https://campblox.co.kr/home"
    ],
@@ -64499,7 +64499,7 @@
    "name": "원주두리캠핑장",
    "status": "OK",
    "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
-   "checked_at": "2026-12-30T16:03:34.206Z",
+   "checked_at": "2026-12-31T06:12:01.166Z",
    "discovered": true,
    "pages": [
     "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
@@ -187211,10 +187211,252 @@
   },
   "100122": {
    "name": "라플란드",
-   "status": "FETCH_FAILED",
-   "url": "https://oneoneone.kr/content/d6a7b05a",
-   "checked_at": "2026-12-30T16:03:25.748Z",
-   "error": "404"
+   "status": "OK",
+   "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+   "checked_at": "2026-12-31T06:11:51.648Z",
+   "discovered": true,
+   "pages": [
+    "https://koreaunfolded.com/ko/places/rapeullandeu",
+    "https://koreaunfolded.com/ko/about",
+    "https://koreaunfolded.com/ko/move/incheon-airport-to-seoul",
+    "https://koreaunfolded.com/ko/move/seoul-subway",
+    "https://koreaunfolded.com/ko/move/taxi-in-korea",
+    "https://koreaunfolded.com/ko/help/esim-sim-card",
+    "https://koreaunfolded.com/ko/help/useful-apps"
+   ],
+   "snippets": [
+    {
+     "text": "라플란드 (평창군) — 운영시간·요금·가는 법 | Korea Unfolded",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드 (평창군) — 운영시간·요금·가는 법 | Korea Unfolded"
+     }
+    },
+    {
+     "text": "오토캠핑과 글램핑을 모두 운영하며, 글램핑은 입실 15:00·퇴실 11:00, 오토캠핑은 입실 15:00·퇴실 12:00이고 연중무휴예요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "오토캠핑과 글램핑을 모두 운영하며, 글램핑은 입실 15:00·퇴실 11:00, 오토캠핑은 입실 15:00·퇴실 12:00이고 연중무휴예요."
+     }
+    },
+    {
+     "text": "요금은 시즌과 객실, 사이트에 따라 달라서 방문 전 공식 연락처(0507-1490-5982)나 인스타그램 계정에서 확인하시는 게 좋아요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "요금은 시즌과 객실, 사이트에 따라 달라서 방문 전 공식 연락처(0507-1490-5982)나 인스타그램 계정에서 확인하시는 게 좋아요."
+     }
+    },
+    {
+     "text": "운영 시간·요금은 아래 공식 정보를 기준으로 하세요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "운영 시간·요금은 아래 공식 정보를 기준으로 하세요."
+     }
+    },
+    {
+     "text": "이용 시간 [글램핑]- 입실 15:00- 퇴실 11:00[오토캠핑]- 입실 15:00- 퇴실 12:00",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "이용 시간 [글램핑]- 입실 15:00- 퇴실 11:00[오토캠핑]- 입실 15:00- 퇴실 12:00"
+     }
+    },
+    {
+     "text": "입실 시간이 15:00이므로 도착 시간을 미리 확인하고 여유 있게 출발하세요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "입실 시간이 15:00이므로 도착 시간을 미리 확인하고 여유 있게 출발하세요."
+     }
+    },
+    {
+     "text": "장작과 간식은 무인 매점에서 바로 살 수 있지만, 필요한 식재료는 근처 마을에서 미리 준비해 오시면 좋아요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "장작과 간식은 무인 매점에서 바로 살 수 있지만, 필요한 식재료는 근처 마을에서 미리 준비해 오시면 좋아요."
+     }
+    },
+    {
+     "text": "예약 방법과 요금은 자주 바뀌니 방문 전 인스타그램 계정이나 연락처로 꼭 확인하세요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "예약 방법과 요금은 자주 바뀌니 방문 전 인스타그램 계정이나 연락처로 꼭 확인하세요."
+     }
+    },
+    {
+     "text": "주차 가능 여부는 공식 안내에 나와 있지 않으니 방문 전 연락처로 확인해 주세요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "주차 가능 여부는 공식 안내에 나와 있지 않으니 방문 전 연락처로 확인해 주세요."
+     }
+    },
+    {
+     "text": "자작나무 숲속 글램핑 객실",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "자작나무 숲속 글램핑 객실"
+     }
+    },
+    {
+     "text": "라플란드의 글램핑 객실은 자작나무 숲속에 자리해 북유럽 분위기를 자아내요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드의 글램핑 객실은 자작나무 숲속에 자리해 북유럽 분위기를 자아내요."
+     }
+    },
+    {
+     "text": "객실마다 화장실과 샤워시설이 있어 캠핑 초보자도 편하게 머물 수 있어요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "객실마다 화장실과 샤워시설이 있어 캠핑 초보자도 편하게 머물 수 있어요."
+     }
+    },
+    {
+     "text": "쾌적한 오토캠핑 사이트",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "쾌적한 오토캠핑 사이트"
+     }
+    },
+    {
+     "text": "오토캠핑 사이트는 차량을 가까이 대고 텐트를 칠 수 있게 조성되어 있어요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "오토캠핑 사이트는 차량을 가까이 대고 텐트를 칠 수 있게 조성되어 있어요."
+     }
+    },
+    {
+     "text": "무인 매점과 편의시설",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "무인 매점과 편의시설"
+     }
+    },
+    {
+     "text": "캠핑장 안의 무인 매점에서는 간식, 캠핑 용품, 장작을 살 수 있어요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "캠핑장 안의 무인 매점에서는 간식, 캠핑 용품, 장작을 살 수 있어요."
+     }
+    },
+    {
+     "text": "개수대와 아이스 메이커도 마련되어 있어 식사 준비가 수월해요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "개수대와 아이스 메이커도 마련되어 있어 식사 준비가 수월해요."
+     }
+    },
+    {
+     "text": "라플란드는 북유럽의 감성을 담아 조성한 평창의 리조트형 캠핑장으로 오토캠핑과 글램핑을 모두 즐길 수 있는 공간이다.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드는 북유럽의 감성을 담아 조성한 평창의 리조트형 캠핑장으로 오토캠핑과 글램핑을 모두 즐길 수 있는 공간이다."
+     }
+    },
+    {
+     "text": "자작나무 숲속에 자리한 글램핑 객실은 이국적인 분위기를 자아내며 객실마다 화장실과 샤워시설을 갖춰 편리함을 더했다.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "자작나무 숲속에 자리한 글램핑 객실은 이국적인 분위기를 자아내며 객실마다 화장실과 샤워시설을 갖춰 편리함을 더했다."
+     }
+    },
+    {
+     "text": "오토캠핑 사이트 역시 쾌적하게 조성되어 있어 자연 속에서 여유로운 휴식을 즐기기에 좋다.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "오토캠핑 사이트 역시 쾌적하게 조성되어 있어 자연 속에서 여유로운 휴식을 즐기기에 좋다."
+     }
+    },
+    {
+     "text": "캠핑장 내에는 개수대와 아이스 메이커를 비롯한 편의시설이 마련되어 있으며 무인 매점에서는 간식과 캠핑 용품, 장작 등을 구매할 수 있다.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "캠핑장 내에는 개수대와 아이스 메이커를 비롯한 편의시설이 마련되어 있으며 무인 매점에서는 간식과 캠핑 용품, 장작 등을 구매할 수 있다."
+     }
+    },
+    {
+     "text": "라플란드 운영시간이 어떻게 되나요?",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드 운영시간이 어떻게 되나요?"
+     }
+    },
+    {
+     "text": "글램핑은 입실 15:00, 퇴실 11:00이고 오토캠핑은 입실 15:00, 퇴실 12:00예요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "글램핑은 입실 15:00, 퇴실 11:00이고 오토캠핑은 입실 15:00, 퇴실 12:00예요."
+     }
+    },
+    {
+     "text": "라플란드 입장료나 요금은 얼마인가요?",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드 입장료나 요금은 얼마인가요?"
+     }
+    },
+    {
+     "text": "공식 안내에 요금이 명시되어 있지 않아 정확한 금액은 연락처 0507-1490-5982로 문의해 주세요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "공식 안내에 요금이 명시되어 있지 않아 정확한 금액은 연락처 0507-1490-5982로 문의해 주세요."
+     }
+    },
+    {
+     "text": "라플란드에 주차할 수 있나요?",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "라플란드에 주차할 수 있나요?"
+     }
+    },
+    {
+     "text": "주차 가능 여부는 공식 안내에 나와 있지 않아요.",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "주차 가능 여부는 공식 안내에 나와 있지 않아요."
+     }
+    },
+    {
+     "text": "인천공항에서 서울 가는 방법: 공항철도, 리무진, 택시 요금",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "인천공항에서 서울 가는 방법: 공항철도, 리무진, 택시 요금"
+     }
+    },
+    {
+     "text": "티머니 카드 사용법과 충전·환불 방법",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "티머니 카드 사용법과 충전·환불 방법"
+     }
+    },
+    {
+     "text": "서울 지하철 요금과 이용 방법: 교통카드 vs 1회권",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "서울 지하철 요금과 이용 방법: 교통카드 vs 1회권"
+     }
+    },
+    {
+     "text": "한국 택시 이용 방법: 요금, 결제, 공항 택시 정리",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "한국 택시 이용 방법: 요금, 결제, 공항 택시 정리"
+     }
+    },
+    {
+     "text": "한국 여행 유심·eSIM 완벽 가이드: 요금과 공항 픽업",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "한국 여행 유심·eSIM 완벽 가이드: 요금과 공항 픽업"
+     }
+    },
+    {
+     "text": "© 2026 Korea Unfolded 데이터: 한국관광공사 TourAPI(공공누리), Wikidata(CC0) 사이트 소개 개인정보처리방침 운영 타이탄엔터프라이즈",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "© 2026 Korea Unfolded 데이터: 한국관광공사 TourAPI(공공누리), Wikidata(CC0) 사이트 소개 개인정보처리방침 운영 타이탄엔터프라이즈"
+     }
+    }
+   ]
   },
   "100126": {
    "name": "수리바위 캠핑정원",
@@ -308730,7 +308972,7 @@
    "name": "골든쌔들 캠핑장",
    "status": "FETCH_FAILED",
    "url": "https://www.goldensaddlecamping.kr/",
-   "checked_at": "2026-12-30T16:03:35.108Z",
+   "checked_at": "2026-12-31T06:12:03.635Z",
    "error": "403"
   },
   "101270": {
@@ -395472,7 +395714,7 @@
    "name": "WonderWood Glamping(원더우드 글램핑)",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://campingfriend.co.kr/listing-camp-detail/9414",
-   "checked_at": "2026-12-30T16:03:32.582Z",
+   "checked_at": "2026-12-31T06:12:00.924Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -395876,7 +396118,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2026-12-30T16:03:25.750Z",
+    "at": "2026-12-31T06:11:51.649Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -403010,7 +403252,7 @@
    "name": "평택캠핑성",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://baebaecamping.com/camps/gocamp-web-808",
-   "checked_at": "2026-12-30T16:03:25.718Z",
+   "checked_at": "2026-12-31T06:11:51.618Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -456743,7 +456985,7 @@
    "name": "범바위포레스트",
    "status": "OK",
    "url": "https://link.inpock.co.kr/bumbawi",
-   "checked_at": "2026-12-30T16:03:35.755Z",
+   "checked_at": "2026-12-31T06:12:05.096Z",
    "discovered": true,
    "pages": [
     "https://link.inpock.co.kr/bumbawi",
@@ -541908,6 +542150,6 @@
    }
   }
  },
- "generated_at": "2026-12-30T16:05:14.524Z",
+ "generated_at": "2026-12-31T06:13:40.465Z",
  "policy": "운영자 자체 홈페이지·예약 페이지만, robots.txt 준수, 봇 이름 공개, 문장(≤140자)·원문 URL·확인 시각만 저장. 플랫폼 페이지는 수집하지 않음."
 }
