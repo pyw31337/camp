@@ -5,6 +5,7 @@
 //  3) camping-atlas/public/data/missing-queue.json      렛츠뷰 CCTV와 연결되지 않은 캠핑장 (lets.missing_queue.v1)
 //  4) camping-atlas/public/data/nearby-cctv/{hh}.json   캠핑장 반경 5km 렛츠뷰 CCTV (상세 화면용, 256샤드)
 // 사용: node scripts/build-camp-ledger.mjs [--cctv <boot.json 경로 또는 URL>]
+//       node scripts/build-camp-ledger.mjs --migrate-queue   (기존 미해결 큐만 규격 id·reason으로 정리)
 // 기존 데이터는 읽기만 한다. 원본 campgrounds.json은 바꾸지 않는다.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -29,6 +30,29 @@ export function shardOf(value) {
 export function gapId(service, kind, name) {
   return createHash("sha1").update(`${service}|${kind}|${searchText(name)}`, "utf8").digest("hex").slice(0, 12);
 }
+export const GAP_REASONS = ["not_found", "ambiguous", "stale", "invalid"];
+// 규격 밖의 reason은 ext.original_reason으로 옮기고 not_found로 맞춘다.
+export function normalizeReason(reason, ext = {}) {
+  if (GAP_REASONS.includes(reason)) return { reason, ext: { ...ext } };
+  const next = { ...ext };
+  if (reason !== undefined && reason !== null) next.original_reason = reason;
+  return { reason: "not_found", ext: next };
+}
+// 기본 id는 규격의 sha1(service|kind|정규화 이름). 큐 안에서 정규화 이름이 겹칠 때만 camp_id를 붙여 구분한다.
+export function assignQueueIds(items) {
+  const keyOf = (it) => JSON.stringify([it.source_service || "camp", it.entity_kind, searchText(it.name)]);
+  const counts = new Map();
+  for (const it of items) counts.set(keyOf(it), (counts.get(keyOf(it)) || 0) + 1);
+  return items.map((it) => {
+    const dup = counts.get(keyOf(it)) > 1;
+    const { reason, ext } = normalizeReason(it.reason, it.ext || {});
+    ext.id_basis = dup ? "camp_id|name" : "name";
+    const campId = String(it.ext?.camp_id ?? it.raw_id ?? "");
+    const basis = dup ? campId + "|" + it.name : it.name;
+    return { ...it, id: gapId(it.source_service || "camp", it.entity_kind, basis), reason, ext };
+  });
+}
+
 // 캠핑장 ID → 샤드: 숫자 ID는 끝 2자리(00~99), 그 밖의 ID(pilot-…, hangang-…)는 이름 해시와 같은 규칙.
 export function campShard(id) {
   const s = String(id);
@@ -60,6 +84,13 @@ async function loadCctv(arg) {
 }
 
 async function main() {
+  if (process.argv.includes("--migrate-queue")) {
+    const file = path.join(PUB, "data/missing-queue.json");
+    const doc = JSON.parse(readFileSync(file, "utf8"));
+    writeJson(file, { ...doc, updated_at: kstNow(), items: assignQueueIds(doc.items) });
+    console.log(JSON.stringify({ missing: doc.items.length }));
+    return;
+  }
   const ai = process.argv.indexOf("--cctv");
   const camps = JSON.parse(readFileSync(path.join(PUB, "explore/data/campgrounds.json"), "utf8"));
   const boot = await loadCctv(ai > 0 ? process.argv[ai + 1] : null);
@@ -177,16 +208,16 @@ async function main() {
   // ---- 미해결 큐: 반경 5km 안에 렛츠뷰 CCTV가 없는 캠핑장
   const mqFile = path.join(PUB, "data/missing-queue.json");
   const prev = existsSync(mqFile) ? JSON.parse(readFileSync(mqFile, "utf8")) : { items: [] };
-  const prevById = new Map((prev.items || []).map((x) => [x.id, x]));
+  // id가 이름 변경·중복 여부로 바뀌어도 같은 캠핑장의 기존 기록을 이어 받는다.
+  const prevByCamp = new Map((prev.items || []).map((x) => [String(x.ext?.camp_id ?? x.raw_id ?? ""), x]));
   const items = [];
   for (const c of camps) {
     const cid = String(c.id);
     if (pairs.has(cid)) continue;
-    const id = gapId("camp", "cctv_camera", `${cid}|${c.name}`);
-    const old = prevById.get(id);
+    const old = prevByCamp.get(cid);
     const noCoord = !(c.lat && c.lng);
     items.push({
-      id,
+      id: null,
       name: c.name,
       entity_kind: "cctv_camera",
       owner: "cctv",
@@ -199,11 +230,12 @@ async function main() {
       first_seen: old?.first_seen ?? today,
       last_seen: today,
       raw_id: cid,
-      ext: { edge: "camp-to-cctv", camp_id: cid, cause: noCoord ? "no_coordinates" : "no_cctv_within_radius", radius_km: RADIUS_KM },
+      ext: { ...(old?.ext || {}), edge: "camp-to-cctv", camp_id: cid, cause: noCoord ? "no_coordinates" : "no_cctv_within_radius", radius_km: RADIUS_KM },
     });
   }
   items.sort((a, b) => a.raw_id.localeCompare(b.raw_id, "en", { numeric: true }));
-  writeJson(mqFile, { schema: "lets.missing_queue.v1", service: "camp", updated_at: now, items });
+  items.splice(0, items.length, ...assignQueueIds(items));
+  writeJson(mqFile, { ...prev, schema: "lets.missing_queue.v1", service: "camp", updated_at: now, items });
   console.log(JSON.stringify({ camps: camps.length, indexed_keys: indexedKeys, linked_camps: pairs.size, pairs: pairCount, cameras: cameras.length, missing: items.length }));
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((e) => { console.error(e); process.exit(1); });
