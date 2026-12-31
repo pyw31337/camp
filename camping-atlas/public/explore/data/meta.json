@@ -672,7 +672,7 @@
   "stats": {
     "with_booking_url": 1422,
     "online_realtime": 1702,
-    "with_fee_text": 4043,
+    "with_fee_text": 4044,
     "with_nearby_toilet": 2464,
     "with_image": 2326,
     "with_intro": 1637,
@@ -706,9 +706,9 @@
     "with_no_tags": 2381,
     "with_notices": 228
   },
-  "updated_at": "2026-12-30T23:29:41.603Z",
+  "updated_at": "2026-12-31T00:36:00.743Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-30T23:29:42.535Z",
+    "generated_at": "2026-12-31T00:36:01.439Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,9 +721,9 @@
     "sites_read": 1681
   },
   "spec_sheet": {
-    "generated_at": "2026-12-30T16:48:00.957Z",
+    "generated_at": "2026-12-31T00:36:01.784Z",
     "campgrounds_with_spec": 4754,
-    "roundup_reviews_skipped": 18339,
+    "roundup_reviews_skipped": 18350,
     "fields": {
       "CHECKIN_TIME": {
         "official": 926,
@@ -755,7 +755,7 @@
       },
       "EXTRA_CAR_FEE": {
         "official": 69,
-        "mention": 117
+        "mention": 118
       },
       "VISITOR_POLICY": {
         "official": 42,
@@ -767,7 +767,7 @@
       },
       "PARKING": {
         "official": 408,
-        "mention": 889
+        "mention": 888
       },
       "POWER_W": {
         "official": 596,
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-30T23:30:17.152Z",
-    "campgrounds": 5758,
+    "generated_at": "2026-12-31T00:36:26.608Z",
+    "campgrounds": 5759,
     "with_pros": 5146,
-    "with_cons": 1756,
-    "reviews": 134323,
-    "sanity_dropped": 1764
+    "with_cons": 1757,
+    "reviews": 134367,
+    "sanity_dropped": 1765
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-30T23:30:23.588Z",
+    "generated_at": "2026-12-31T00:36:31.715Z",
     "campgrounds": 7838,
     "details": 7838
   },
   "profiles": {
-    "generated_at": "2026-12-30T16:48:55.295Z",
+    "generated_at": "2026-12-31T00:36:38.230Z",
     "total": 7843,
     "fields": {
       "TYPE": {
@@ -853,11 +853,11 @@
         "facts": 447
       },
       "PRICE": {
-        "any": 4265,
+        "any": 4266,
         "facts": 751
       },
       "EXTRA_FEE": {
-        "any": 776,
+        "any": 777,
         "facts": 295
       },
       "POWER": {
@@ -865,7 +865,7 @@
         "facts": 374
       },
       "PARKING": {
-        "any": 2283,
+        "any": 2282,
         "facts": 1488
       },
       "FIRE": {
@@ -905,7 +905,7 @@
         "facts": 5646
       },
       "REVIEW": {
-        "any": 5758,
+        "any": 5759,
         "facts": 0
       }
     },
@@ -921,12 +921,12 @@
       "PET_OK": 2627,
       "WINTER": 1946,
       "AUTO": 860,
-      "SITE_PARKING": 1417,
+      "SITE_PARKING": 1416,
       "BEACH": 383,
       "CITY": 185,
       "RIVER": 359,
       "HIGH_POWER": 90,
-      "REVIEW_VIEW": 294,
+      "REVIEW_VIEW": 295,
       "CARAVAN": 489,
       "ISLAND": 87,
       "REVIEW_CLEAN": 37,
@@ -941,18 +941,18 @@
       "14-18": 130
     },
     "price": {
-      "published": 4194,
+      "published": 4195,
       "operator": 751,
-      "mention": 3443
+      "mention": 3444
     }
   },
   "coverage": {
-    "measured_at": "2026-12-30T23:32:32.194Z",
+    "measured_at": "2026-12-31T00:38:00.909Z",
     "total": 7843,
     "goal": 2500,
     "fields": {
       "price": {
-        "any": 4421,
+        "any": 4422,
         "confirmed": 804
       },
       "checkin": {
@@ -968,7 +968,7 @@
         "confirmed": 681
       },
       "extra_fee": {
-        "any": 780,
+        "any": 781,
         "confirmed": 295
       },
       "refund": {
@@ -976,23 +976,23 @@
         "confirmed": 1023
       },
       "parking": {
-        "any": 2295,
-        "confirmed": 2283
+        "any": 2294,
+        "confirmed": 2282
       },
       "power_w": {
         "any": 1047,
         "confirmed": 605
       },
       "site_types": {
-        "any": 5020,
+        "any": 5021,
         "confirmed": 3509
       },
       "reviews": {
-        "any": 5958,
+        "any": 5959,
         "confirmed": 0
       },
       "rich5": {
-        "any": 3402,
+        "any": 3404,
         "confirmed": 0
       }
     }
