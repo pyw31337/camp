@@ -1945,7 +1945,7 @@ function ensureLetsSdk() {
   if (letsSdkPromise) return letsSdkPromise;
   letsSdkPromise = new Promise((res) => {
     const s = document.createElement("script");
-    s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3";
+    s.src = "https://pyw31337.github.io/lets-sdk/sdk/lets-auth.js?v=sso3";
     s.defer = true;
     s.onload = () => res(window.LetsAuth || null);
     s.onerror = () => res(null);
