@@ -178,9 +178,9 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 5012,
+    "campgrounds": 5013,
     "by_grade": {
-     "MENTION": 8894,
+     "MENTION": 8898,
      "CONFIRMED": 6293,
      "OPERATOR": 2665
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4304,
+    "campgrounds": 4305,
     "by_grade": {
-     "MENTION": 24366
+     "MENTION": 24399
     }
    }
   },
@@ -511,10 +511,10 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 187,
+    "campgrounds": 188,
     "by_grade": {
      "OPERATOR": 73,
-     "MENTION": 126,
+     "MENTION": 127,
      "CONFIRMED": 2
     }
    }
@@ -572,7 +572,7 @@
    "coverage": {
     "campgrounds": 4166,
     "by_grade": {
-     "MENTION": 6160,
+     "MENTION": 6162,
      "OPERATOR": 945,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -833,9 +833,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2372,
+    "campgrounds": 2373,
     "by_grade": {
-     "CONFIRMED": 3574,
+     "CONFIRMED": 3575,
      "OPERATOR": 100,
      "VERIFIED": 7
     }
@@ -882,9 +882,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2109,
+    "campgrounds": 2111,
     "by_grade": {
-     "CONFIRMED": 2897,
+     "CONFIRMED": 2899,
      "VERIFIED": 19
     }
    }
@@ -1762,9 +1762,9 @@
    "review_label": "가족·모임 힐링",
    "pref": "‘가족·모임 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1531,
+    "campgrounds": 1533,
     "by_grade": {
-     "MENTION": 1531
+     "MENTION": 1533
     }
    }
   },
@@ -1810,9 +1810,9 @@
    "review_label": "아이들 놀기 좋음",
    "pref": "‘아이들 놀기 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 847,
+    "campgrounds": 848,
     "by_grade": {
-     "MENTION": 847
+     "MENTION": 848
     }
    }
   },
@@ -1842,9 +1842,9 @@
    "review_label": "계곡·물놀이 좋음",
    "pref": "‘계곡·물놀이 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 1330,
+    "campgrounds": 1331,
     "by_grade": {
-     "MENTION": 1330
+     "MENTION": 1331
     }
    }
   },
@@ -2018,9 +2018,9 @@
    "review_label": "사이트 좁음",
    "pref": "‘사이트 좁음’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 102,
+    "campgrounds": 103,
     "by_grade": {
-     "MENTION": 102
+     "MENTION": 103
     }
    }
   },
@@ -2034,9 +2034,9 @@
    "review_label": "가격 부담",
    "pref": "‘가격 부담’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 107,
+    "campgrounds": 108,
     "by_grade": {
-     "MENTION": 107
+     "MENTION": 108
     }
    }
   },
@@ -2082,9 +2082,9 @@
    "review_label": "바람 셈",
    "pref": "‘바람 셈’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 55,
+    "campgrounds": 56,
     "by_grade": {
-     "MENTION": 55
+     "MENTION": 56
     }
    }
   },
@@ -2130,9 +2130,9 @@
    "review_label": "가성비 좋음",
    "pref": "‘가성비 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 262,
+    "campgrounds": 263,
     "by_grade": {
-     "MENTION": 262
+     "MENTION": 263
     }
    }
   },
@@ -2146,9 +2146,9 @@
    "review_label": "시설 깔끔·쾌적",
    "pref": "‘시설 깔끔·쾌적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2592,
+    "campgrounds": 2593,
     "by_grade": {
-     "MENTION": 2592
+     "MENTION": 2593
     }
    }
   },
@@ -2162,9 +2162,9 @@
    "review_label": "바베큐·불멍 힐링",
    "pref": "‘바베큐·불멍 힐링’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 428,
+    "campgrounds": 430,
     "by_grade": {
-     "MENTION": 428
+     "MENTION": 430
     }
    }
   },
@@ -2178,9 +2178,9 @@
    "review_label": "접근성 좋음",
    "pref": "‘접근성 좋음’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 981,
+    "campgrounds": 982,
     "by_grade": {
-     "MENTION": 981
+     "MENTION": 982
     }
    }
   },
@@ -2256,9 +2256,9 @@
    "unit": "건",
    "filter": "min",
    "coverage": {
-    "campgrounds": 5341,
+    "campgrounds": 5342,
     "by_grade": {
-     "MENTION": 5341
+     "MENTION": 5342
     }
    }
   },
@@ -2658,5 +2658,5 @@
    }
   }
  ],
- "generated_at": "2026-12-30T16:51:02.203Z"
+ "generated_at": "2026-12-31T00:38:01.562Z"
 }
