@@ -3,7 +3,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { shardOf, searchText, campShard, gapId } from "../../scripts/build-camp-ledger.mjs";
+import { createHash } from "node:crypto";
+import { shardOf, searchText, campShard, assignQueueIds, GAP_REASONS } from "../../scripts/build-camp-ledger.mjs";
 
 const PUB = new URL("../../camping-atlas/public/", import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, PUB), "utf8"));
@@ -60,11 +61,40 @@ test("반경 5km CCTV: 연결 캠핑장 6,983곳, 샤드 안 거리 ≤ 5km, 카
   // 연결 + 미연결 = 전체 (삭제 없음)
   assert.equal(linked + mq.items.length, camps.length);
   const ids = new Set(camps.map((c) => String(c.id)));
+  const queueNames = new Map();
+  for (const it of mq.items) queueNames.set(searchText(it.name), (queueNames.get(searchText(it.name)) || 0) + 1);
   for (const it of mq.items) {
     for (const f of ["id", "name", "entity_kind", "owner", "source_service", "context_url", "count", "status", "reason", "first_seen", "last_seen"]) assert.ok(it[f] !== undefined, f);
     assert.ok(ids.has(it.raw_id));
     assert.ok(!linkedIds.has(it.raw_id));
-    assert.equal(it.id, gapId("camp", "cctv_camera", `${it.raw_id}|${it.name}`));
+    assert.ok(["not_found", "ambiguous", "stale", "invalid"].includes(it.reason), "reason: " + it.reason);
+    assert.ok(GAP_REASONS.includes(it.reason));
+    const dup = queueNames.get(searchText(it.name)) > 1;
+    assert.equal(it.ext.id_basis, dup ? "camp_id|name" : "name");
+    const basis = searchText(dup ? it.raw_id + "|" + it.name : it.name);
+    const expected = createHash("sha1").update("camp|" + it.entity_kind + "|" + basis, "utf8").digest("hex").slice(0, 12);
+    assert.equal(it.id, expected);
   }
   assert.equal(new Set(mq.items.map((x) => x.id)).size, mq.items.length);
+});
+
+test("미해결 큐: 규격 밖 reason은 ext로 옮기고, 중복 이름에만 camp_id를 붙인다", () => {
+  const base = { entity_kind: "cctv_camera", source_service: "camp" };
+  const out = assignQueueIds([
+    { ...base, name: "테스트  캠프", raw_id: "1", reason: "owner_shard_unavailable", ext: { camp_id: "1" } },
+    { ...base, name: "같은이름", raw_id: "2", reason: "not_found", ext: { camp_id: "2" } },
+    { ...base, name: "같은이름", raw_id: "3", reason: "ambiguous", ext: { camp_id: "3" } },
+    { ...base, name: "오래된 연결", raw_id: "4", reason: "stale", ext: { camp_id: "4" } },
+    { ...base, name: "잘못된 연결", raw_id: "5", reason: "invalid", ext: { camp_id: "5" } },
+  ]);
+  const sha = (v) => createHash("sha1").update(v, "utf8").digest("hex").slice(0, 12);
+  assert.deepEqual(out.map((x) => x.reason), ["not_found", "not_found", "ambiguous", "stale", "invalid"]);
+  assert.equal(out[0].ext.original_reason, "owner_shard_unavailable");
+  assert.equal(out[1].ext.original_reason, undefined);
+  assert.equal(out[0].id, sha("camp|cctv_camera|테스트 캠프"));
+  assert.equal(out[1].id, sha("camp|cctv_camera|2|같은이름"));
+  assert.equal(out[2].id, sha("camp|cctv_camera|3|같은이름"));
+  assert.deepEqual(out.map((x) => x.ext.id_basis), ["name", "camp_id|name", "camp_id|name", "name", "name"]);
+  assert.equal(new Set(out.map((x) => x.id)).size, out.length);
+  assert.deepEqual(assignQueueIds(out), out);
 });
