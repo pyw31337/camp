@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T02:16:09.730Z",
+ "generated_at": "2026-12-31T07:01:06.487Z",
  "date": "2026-12-31",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 313215,
-  "pairs": 240704,
+  "facts": 313218,
+  "pairs": 240707,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
   "corroborated": 6652,
@@ -54,7 +54,7 @@
    }
   },
   "AMENITY_STORE": {
-   "coverage": 1132,
+   "coverage": 1133,
    "coverage_pct": 14.4,
    "mean_confidence": 0.866,
    "confirmed_pct": 100,
@@ -62,7 +62,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 1060,
+    "CONFIRMED": 1061,
     "VERIFIED": 72
    }
   },
@@ -154,7 +154,7 @@
    }
   },
   "AMENITY_DISHWASH": {
-   "coverage": 1468,
+   "coverage": 1469,
    "coverage_pct": 18.7,
    "mean_confidence": 0.859,
    "confirmed_pct": 100,
@@ -162,7 +162,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 1433,
+    "CONFIRMED": 1434,
     "VERIFIED": 35
    }
   },
@@ -1625,7 +1625,7 @@
    }
   },
   "YEAR_ROUND": {
-   "coverage": 22,
+   "coverage": 23,
    "coverage_pct": 0.3,
    "mean_confidence": 0.9,
    "confirmed_pct": 100,
@@ -1633,7 +1633,7 @@
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 22
+    "CONFIRMED": 23
    }
   },
   "AREA_TOTAL_M2": {

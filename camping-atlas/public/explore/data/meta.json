@@ -702,13 +702,13 @@
     "firewood_prohibited": 316,
     "private_bathroom": 686,
     "kids_play_features": 5152,
-    "with_house_rules": 1133,
+    "with_house_rules": 1134,
     "with_no_tags": 2381,
     "with_notices": 228
   },
-  "updated_at": "2026-12-31T04:43:39.227Z",
+  "updated_at": "2026-12-31T06:57:39.303Z",
   "operator_site_facts": {
-    "generated_at": "2026-12-31T04:43:40.158Z",
+    "generated_at": "2026-12-31T06:57:40.274Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -718,19 +718,19 @@
     "stale": 0,
     "shared_host": 147,
     "undefined": null,
-    "sites_read": 1681
+    "sites_read": 1682
   },
   "spec_sheet": {
-    "generated_at": "2026-12-31T02:13:59.786Z",
+    "generated_at": "2026-12-31T06:57:40.783Z",
     "campgrounds_with_spec": 4754,
-    "roundup_reviews_skipped": 18350,
+    "roundup_reviews_skipped": 18351,
     "fields": {
       "CHECKIN_TIME": {
-        "official": 926,
+        "official": 927,
         "mention": 4021
       },
       "CHECKOUT_TIME": {
-        "official": 915,
+        "official": 916,
         "mention": 3976
       },
       "EARLY_CHECKIN": {
@@ -820,20 +820,20 @@
     }
   },
   "review_digest": {
-    "generated_at": "2026-12-31T04:44:14.946Z",
+    "generated_at": "2026-12-31T06:58:16.828Z",
     "campgrounds": 5759,
     "with_pros": 5146,
     "with_cons": 1757,
-    "reviews": 134367,
+    "reviews": 134368,
     "sanity_dropped": 1765
   },
   "nearby_licensed": {
-    "generated_at": "2026-12-31T04:44:21.518Z",
+    "generated_at": "2026-12-31T06:58:24.629Z",
     "campgrounds": 7838,
     "details": 7838
   },
   "profiles": {
-    "generated_at": "2026-12-31T00:36:38.230Z",
+    "generated_at": "2026-12-31T06:58:35.114Z",
     "total": 7843,
     "fields": {
       "TYPE": {
@@ -842,11 +842,11 @@
       },
       "CHECKIN": {
         "any": 3945,
-        "facts": 737
+        "facts": 738
       },
       "CHECKOUT": {
         "any": 3908,
-        "facts": 731
+        "facts": 732
       },
       "MANNER": {
         "any": 2901,
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2026-12-31T04:46:31.511Z",
+    "measured_at": "2026-12-31T07:00:42.375Z",
     "total": 7843,
     "goal": 2500,
     "fields": {
@@ -957,11 +957,11 @@
       },
       "checkin": {
         "any": 4166,
-        "confirmed": 954
+        "confirmed": 955
       },
       "checkout": {
         "any": 4126,
-        "confirmed": 946
+        "confirmed": 947
       },
       "manner": {
         "any": 3146,
