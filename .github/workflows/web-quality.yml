@@ -41,9 +41,9 @@ jobs:
       - name: Data sync safety (media/profile regression)
         run: node --test ../pipeline/test/data-sync-safety.test.mjs
       - name: Data quality flags (region/dup/dead-link/fee, no deletion)
+        run: node --test ../pipeline/test/data-quality-flags.test.mjs
       - name: Ledger index, name shards, missing queue, nearby CCTV (t70)
         run: node --test ../pipeline/test/t70-ledger.test.mjs
-        run: node --test ../pipeline/test/data-quality-flags.test.mjs
       - name: Data merge policy (merge-policy unit/property tests)
         run: node --test ../pipeline/test/merge-policy.test.mjs
       - name: Theme chips & sort (t45u regression)
