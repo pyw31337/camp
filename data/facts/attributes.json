@@ -178,9 +178,9 @@
    "filter": "in",
    "note": "count가 있으면 면·동 수. text는 세부 이름(방갈로·캐빈 등). 원천: 고캠핑 등록값·소개글, 카카오/네이버 분류, 운영자 홈페이지 문장(lib/site-types.mjs)",
    "coverage": {
-    "campgrounds": 5013,
+    "campgrounds": 5014,
     "by_grade": {
-     "MENTION": 8904,
+     "MENTION": 8905,
      "CONFIRMED": 6293,
      "OPERATOR": 2665
     }
@@ -2660,5 +2660,5 @@
    }
   }
  ],
- "generated_at": "2027-01-01T10:41:49.545Z"
+ "generated_at": "2027-01-01T17:23:24.376Z"
 }
