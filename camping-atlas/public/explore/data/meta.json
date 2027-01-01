@@ -706,9 +706,9 @@
     "with_no_tags": 2381,
     "with_notices": 228
   },
-  "updated_at": "2027-01-01T02:16:20.508Z",
+  "updated_at": "2027-01-01T02:33:42.850Z",
   "operator_site_facts": {
-    "generated_at": "2027-01-01T02:16:21.215Z",
+    "generated_at": "2027-01-01T02:33:43.746Z",
     "campgrounds": 271,
     "w": 83,
     "pk": 81,
@@ -721,7 +721,7 @@
     "sites_read": 1682
   },
   "spec_sheet": {
-    "generated_at": "2027-01-01T00:14:57.030Z",
+    "generated_at": "2027-01-01T02:33:44.254Z",
     "campgrounds_with_spec": 4753,
     "roundup_reviews_skipped": 18353,
     "fields": {
@@ -763,7 +763,7 @@
       },
       "PET_POLICY": {
         "official": 895,
-        "mention": 2367
+        "mention": 2370
       },
       "PARKING": {
         "official": 408,
@@ -771,7 +771,7 @@
       },
       "POWER_W": {
         "official": 596,
-        "mention": 523
+        "mention": 524
       },
       "POWER_MAX_A": {
         "official": 2,
@@ -779,7 +779,7 @@
       },
       "SITE_SIZE": {
         "official": 291,
-        "mention": 702
+        "mention": 705
       },
       "REFUND_POLICY": {
         "official": 687,
@@ -820,7 +820,7 @@
     }
   },
   "review_digest": {
-    "generated_at": "2027-01-01T02:16:45.990Z",
+    "generated_at": "2027-01-01T02:34:17.761Z",
     "campgrounds": 5759,
     "with_pros": 5146,
     "with_cons": 1757,
@@ -828,12 +828,12 @@
     "sanity_dropped": 1765
   },
   "nearby_licensed": {
-    "generated_at": "2027-01-01T02:16:51.345Z",
+    "generated_at": "2027-01-01T02:34:23.939Z",
     "campgrounds": 7838,
     "details": 7838
   },
   "profiles": {
-    "generated_at": "2026-12-31T17:06:18.385Z",
+    "generated_at": "2027-01-01T02:34:33.197Z",
     "total": 7843,
     "fields": {
       "TYPE": {
@@ -861,7 +861,7 @@
         "facts": 295
       },
       "POWER": {
-        "any": 770,
+        "any": 771,
         "facts": 374
       },
       "PARKING": {
@@ -947,7 +947,7 @@
     }
   },
   "coverage": {
-    "measured_at": "2027-01-01T02:18:22.627Z",
+    "measured_at": "2027-01-01T02:36:34.253Z",
     "total": 7843,
     "goal": 2500,
     "fields": {
@@ -980,7 +980,7 @@
         "confirmed": 2282
       },
       "power_w": {
-        "any": 1047,
+        "any": 1048,
         "confirmed": 605
       },
       "site_types": {

@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T00:17:44.994Z",
+ "generated_at": "2027-01-01T02:36:58.717Z",
  "how_to_resolve": "원문을 대조해 data/quality/decisions.ndjson에 {cid, attr, value, url, why, by, at} 한 줄을 덧붙인다(docs/DATA_QUALITY_PROCESS.md 4단계).",
- "count": 459,
+ "count": 460,
  "items": [
   {
    "cid": "100538",
@@ -19078,6 +19078,27 @@
    "label": "입실 시각",
    "ui": true,
    "top": {
+    "value": "15:00",
+    "confidence": 0.831,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/jangyj777/224053656036",
+      "at": "2025-10-25",
+      "quote": "경북 고령군 운수면 물한1길 78-7 ☎️ 전화번호: 054-956-5454 ⏰ 입실: 15:00"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=-FWLXNyrkuA",
+      "at": "2027-01-01",
+      "quote": "주소 : 경북 고령군 대가야읍 신남로 61 입실 15:00 퇴실 11:00 예약 문의 : 054-955-1133, 010-9547-9900 ◼︎ 본 영상은 아트리스트의 음원을 사용해 제작되었습니다. 아래"
+     }
+    ]
+   },
+   "rival": {
     "value": "13:00",
     "confidence": 0.6,
     "sources": 1,
@@ -19090,18 +19111,46 @@
       "quote": "www.daegayacamp.com 입실 시간은 오후 1시부터이고, 다음 날 낮 12시까지 퇴실이라 오전에도 한결 여유가 넘쳤답니다."
      }
     ]
+   }
+  },
+  {
+   "cid": "loc-223f7f77",
+   "name": "고령 대가야 카라반",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "11:00",
+    "confidence": 0.746,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/skeksk_2000/224468910908",
+      "at": "2026-11-09",
+      "quote": "위치:경상북도 고령군 대가야읍 신남로 61 입실 15시 퇴실 11시 예약 네이버 플레이스 또는 사이트 고령 대가야카라반은 넓은 초원과 승마장이 있어서 동물을 좋아하는 분들에게 추천드리는 고령 숙박..."
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://www.youtube.com/watch?v=-FWLXNyrkuA",
+      "at": "2027-01-01",
+      "quote": "고령군 대가야읍 신남로 61 입실 15:00 퇴실 11:00 예약 문의 : 054-955-1133, 010-9547-9900 ◼︎ 본 영상은 아트리스트의 음원을 사용해 제작되었습니다. 아래 링크로 구독 시"
+     }
+    ]
    },
    "rival": {
-    "value": "15:00",
+    "value": "12:00",
     "confidence": 0.6,
     "sources": 1,
     "evidence": [
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/jangyj777/224053656036",
-      "at": "2025-10-25",
-      "quote": "경북 고령군 운수면 물한1길 78-7 ☎️ 전화번호: 054-956-5454 ⏰ 입실: 15:00"
+      "url": "https://blog.naver.com/qhd2401/224414634326",
+      "at": "2026-09-17",
+      "quote": "경북 고령 별빛대가야캠핑장_b2사이트 26.08.29-30 방문 입실 01:00 퇴실 12:00 입실이 1시 빠른 편이지만 우린 좀더 빨리 12시쯤 도착해서 조기 입실...있어서 남은 B2 사이트로 예약했다 C1사이트 후기⤵️ 대구근교캠핑장 고령 별…"
      }
     ]
    }
