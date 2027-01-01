@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T18:56:38.721Z",
+ "generated_at": "2027-01-01T00:17:44.994Z",
  "date": "2027-01-01",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 313227,
-  "pairs": 240708,
+  "facts": 313234,
+  "pairs": 240711,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
-  "corroborated": 6652,
+  "corroborated": 6653,
   "conflicts": 459,
   "decisions": 69
  },
@@ -549,14 +549,15 @@
    }
   },
   "PROMOTION": {
-   "coverage": 4,
+   "coverage": 9,
    "coverage_pct": 0.1,
-   "mean_confidence": 0.35,
-   "confirmed_pct": 0,
+   "mean_confidence": 0.644,
+   "confirmed_pct": 55.6,
    "corroborated": 0,
    "conflicts": 0,
    "weak": 4,
    "status": {
+    "CONFIRMED": 5,
     "WEAK": 4
    }
   },
@@ -851,14 +852,14 @@
    "confirmed_pct": 84.7,
    "corroborated": 1612,
    "conflicts": 343,
-   "weak": 265,
+   "weak": 264,
    "status": {
     "CONFLICT": 343,
     "CONFIRMED": 3118,
     "VERIFIED": 548,
-    "WEAK": 265,
+    "WEAK": 264,
     "CORROBORATED": 30,
-    "SINGLE": 26
+    "SINGLE": 27
    }
   },
   "PET_FEE": {
@@ -874,16 +875,16 @@
    }
   },
   "REFUND_POLICY": {
-   "coverage": 1044,
+   "coverage": 1043,
    "coverage_pct": 13.3,
    "mean_confidence": 0.524,
    "confirmed_pct": 47.9,
    "corroborated": 7,
    "conflicts": 0,
-   "weak": 543,
+   "weak": 542,
    "status": {
     "CONFIRMED": 500,
-    "WEAK": 543,
+    "WEAK": 542,
     "CORROBORATED": 1
    }
   },
@@ -1649,18 +1650,18 @@
    }
   },
   "SITE_SIZE": {
-   "coverage": 1772,
+   "coverage": 1771,
    "coverage_pct": 22.6,
    "mean_confidence": 0.8,
-   "confirmed_pct": 82.1,
-   "corroborated": 506,
+   "confirmed_pct": 82.2,
+   "corroborated": 507,
    "conflicts": 0,
-   "weak": 238,
+   "weak": 236,
    "status": {
     "CONFIRMED": 1249,
     "VERIFIED": 206,
-    "WEAK": 238,
-    "CORROBORATED": 53,
+    "WEAK": 236,
+    "CORROBORATED": 54,
     "SINGLE": 26
    }
   },
