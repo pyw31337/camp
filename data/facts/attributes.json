@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4305,
     "by_grade": {
-     "MENTION": 24413
+     "MENTION": 24419
     }
    }
   },
@@ -572,9 +572,9 @@
    "pref": "일찍 들어가고 싶나요?",
    "filter": "max",
    "coverage": {
-    "campgrounds": 4166,
+    "campgrounds": 4167,
     "by_grade": {
-     "MENTION": 6172,
+     "MENTION": 6171,
      "OPERATOR": 945,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -589,9 +589,9 @@
    "pref": "늦게 나오고 싶나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 4126,
+    "campgrounds": 4127,
     "by_grade": {
-     "MENTION": 6312,
+     "MENTION": 6311,
      "OPERATOR": 904,
      "CONFIRMED": 3,
      "REFERENCE": 491
@@ -634,9 +634,9 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 3146,
+    "campgrounds": 3147,
     "by_grade": {
-     "MENTION": 4463,
+     "MENTION": 4462,
      "CONFIRMED": 8,
      "OPERATOR": 177,
      "REFERENCE": 511
@@ -1892,9 +1892,9 @@
    "review_label": "주차 편함·옆 주차",
    "pref": "‘주차 편함·옆 주차’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 940,
+    "campgrounds": 941,
     "by_grade": {
-     "MENTION": 940
+     "MENTION": 941
     }
    }
   },
@@ -2212,9 +2212,9 @@
    "review_label": "반려견 동반 편함",
    "pref": "‘반려견 동반 편함’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2029,
+    "campgrounds": 2030,
     "by_grade": {
-     "MENTION": 2029
+     "MENTION": 2030
     }
    }
   },
@@ -2660,5 +2660,5 @@
    }
   }
  ],
- "generated_at": "2027-01-01T02:36:35.250Z"
+ "generated_at": "2027-01-01T02:28:56.972Z"
 }

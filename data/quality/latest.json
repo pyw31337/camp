@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T02:36:58.716Z",
+ "generated_at": "2027-01-01T02:29:13.721Z",
  "date": "2027-01-01",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 313280,
-  "pairs": 240719,
+  "facts": 313251,
+  "pairs": 240716,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
-  "corroborated": 6665,
-  "conflicts": 460,
+  "corroborated": 6657,
+  "conflicts": 459,
   "decisions": 69
  },
  "attrs": {
@@ -959,12 +959,12 @@
    "coverage_pct": 54.9,
    "mean_confidence": 0.377,
    "confirmed_pct": 0,
-   "corroborated": 825,
+   "corroborated": 827,
    "conflicts": 0,
-   "weak": 3480,
+   "weak": 3478,
    "status": {
-    "WEAK": 3480,
-    "CORROBORATED": 825
+    "WEAK": 3478,
+    "CORROBORATED": 827
    }
   },
   "RENTAL_ITEM": {
@@ -1033,16 +1033,16 @@
    }
   },
   "REVIEW_PRO_PET_FRIENDLY": {
-   "coverage": 2029,
+   "coverage": 2030,
    "coverage_pct": 25.9,
    "mean_confidence": 0.387,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 1777,
+   "weak": 1778,
    "status": {
     "SINGLE": 252,
-    "WEAK": 1777
+    "WEAK": 1778
    }
   },
   "REVIEW_PRO_WIDE_SITE": {
@@ -1059,15 +1059,15 @@
    }
   },
   "REVIEW_PRO_EASY_PARKING": {
-   "coverage": 940,
+   "coverage": 941,
    "coverage_pct": 12,
    "mean_confidence": 0.35,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 937,
+   "weak": 938,
    "status": {
-    "WEAK": 937,
+    "WEAK": 938,
     "SINGLE": 3
    }
   },
@@ -1936,49 +1936,49 @@
    }
   },
   "CHECKIN_TIME": {
-   "coverage": 3987,
+   "coverage": 3988,
    "coverage_pct": 50.8,
    "mean_confidence": 0.544,
    "confirmed_pct": 18.5,
    "corroborated": 884,
    "conflicts": 69,
-   "weak": 1826,
+   "weak": 1827,
    "status": {
     "VERIFIED": 334,
     "CORROBORATED": 274,
-    "WEAK": 1826,
+    "WEAK": 1827,
     "CONFIRMED": 402,
     "CONFLICT": 69,
     "SINGLE": 1082
    }
   },
   "CHECKOUT_TIME": {
-   "coverage": 4049,
+   "coverage": 4050,
    "coverage_pct": 51.6,
    "mean_confidence": 0.542,
    "confirmed_pct": 18.7,
-   "corroborated": 1028,
-   "conflicts": 42,
-   "weak": 1853,
+   "corroborated": 1027,
+   "conflicts": 41,
+   "weak": 1854,
    "status": {
     "VERIFIED": 360,
     "CORROBORATED": 378,
-    "WEAK": 1853,
+    "WEAK": 1854,
     "CONFIRMED": 398,
     "SINGLE": 1018,
     "CONFLICT": 42
    }
   },
   "MANNER_TIME": {
-   "coverage": 3146,
+   "coverage": 3147,
    "coverage_pct": 40.1,
    "mean_confidence": 0.4,
    "confirmed_pct": 5.5,
    "corroborated": 197,
    "conflicts": 0,
-   "weak": 2415,
+   "weak": 2417,
    "status": {
-    "WEAK": 2415,
+    "WEAK": 2417,
     "CONFIRMED": 157,
     "SINGLE": 458,
     "CORROBORATED": 100,
