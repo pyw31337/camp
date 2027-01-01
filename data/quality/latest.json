@@ -1035,7 +1035,7 @@
   "REVIEW_PRO_EASY_PARKING": {
    "coverage": 939,
    "coverage_pct": 12,
-   "mean_confidence": 0.35,
+   "mean_confidence": 0.351,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1176,7 +1176,7 @@
   "REVIEW_CON_SLOPE": {
    "coverage": 106,
    "coverage_pct": 1.4,
-   "mean_confidence": 0.34,
+   "mean_confidence": 0.341,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
@@ -1334,15 +1334,15 @@
    }
   },
   "REVIEW_PRO_STORE": {
-   "coverage": 93,
+   "coverage": 94,
    "coverage_pct": 1.2,
    "mean_confidence": 0.336,
    "confirmed_pct": 0,
    "corroborated": 0,
    "conflicts": 0,
-   "weak": 93,
+   "weak": 94,
    "status": {
-    "WEAK": 93
+    "WEAK": 94
    }
   },
   "REVIEW_CON_ROUGH_ROAD": {
