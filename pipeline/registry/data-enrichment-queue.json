@@ -6108,6 +6108,52 @@
       }
     },
     {
+      "id": "100723",
+      "name": "그라디언트",
+      "sido": "경북",
+      "sigungu": "칠곡군",
+      "kind": "campground",
+      "priority": 157,
+      "gaps": [
+        "price",
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "1박 요금",
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 10,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-29T16:43:38.689Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-12T16:43:38.689Z",
+        "priority_score": 60
+      }
+    },
+    {
       "id": "102322",
       "name": "글램치프",
       "sido": "경남",
@@ -14950,6 +14996,50 @@
       }
     },
     {
+      "id": "101478",
+      "name": "황산 관광농원",
+      "sido": "충남",
+      "sigungu": "아산시",
+      "kind": "campground",
+      "priority": 150,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 10,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-03T01:57:38.323Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2026-12-17T01:57:38.323Z",
+        "priority_score": 44
+      }
+    },
+    {
       "id": "101407",
       "name": "황토와들꽃세상",
       "sido": "전남",
@@ -19050,6 +19140,55 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-10T08:19:53.824Z",
         "priority_score": 36
+      }
+    },
+    {
+      "id": "loc-a8ea8308",
+      "name": "칠성캠핑장",
+      "sido": "충북",
+      "sigungu": "괴산군",
+      "kind": "campground",
+      "priority": 142,
+      "gaps": [
+        "thumbnail",
+        "price",
+        "checkout",
+        "manner",
+        "booking",
+        "operator"
+      ],
+      "missing": [
+        "카드 대표 썸네일",
+        "1박 요금",
+        "퇴실",
+        "매너타임",
+        "예약 경로",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공식 고캠핑·TourAPI 사진",
+        "운영자 홈페이지 허용 OG/대표 이미지",
+        "검증된 후기 후보(내용 판정 후)",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 20,
+        "has_photo": false,
+        "has_card_photo": false,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-11-28T07:49:30.416Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2026-12-12T07:49:30.416Z",
+        "priority_score": 46
       }
     },
     {
@@ -27741,6 +27880,50 @@
       }
     },
     {
+      "id": "loc-831229db",
+      "name": "프린세스 캠핑장",
+      "sido": "충남",
+      "sigungu": "공주시",
+      "kind": "campground",
+      "priority": 135,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "booking",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "예약 경로",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 24,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-30T16:11:28.622Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-13T16:11:28.622Z",
+        "priority_score": 16
+      }
+    },
+    {
       "id": "loc-08ae0b13",
       "name": "하늘바라기캠핑장",
       "sido": "경북",
@@ -33041,6 +33224,48 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-10T03:02:52.080Z",
         "priority_score": 44
+      }
+    },
+    {
+      "id": "7532",
+      "name": "물한계곡 캠핑장",
+      "sido": "충북",
+      "sigungu": "영동군",
+      "kind": "campground",
+      "priority": 128,
+      "gaps": [
+        "checkin",
+        "checkout",
+        "manner",
+        "nearby"
+      ],
+      "missing": [
+        "입실",
+        "퇴실",
+        "매너타임",
+        "주변 시설"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "LOCALDATA 인허가 파일",
+        "공공데이터포털 시설 표준데이터",
+        "주간 OSM 추출본(보조)"
+      ],
+      "current": {
+        "iq": null,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": null,
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": null,
+        "priority_score": 20
       }
     },
     {
@@ -49631,6 +49856,46 @@
       }
     },
     {
+      "id": "loc-4630d44c",
+      "name": "부여교육가족체험장",
+      "sido": "충남",
+      "sigungu": "부여군",
+      "kind": "campground",
+      "priority": 121,
+      "gaps": [
+        "price",
+        "manner",
+        "operator"
+      ],
+      "missing": [
+        "1박 요금",
+        "매너타임",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 26,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-30T16:11:54.211Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-13T16:11:54.211Z",
+        "priority_score": 34
+      }
+    },
+    {
       "id": "1407",
       "name": "부연동 스카이케빈 캠핑장",
       "sido": "강원",
@@ -62631,6 +62896,46 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-03T01:34:25.237Z",
         "priority_score": 44
+      }
+    },
+    {
+      "id": "102214",
+      "name": "흙이랑 캠핑장",
+      "sido": "경기",
+      "sigungu": "가평군",
+      "kind": "campground",
+      "priority": 121,
+      "gaps": [
+        "manner",
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "매너타임",
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 28,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-27T21:37:57.066Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-10T21:37:57.066Z",
+        "priority_score": 24
       }
     },
     {
@@ -81550,6 +81855,44 @@
       }
     },
     {
+      "id": "101731",
+      "name": "아르르하우스",
+      "sido": "경기",
+      "sigungu": "파주시",
+      "kind": "campground",
+      "priority": 114,
+      "gaps": [
+        "operator",
+        "contact"
+      ],
+      "missing": [
+        "운영자 링크",
+        "연락처"
+      ],
+      "sources": [
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인",
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 46,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-10-20T08:26:19.257Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2026-11-03T08:26:19.257Z",
+        "priority_score": 36
+      }
+    },
+    {
       "id": "102117",
       "name": "아르테미스 글램핑 리조트",
       "sido": "인천",
@@ -81774,6 +82117,44 @@
         "last_web_at": "2026-12-31T23:51:40.039Z",
         "next_social_due": "2027-01-14T16:28:00.000Z",
         "next_web_due": "2027-01-14T23:51:40.039Z",
+        "priority_score": 16
+      }
+    },
+    {
+      "id": "8043",
+      "name": "아만다글램핑 키즈풀빌라펜션",
+      "sido": "경기",
+      "sigungu": "가평군",
+      "kind": "campground",
+      "priority": 114,
+      "gaps": [
+        "manner",
+        "operator"
+      ],
+      "missing": [
+        "매너타임",
+        "운영자 링크"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세",
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 39,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-29T23:57:49.995Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-12T23:57:49.995Z",
         "priority_score": 16
       }
     },
@@ -85773,6 +86154,41 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-07T23:02:16.303Z",
         "priority_score": 20
+      }
+    },
+    {
+      "id": "101737",
+      "name": "우주선캠프",
+      "sido": "전남",
+      "sigungu": "고흥군",
+      "kind": "campground",
+      "priority": 114,
+      "gaps": [
+        "checkin",
+        "checkout"
+      ],
+      "missing": [
+        "입실",
+        "퇴실"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 52,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-27T16:17:37.236Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-10T16:17:37.236Z",
+        "priority_score": 24
       }
     },
     {
@@ -106060,6 +106476,39 @@
       }
     },
     {
+      "id": "102128",
+      "name": "밀양 탐스팜 카라반파크",
+      "sido": "경남",
+      "sigungu": "밀양시",
+      "kind": "campground",
+      "priority": 107,
+      "gaps": [
+        "operator"
+      ],
+      "missing": [
+        "운영자 링크"
+      ],
+      "sources": [
+        "운영자 홈페이지·예약 안내",
+        "지자체 공개 안내",
+        "이용자 제보 후 원문 확인"
+      ],
+      "current": {
+        "iq": 36,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": false,
+        "has_homepage": false
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-12-27T21:30:43.929Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2027-01-10T21:30:43.929Z",
+        "priority_score": 8
+      }
+    },
+    {
       "id": "1194",
       "name": "밀양스쿨오토캠핑장",
       "sido": "경남",
@@ -114670,6 +115119,39 @@
         "next_social_due": "2027-01-07T09:03:00.000Z",
         "next_web_due": "2026-12-05T15:53:09.525Z",
         "priority_score": 20
+      }
+    },
+    {
+      "id": "101055",
+      "name": "양주잼잼 글램핑&카라반",
+      "sido": "경기",
+      "sigungu": "양주시",
+      "kind": "campground",
+      "priority": 107,
+      "gaps": [
+        "contact"
+      ],
+      "missing": [
+        "연락처"
+      ],
+      "sources": [
+        "공공 표준·인허가 데이터",
+        "운영자 홈페이지·공지(robots 허용 경로)",
+        "TourAPI 공식 상세"
+      ],
+      "current": {
+        "iq": 48,
+        "has_photo": true,
+        "has_card_photo": true,
+        "has_booking": true,
+        "has_homepage": true
+      },
+      "collection": {
+        "last_social_at": "2026-12-31T08:41:00+09:00",
+        "last_web_at": "2026-10-20T21:41:12.215Z",
+        "next_social_due": "2027-01-13T23:41:00.000Z",
+        "next_web_due": "2026-11-03T21:41:12.215Z",
+        "priority_score": 28
       }
     },
     {
