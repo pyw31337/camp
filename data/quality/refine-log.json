@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T02:15:55.184Z",
+ "generated_at": "2027-01-01T02:36:35.250Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 394,
- "recoded": 254,
+ "recoded": 255,
  "scoped": 1013,
  "items": [
   {
@@ -6264,6 +6264,17 @@
    "src": "youtube_mention",
    "url": "https://www.youtube.com/watch?v=8DnwR5ICZV4",
    "quote": "청도 팜스토리 오토캠핑장 / 애견동반 가능 / 두가족존 2 / 벌레와 모기가 많음주의 / 6월 수영장 오픈! / 댕댕이 운동장 / 경북 청도군 운문면 봉하리 817-1 청도 팜스토리 오토캠핑",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "loc-276f64eb",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=Md148mp9jq8",
+   "quote": "좋은곳이야~ 100% 예약제라 예약필수! (애견동반 가능)🍗 #청도글램핑 #욜로욜로 몸만가서 캠핑느낌내기 딱! 좋은곳이야~ 100% 예약제라 예약필수! (애견동반 가능)🍗 #청도글램핑 #욜로욜로",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
