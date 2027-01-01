@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T10:41:49.545Z",
+ "generated_at": "2027-01-01T18:59:46.360Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 394,
- "recoded": 254,
- "scoped": 1013,
+ "dropped": 395,
+ "recoded": 256,
+ "scoped": 1014,
  "items": [
   {
    "cid": "3354",
@@ -85,6 +85,17 @@
    "src": "review_search",
    "url": "https://blog.naver.com/simple-and-good/223980796786",
    "quote": "힐링브릿지캠프 주소 강원 춘천시 남면 박암관천길 511-24 힐링브릿지캠프(박암리 519-1) 전화번호 010-****-**** 기타 입실 15시, 퇴실 11시 매너타임 22:30~8:00 대중교통 이용시 입실 픽업 애견동반가능카라반 있음...",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "101817",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/trueview1/224509076219",
+   "quote": "제천 라라랜드캠핑장 기본 정보 입/퇴실 시간 : 입실 13:00 퇴실 12:00 싸이트 형태 파쇄석 ( D구역 애견 동반가능 ) 저희가 자리 잡은 싸이트는 C4구역이었습니다.",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -1478,6 +1489,17 @@
    "why": "크기 제한 있는 허용"
   },
   {
+   "cid": "101402",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/oke3414/224525718748",
+   "quote": "파쇄석 캠핑사이트만 애견 동반 가능 밤 10시부터 다음 날 아침 8시까지는...",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "100322",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1498,6 +1520,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "100729",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/lake3419/224363919006",
+   "quote": "글램핑 15:00/11:00 주요 시설 샤워실, 바베큐, 수영장 반려동물 동반 불가 매너타임 22:30~07:00 안성 레이크202는 크지 않은 캠핑장이에요.",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "101472",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1512,8 +1544,8 @@
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
-   "url": "https://blog.naver.com/bean_urse/224420229255",
-   "quote": "반려동물 입실이 불가능함 정리하면 평창 갤럭시엑스 호텔형 카라반 글램핑&펜션은 평창 자연 속에서 호텔식 카라반과 글램핑을 즐길 수...",
+   "url": "https://blog.naver.com/travelgajagyu/224520190373",
+   "quote": "반려동물 동반 불가 전 객실 금연 매너타임 : 오후 11시~오전 8시 숙소...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
@@ -1522,8 +1554,8 @@
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "review_search",
-   "url": "https://blog.naver.com/potatodxri/224390064883",
-   "quote": "매점 (매점 내 반려동물 출입 불가) 캠핑하면서 필요한 웬만한 물건들은 다 판매하고 있으니 구매해서...",
+   "url": "https://blog.naver.com/mindongi96/224471986606",
+   "quote": "장바구니 쇼핑 시~작 (매점에는 반려견 입장 불가) 매점에서...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
