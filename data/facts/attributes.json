@@ -594,6 +594,7 @@
      "MENTION": 6056,
      "OPERATOR": 905,
      "CONFIRMED": 3,
+     "OPERATOR": 905,
      "REFERENCE": 491
     }
    }
@@ -1796,9 +1797,9 @@
    "review_label": "사장님 친절",
    "pref": "‘사장님 친절’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 352,
+    "campgrounds": 353,
     "by_grade": {
-     "MENTION": 352
+     "MENTION": 353
     }
    }
   },
@@ -1892,9 +1893,9 @@
    "review_label": "주차 편함·옆 주차",
    "pref": "‘주차 편함·옆 주차’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 941,
+    "campgrounds": 939,
     "by_grade": {
-     "MENTION": 941
+     "MENTION": 939
     }
    }
   },
@@ -1924,9 +1925,9 @@
    "review_label": "매점·편의 완비",
    "pref": "‘매점·편의 완비’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 93,
+    "campgrounds": 94,
     "by_grade": {
-     "MENTION": 93
+     "MENTION": 94
     }
    }
   },
@@ -2116,9 +2117,9 @@
    "review_label": "전기 차단·부족",
    "pref": "‘전기 차단·부족’은(는) 피하고 싶나요?",
    "coverage": {
-    "campgrounds": 7,
+    "campgrounds": 6,
     "by_grade": {
-     "MENTION": 7
+     "MENTION": 6
     }
    }
   },
