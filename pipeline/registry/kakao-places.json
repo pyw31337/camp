@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T16:22:19.272Z",
+ "generated_at": "2027-01-01T06:45:34.482Z",
  "source": {
   "label": "카카오 로컬 키워드 검색 · Daum 웹 검색(공식 REST API)",
   "docs": [
@@ -292,6 +292,7 @@
   "pdf.jeonmin.co.kr",
   "pdf.kwangju.co.kr",
   "pedien.com",
+  "petdamda.com",
   "pheo.co.kr",
   "pinlocal.co.kr",
   "pixyman.com",
@@ -4092,7 +4093,7 @@
    "homepage": null
   },
   "441": {
-   "checked_at": "2026-12-31T16:22:16.581Z",
+   "checked_at": "2027-01-01T06:45:30.771Z",
    "place": {
     "id": "24943507",
     "name": "글램비글램핑",
@@ -6111,7 +6112,7 @@
    "homepage": null
   },
   "640": {
-   "checked_at": "2026-12-31T16:22:16.580Z",
+   "checked_at": "2027-01-01T06:45:30.770Z",
    "place": {
     "id": "17591877",
     "name": "느티나무캠핑장",
@@ -9896,7 +9897,7 @@
    "homepage": null
   },
   "977": {
-   "checked_at": "2026-12-31T16:22:16.582Z",
+   "checked_at": "2027-01-01T06:45:30.772Z",
    "place": null,
    "candidates": [
     {
@@ -20606,7 +20607,7 @@
    "homepage": null
   },
   "2472": {
-   "checked_at": "2026-12-31T16:22:18.682Z",
+   "checked_at": "2027-01-01T06:45:33.908Z",
    "place": {
     "id": "898560745",
     "name": "원주두리캠핑장",
@@ -55286,7 +55287,7 @@
    "homepage": null
   },
   "100122": {
-   "checked_at": "2026-12-31T16:22:18.043Z",
+   "checked_at": "2027-01-01T06:45:32.944Z",
    "place": {
     "id": "1579667394",
     "name": "라플란드",
@@ -59679,7 +59680,7 @@
    "homepage": null
   },
   "100289": {
-   "checked_at": "2026-12-31T16:22:17.655Z",
+   "checked_at": "2027-01-01T06:45:32.450Z",
    "place": {
     "id": "828875441",
     "name": "가델캠핑장",
@@ -59739,6 +59740,18 @@
      ]
     },
     {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-100289",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "가델관광농원 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-100289"
+      }
+     ]
+    },
+    {
      "host": "mobistation.co.kr",
      "url": "https://mobistation.co.kr/camping/detail/b9b95fa6b9fc460535796984e676f863434d58f810797a531f9889a0e18058d8",
      "score": 10,
@@ -59747,18 +59760,6 @@
       {
        "title": "[캠핑장] 가델관광농원 - 충청남도 아산시 위치 및 시설 정보 | 모비스테이션",
        "url": "https://mobistation.co.kr/camping/detail/b9b95fa6b9fc460535796984e676f863434d58f810797a531f9889a0e18058d8"
-      }
-     ]
-    },
-    {
-     "host": "nalssinow.com",
-     "url": "https://nalssinow.com/camping/chungcheongnam-do/asan-si/100289-gadelgwangwangnongwon/",
-     "score": 10,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "가델관광농원 · 날씨나우",
-       "url": "https://nalssinow.com/camping/chungcheongnam-do/asan-si/100289-gadelgwangwangnongwon/"
       }
      ]
     }
@@ -73306,7 +73307,7 @@
    "homepage": null
   },
   "100597": {
-   "checked_at": "2026-12-31T16:22:18.262Z",
+   "checked_at": "2027-01-01T06:45:33.057Z",
    "place": {
     "id": "1537097954",
     "name": "노리터키즈캠핑장",
@@ -77690,7 +77691,7 @@
    }
   },
   "100676": {
-   "checked_at": "2026-12-31T16:22:18.274Z",
+   "checked_at": "2027-01-01T06:45:33.414Z",
    "place": null,
    "candidates": [
     {
@@ -77706,6 +77707,18 @@
       {
        "title": "오지고",
        "url": "https://ojigo.kr/camping/view/100676"
+      }
+     ]
+    },
+    {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-100676",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠프달링 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-100676"
       }
      ]
     },
@@ -79766,7 +79779,7 @@
    "homepage": null
   },
   "100721": {
-   "checked_at": "2026-12-31T16:22:17.884Z",
+   "checked_at": "2027-01-01T06:45:32.924Z",
    "place": {
     "id": "1779251680",
     "name": "캠핑굄성",
@@ -79798,6 +79811,18 @@
       {
        "title": "글로리아 야영장",
        "url": "https://ojigo.kr/camping/8062"
+      }
+     ]
+    },
+    {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-100721",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "캠핑 굄성 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-100721"
       }
      ]
     },
@@ -95231,7 +95256,7 @@
    "homepage": null
   },
   "101093": {
-   "checked_at": "2026-12-31T16:22:18.833Z",
+   "checked_at": "2027-01-01T06:45:33.949Z",
    "place": null,
    "candidates": [
     {
@@ -95255,6 +95280,18 @@
       {
        "title": "원주 신림스테이캠프 (캠핑장) · 주말24",
        "url": "https://jumal24.com/e/camp-101093/"
+      }
+     ]
+    },
+    {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-101093",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "신림스테이캠프 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-101093"
       }
      ]
     },
@@ -100730,7 +100767,7 @@
    "homepage": null
   },
   "101214": {
-   "checked_at": "2026-12-31T16:22:17.482Z",
+   "checked_at": "2027-01-01T06:45:31.945Z",
    "place": {
     "id": "661902238",
     "name": "캠프다온",
@@ -100762,14 +100799,14 @@
      ]
     },
     {
-     "host": "ganunnal.com",
-     "url": "https://ganunnal.com/camp/101214/",
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-101214",
      "score": 10,
      "hits": 1,
      "evidence": [
       {
-       "title": "캠프다온",
-       "url": "https://ganunnal.com/camp/101214/"
+       "title": "캠프다온 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-101214"
       }
      ]
     },
@@ -103239,7 +103276,7 @@
    "homepage": null
   },
   "101269": {
-   "checked_at": "2026-12-31T16:22:17.875Z",
+   "checked_at": "2027-01-01T06:45:32.456Z",
    "place": {
     "id": "826081055",
     "name": "골든쌔들캠핑장",
@@ -109817,7 +109854,7 @@
    "homepage": null
   },
   "101416": {
-   "checked_at": "2026-12-31T16:22:17.646Z",
+   "checked_at": "2027-01-01T06:45:32.421Z",
    "place": {
     "id": "1931362185",
     "name": "내포캠핑스퀘어",
@@ -109873,6 +109910,18 @@
      ]
     },
     {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-101709",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "내포캠핑스퀘어2 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-101709"
+      }
+     ]
+    },
+    {
      "host": "diningcode.com",
      "url": "https://www.diningcode.com/profile.php?rid=1MxlOUvOXnt7",
      "score": 4,
@@ -109881,18 +109930,6 @@
       {
        "title": "또또꼬마김밥 홍성내포점 - 홍성 김밥, 꼬마김밥 맛집 - 다이닝코드",
        "url": "https://www.diningcode.com/profile.php?rid=1MxlOUvOXnt7"
-      }
-     ]
-    },
-    {
-     "host": "dokdokplace.kr",
-     "url": "https://dokdokplace.kr/stores/i1/i101/i10104/chungcheongnam-do/hongseong-gun/",
-     "score": 4,
-     "hits": 1,
-     "evidence": [
-      {
-       "title": "충청남도 홍성군 캠핑 글램핑 상가 목록",
-       "url": "https://dokdokplace.kr/stores/i1/i101/i10104/chungcheongnam-do/hongseong-gun/"
       }
      ]
     }
@@ -118041,7 +118078,7 @@
    "homepage": null
   },
   "101608": {
-   "checked_at": "2026-12-31T16:22:18.052Z",
+   "checked_at": "2027-01-01T06:45:32.964Z",
    "place": {
     "id": "2026652673",
     "name": "원더 포레스트",
@@ -118073,6 +118110,18 @@
       {
        "title": "아빠의나무 야영장 – 괴산군 일반야영장 예약·시설·날씨",
        "url": "https://enjoeat.com/camping/1989"
+      }
+     ]
+    },
+    {
+     "host": "petdamda.com",
+     "url": "https://petdamda.com/pet-places/stays/gc-101608",
+     "score": 10,
+     "hits": 1,
+     "evidence": [
+      {
+       "title": "원더 포레스트 — 반려동물 동반 조건·위치",
+       "url": "https://petdamda.com/pet-places/stays/gc-101608"
       }
      ]
     },
@@ -119386,7 +119435,7 @@
    "homepage": null
   },
   "101639": {
-   "checked_at": "2026-12-31T16:22:17.482Z",
+   "checked_at": "2027-01-01T06:45:31.952Z",
    "place": {
     "id": "604025620",
     "name": "물멍 캠프",
@@ -143343,7 +143392,7 @@
    "homepage": null
   },
   "102221": {
-   "checked_at": "2026-12-31T16:22:18.654Z",
+   "checked_at": "2027-01-01T06:45:33.747Z",
    "place": null,
    "candidates": [
     {
@@ -143585,7 +143634,7 @@
    "homepage": null
   },
   "102229": {
-   "checked_at": "2026-12-31T16:22:18.441Z",
+   "checked_at": "2027-01-01T06:45:33.459Z",
    "place": null,
    "candidates": [],
    "needs_homepage": false,
@@ -144712,7 +144761,7 @@
    "homepage": null
   },
   "102270": {
-   "checked_at": "2026-12-31T16:22:18.653Z",
+   "checked_at": "2027-01-01T06:45:33.564Z",
    "place": null,
    "candidates": [
     {
@@ -149090,7 +149139,7 @@
    "homepage": null
   },
   "102377": {
-   "checked_at": "2026-12-31T16:22:18.439Z",
+   "checked_at": "2027-01-01T06:45:33.442Z",
    "place": null,
    "candidates": [
     {
@@ -240904,7 +240953,7 @@
    "homepage": null
   },
   "loc-872363c1": {
-   "checked_at": "2026-12-31T16:22:16.556Z",
+   "checked_at": "2027-01-01T06:45:30.745Z",
    "place": {
     "id": "664000785",
     "name": "범바위포레스트",
