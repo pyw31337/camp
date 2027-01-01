@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T02:36:35.250Z",
+ "generated_at": "2027-01-01T10:41:49.545Z",
  "rule": "pipeline/lib/fact-refine.mjs",
  "dropped": 394,
- "recoded": 255,
+ "recoded": 254,
  "scoped": 1013,
  "items": [
   {
@@ -1372,17 +1372,6 @@
    "quote": "제주 시내 분위기 좋은 캠핑장 추천 '해달별작은캠핑' (명당자리추천,애견동반가능,백패킹,애견운동장).",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
-  },
-  {
-   "cid": "102182",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "SMALL_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/shiaru/224398008281",
-   "quote": "참고로, 애견동반 캠핑은 9kg 이하 소형견만 가능합니다.",
-   "action": "recode",
-   "why": "크기 제한 있는 허용"
   },
   {
    "cid": "102119",
