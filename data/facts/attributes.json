@@ -210,9 +210,9 @@
    "pref": "전기장판·히터 등 몇 W가 필요하나요?",
    "filter": "min",
    "coverage": {
-    "campgrounds": 163,
+    "campgrounds": 166,
     "by_grade": {
-     "MENTION": 84,
+     "MENTION": 87,
      "OPERATOR": 64,
      "VERIFIED": 24
     }
@@ -370,10 +370,10 @@
    "pref": "차를 텐트 옆에 대야 하나요?",
    "filter": "in",
    "coverage": {
-    "campgrounds": 90,
+    "campgrounds": 91,
     "by_grade": {
      "OPERATOR": 52,
-     "MENTION": 20,
+     "MENTION": 21,
      "VERIFIED": 24
     }
    }
@@ -437,7 +437,7 @@
     "campgrounds": 4330,
     "by_grade": {
      "CONFIRMED": 4067,
-     "MENTION": 3729,
+     "MENTION": 3762,
      "OPERATOR": 958,
      "VERIFIED": 64
     }
@@ -485,7 +485,7 @@
    "coverage": {
     "campgrounds": 4312,
     "by_grade": {
-     "MENTION": 24677
+     "MENTION": 24684
     }
    }
   },
@@ -574,7 +574,7 @@
    "coverage": {
     "campgrounds": 4169,
     "by_grade": {
-     "MENTION": 6185,
+     "MENTION": 6193,
      "OPERATOR": 945,
      "REFERENCE": 499,
      "CONFIRMED": 5
@@ -591,7 +591,7 @@
    "coverage": {
     "campgrounds": 4130,
     "by_grade": {
-     "MENTION": 6323,
+     "MENTION": 6333,
      "OPERATOR": 904,
      "CONFIRMED": 3,
      "REFERENCE": 491
@@ -636,7 +636,7 @@
    "coverage": {
     "campgrounds": 3155,
     "by_grade": {
-     "MENTION": 4484,
+     "MENTION": 4489,
      "CONFIRMED": 8,
      "OPERATOR": 177,
      "REFERENCE": 511
@@ -752,11 +752,11 @@
    "filter": "in",
    "multi": true,
    "coverage": {
-    "campgrounds": 1213,
+    "campgrounds": 1220,
     "by_grade": {
      "CONFIRMED": 1087,
      "OPERATOR": 196,
-     "MENTION": 402,
+     "MENTION": 414,
      "VERIFIED": 34
     }
    }
@@ -768,11 +768,11 @@
    "type": "text",
    "filter": "has",
    "coverage": {
-    "campgrounds": 1774,
+    "campgrounds": 1776,
     "by_grade": {
      "OPERATOR": 913,
      "CONFIRMED": 2004,
-     "MENTION": 982,
+     "MENTION": 987,
      "VERIFIED": 45
     }
    }
@@ -2660,5 +2660,5 @@
    }
   }
  ],
- "generated_at": "2027-01-02T00:18:47.185Z"
+ "generated_at": "2027-01-02T02:27:55.278Z"
 }
