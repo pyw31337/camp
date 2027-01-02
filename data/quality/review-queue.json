@@ -1133,11 +1133,11 @@
   {
    "cid": "379",
    "name": "무주구천동카라반",
-   "attr": "CHECKOUT_TIME",
-   "label": "퇴실 시각",
+   "attr": "CHECKIN_TIME",
+   "label": "입실 시각",
    "ui": true,
    "top": {
-    "value": "11:00",
+    "value": "15:00",
     "confidence": 0.996,
     "sources": 3,
     "evidence": [
@@ -1146,7 +1146,7 @@
       "src": "operator_homepage",
       "url": "http://mj9000.com/reserinfo.php",
       "at": "2026-12-04T22:41:24.780Z",
-      "quote": "퇴실시간 : 오전 11시"
+      "quote": "입실시간 : 오후 3시"
      },
      {
       "grade": "OPERATOR",
@@ -1158,7 +1158,7 @@
     ]
    },
    "rival": {
-    "value": "12:00",
+    "value": "16:00",
     "confidence": 0.945,
     "sources": 2,
     "evidence": [
@@ -1167,14 +1167,14 @@
       "src": "operator_homepage",
       "url": "http://mj9000.com/reserinfo.php",
       "at": "2026-12-04T22:41:24.780Z",
-      "quote": "퇴실시간 : 오후 12시"
+      "quote": "입실시간 : 오후 4시"
      },
      {
       "grade": "MENTION",
       "src": "review_search",
-      "url": "https://blog.naver.com/andjang86/224320316025",
-      "at": "2026-06-18",
-      "quote": "퇴실 12:00 (매너타임은 오후 10시) 예약 사이트 번호 : B3 (2박 100,000원) 출발 전 싼 오이김밥 날이 좋아서 기분도 좋았다 오늘의 목적지는 무주구천동 캠핑장 …"
+      "url": "https://www.yeogi.com/domestic-accommodations/10714",
+      "at": null,
+      "quote": "입실 16:00·퇴실 12:00"
      }
     ]
    }
@@ -1964,6 +1964,55 @@
    }
   },
   {
+   "cid": "379",
+   "name": "무주구천동카라반",
+   "attr": "CHECKOUT_TIME",
+   "label": "퇴실 시각",
+   "ui": true,
+   "top": {
+    "value": "11:00",
+    "confidence": 0.996,
+    "sources": 3,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://mj9000.com/reserinfo.php",
+      "at": "2026-12-04T22:41:24.780Z",
+      "quote": "퇴실시간 : 오전 11시"
+     },
+     {
+      "grade": "OPERATOR",
+      "src": "booking_engine",
+      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
+      "at": "2026-12-31",
+      "quote": ""
+     }
+    ]
+   },
+   "rival": {
+    "value": "12:00",
+    "confidence": 0.94,
+    "sources": 2,
+    "evidence": [
+     {
+      "grade": "OPERATOR",
+      "src": "operator_homepage",
+      "url": "http://mj9000.com/reserinfo.php",
+      "at": "2026-12-04T22:41:24.780Z",
+      "quote": "퇴실시간 : 오후 12시"
+     },
+     {
+      "grade": "MENTION",
+      "src": "review_search",
+      "url": "https://blog.naver.com/thfk2328/224278992136",
+      "at": "2026-05-08",
+      "quote": "입실 13시 퇴실 12시 전주에서 1시간 거리여서 무주구천동캠핑장 가깝게 다녀오기 좋습니다."
+     }
+    ]
+   }
+  },
+  {
    "cid": "1178",
    "name": "미소가든펜션야영장",
    "attr": "CHECKOUT_TIME",
@@ -2106,55 +2155,6 @@
       "url": "https://blog.naver.com/gpfla88113/224425751472",
       "at": "2026-09-29",
       "quote": "위치: 전북 완주군 동상면 송광수만로 1079-15 캠프더쉼 예약: 캠핏 입실: 15시 (전타임사람이없으면 조율가능) 퇴실: 12시 1박이용금액: 80000원 들어가면 관리사무소에 들려서 쓰…"
-     }
-    ]
-   }
-  },
-  {
-   "cid": "379",
-   "name": "무주구천동카라반",
-   "attr": "CHECKIN_TIME",
-   "label": "입실 시각",
-   "ui": true,
-   "top": {
-    "value": "15:00",
-    "confidence": 0.996,
-    "sources": 3,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://mj9000.com/reserinfo.php",
-      "at": "2026-12-04T22:41:24.780Z",
-      "quote": "입실시간 : 오후 3시"
-     },
-     {
-      "grade": "OPERATOR",
-      "src": "booking_engine",
-      "url": "https://m.thankqcamping.com/resv/view.hbb?cseq=7434&res_dt=20261114",
-      "at": "2027-01-01",
-      "quote": ""
-     }
-    ]
-   },
-   "rival": {
-    "value": "16:00",
-    "confidence": 0.939,
-    "sources": 2,
-    "evidence": [
-     {
-      "grade": "OPERATOR",
-      "src": "operator_homepage",
-      "url": "http://mj9000.com/reserinfo.php",
-      "at": "2026-12-04T22:41:24.780Z",
-      "quote": "입실시간 : 오후 4시"
-     },
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/mara000/223648962155",
-      "at": "2024-11-06",
-      "quote": "입실 16시"
      }
     ]
    }
@@ -18386,41 +18386,6 @@
    }
   },
   {
-   "cid": "101041",
-   "name": "반암오토캠핑장",
-   "attr": "PET_POLICY",
-   "label": "반려견 동반",
-   "ui": true,
-   "top": {
-    "value": "NOT_ALLOWED",
-    "confidence": 0.85,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "CONFIRMED",
-      "src": "gocamping",
-      "url": null,
-      "at": null,
-      "quote": "불가능"
-     }
-    ]
-   },
-   "rival": {
-    "value": "ALLOWED",
-    "confidence": 0.6,
-    "sources": 1,
-    "evidence": [
-     {
-      "grade": "MENTION",
-      "src": "review_search",
-      "url": "https://blog.naver.com/bowglow/224434966633",
-      "at": "2026-10-08",
-      "quote": "[강원 고성 : 반암오토캠핑장] 사이트 앞이 바로 바다인 캠핑장, 반려견 동반 & 낚시 가능한 반암오토캠핑장, 내돈내산 솔직후기 캠핑을 시작하면…"
-     }
-    ]
-   }
-  },
-  {
    "cid": "101587",
    "name": "가평 까사 힐 395 캠핑장",
    "attr": "PET_POLICY",
@@ -19177,8 +19142,8 @@
    "ui": true,
    "top": {
     "value": "15:00",
-    "confidence": 0.831,
-    "sources": 3,
+    "confidence": 0.74,
+    "sources": 2,
     "evidence": [
      {
       "grade": "MENTION",
@@ -19219,8 +19184,8 @@
    "ui": true,
    "top": {
     "value": "11:00",
-    "confidence": 0.746,
-    "sources": 3,
+    "confidence": 0.61,
+    "sources": 2,
     "evidence": [
      {
       "grade": "MENTION",
