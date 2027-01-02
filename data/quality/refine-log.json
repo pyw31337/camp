@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T05:17:00.039Z",
+ "generated_at": "2027-01-02T15:44:49.958Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 392,
- "recoded": 256,
- "scoped": 947,
+ "dropped": 405,
+ "recoded": 260,
+ "scoped": 952,
  "items": [
   {
    "cid": "102422",
@@ -84,6 +84,17 @@
    "src": "review_search",
    "url": "https://blog.naver.com/yongyoonge/224488152539",
    "quote": "[임신일기11] 당일 글램핑 가능한 경기도 화성 라온캠프닉(애견동반 가능).",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "100498",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/ye_es/224243202868",
+   "quote": "원주 칠봉 두루뭉 캠핑장 선착순 강자갈 사이트 (5m X 10m) ⏰입실 13:00-21:00 퇴실 12:00 반려동물 동반 가능 사이트 옆 주차 칠봉...",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -1341,6 +1352,17 @@
    "src": "review_search",
    "url": "https://blog.naver.com/blogkyuuuu/224291234864",
    "quote": "인천 강화도 뷰 맛집 캠핑장 스톤캠핑장 (애견동반 가능) 숲속존 6번.....",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
+   "cid": "7542",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "operator_discovered",
+   "url": "https://ezerpark.co.kr/main/f36d0dc75a7f4894aef0f92356d02044/",
+   "quote": "반려동물 동반 가능 사이트 당 3마리까지 가능(마리당 5천원)",
    "action": "recode",
    "why": "일부 객실·구역만 허용"
   },
@@ -3202,13 +3224,133 @@
   },
   {
    "cid": "100468",
+   "attr": "SITE_TYPE",
+   "value": "HOUSE",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "이로 인해 중복 예약이 발생할 경우 시스템에 등록된 건을 인정하며, 펜션과 판매자 측에서는 이로 인하여서는 어떤 책임과 의무도 지지 않습니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "FIRE_SET_FEE",
+   "value": 20000,
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "불멍세트(장작+마시멜로+오로라가루) : 2만원",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "BBQ_SET_FEE",
+   "value": 20000,
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "바베큐장+숯불+태망 이용요금(음식제공 아님)(돔글램핑존 전용) : 2만원",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "PET_FEE",
+   "value": 50000,
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "반려견 추가요금 마리당 1.5만원(기본인원 2인1견, 최대 3마리)",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "AMENITY_DISHWASH",
+   "value": true,
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "퇴실 시 다음 손님을 위한 정리정돈과 설거지, 쓰레기 분리수거는 현대 문화인의 기본 에티켓입니다(쓰레기 분리수거장은 화장실 앞, 캠핑존 내 두 곳에 위치)",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "REFUND_POLICY",
+   "value": "규정 있음",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "해당예약 취소 후(수수료 발생) 다시 예약 하셔야 하므로 신중하게 결정하시기 바랍니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "CHECKOUT_TIME",
+   "value": "11:00",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "퇴실시간 : 11:00",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "CHECKOUT_TIME",
+   "value": "15:00",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/noticeview.php?id=6",
+   "quote": "· 아워포레스트의 신청 확인 문자를 받으신 후, 퇴실 당일 오후 3시까지 여유롭게 캠핑을 즐기시면 됩니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "EARLY_CHECKIN",
+   "value": "불가",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "조기입실은 불가하며, 입실시간보다 일찍 도착 시 운동장과 카페는 미리 이용 가능합니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "LATE_CHECKOUT",
+   "value": "가능(요금 미기재)",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/noticeview.php?id=6",
+   "quote": "레이트 체크아웃은 다음 고객의 예약 및 사이트 운영 일정을 고려하여 사전에 확인이 필요한 서비스입니다.",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "EXTRA_PERSON_FEE",
+   "value": "1인 무료",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "인원 추가요금 1인당 2만원(기본인원 2인1견, 최대 4인)(24개월이하 무료, 24개월이상~미취학 1.5만원)",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "src": "operator_homepage",
+   "url": "http://ourforest.co.kr/reservation.php?id=2",
+   "quote": "예약 사이트 상 최대인원 초과 방문 시 입실이 불가능합니다(사람+반려견 총합 6까지는 유선협의 후 가능)",
+   "action": "drop",
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
+  },
+  {
+   "cid": "100468",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
    "src": "operator_homepage",
    "url": "http://ourforest.co.kr/reservation.php?id=2",
    "quote": "안전을 위하여 짖음이 심하거나 공격적인 반려견의 입실을 제한하며 불가피하게 입실한 경우, 공용공간에서는 입마개를 하고 목줄을 채워야 합니다.",
    "action": "drop",
-   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+   "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
   },
   {
    "cid": "100973",
@@ -3588,6 +3730,17 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "100963",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/qtqr4561/224530362665",
+   "quote": "애견동반 가능, 대형견 동반 가능 도착하자마자 텐트치고 정리하느라…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
+  },
+  {
    "cid": "101492",
    "attr": "SITE_TYPE",
    "value": "AUTO",
@@ -3910,6 +4063,16 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "337",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/sookcamp/223256344477",
+   "quote": "(대형캠핑카⭕️, 트레일러⭕️) 반려동물 동반 금지❌️, 전기 600W 제한 ⏰️입실/퇴실 13시/다음날 12시 괴강국민여가캠핑장 배치도 (출처:https://jwyccamp.kr/) 캠핑장 입구에 있는 관리실 및 매점에서...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "100314",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -3971,6 +4134,17 @@
    "quote": "15:00 퇴실- 다음날 11:00 장작 사용 시간 ~22:00 반려동물 동시 입실 불가 바비큐 장비 개인 지참 대전 근교 김천 부항댐생태휴양펜션...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "100343",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/dailywithcoco/224524729882",
+   "quote": "47,000원~96,000원 .입실시간 : 오후 1시 .퇴실시간 : 다음 날 낮 12시 .매너타임 : 밤 11시~다음 날 오전 7시 .강아지 동반 가능 구역 : D, E, F, G 구역 .이번...사이트 위치와 편의시설을 확인하는 데 도움이 된답니다.",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100345",
@@ -4114,6 +4288,17 @@
    "quote": "풀비치 카라반 입실 : 오후 2시 퇴실 : 오전 11시 주차 가능 바베큐 & 불멍 (추가금 각 2만원) 5분 내 카페 & 편의점 (이마트24) 반려동물 동반 불가 ⬇️ 풀비치 카라반 홈페이지 ⬇️ 내가 넘 조아하는 동졔커플과...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
+   "cid": "699",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "review_search",
+   "url": "https://blog.naver.com/toriminii/224509267704",
+   "quote": "체크인 15:00, 체크아웃 11:00 🅿️ 전용 주차장 ✨ 애견 동반 가능 글램핑장 (15kg까지, 대형견 불가) #여기어때 에…",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "7224",
@@ -4312,17 +4497,6 @@
    "quote": "인근에 가볼만한 관광지는 포천향교, 포천 반월성, 왕산사가 있고, 주변에 다른 캠핑장으로 울미숲야영장, 수원산 오토캠핑장, 토일관광농원, 캠프오후4시, 부부송 캠핑장이 있습니다.",
    "action": "drop",
    "why": "다른 업장 페이지(같은 플랫폼의 다른 id)"
-  },
-  {
-   "cid": "100323",
-   "attr": "PET_POLICY",
-   "value": "ALLOWED",
-   "to": "ZONE_ONLY",
-   "src": "review_search",
-   "url": "https://blog.naver.com/kwonso_y/224435104234",
-   "quote": "포천 달사랑캠핑장 깔끔하고 좋았던 가족캠핑장 애견동반 가능, 신읍시장 5일장 때 맞춰갈것.",
-   "action": "recode",
-   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "100438",
