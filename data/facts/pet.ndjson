@@ -40,7 +40,7 @@
 {"cid":"63","attr":"PET_POLICY","value":"ALLOWED","grade":"VERIFIED","src":"agent_review","url":"https://yellowhill.revrun.kr/guide-info","at":"2026-10-22T15:07:15.845Z","quote":"업장 원문 “소형 반려견 동반 가능”이 gocamping 값(\"NOT_ALLOWED\")보다 1차 원천","label":"Claude(원문 대조·규칙)"}
 {"cid":"63","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_discovered","url":"https://yellowhill.revrun.kr/guide-info","at":"2026-12-18T20:00:44.796Z","quote":"소형 반려견 동반 가능","text":"동반 가능"}
 {"cid":"63","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
-{"cid":"63","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/jonyzoa/224211929419","at":"2026-03-11","quote":"4X6) 냉/난방기, 냉장고, 스마트 tv 모니터 남/여 화장실, 샤워실 O 개수대 파이어 피트 존 관리동(전자레인지, 식기류, 정수기 등) 술, 라면, 햇반 등 판매 기준 인원 4인 최대 12인 소형반려견 동반 가능 #옐로우힐 #단독글램핑 #단독펜…","text":"동반 가능","n":3}
+{"cid":"63","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/jonyzoa/224211929419","at":"2026-03-11","quote":"4X6) 냉/난방기, 냉장고, 스마트 tv 모니터 남/여 화장실, 샤워실 O 개수대 파이어 피트 존 관리동(전자레인지, 식기류, 정수기 등) 술, 라면, 햇반 등 판매 기준 인원 4인 최대 12인 소형반려견 동반 가능 #옐로우힐 #단독글램핑 #단독펜…","text":"동반 가능","n":5}
 {"cid":"75","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"75","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping_intro","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=75","at":"2025-07-02T00:00:00+09:00","quote":"아울러 반려견은 동반 입장이 불가능하다.","text":"동반 불가"}
 {"cid":"75","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://www.youtube.com/watch?v=w6pPLPRB2GI","at":"2026-11-27","quote":"서 15분 거리고 시원시원한 캠장님의 심리로 애견 동반만 빼면 카라반, 캠핑카 등 모든 분들이 조용하고 편하게 지낼 수 있는 곳인데요. 이곳은 맑고 깨끗한 저수지를 보면서 캠핑도 하고 낚시도 할 수 있고 아","text":"동반 가능","n":1}
@@ -142,7 +142,7 @@
 {"cid":"344","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"344","attr":"PET_POLICY","value":"ZONE_ONLY","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/haofriend57/224497223687","at":"2026-11-29","quote":"주요 유의사항: 반려동물 동반 입장이 불가, 휴양림 내 지정 구역 외 금연과 숯불·바비큐·화로·장작 사용이 연중...운영되는 야영장(동계 폐장)을 갖춤.","text":"지정 구역만 동반","n":1}
 {"cid":"349","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
-{"cid":"349","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/yamyam_rabbit/223500019138","at":"2024-07-03","quote":"강원도 야영장, 캠핑장 중 반려동물 출입 불가 시설 목록.","text":"동반 불가","n":2}
+{"cid":"349","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/yamyam_rabbit/223500019138","at":"2024-07-03","quote":"강원도 야영장, 캠핑장 중 반려동물 출입 불가 시설 목록.","text":"동반 불가","n":1}
 {"cid":"350","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"355","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"355","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/somvly_g1/224385214694","at":"2026-08-21","quote":"태안 구름포해변캠핑장 구름포해수욕장 앞 애견동반 가능 캠핑장 .....","text":"동반 가능","n":2}
@@ -600,7 +600,7 @@
 {"cid":"1345","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/602","at":"2026-12-12T07:53:09.722Z","quote":"반려동물 동반은 불가능합니다.","text":"동반 불가"}
 {"cid":"1345","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"1356","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"1356","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.vibebuilder.kr/34","at":"2026-07-13","quote":"경남 반려동물 가능 캠핑장.","text":"동반 가능","n":4}
+{"cid":"1356","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.vibebuilder.kr/34","at":"2026-07-13","quote":"경남 반려동물 가능 캠핑장.","text":"동반 가능","n":5}
 {"cid":"1357","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"1364","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingdogam.com/camp/1364/","at":"2026-10-19T01:51:41.395Z","quote":"반려동물 불가능","text":"동반 불가"}
 {"cid":"1364","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
@@ -1140,7 +1140,7 @@
 {"cid":"2783","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=rnO9uE9kDcM","at":"2026-12-05T11:54:00+09:00","quote":"천천히 친해졌던 진돗개 미소 드디어 함께 첫 애견동반 캠핑을 다녀왔습니다 늘 혼자였던 솔로캠핑과는 또 다른 긴장과 준비 그리고 예상치 못한 변수들까지… 하지만 미소가 함께라 든든했던 시간이었습니다 근처 사격"}
 {"cid":"2793","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
 {"cid":"2794","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
-{"cid":"2794","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/memoriaxss/224405315308","at":"2026-09-08","quote":"사이트가 없다면 조기 텐트 설치 가능 ▪ 별도의 매너타임 관리 인력은 없음 ▪ 애견동반 가능 ▪ 데크 앞 차량주차 가능 지경국민여가캠핑장은 강원특별자치도 양양군 현남면 지경리에 위치한 캠핑장으로 푸른 동해바다와 긴 백사장을 가까이에서 즐길 수 있는 …","text":"동반 가능","n":2}
+{"cid":"2794","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/memoriaxss/224405315308","at":"2026-09-08","quote":"사이트가 없다면 조기 텐트 설치 가능 ▪ 별도의 매너타임 관리 인력은 없음 ▪ 애견동반 가능 ▪ 데크 앞 차량주차 가능 지경국민여가캠핑장은 강원특별자치도 양양군 현남면 지경리에 위치한 캠핑장으로 푸른 동해바다와 긴 백사장을 가까이에서 즐길 수 있는 …","text":"동반 가능","n":3}
 {"cid":"2794","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/b3game/224036993234","at":"2025-10-10","quote":"바다 바로 앞 지경국민여가캠핑장 예약 매월 3일 10:00부터 다음 달 예약을 시작 주소: 강원특별자치도 양양군 손양면 지경리 53 매너타임 21:00 ~ 반려견 캠핑장 이지만 캐라반내에 애완동물은 입실이 불가하며...","text":"동반 불가","n":1}
 {"cid":"2809","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"2810","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/1170","at":"2026-12-12T08:14:41.132Z","quote":"반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다.","text":"동반 가능"}
@@ -1276,6 +1276,7 @@
 {"cid":"3071","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"3085","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"3092","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
+{"cid":"3092","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://www.yeogi.com/domestic-accommodations/80693","quote":"o 반려동물 입실 불가합니다.","text":"동반 불가","n":1}
 {"cid":"3100","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campweek.co.kr/detail_info_1.php?detail_id=3003100","at":"2026-10-19T02:21:14.477Z","quote":"반려동물 출입 불가능","text":"동반 불가"}
 {"cid":"3100","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"3105","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
@@ -1729,6 +1730,7 @@
 {"cid":"7124","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/aaaaaaaa99999/224444676010","at":"2026-10-17","quote":"전북 가을 단풍 애견동반 가능한 부안캠핑장 내소힐링캠프.","text":"동반 가능","n":2}
 {"cid":"7124","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=6_ZgB4rfX98","at":"2026-12-09T14:51:00+09:00","quote":"셀토스 차박 캠핑장 추천 heavyrain 애견동반캠핑 korea camping"}
 {"cid":"7125","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
+{"cid":"7125","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/jojojo3569/224179437317","at":"2026-02-11","quote":"네이버카페 매너타임:11시~ 다음날8시 애견동반가능:10키로이하 편의시설:무인으로 매점운영 요즘은 무인으로...","text":"동반 가능","n":1}
 {"cid":"7129","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"7131","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"7131","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=eg3lLkfIXzo","at":"2026-12-09T14:51:00+09:00","quote":":단풍숲캠핑장(기린 6번) 📌일부 사이트 애견동반 가능(대형견은 별도 문의 추천) -------------------------------------------------------------------"}
@@ -1774,7 +1776,7 @@
 {"cid":"7160","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=ohtGsBpAOIQ","at":"2026-12-09T14:51:00+09:00","quote":"격까지 잡았다!⛺평일캠 1만원에 캠핑하세요🐶애견동반캠핑ㅣ가평 산으로간니모 계곡ㅣ숲속ㅣ애견존ㅣ뻥뷰ㅣ가격까지 잡았다!⛺평일캠 1만원에 캠핑하세요🐶애견동반캠핑ㅣ가평 산으로간니모 🙏 [구독❤️좋아요❤️댓글]은"}
 {"cid":"7160","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=FOC_UWIzmko","at":"2026-12-09T14:51:00+09:00","quote":"리 가족 캠핑 일기 후크닉 브이로그 I 가평 애견동반 캠핑장, 산으로간니모 캠핑장, 노스피크 아케디아 우리 가족 캠핑 일기 후크닉 브이로그 I 가평 애견동반 캠핑장, 산으로간니모 캠핑장, 노스피크 아케디아"}
 {"cid":"7167","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"7167","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/sandeulbaram_/223831178843","at":"2025-04-13","quote":"2025.04월 숲속에안뜰 경기도 용인시 처인구 원삼면 원양로 250-23 용인 숲속에안뜰 캠핑장 ~ 주소: 경기도 용인시 처인구 원삼면 원양로 250 - 23 벚꽃나무...있다 그리고 애견동반도 가능하긴한데 ..추가요금이 있단다,, 입실 2시, 퇴…","text":"동반 가능","n":5}
+{"cid":"7167","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/sandeulbaram_/223831178843","at":"2025-04-13","quote":"2025.04월 숲속에안뜰 경기도 용인시 처인구 원삼면 원양로 250-23 용인 숲속에안뜰 캠핑장 ~ 주소: 경기도 용인시 처인구 원삼면 원양로 250 - 23 벚꽃나무...있다 그리고 애견동반도 가능하긴한데 ..추가요금이 있단다,, 입실 2시, 퇴…","text":"동반 가능","n":6}
 {"cid":"7167","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=PKVFgsltZ0M","at":"2026-12-09T14:51:00+09:00","quote":"[애견캠핑]빼로 넌 앉아있어 언니가 텐트칠테니까ㅣ뷰 좋은 시골느낌 가득한 용인 숲속에안뜰 캠핑장ㅣ17년지기 우정캠핑 [애견캠핑]빼로 넌 앉아있어 언니가 텐트칠테니까"}
 {"cid":"7170","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"7171","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
@@ -2936,7 +2938,7 @@
 {"cid":"100268","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/2436","at":"2026-12-12T07:57:23.906Z","quote":"반려동물 동반은 불가능합니다.","text":"동반 불가"}
 {"cid":"100268","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"100270","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"100270","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/unagib_b/224416163117","at":"2026-09-18","quote":"오늘은 애견 동반이 가능한 가평 오블리비아테 수영장 펜션 카라반을 다녀왔습니다:) 저희는 아기를 낳기 전엔 캠핑을 자주 다녔었는데 아기가 6개월밖에 되지 않아 캠핑은 엄두가 안 나더라고요ㅠㅠ 그러던 중...","text":"동반 가능","n":1}
+{"cid":"100270","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/unagib_b/224416163117","at":"2026-09-18","quote":"오늘은 애견 동반이 가능한 가평 오블리비아테 수영장 펜션 카라반을 다녀왔습니다:) 저희는 아기를 낳기 전엔 캠핑을 자주 다녔었는데 아기가 6개월밖에 되지 않아 캠핑은 엄두가 안 나더라고요ㅠㅠ 그러던 중...","text":"동반 가능","n":2}
 {"cid":"100271","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"100271","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/hiha17/224440070334","at":"2026-10-13","quote":"김포 도심 캠핑장, 범바위 포레스트 할로윈 애견동반가능.","text":"동반 가능","n":2}
 {"cid":"100272","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
@@ -3134,7 +3136,7 @@
 {"cid":"100355","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
 {"cid":"100356","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://ban-life.com/accommodation/8308","at":"2026-10-20T01:12:42.173Z","quote":"- 반려동물 (**한마리 만**) 동반 가능","text":"동반 가능"}
 {"cid":"100356","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"100356","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/pangzzing/224446925566","at":"2026-10-19","quote":"캠핑 A사이트 애견동반 가능 복층 풀 글램핑 독채 글램핑 독채…","text":"동반 가능","n":4}
+{"cid":"100356","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/pangzzing/224446925566","at":"2026-10-19","quote":"캠핑 A사이트 애견동반 가능 복층 풀 글램핑 독채 글램핑 독채…","text":"동반 가능","n":5}
 {"cid":"100356","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=ussZTKEqfeE","at":"2026-12-14T18:37:00+09:00","quote":"【애견동반 캠핑】 커플룩 입으면 뭐하냐, 고독한 혼술🥲 / 강아지 전용 운동장 / 콩불 & 뚝배기 굴밥🦪 / 군산 리틀포레스트 / 동계캠핑 솔로캠핑 Solo C"}
 {"cid":"100357","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"100358","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
@@ -4378,7 +4380,7 @@
 {"cid":"101040","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"http://glowglam.co.kr/glow_notice.php","at":"2026-10-20T00:47:49.142Z","quote":"털과 배설물은 피부염, 천식, 비염 등의 질환과 알레르기를 일으킬 수 있어 반려동물의 출입을 금지하고 있습니다.","text":"동반 불가"}
 {"cid":"101040","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101041","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
-{"cid":"101041","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/bowglow/224434966633","at":"2026-10-08","quote":"[강원 고성 : 반암오토캠핑장] 사이트 앞이 바로 바다인 캠핑장, 반려견 동반 & 낚시 가능한 반암오토캠핑장, 내돈내산 솔직후기 캠핑을 시작하면…","text":"동반 가능","n":8}
+{"cid":"101041","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/bowglow/224434966633","at":"2026-10-08","quote":"[강원 고성 : 반암오토캠핑장] 사이트 앞이 바로 바다인 캠핑장, 반려견 동반 & 낚시 가능한 반암오토캠핑장, 내돈내산 솔직후기 캠핑을 시작하면…","text":"동반 가능","n":9}
 {"cid":"101043","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
 {"cid":"101043","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping_intro","url":"https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=101043","at":"2026-09-11T00:00:00+09:00","quote":"오토캠핑장에는 소형견에 한해 반려견 동반 입장이 가능하지만, 카라반은 불가능하다.","text":"동반 가능 (소형견)"}
 {"cid":"101044","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://narocamp.com/","at":"2026-12-18T19:56:45.075Z","quote":"- 반려동물 동반입촌 금지","text":"동반 불가"}
@@ -4868,11 +4870,10 @@
 {"cid":"101294","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101295","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://xn--bj1b32gh10atzab8l.kr/","at":"2026-12-18T20:01:48.206Z","quote":"반려동물 동반 가능","text":"동반 가능"}
 {"cid":"101295","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
-{"cid":"101295","attr":"PET_POLICY","value":"ZONE_ONLY","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/hin1530/224407911234","at":"2026-09-11","quote":"파주 테라피크닉 - 경기 파주시 탄현면 웅지로110번길 68-13 - 문의 : 010-****-**** - 애견동반 가능, 당일...","text":"동반 가능","n":2}
+{"cid":"101295","attr":"PET_POLICY","value":"ZONE_ONLY","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/hin1530/224407911234","at":"2026-09-11","quote":"파주 테라피크닉 - 경기 파주시 탄현면 웅지로110번길 68-13 - 문의 : 010-****-**** - 애견동반 가능, 당일...","text":"동반 가능","n":3}
 {"cid":"101296","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101296","attr":"PET_POLICY","value":"ZONE_ONLY","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/rnwkgjs7034/223545751826","at":"2024-08-13","quote":"대전/캠핑,글램핑 체험 바비큐 팩토리 가수원점(애견 동반 가능).","text":"동반 가능","n":1}
 {"cid":"101297","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"101297","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/fkdldlaus/224365457265","at":"2026-08-02","quote":"아이와 가기 좋은 포천 애견동반 맛집 바베큐존파크 캠핑 가족외식 '희동이와 함께하는 소소한 일상' 포천에는 애견동반 가능한 식당들이 많이 있지만 이색적인 분위기로 야외 캠핑 분위기를 만끽하며...","text":"동반 가능","n":1}
 {"cid":"101298","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/2404","at":"2026-12-12T07:57:21.298Z","quote":"반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다.","text":"동반 가능"}
 {"cid":"101298","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/2404","at":"2026-12-12T07:57:21.298Z","quote":"반려동물 동반은 불가능합니다.","text":"동반 불가"}
 {"cid":"101298","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
@@ -5206,7 +5207,7 @@
 {"cid":"101462","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
 {"cid":"101462","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/sc10101/224416431488","at":"2026-09-18","quote":"애견동반 가능 캠핑장","text":"동반 가능","n":1}
 {"cid":"101463","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"101463","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://www.waug.com/ko/accommodations/35049","quote":"애견동반가능(1박기준)","text":"동반 가능","n":2}
+{"cid":"101463","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://www.waug.com/ko/accommodations/35049","quote":"애견동반가능(1박기준)","text":"동반 가능","n":3}
 {"cid":"101464","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
 {"cid":"101465","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101465","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://www.youtube.com/watch?v=w9GeTk8jCvg","at":"2026-12-18","quote":"/join 캠핑장소 : 양평스테이네이처캠핑장(애견불가) 캠핑장예약 : 캠핏 https://camfit.co.kr/camp/66992898908bb2001e4a650e 날 씨 : 기온 낮 34도 밤 : 26도","text":"불가","n":2}
@@ -5396,6 +5397,7 @@
 {"cid":"101562","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/noin0108/224420090874","at":"2026-09-22","quote":"가평 무지개 독채펜션 글램핑 애견동반 가능 숙소.","text":"동반 가능","n":1}
 {"cid":"101563","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/236","at":"2026-12-24T23:32:59.311Z","quote":"반려동물 동반이 가능하지만 소형견만 허용합니다.","text":"동반 가능 (소형견)"}
 {"cid":"101563","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
+{"cid":"101563","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/91juhui/224527641112","at":"2026-12-23","quote":"화성 캠핑장 애견동반 가능한 노지 감성 캠핑장 어도숲캠핑장 예약.....","text":"동반 가능","n":1}
 {"cid":"101564","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101566","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101567","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/wlals9499/223798185481","at":"2025-03-16","quote":"오픈한 지 얼마 되지 않은 곳이라 전체적으로 깔끔했고 애견 동반이 가능한 곳이라 강아지랑 함께할 수 있어서 더욱 만족스러웠던 서해 캠핑장을 소개할게요!","text":"동반 가능","n":4}
@@ -5433,7 +5435,7 @@
 {"cid":"101584","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101585","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101586","attr":"PET_POLICY","value":"ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"가능"}
-{"cid":"101586","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/happy-piday/224517862298","at":"2026-12-15","quote":"11:00 퇴실 반려견 동반 가능 주차 공간 보유 바베큐, 불멍 등 메리글램핑 인천광역시 옹진군 영흥면 영흥로525번길 63-124 메리글램핑 인천 옹진군 영흥도에 위치한 “메리글램핑”은 서울 근교…","text":"동반 가능","n":11}
+{"cid":"101586","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/happy-piday/224517862298","at":"2026-12-15","quote":"11:00 퇴실 반려견 동반 가능 주차 공간 보유 바베큐, 불멍 등 메리글램핑 인천광역시 옹진군 영흥면 영흥로525번길 63-124 메리글램핑 인천 옹진군 영흥도에 위치한 “메리글램핑”은 서울 근교…","text":"동반 가능","n":12}
 {"cid":"101587","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
 {"cid":"101587","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/tjdgus2383/224351386488","at":"2026-07-19","quote":"앞쪽 1A, 1B, 2A, 2B 는 애견동반이 가능하다 !!","text":"동반 가능","n":10}
 {"cid":"101587","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/tuigi2000/224164029028","at":"2026-01-29","quote":"반려견 동반 불가능한...","text":"동반 불가","n":3}
@@ -5682,7 +5684,7 @@
 {"cid":"101740","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/potato_0719/224446733085","at":"2026-10-19","quote":"반려견동반 가능 가을이니 캠핑의 계절이 옴🏕️ 서울에서 그렇게 멀지도 않고 어디가 …","text":"동반 가능","n":2}
 {"cid":"101741","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/133","at":"2026-12-12T07:52:34.527Z","quote":"반려동물 동반이 가능하지만 소형견만 허용합니다.","text":"동반 가능 (소형견)"}
 {"cid":"101741","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"gocamping","text":"가능(소형견)"}
-{"cid":"101741","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/mjyang90/224195583952","at":"2026-02-25","quote":"포천, 너우리캠핑농원 애견가능 B2 사이트 - 생각보다 나쁘지 않.....","text":"동반 가능","n":1}
+{"cid":"101741","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/mjyang90/224195583952","at":"2026-02-25","quote":"포천, 너우리캠핑농원 애견가능 B2 사이트 - 생각보다 나쁘지 않.....","text":"동반 가능","n":2}
 {"cid":"101743","attr":"PET_POLICY","value":"ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/134","at":"2026-12-12T07:52:35.822Z","quote":"반려동물과 함께 방문하려면 동반 가능한 다른 캠핑장을 찾는 것이 좋습니다.","text":"동반 가능"}
 {"cid":"101743","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"OPERATOR","src":"operator_homepage","url":"https://campingfriend.co.kr/listing-camp-detail/134","at":"2026-12-12T07:52:35.822Z","quote":"반려동물 동반은 불가능합니다.","text":"동반 불가"}
 {"cid":"101743","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"CONFIRMED","src":"gocamping","text":"불가능"}
@@ -8788,7 +8790,7 @@
 {"cid":"park-51790-00005-1majq","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/sooso_han_/224427127564","at":"2026-10-01","quote":"외부 음식은 반입 금지지만 반려견 동반은 가능하고, 글램핑 느낌을 낼 수 있는...안내사항을 확인해요.","text":"동반 가능","n":1}
 {"cid":"park-52740-00002-q2qrc","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/44kmgdd44/223097119209","at":"2023-05-09","quote":"11:00 매너타임 23:00 ~ 07:00 반려동물 동반 가능 (시끄러운 반려견은 절대 불가) 자녀 3인 이상 시...","text":"동반 가능","n":1}
 {"cid":"park-52750-00003-176lq","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"youtube_mention","url":"https://www.youtube.com/watch?v=9Tx2Uab7J68","at":"2026-12-21T09:26:00+09:00","quote":"오수의견공원 애견캠핑장에서~ 오수의견공원 애견캠핑장에서~ #오수 #애견동반 #애견캠핑장"}
-{"cid":"pdu-lagrills-yongin","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"dayuse_seed","url":"https://lagrills-bbq.blogspot.com","at":"2027-01-01","text":"가능(소형견)"}
+{"cid":"pdu-lagrills-yongin","attr":"PET_POLICY","value":"SMALL_ONLY","grade":"CONFIRMED","src":"dayuse_seed","url":"https://lagrills-bbq.blogspot.com","at":"2027-01-02","text":"가능(소형견)"}
 {"cid":"pdu-lagrills-yongin","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/tkdwlddkx/224445492991","at":"2026-10-18","quote":"용인 가을 나들이 모임 하기 좋은 바베큐장 | 라그릴스 셀프 바베큐 애견동반 가능.","text":"동반 가능","n":3}
 {"cid":"pdu-mysticcamp-yeongjong","attr":"PET_POLICY","value":"ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/csj1391/224010098514","at":"2025-09-16","quote":"테라스에서는 캠프파이어도 가능하고, 강아지들이 놀수도 있답니다 ㅎㅎ 많은 인원이 바베큐도 가능해…","text":"동반 가능","n":4}
 {"cid":"pdu-mysticcamp-yeongjong","attr":"PET_POLICY","value":"NOT_ALLOWED","grade":"MENTION","src":"review_search","url":"https://blog.naver.com/mysticcamp/223343820171","at":"2024-02-04","quote":"애견동반 불가 실외(site 9-10 예약자) - 애견동반 가능 (실외 테라스 공간) 미스틱캠프는 실외 사이트를 예약하신 분에 한해, '실외 테라스' 공간 애견동반이...고기 구워먹어도 되나요?","text":"동반 불가","n":1}
