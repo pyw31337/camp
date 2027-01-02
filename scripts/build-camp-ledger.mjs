@@ -9,6 +9,7 @@
 // 기존 데이터는 읽기만 한다. 원본 campgrounds.json은 바꾸지 않는다.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { isDeepStrictEqual } from "node:util";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -68,6 +69,29 @@ const writeJson = (file, doc, pretty = true) => {
   mkdirSync(path.dirname(file), { recursive: true });
   writeFileSync(file, JSON.stringify(doc, null, pretty ? 1 : 0) + (pretty ? "\n" : ""));
 };
+// 갱신 시각(updated_at·last_seen·cctv_generated_at)만 달라진 문서는 다시 쓰지 않는다.
+// 데이터 봇이 착지할 때마다 원장을 재생성해도 실제 내용이 바뀐 파일만 커밋된다.
+const STAMP_KEYS = new Set(["updated_at", "last_seen", "cctv_generated_at"]);
+const withoutStamps = (value) => {
+  if (Array.isArray(value)) return value.map(withoutStamps);
+  if (value && typeof value === "object") {
+    const out = {};
+    for (const [k, v] of Object.entries(value)) if (!STAMP_KEYS.has(k)) out[k] = withoutStamps(v);
+    return out;
+  }
+  return value;
+};
+const sameIgnoringStamps = (a, b) => isDeepStrictEqual(withoutStamps(a), withoutStamps(b));
+const writeJsonIfChanged = (file, doc, pretty = true) => {
+  if (existsSync(file)) {
+    try {
+      const prev = JSON.parse(readFileSync(file, "utf8"));
+      if (sameIgnoringStamps(prev, doc)) return false;
+    } catch { /* 깨진 파일은 새로 쓴다 */ }
+  }
+  writeJson(file, doc, pretty);
+  return true;
+};
 const kstNow = () => {
   const d = new Date(Date.now() + 9 * 3600e3);
   return d.toISOString().slice(0, 19) + "+09:00";
@@ -76,9 +100,18 @@ const kstNow = () => {
 async function loadCctv(arg) {
   const src = arg || `${SITE}cctv/data/boot.json`;
   if (/^https?:/.test(src)) {
-    const res = await fetch(src);
-    if (!res.ok) throw new Error(`CCTV boot.json HTTP ${res.status}`);
-    return res.json();
+    let lastErr;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const res = await fetch(src);
+        if (!res.ok) throw new Error(`CCTV boot.json HTTP ${res.status}`);
+        return await res.json();
+      } catch (e) {
+        lastErr = e;
+        if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 2000));
+      }
+    }
+    throw lastErr;
   }
   return JSON.parse(readFileSync(src, "utf8"));
 }
@@ -162,7 +195,7 @@ async function main() {
     writeFileSync(f, JSON.stringify({ camps: nearShards.get(sh) }));
   }
   const pairCount = [...pairs.values()].reduce((a, v) => a + v.length, 0);
-  writeJson(path.join(nearDir, "index.json"), {
+  writeJsonIfChanged(path.join(nearDir, "index.json"), {
     schema: "camp.nearby_cctv.v1",
     radius_km: RADIUS_KM,
     updated_at: now,
@@ -176,7 +209,7 @@ async function main() {
   });
 
   // ---- 원장 인덱스
-  writeJson(path.join(PUB, "ledger/index.json"), {
+  writeJsonIfChanged(path.join(PUB, "ledger/index.json"), {
     schema: "lets.ledger_index.v1",
     owner: "camp",
     updated_at: now,
@@ -235,7 +268,7 @@ async function main() {
   }
   items.sort((a, b) => a.raw_id.localeCompare(b.raw_id, "en", { numeric: true }));
   items.splice(0, items.length, ...assignQueueIds(items));
-  writeJson(mqFile, { ...prev, schema: "lets.missing_queue.v1", service: "camp", updated_at: now, items });
+  writeJsonIfChanged(mqFile, { ...prev, schema: "lets.missing_queue.v1", service: "camp", updated_at: now, items });
   console.log(JSON.stringify({ camps: camps.length, indexed_keys: indexedKeys, linked_camps: pairs.size, pairs: pairCount, cameras: cameras.length, missing: items.length }));
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((e) => { console.error(e); process.exit(1); });

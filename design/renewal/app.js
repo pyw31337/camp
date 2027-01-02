@@ -8381,9 +8381,10 @@ const externalImage = (x) => x.embed_url || x.img || x.thumb;
 // 검색 API가 결과와 함께 주는 작은 썸네일(카카오 검색 CDN)은 원문 링크와 함께 보여 준다(원본 저장·확대 없음).
 // 후기 썸네일 고화질(소유자 2026-10-21): 카카오 검색 썸네일(130×130)은 같은 이미지의 600px 판으로,
 // 네이버 블로그 썸네일(blogthumb …?type=w2 등)은 같은 경로의 postfiles 773px 판으로 바꾼다. 실패하면 원래 주소로 한 번 더.
+// 검색 썸네일 CDN은 kakaocdn.net과 daumcdn.net 둘 다 같은 argon 경로를 쓴다(2027-01-02 데이터 동기화가 daumcdn으로 넘어옴).
 const hiThumb = (u) => {
   const s = String(u ?? "");
-  if (/^https:\/\/search\d?\.kakaocdn\.net\/argon\/130x130_85_c\//.test(s)) return s.replace("/130x130_85_c/", "/600x0_65_wr/");
+  if (/^https:\/\/search\d?\.(?:kakaocdn|daumcdn)\.net\/argon\/130x130_85_c\//.test(s)) return s.replace("/130x130_85_c/", "/600x0_65_wr/");
   const m = s.match(/^https?:\/\/(?:blogthumb|postfiles|mblogthumb-phinf)\.pstatic\.net(\/[^?]+)(?:\?type=(\w+))?/);
   if (m && !/^w(?:7\d\d|[89]\d\d|\d{4})$/.test(m[2] ?? "")) return `https://postfiles.pstatic.net${m[1]}?type=w773`;
   return s;

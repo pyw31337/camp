@@ -1,5 +1,5 @@
 // t70 회귀 테스트: 원장 인덱스·이름 샤드·미해결 큐·반경 5km CCTV 샤드가 규격(lets.ledger_index.v1 / lets.missing_queue.v1)을 지키고,
-// 렛츠 원장 실측(camp↔cctv 5km: 6,983곳)과 맞는지, 기존 캠핑장 데이터가 그대로인지 확인한다.
+// 렛츠 원장 실측(camp↔cctv 5km: 2026-12-31 기준 6,983곳 이상)과 맞는지, 기존 캠핑장 데이터가 그대로인지 확인한다.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
@@ -33,10 +33,18 @@ test("이름 샤드 256개, 모든 캠핑장이 규격 해시 버킷에서 찾�
   assert.equal(shardOf("국민기초생활 보장법"), "0a"); // 렛츠로 샤드 실측과 같은 버킷
 });
 
-test("반경 5km CCTV: 연결 캠핑장 6,983곳, 샤드 안 거리 ≤ 5km, 카메라 인덱스 유효", () => {
+test("반경 5km CCTV: 연결 캠핑장 6,983곳 이상, 샤드 안 거리 ≤ 5km, 카메라 인덱스 유효", () => {
   const meta = read("data/nearby-cctv/index.json");
   const cameras = read("data/nearby-cctv/cameras.json");
-  assert.equal(meta.linked_camps, 6983);
+  // 렛츠 원장 실측 기준(2026-12-31: 6,983곳). 캠핑장은 늘기만 하므로(삭제·축소 없음) 연결 수는 기준 아래로 내려가지 않는다.
+  // 정확한 수는 카탈로그가 커질 때마다 바뀌므로 원장 인덱스와 대조하고 기준 이상인지만 본다(2027-01-02 +6곳 동기화 → 6,989곳).
+  assert.ok(meta.linked_camps >= 6983, `연결 캠핑장 ${meta.linked_camps}곳 < 기준 6,983곳`);
+  const idx = read("ledger/index.json");
+  const link = idx.links["camp-to-cctv"];
+  assert.equal(link.camps_total, camps.length);
+  assert.equal(link.linked_camps, meta.linked_camps);
+  assert.equal(link.pairs, meta.pairs);
+  assert.equal(link.radius_km, meta.radius_km);
   let linked = 0, pairs = 0;
   const linkedIds = new Set();
   for (const sh of meta.shards) {

@@ -38,6 +38,26 @@ preserve_baseline_fields() {
   fi
 }
 
+# 캠핑장 카탈로그가 바뀌면 렛츠 원장 산출물(camping-atlas/public/ledger/*, data/missing-queue.json,
+# data/nearby-cctv/*)도 같은 커밋 위에서 다시 만든다. 이 단계가 없으면 새로 발견된 캠핑장이
+# 원장 인덱스·이름 샤드·CCTV 샤드에 빠져 Web quality의 t70-ledger(Lint and build)가 막힌다(2027-01-01 PR #1854).
+refresh_camp_ledger() {
+  local root
+  root="$(git rev-parse --show-toplevel)"
+  [ -f "$root/scripts/build-camp-ledger.mjs" ] || return 0
+  if ! command -v node >/dev/null 2>&1; then
+    echo "::warning::node가 없어 원장 산출물을 갱신하지 못했습니다."
+    return 0
+  fi
+  if ! (cd "$root" && node scripts/build-camp-ledger.mjs); then
+    echo "::warning::원장 산출물 재생성 실패 — 기존 원장을 유지합니다."
+    git checkout -q HEAD -- camping-atlas/public/ledger camping-atlas/public/data/missing-queue.json camping-atlas/public/data/nearby-cctv 2>/dev/null || true
+    return 0
+  fi
+  git add camping-atlas/public/ledger camping-atlas/public/data/missing-queue.json camping-atlas/public/data/nearby-cctv 2>/dev/null || true
+  git diff --cached --quiet || git commit -q -m "chore(ledger): 캠핑장 원장 인덱스·이름 샤드·CCTV 샤드 갱신"
+}
+
 # rebase가 '-X theirs'로도 못 푸는 충돌(한쪽 삭제·한쪽 수정 등)이면 스크립트가 통째로 멈췄다(2026-12-16 Data sync).
 # 그때는 rebase를 접고, 이번 실행이 바꾼·추가한 파일만 최신 main 위에 다시 얹는다. 삭제는 옮기지 않는다(지우지 않는다 원칙).
 rebase_onto_main() {
@@ -82,6 +102,7 @@ for i in 1 2 3 4 5; do
   # 충돌을 '새 결과 우선'으로 풀면 그사이 main에 들어온 다른 에이전트의 값이 지워질 수 있다.
   # 최신 main에 있던 값이 줄어든 곳은 되살려 한 커밋 더 얹는다(docs/DATA_MERGE_POLICY.md).
   preserve_baseline_fields
+  refresh_camp_ledger
   if git push -q origin "HEAD:refs/heads/${BR}" 2>/dev/null || git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"; then pushed=1; break; fi
   sleep $((i * 7))
 done
@@ -166,6 +187,7 @@ for attempt in 1 2; do
   baseline_sha="$(git rev-parse origin/main)"
   rebase_onto_main
   preserve_baseline_fields
+  refresh_camp_ledger
   git push -q --force-with-lease="${BR}" origin "HEAD:refs/heads/${BR}"
   SHA="$(git rev-parse HEAD)"
   gh workflow run web-quality.yml -R "$REPO" --ref "$BR" -f baseline_sha="$baseline_sha"
