@@ -1,12 +1,12 @@
 {
  "schema": "lets.ledger_index.v1",
  "owner": "camp",
- "updated_at": "2027-01-02T13:31:54+09:00",
+ "updated_at": "2027-01-02T14:19:06+09:00",
  "hash_rule": "NFKC -> lowercase -> collapse whitespace; h = (h * 31 + codePoint) % 256; 2-digit lowercase hex",
  "kinds": {
   "camp_place": {
-   "count": 7843,
-   "indexed_keys": 7606,
+   "count": 7849,
+   "indexed_keys": 7612,
    "buckets": 256,
    "shard_template": "ledger/name-shards/place/{shard}.json",
    "landing_template": "camp/place/{id}/",
@@ -18,9 +18,9 @@
    "target_owner": "cctv",
    "target_kind": "cctv_camera",
    "radius_km": 5,
-   "camps_total": 7843,
-   "linked_camps": 6984,
-   "pairs": 261387,
+   "camps_total": 7849,
+   "linked_camps": 6989,
+   "pairs": 261417,
    "data_template": "data/nearby-cctv/{shard}.json",
    "landing_template": "cctv/?cctv={id}"
   }
