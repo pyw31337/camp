@@ -180,7 +180,7 @@
    "coverage": {
     "campgrounds": 5014,
     "by_grade": {
-     "MENTION": 8948,
+     "MENTION": 8950,
      "CONFIRMED": 6293,
      "OPERATOR": 2665
     }
@@ -483,9 +483,9 @@
    "filter": "max",
    "note": "MENTION 전용. 확정값으로 쓰지 않는다",
    "coverage": {
-    "campgrounds": 4312,
+    "campgrounds": 4314,
     "by_grade": {
-     "MENTION": 24684
+     "MENTION": 24687
     }
    }
   },
@@ -835,9 +835,9 @@
    "filter": "eq",
    "period": true,
    "coverage": {
-    "campgrounds": 2373,
+    "campgrounds": 2374,
     "by_grade": {
-     "CONFIRMED": 3575,
+     "CONFIRMED": 3576,
      "OPERATOR": 100,
      "VERIFIED": 7
     }
@@ -2148,9 +2148,9 @@
    "review_label": "시설 깔끔·쾌적",
    "pref": "‘시설 깔끔·쾌적’ 평이 중요한가요?",
    "coverage": {
-    "campgrounds": 2593,
+    "campgrounds": 2596,
     "by_grade": {
-     "MENTION": 2593
+     "MENTION": 2596
     }
    }
   },
@@ -2660,5 +2660,5 @@
    }
   }
  ],
- "generated_at": "2027-01-02T04:30:42.669Z"
+ "generated_at": "2027-01-02T04:38:51.052Z"
 }
