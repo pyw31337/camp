@@ -10047,7 +10047,7 @@
    "name": "글램비글램핑",
    "status": "FETCH_FAILED",
    "url": "https://www.glambcamp.com",
-   "checked_at": "2027-01-01T16:39:56.856Z",
+   "checked_at": "2027-01-02T06:02:24.960Z",
    "error": "403"
   },
   "448": {
@@ -17486,7 +17486,7 @@
    "name": "느티나무 캠핑장",
    "status": "NO_RELEVANT_TEXT",
    "url": "https://campblox.co.kr/home",
-   "checked_at": "2027-01-01T16:39:56.834Z",
+   "checked_at": "2027-01-02T06:02:24.937Z",
    "pages": [
     "https://campblox.co.kr/home"
    ],
@@ -64499,7 +64499,7 @@
    "name": "원주두리캠핑장",
    "status": "OK",
    "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
-   "checked_at": "2027-01-01T16:40:03.954Z",
+   "checked_at": "2027-01-02T06:02:30.904Z",
    "discovered": true,
    "pages": [
     "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
@@ -64819,10 +64819,10 @@
      }
     },
     {
-     "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 845",
+     "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 846",
      "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/",
      "locator": {
-      "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 845"
+      "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 846"
      }
     },
     {
@@ -187213,7 +187213,7 @@
    "name": "라플란드",
    "status": "OK",
    "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
-   "checked_at": "2027-01-01T16:39:56.854Z",
+   "checked_at": "2027-01-02T06:02:24.958Z",
    "discovered": true,
    "pages": [
     "https://koreaunfolded.com/ko/places/rapeullandeu",
@@ -187412,6 +187412,13 @@
      "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
      "locator": {
       "text": "주차 가능 여부는 공식 안내에 나와 있지 않아요."
+     }
+    },
+    {
+     "text": "편의점 떡국: 1인용 떡만둣국 출시 정보",
+     "url": "https://koreaunfolded.com/ko/places/rapeullandeu",
+     "locator": {
+      "text": "편의점 떡국: 1인용 떡만둣국 출시 정보"
      }
     },
     {
@@ -308972,7 +308979,7 @@
    "name": "골든쌔들 캠핑장",
    "status": "FETCH_FAILED",
    "url": "https://www.goldensaddlecamping.kr/",
-   "checked_at": "2027-01-01T16:40:06.059Z",
+   "checked_at": "2027-01-02T06:02:33.462Z",
    "error": "403"
   },
   "101270": {
@@ -395714,12 +395721,12 @@
    "name": "WonderWood Glamping(원더우드 글램핑)",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://campingfriend.co.kr/listing-camp-detail/9414",
-   "checked_at": "2027-01-01T16:40:01.089Z",
+   "checked_at": "2027-01-02T06:02:29.150Z",
    "discovered": true,
    "check": {
     "ok": false,
     "named": true,
-    "rules": 1
+    "rules": 2
    }
   },
   "102222": {
@@ -396118,7 +396125,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2027-01-01T16:39:56.855Z",
+    "at": "2027-01-02T06:02:24.959Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -456985,7 +456992,7 @@
    "name": "범바위포레스트",
    "status": "OK",
    "url": "https://link.inpock.co.kr/bumbawi",
-   "checked_at": "2027-01-01T16:40:06.427Z",
+   "checked_at": "2027-01-02T06:02:34.509Z",
    "discovered": true,
    "pages": [
     "https://link.inpock.co.kr/bumbawi",
@@ -542150,6 +542157,6 @@
    }
   }
  },
- "generated_at": "2027-01-01T16:41:39.316Z",
+ "generated_at": "2027-01-02T06:04:09.495Z",
  "policy": "운영자 자체 홈페이지·예약 페이지만, robots.txt 준수, 봇 이름 공개, 문장(≤140자)·원문 URL·확인 시각만 저장. 플랫폼 페이지는 수집하지 않음."
 }
