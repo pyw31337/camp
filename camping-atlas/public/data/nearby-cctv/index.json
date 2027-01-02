@@ -1,7 +1,7 @@
 {
  "schema": "camp.nearby_cctv.v1",
  "radius_km": 5,
- "updated_at": "2027-01-02T13:31:54+09:00",
+ "updated_at": "2027-01-02T14:19:06+09:00",
  "cctv_source": "https://pyw31337.github.io/cctv/data/boot.json",
  "cctv_generated_at": "2027-01-02T02:44:33Z",
  "shard_rule": "숫자 ID는 끝 2자리, 그 밖은 shardOf(id)",
@@ -263,7 +263,7 @@
   "fe",
   "ff"
  ],
- "linked_camps": 6984,
- "pairs": 261387,
+ "linked_camps": 6989,
+ "pairs": 261417,
  "cameras": 19914
 }

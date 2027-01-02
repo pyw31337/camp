@@ -1,7 +1,7 @@
 {
  "schema": "lets.missing_queue.v1",
  "service": "camp",
- "updated_at": "2027-01-02T13:31:54+09:00",
+ "updated_at": "2027-01-02T14:19:06+09:00",
  "items": [
   {
    "id": "b973f8cd2932",
@@ -4420,6 +4420,28 @@
    "ext": {
     "edge": "camp-to-cctv",
     "camp_id": "7528",
+    "cause": "no_cctv_within_radius",
+    "radius_km": 5,
+    "id_basis": "name"
+   }
+  },
+  {
+   "id": "d7d536d16dc0",
+   "name": "물한계곡 캠핑장",
+   "entity_kind": "cctv_camera",
+   "owner": "cctv",
+   "source_service": "camp",
+   "context_url": "https://pyw31337.github.io/camp/place/7532/",
+   "context_snippet": "충북 영동군 · 반경 5km 안 CCTV 없음",
+   "count": 1,
+   "status": "open",
+   "reason": "not_found",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "raw_id": "7532",
+   "ext": {
+    "edge": "camp-to-cctv",
+    "camp_id": "7532",
     "cause": "no_cctv_within_radius",
     "radius_km": 5,
     "id_basis": "name"
