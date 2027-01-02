@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-02T02:28:13.766Z",
+ "generated_at": "2027-01-02T04:31:07.596Z",
  "date": "2027-01-02",
  "totals": {
   "places": 7843,
   "campgrounds": 4606,
   "park_osm_places": 3237,
   "dayuse_places": 3237,
-  "facts": 313745,
+  "facts": 313744,
   "pairs": 240765,
   "mean_confidence": 0.768,
   "confirmed_pct": 81,
-  "corroborated": 6698,
+  "corroborated": 6697,
   "conflicts": 462,
   "decisions": 69
  },
@@ -946,12 +946,12 @@
    "coverage_pct": 22.5,
    "mean_confidence": 0.906,
    "confirmed_pct": 100,
-   "corroborated": 120,
+   "corroborated": 119,
    "conflicts": 0,
    "weak": 0,
    "status": {
-    "CONFIRMED": 1641,
-    "VERIFIED": 120
+    "CONFIRMED": 1642,
+    "VERIFIED": 119
    }
   },
   "PRICE_MENTION": {
