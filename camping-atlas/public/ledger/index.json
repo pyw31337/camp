@@ -1,7 +1,7 @@
 {
  "schema": "lets.ledger_index.v1",
  "owner": "camp",
- "updated_at": "2026-12-31T10:59:14+09:00",
+ "updated_at": "2027-01-02T13:31:54+09:00",
  "hash_rule": "NFKC -> lowercase -> collapse whitespace; h = (h * 31 + codePoint) % 256; 2-digit lowercase hex",
  "kinds": {
   "camp_place": {
@@ -19,8 +19,8 @@
    "target_kind": "cctv_camera",
    "radius_km": 5,
    "camps_total": 7843,
-   "linked_camps": 6983,
-   "pairs": 260424,
+   "linked_camps": 6984,
+   "pairs": 261387,
    "data_template": "data/nearby-cctv/{shard}.json",
    "landing_template": "cctv/?cctv={id}"
   }
