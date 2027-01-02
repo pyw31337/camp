@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T18:59:46.360Z",
+ "generated_at": "2027-01-02T00:18:47.185Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 395,
+ "dropped": 396,
  "recoded": 256,
- "scoped": 1014,
+ "scoped": 1013,
  "items": [
   {
    "cid": "3354",
@@ -1651,6 +1651,16 @@
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
   {
+   "cid": "7826",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://blog.naver.com/areum159/224306546643",
+   "quote": "샤워실2 매너타임 : 밤 10시부터 반려동물 동반 불가 얼음정수기 최고...",
+   "action": "drop",
+   "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
+  },
+  {
    "cid": "100141",
    "attr": "PET_POLICY",
    "value": "NOT_ALLOWED",
@@ -1697,7 +1707,7 @@
    "value": "NOT_ALLOWED",
    "src": "review_search",
    "url": "https://blog.naver.com/hhh_980902/224495488598",
-   "quote": "전객실 반려동물 동반 불가 입구부터 할로윈 분위기로 곳곳이 아기자기하게 꾸며져 있었고, 알록달록 화려한 조명까지 더해져 분위기가 좋았어요.",
+   "quote": "1인당 3만원 추가 전객실 반려동물 동반 불가 입구부터 할로윈...",
    "action": "drop",
    "why": "범위가 좁은 금지(수영장·실내·특정 동물 등)를 동반 불가로 읽음"
   },
