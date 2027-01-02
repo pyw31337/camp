@@ -9963,7 +9963,7 @@
    "name": "글램비글램핑",
    "status": "FETCH_FAILED",
    "url": "https://www.glambcamp.com",
-   "checked_at": "2027-01-02T08:10:34.062Z",
+   "checked_at": "2027-01-02T15:18:50.564Z",
    "error": "403"
   },
   "444": {
@@ -18012,7 +18012,7 @@
    "name": "느티나무 캠핑장",
    "status": "NO_RELEVANT_TEXT",
    "url": "https://campblox.co.kr/home",
-   "checked_at": "2027-01-02T08:10:34.056Z",
+   "checked_at": "2027-01-02T15:18:48.514Z",
    "pages": [
     "https://campblox.co.kr/home"
    ],
@@ -65315,7 +65315,7 @@
    "name": "원주두리캠핑장",
    "status": "OK",
    "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
-   "checked_at": "2027-01-02T06:02:30.904Z",
+   "checked_at": "2027-01-02T15:18:56.882Z",
    "discovered": true,
    "pages": [
     "https://xn--hu1br5hkpnoya62cvwpv8l.com/",
@@ -65628,17 +65628,17 @@
      }
     },
     {
-     "text": "29 11월 얼리 체크인/체크아웃 행사/수영장운영 변경 안내 원주두리캠핑 2024-10-20 1870",
+     "text": "29 11월 얼리 체크인/체크아웃 행사/수영장운영 변경 안내 원주두리캠핑 2024-10-20 1871",
      "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/",
      "locator": {
-      "text": "29 11월 얼리 체크인/체크아웃 행사/수영장운영 변경 안내 원주두리캠핑 2024-10-20 1870"
+      "text": "29 11월 얼리 체크인/체크아웃 행사/수영장운영 변경 안내 원주두리캠핑 2024-10-20 1871"
      }
     },
     {
-     "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 846",
+     "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 847",
      "url": "https://xn--hu1br5hkpnoya62cvwpv8l.com/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/",
      "locator": {
-      "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 846"
+      "text": "27 10월 2주차 체크인,체크아웃 행사안내 원주두리캠핑 2024-09-01 847"
      }
     },
     {
@@ -191133,7 +191133,12 @@
       "text": "© 2026 Korea Unfolded 데이터: 한국관광공사 TourAPI(공공누리), Wikidata(CC0) 사이트 소개 개인정보처리방침 운영 타이탄엔터프라이즈"
      }
     }
-   ]
+   ],
+   "last_attempt": {
+    "at": "2027-01-02T15:18:48.515Z",
+    "status": "FETCH_FAILED",
+    "error": "404"
+   }
   },
   "100126": {
    "name": "수리바위 캠핑정원",
@@ -313652,7 +313657,7 @@
    "name": "골든쌔들 캠핑장",
    "status": "FETCH_FAILED",
    "url": "https://www.goldensaddlecamping.kr/",
-   "checked_at": "2027-01-02T08:10:51.065Z",
+   "checked_at": "2027-01-02T15:18:57.059Z",
    "error": "403"
   },
   "101270": {
@@ -400683,7 +400688,7 @@
    "name": "WonderWood Glamping(원더우드 글램핑)",
    "status": "DISCOVERED_NOT_OPERATOR",
    "url": "https://campingfriend.co.kr/listing-camp-detail/9414",
-   "checked_at": "2027-01-02T06:02:29.150Z",
+   "checked_at": "2027-01-02T15:18:54.512Z",
    "discovered": true,
    "check": {
     "ok": false,
@@ -401087,7 +401092,7 @@
     }
    ],
    "last_attempt": {
-    "at": "2027-01-02T08:10:34.060Z",
+    "at": "2027-01-02T15:18:48.516Z",
     "status": "NO_RELEVANT_TEXT",
     "error": null
    }
@@ -408555,13 +408560,13 @@
   "102377": {
    "name": "평택캠핑성",
    "status": "DISCOVERED_NOT_OPERATOR",
-   "url": "https://baebaecamping.com/camps/gocamp-web-808",
-   "checked_at": "2027-01-01T06:46:45.294Z",
+   "url": "https://info.koreacharts.com/tour/3010874/contents.html",
+   "checked_at": "2027-01-02T15:18:48.495Z",
    "discovered": true,
    "check": {
     "ok": false,
-    "named": false,
-    "rules": 6
+    "named": true,
+    "rules": 1
    }
   },
   "102378": {
@@ -462924,7 +462929,7 @@
    "name": "범바위포레스트",
    "status": "OK",
    "url": "https://link.inpock.co.kr/bumbawi",
-   "checked_at": "2027-01-02T08:11:40.925Z",
+   "checked_at": "2027-01-02T15:18:57.509Z",
    "discovered": true,
    "pages": [
     "https://link.inpock.co.kr/bumbawi",
@@ -549198,6 +549203,6 @@
    ]
   }
  },
- "generated_at": "2027-01-02T10:16:42.124Z",
+ "generated_at": "2027-01-02T15:20:09.707Z",
  "policy": "운영자 자체 홈페이지·예약 페이지만, robots.txt 준수, 봇 이름 공개, 문장(≤140자)·원문 URL·확인 시각만 저장. 플랫폼 페이지는 수집하지 않음."
 }
