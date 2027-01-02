@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T00:18:47.185Z",
+ "generated_at": "2027-01-02T02:27:55.278Z",
  "rule": "pipeline/lib/fact-refine.mjs",
- "dropped": 396,
- "recoded": 256,
+ "dropped": 398,
+ "recoded": 257,
  "scoped": 1013,
  "items": [
   {
@@ -6467,6 +6467,26 @@
    "why": "일부 객실·구역만 허용"
   },
   {
+   "cid": "loc-582af1d8",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "review_search",
+   "url": "https://www.youtube.com/watch?v=P3cZfInyduM",
+   "quote": "(리), 2호(미)와 같이 캠핑 다녀왔어요. 애견불가 캠핑장이라 3호(라)는 못데려왔지만, 성큼 다가온 봄을 느낄 수 있었던 어느때보다 꽉찬 느낌의 행복한 캠핑이었습니다. 시청해주셔서 감사합니다♡ #VLLO",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
+   "cid": "loc-582af1d8",
+   "attr": "PET_POLICY",
+   "value": "NOT_ALLOWED",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=P3cZfInyduM",
+   "quote": "(리), 2호(미)와 같이 캠핑 다녀왔어요. 애견불가 캠핑장이라 3호(라)는 못데려왔지만, 성큼 다가온 봄을 느낄 수 있었던 어느때보다 꽉찬 느낌의 행복한 캠핑이었습니다. 시청해주셔서 감사합니다♡ #VLLO",
+   "action": "drop",
+   "why": "일부 구역·객실만의 금지를 동반 불가로 읽음"
+  },
+  {
    "cid": "loc-c367058a",
    "attr": "PET_POLICY",
    "value": "ALLOWED",
@@ -6487,6 +6507,17 @@
    "quote": "10KG 이하 반려견 동반 가능 (강아지요금1만원)",
    "action": "recode",
    "why": "크기 제한 있는 허용"
+  },
+  {
+   "cid": "loc-a6b3817e",
+   "attr": "PET_POLICY",
+   "value": "ALLOWED",
+   "to": "ZONE_ONLY",
+   "src": "youtube_mention",
+   "url": "https://www.youtube.com/watch?v=3xZ-Wsx5Rl8",
+   "quote": "낚시터 캠핑장/애견동반 가능 /포천 폴라데이캠핑장 낚시터 캠핑장/애견동반 가능 /포천 폴라데이캠핑장 #솔로캠핑 #캠핑 #애견동반캠핑 애견 반려견과 함께 캠핑을 하며 낚시까지 즐",
+   "action": "recode",
+   "why": "일부 객실·구역만 허용"
   },
   {
    "cid": "loc-1755c344",
